@@ -1,0 +1,213 @@
+{
+  "id": 118,
+  "slug": "que-pila-lleva-llave-nissan-honda-mazda",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pilas-llaves-mandos-hogar",
+  "title": "Qué Pila Lleva la Llave de Nissan, Honda y Mazda",
+  "metaDescription": "Guía de reemplazo para Qashqai, Juke, Civic, CR-V, Mazda 3 y CX-5: códigos exactos CR2032, CR2025 y CR1620 paso a paso.",
+  "primaryKeyword": "que pila lleva llave nissan honda mazda",
+  "secondaryKeywords": [
+    "equivalencia que pila lleva llave nissan honda mazda",
+    "pilas llaves mandos hogar guia",
+    "Panasonic CR2032",
+    "Varta CR2025"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a que pila lleva llave nissan honda mazda con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Panasonic CR2032",
+    "Varta CR2025"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Litio Dióxido de Manganeso (Li-MnO2)",
+    "nominalVoltage": "3.0V",
+    "dimensionsMm": "20×3.2 mm (CR2032) / 20×2.5 mm (CR2025) / 16×2.0 mm (CR1620)",
+    "equivalentCodes": "DL2032 / ECR2032 / DL2025 / DL1620",
+    "keyAlert": "No fuerces una CR2032 en un hueco de CR2025 o CR1620; esos 0.7 mm extra pueden doblar las patillas o impedir el cierre hermético."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-13",
+  "publishedAt": "2027-02-13",
+  "updatedAt": "2027-02-13",
+  "readTime": "7 min de lectura",
+  "wordCount": 1285,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La gran mayoría de llaves inteligentes de Nissan (Qashqai, Juke, X-Trail), Honda (Civic, CR-V, HR-V) y Mazda (Mazda 3, CX-30, CX-5) utilizan una pila de botón de litio de 3V modelo CR2032 o CR2025. Los mandos antiguos con espadín fijo o plegable de estas marcas suelen llevar CR1620 o CR1616, por lo que conviene verificar la generación exacta antes de comprar.",
+  "comparisonTable": {
+    "caption": "Tabla de pilas por marca, modelo y generación de llave (Nissan, Honda y Mazda)",
+    "headers": [
+      "Marca y Modelos",
+      "Tipo de Llave",
+      "Pila Exacta (IEC)",
+      "Voltaje",
+      "Equivalente Directo"
+    ],
+    "rows": [
+      [
+        "Nissan Qashqai / Juke / X-Trail (2014–2026)",
+        "Llave inteligente (I-Key)",
+        "CR2032",
+        "3.0V",
+        "DL2032 / ECR2032"
+      ],
+      [
+        "Nissan Qashqai J10 / Micra / Note antiguos",
+        "Llave con espadín (2 botones)",
+        "CR1620 / CR2025",
+        "3.0V",
+        "DL1620 / DL2025"
+      ],
+      [
+        "Honda Civic / CR-V / HR-V (2015–2026)",
+        "Smart Entry (arranque por botón)",
+        "CR2032",
+        "3.0V",
+        "DL2032 / ECR2032"
+      ],
+      [
+        "Honda Civic / Jazz / Accord (2006–2014)",
+        "Llave plegable / fija con botones",
+        "CR1616 / CR1620",
+        "3.0V",
+        "DL1616 / DL1620"
+      ],
+      [
+        "Mazda 3 / CX-5 / CX-3 (2013–2019)",
+        "Mando ovalado 2–3 botones",
+        "CR2025",
+        "3.0V",
+        "DL2025 / ECR2025"
+      ],
+      [
+        "Mazda 3 / CX-30 / CX-5 (2020–2026)",
+        "Mando rectangular botones laterales",
+        "CR2032",
+        "3.0V",
+        "DL2032 / ECR2032"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Panasonic CR2032 Litio 3V (Blíster Original)",
+      "badge": "Estándar OEM en Marcas Japonesas",
+      "bestFor": "Llaves inteligentes modernas de Nissan, Honda y Mazda de última generación",
+      "chemistry": "Litio 3V (Li-MnO2)",
+      "voltage": "3.0V",
+      "capacityOrLife": "~225 mAh / 10 años de almacenamiento",
+      "priceRange": "5 € – 8 € / $6 – $9 (pack de 4 o 5)",
+      "keySpecs": [
+        "Dimensiones exactas de 20.0 × 3.2 mm",
+        "Equipo original de fábrica en numerosos mandos japoneses",
+        "Baja autodescarga y funcionamiento estable de -20 °C a +60 °C"
+      ],
+      "pros": [
+        "Voltaje limpio y estable que evita falsos avisos de llave no detectada",
+        "Larga duración (entre 1.5 y 3 años según uso de acceso sin llave)"
+      ],
+      "cons": [
+        "Su espesor de 3.2 mm no cabe en mandos diseñados para CR2025"
+      ],
+      "analysis": "Panasonic fabrica buena parte de las pilas CR2032 que montan de serie los concesionarios Nissan, Honda y Mazda. En llaves inteligentes con sistema de proximidad —que emiten señal constante cuando el coche está cerca—, usar una celda de marca fiable evita mensajes prematuros en el cuadro de instrumentos y fallos de arranque en mañanas frías.",
+      "queryES": "Panasonic CR2032 litio 3V",
+      "queryUS": "Panasonic CR2032 3V lithium battery"
+    },
+    {
+      "name": "Varta CR2025 Litio 3V",
+      "badge": "Exacta para Mazda 2013–2019",
+      "bestFor": "Mandos ovalados Mazda 3, CX-5, Mazda 6 y llaves Nissan intermedias",
+      "chemistry": "Litio 3V (Li-MnO2)",
+      "voltage": "3.0V",
+      "capacityOrLife": "~165 mAh / 10 años de almacenamiento",
+      "priceRange": "4 € – 7 € / $5 – $8 (pack de 2 o 5)",
+      "keySpecs": [
+        "Perfil fino de 20.0 × 2.5 mm",
+        "Sellado antifugas resistente a la humedad en el bolsillo",
+        "Blíster de seguridad infantil"
+      ],
+      "pros": [
+        "Encaje preciso sin forzar la tapa trasera de plástico",
+        "Excelente estabilidad térmica en climas calurosos"
+      ],
+      "cons": [
+        "Menor capacidad que la CR2032 debido a su menor grosor"
+      ],
+      "analysis": "El mando ovalado clásico de Mazda (2013–2019) y varias llaves de Nissan requieren específicamente la CR2025 de 2.5 mm de espesor. Elegir una marca contrastada como Varta asegura que los contactos hagan presión uniforme sin que la carcasa quede abombada ni pierda estanqueidad frente al polvo o la lluvia.",
+      "queryES": "Varta CR2025 litio 3V",
+      "queryUS": "Varta CR2025 3V lithium battery"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Llaves Nissan: Qashqai, Juke, Micra y X-Trail",
+      "level": 2,
+      "paragraphs": [
+        "En Nissan, el salto generacional marca claramente qué pila necesitas. Todos los modelos modernos con llave inteligente ovalada o rectangular —como el Qashqai J11 y J12, el Juke F15/F16, el X-Trail T32/T33 o el Leaf— utilizan una pila CR2032 de 3V. Si tu coche tiene botón de arranque Start/Stop y apertura por botón en la manilla de la puerta, prácticamente seguro lleva CR2032.",
+        "En cambio, si conduces un Nissan más antiguo con espadín metálico fijo o de dos botones planos (como Qashqai J10 de los primeros años, Note E11 o Micra K12), es habitual encontrar una CR1620 o una CR2025 fijada bajo un pequeño tornillo de estrella en la carcasa."
+      ]
+    },
+    {
+      "heading": "Llaves Honda: Civic, CR-V, HR-V y Jazz",
+      "level": 2,
+      "paragraphs": [
+        "Los vehículos Honda equipados con sistema Smart Entry (desde el Civic de décima generación, CR-V 2015 en adelante y HR-V moderno) montan de fábrica una CR2032. La ventaja de estos mandos es que integran el espadín de emergencia en el interior: al deslizar el pestillo trasero y extraer la llave metálica, la propia punta del espadín sirve como palanca en la muesca central para abrir la carcasa sin rayarla.",
+        "Por su parte, los Honda de generaciones anteriores con llave fija de dos o tres botones (Civic VIII/IX, Accord VII/VIII o Jazz antiguos) suelen emplear pilas más pequeñas de 16 mm de diámetro, concretamente CR1616 o CR1620, alojadas dentro de un módulo electrónico independiente."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Antes de cerrar la carcasa en llaves Honda y Nissan, revisa el lado de la pila con el símbolo '+' (suele quedar hacia abajo o hacia la tapa según el modelo) y limpia las huellas de grasa con un paño seco."
+      }
+    },
+    {
+      "heading": "Llaves Mazda: el cambio clave entre CR2025 y CR2032",
+      "level": 2,
+      "paragraphs": [
+        "Mazda genera mucha confusión porque cambió el código de pila al renovar el diseño de su mando. Las llaves ovaladas de los Mazda 2, Mazda 3, Mazda 6, CX-3 y CX-5 fabricados entre 2013 y 2019 llevan una pila CR2025. Su alojamiento es bastante justo, por lo que intentar meter una CR2032 a la fuerza puede deformar la pestaña de contacto.",
+        "A partir de 2019–2020, con el lanzamiento del Mazda 3 BP, CX-30 y los nuevos CX-5 y CX-60, la marca pasó a un mando rectangular con botones estrechos en el lateral. Ese nuevo diseño sí incorpora una pila CR2032 estándar de mayor duración."
+      ]
+    },
+    {
+      "heading": "Cómo cambiar la pila paso a paso sin romper las pestañas",
+      "level": 2,
+      "paragraphs": [
+        "El procedimiento en las llaves inteligentes actuales de las tres marcas apenas lleva dos minutos y no borra la programación del inmovilizador. Primero, localiza el pequeño botón o pestillo deslizante en la parte trasera del mando para liberar la llave metálica de emergencia. Una vez fuera, observarás una ranura lateral entre las dos mitades de plástico.",
+        "Introduce una moneda o la punta de un destornillador plano envuelto en un paño para girar suavemente hasta escuchar el clic de apertura. Retira la tapa, extrae la pila gastada haciendo palanca desde el borde plástico (nunca sobre la placa verde del circuito) e inserta la nueva respetando la polaridad."
+      ],
+      "bullets": [
+        "En Mazda modernos (botones laterales), desliza el pestillo inferior para retirar la tapa trasera completa antes de abrir la cápsula de la pila.",
+        "Si tras cambiar la pila el coche no abre a distancia, acércate y pulsa el botón de bloqueo/desbloqueo dos veces o arranca acercando el logo del mando al botón Start/Stop."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué pila comprar para que no vuelva a fallar en pocos meses",
+    "paragraphs": [
+      "Las llaves con acceso y arranque manos libres consumen bastante más energía que los mandos antiguos de infrarrojos o radiofrecuencia simple, ya que dialogan de forma continua con las antenas del vehículo. Comprar pilas sin marca en bazares suele traducirse en avisos de 'pila de llave baja' en apenas dos o tres meses.",
+      "Para Nissan, Honda y Mazda lo más recomendable es adquirir un blíster de Panasonic, Varta, Energizer o Duracell. Revisa siempre la fecha de caducidad en el cartón y asegúrate de que la pila no incluya recubrimientos amargos incompatibles con ciertos contactos finos de algunos mandos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se desprograma la llave de Nissan, Honda o Mazda al cambiar la pila?",
+      "answer": "No. El código del transpondedor e inmovilizador está grabado en memoria no volátil dentro de la placa del mando, por lo que puedes tardar varios minutos en hacer el cambio sin riesgo de perder la sincronización con el coche."
+    },
+    {
+      "question": "¿Puedo poner una CR2032 en un mando Mazda que lleva CR2025?",
+      "answer": "No es recomendable. Aunque ambas miden 20 mm de diámetro y entregan 3V, la CR2032 es 0.7 mm más gruesa. En el mando ovalado de Mazda ese grosor extra impide que la tapa encaje bien, rompe las pestañas plásticas o ejerce demasiada presión sobre la placa electrónica."
+    },
+    {
+      "question": "¿Cuánto dura normalmente la pila en una llave inteligente de coche?",
+      "answer": "Con una pila de litio de buena marca suele durar entre 18 y 36 meses. Si guardas la llave muy cerca del coche (por ejemplo, en el recibidor junto al garaje) el mando permanece despierto más tiempo y la pila puede agotarse en unos 12 meses."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pilas-llaves-coche-mandos-domotica",
+    "que-pila-lleva-llave-volkswagen-seat-skoda-audi",
+    "que-pila-lleva-mando-garaje-segun-marca",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

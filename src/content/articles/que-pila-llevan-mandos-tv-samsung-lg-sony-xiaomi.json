@@ -1,0 +1,227 @@
+{
+  "id": 132,
+  "slug": "que-pila-llevan-mandos-tv-samsung-lg-sony-xiaomi",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pilas-llaves-mandos-hogar",
+  "title": "Qué Pila Llevan los Mandos de TV Samsung, LG, Sony y Fire TV",
+  "metaDescription": "Tabla de pilas AA, AAA y carga solar para LG Magic Remote, Samsung Smart, Sony Bravia, Xiaomi Mi TV y Amazon Fire TV Stick.",
+  "primaryKeyword": "que pila llevan mandos tv samsung lg sony",
+  "secondaryKeywords": [
+    "equivalencia que pila llevan mandos tv samsung lg sony",
+    "pilas llaves mandos hogar guia",
+    "Panasonic Eneloop AA",
+    "Duracell Plus AAA"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a que pila llevan mandos tv samsung lg sony con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Panasonic Eneloop AA",
+    "Duracell Plus AAA"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Alcalina 1.5V o NiMH 1.2V (AA / AAA) | Litio interno en SolarCell",
+    "nominalVoltage": "1.5V (alcalina) / 1.2V (NiMH recargable)",
+    "dimensionsMm": "14.5 × 50.5 mm (AA / LR6) | 10.5 × 44.5 mm (AAA / LR03)",
+    "equivalentCodes": "AA = LR6 / HR6 | AAA = LR03 / HR03",
+    "keyAlert": "Los mandos Bluetooth con micrófono y puntero (como LG Magic Remote o Samsung Smart antiguos) consumen mucho más que los infrarrojos clásicos: usa recargables Eneloop si hablas mucho por voz."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-22",
+  "publishedAt": "2027-02-22",
+  "updatedAt": "2027-02-22",
+  "readTime": "7 min de lectura",
+  "wordCount": 1444,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La mayoría de mandos de televisores modernos —incluyendo Sony Bravia, Xiaomi Mi TV, Amazon Fire TV Stick y mandos Samsung Smart anteriores a 2021— utilizan 2 pilas AAA (LR03). La principal excepción es el LG Magic Remote (puntero giroscópico), que lleva 2 pilas AA (LR6) por su mayor consumo. Por otro lado, los mandos Samsung SolarCell (2021 en adelante) no llevan pilas reemplazables, sino batería interna recargable por luz y USB-C.",
+  "comparisonTable": {
+    "caption": "Pilas exactas por marca y modelo de mando de televisor o streaming",
+    "headers": [
+      "Marca y Mando",
+      "Conectividad",
+      "Pila Exacta",
+      "Cantidad",
+      "Autonomía Típica"
+    ],
+    "rows": [
+      [
+        "LG Magic Remote (MR20, MR21, MR22, MR23, MR24)",
+        "Bluetooth + Puntero + Voz",
+        "AA (LR6 / HR6)",
+        "2 unidades",
+        "4 – 8 meses"
+      ],
+      [
+        "LG Mando Clásico con botones numéricos",
+        "Infrarrojos (IR)",
+        "AAA (LR03)",
+        "2 unidades",
+        "12 – 24 meses"
+      ],
+      [
+        "Samsung Smart Control (2016–2020)",
+        "Bluetooth + Voz",
+        "AA o AAA según año (AAA en 2018–20)",
+        "2 unidades",
+        "6 – 10 meses"
+      ],
+      [
+        "Samsung SolarCell Remote (2021–2025)",
+        "Bluetooth + Voz",
+        "Batería interna Li-ion (sin pilas)",
+        "Integrada",
+        "Carga solar / USB-C"
+      ],
+      [
+        "Sony Bravia (RMF-TX500/600/800/900)",
+        "Bluetooth + Voz (algunos retroiluminados)",
+        "AAA (LR03)",
+        "2 unidades",
+        "6 – 12 meses"
+      ],
+      [
+        "Xiaomi Mi TV / Xiaomi TV Stick / Mi Box",
+        "Bluetooth + Google Assistant",
+        "AAA (LR03)",
+        "2 unidades",
+        "6 – 9 meses"
+      ],
+      [
+        "Amazon Fire TV Stick (Alexa Voice Remote)",
+        "Bluetooth + Alexa",
+        "AAA (LR03)",
+        "2 unidades",
+        "6 – 10 meses"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Panasonic Eneloop AA NiMH 2000 mAh (Pack 4 uds)",
+      "badge": "Ideal LG Magic Remote",
+      "bestFor": "Mandos LG Magic Remote con puntero aéreo y mandos con micrófono de uso intensivo",
+      "chemistry": "NiMH de baja autodescarga (1.2V)",
+      "voltage": "1.2V",
+      "capacityOrLife": "2000 mAh / hasta 2100 ciclos de recarga",
+      "priceRange": "12 € – 17 € / $13 – $18",
+      "keySpecs": [
+        "Formato AA / HR6 compatible con LG Magic Remote",
+        "Conserva el 70% de carga tras 10 años guardada",
+        "Cero riesgo de sulfatación ácida dentro del mando",
+        "Vienen precargadas de fábrica"
+      ],
+      "pros": [
+        "Ahorra decenas de pilas alcalinas en mandos con giroscopio como el de LG",
+        "Protege la placa del mando frente a fugas corrosivas",
+        "Funciona sin avisos falsos de batería baja en el televisor"
+      ],
+      "cons": [
+        "Requiere disponer de un cargador NiMH estándar",
+        "Inversión inicial mayor que un blíster alcalino"
+      ],
+      "analysis": "El Magic Remote de LG es famoso por devorar pilas AA mucho más rápido que un mando infrarrojo convencional debido a su giroscopio y conexión Bluetooth permanente. Las Panasonic Eneloop AA eliminan el gasto recurrente y mantienen la carga intacta durante meses gracias a su bajísima autodescarga.",
+      "queryES": "Panasonic Eneloop AA 2000mAh 4 pack",
+      "queryUS": "Panasonic Eneloop AA rechargeable batteries"
+    },
+    {
+      "name": "Duracell Plus AAA / LR03 Alcalina 1.5V (Pack 8 o 12 uds)",
+      "badge": "Estándar Fire TV / Sony / Xiaomi",
+      "bestFor": "Mandos Fire TV Stick, Sony Bravia, Xiaomi Mi TV, LG infrarrojos y receptores TDT",
+      "chemistry": "Alcalina (Zn-MnO2)",
+      "voltage": "1.5V",
+      "capacityOrLife": "~1150 mAh / 10 años de conservación",
+      "priceRange": "7 € – 12 € / $8 – $13",
+      "keySpecs": [
+        "Formato AAA / LR03",
+        "Voltaje nominal de 1.5V",
+        "Protección contra fugas en almacenamiento prolongado",
+        "Compatible con todos los mandos compactos de TV"
+      ],
+      "pros": [
+        "Muy prácticas si tienes varios mandos de TV y aire acondicionado en casa",
+        "Excelente estabilidad en mandos Sony con retroiluminación",
+        "Fácil disponibilidad y larga fecha de caducidad"
+      ],
+      "cons": [
+        "Desechables (si usas mucho el micrófono Bluetooth conviene valorar Eneloop AAA)",
+        "Conviene retirarlas si el televisor va a estar apagado meses en una segunda vivienda"
+      ],
+      "analysis": "Para mandos AAA de bajo o medio consumo como los de Fire TV, Xiaomi o Sony Bravia, un pack de Duracell Plus AAA ofrece cerca de un año de tranquilidad sin preocuparse por recargas y con mucha menor probabilidad de fuga que las pilas económicas.",
+      "queryES": "Duracell Plus AAA LR03 pilas",
+      "queryUS": "Duracell AAA LR03 alkaline batteries"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué los mandos Bluetooth modernos gastan mucho más que antes",
+      "level": 2,
+      "paragraphs": [
+        "En los televisores antiguos, un par de pilas AAA podía durar tres o cuatro años porque el mando solo emitía un breve pulso de luz infrarroja al pulsar un botón; el resto del tiempo el consumo era prácticamente cero. En los Smart TV actuales de Samsung, LG, Sony, Xiaomi y Fire TV, el mando se comunica por radiofrecuencia Bluetooth para no tener que apuntar al televisor y permitir búsquedas por voz.",
+        "Ese enlace Bluetooth, sumado al acelerómetro del puntero aéreo en los LG Magic Remote o a los LED de retroiluminación en modelos altos de gama de Sony Bravia, multiplica el consumo en reposo. Por eso es totalmente normal tener que cambiar las pilas cada 6 a 10 meses, especialmente si en casa se usa mucho el control por voz o se mueve el mando constantemente."
+      ],
+      "callout": {
+        "label": "Truco Rápido",
+        "text": "Si tu mando Samsung o Fire TV deja de responder de golpe aunque las pilas sean nuevas, comprueba primero si el problema es de emparejamiento Bluetooth manteniendo pulsados 'Volver' y 'Play/Pausa' (en Samsung) o 'Home' 10 segundos (en Fire TV)."
+      }
+    },
+    {
+      "heading": "Cómo abrir la tapa de los mandos Samsung, Xiaomi y Fire TV sin romperla",
+      "level": 2,
+      "paragraphs": [
+        "Cada fabricante diseña tapas traseras cada vez más minimalistas que a veces parecen selladas. En los mandos Samsung Smart de plástico negro sin panel solar, la tapa trasera completa se desliza hacia abajo presionando suavemente en la muesca superior con el pulgar (algunos modelos tienen un pequeño botón circular debajo que libera el deslizador).",
+        "En los mandos de Xiaomi Mi TV y Amazon Fire TV Stick, la tapa trasera cubre solo la mitad inferior o toda la espalda mediante pestañas muy ajustadas: presiona con firmeza en la zona inferior mientras deslizas hacia abajo. Evita hacer palanca con un cuchillo o destornillador en los bordes, ya que el plástico ABS fino se marca o parte con facilidad."
+      ],
+      "bullets": [
+        "LG Magic Remote: desliza la mitad inferior trasera hacia abajo siguiendo la flecha grabada.",
+        "Sony Bravia modernos: algunos modelos llevan un pestillo lateral o tapa inferior deslizante con botón de bloqueo.",
+        "Samsung SolarCell (2021+): no intentes abrirlo; lleva puerto USB-C en la base y panel solar trasero."
+      ]
+    },
+    {
+      "heading": "El caso especial del Samsung SolarCell Remote (sin pilas)",
+      "level": 2,
+      "paragraphs": [
+        "Desde 2021, Samsung eliminó las pilas desechables en casi todos sus televisores QLED, Neo QLED, OLED y Crystal UHD de gama media-alta. El mando SolarCell incorpora en la espalda un pequeño panel fotovoltaico capaz de recargarse con la luz ambiental de la habitación (tanto solar como bombillas LED de interior), además de recoger energía de las ondas de radio Wi-Fi del router en las versiones más recientes.",
+        "Si el panel solar no recibe suficiente luz porque guardas el mando boca abajo o en un cajón, simplemente enchufa cualquier cable USB-C de teléfono móvil en el puerto inferior durante 20 o 30 minutos para recuperar semanas de autonomía. En los ajustes del televisor Samsung puedes consultar el porcentaje exacto de batería del mando."
+      ]
+    },
+    {
+      "heading": "¿Pilas alcalinas o recargables NiMH en el mando de la tele?",
+      "level": 2,
+      "paragraphs": [
+        "Existe el mito de que las pilas recargables de 1.2V no sirven para mandos a distancia. Aunque es cierto que un mando muy antiguo de infrarrojos podría tener menor alcance a 1.2V, prácticamente todos los mandos Smart TV modernos (LG Magic Remote, Sony Bravia, Fire TV, Xiaomi) trabajan con electrónica digital de 1.8V–3.3V que acepta sin problemas dos pilas NiMH de 1.2V (2.4V en conjunto).",
+        "De hecho, en mandos tragones como el LG Magic Remote, usar pilas recargables de baja autodescarga como Panasonic Eneloop o IKEA LADDA es mucho más rentable y evita el clásico desastre de encontrar la pila sulfatada derramando ácido sobre el muelle tras meses de uso."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué pilas tener en casa para tus mandos y dispositivos de streaming",
+    "paragraphs": [
+      "Revisa qué mandos tienes en el salón antes de comprar: si tu televisor principal es un LG con Magic Remote, invierte en un pack de 4 pilas AA recargables (Eneloop) para tener dos en el mando y dos cargadas listas para el cambio. Si usas Sony, Xiaomi o Fire TV Stick, las pilas AAA alcalinas de marca (Duracell Plus, Energizer Max o Varta) te darán casi un año de servicio limpio.",
+      "Un consejo práctico de mantenimiento: si tienes un televisor en una casa de vacaciones o habitación de invitados que pasa meses apagada, saca siempre las pilas del mando antes de marcharte. El 90% de los mandos averiados en España y Latinoamérica no fallan por golpe, sino por una pila alcalina olvidada que se sulfata en verano."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué mi mando Samsung nuevo no tiene tapa para cambiar las pilas?",
+      "answer": "Porque es un Samsung SolarCell Remote (modelos desde 2021 en adelante). Lleva una batería interna recargable que se alimenta con el panel solar de la parte trasera (déjalo boca abajo cerca de una ventana o lámpara) o mediante un cable USB-C conectado en su borde inferior."
+    },
+    {
+      "question": "¿Qué pila lleva el mando del Amazon Fire TV Stick?",
+      "answer": "Todos los mandos oficiales de Amazon Fire TV Stick (Lite, HD, 4K y 4K Max, incluido el Alexa Voice Remote Pro) utilizan exactamente 2 pilas AAA (LR03) de 1.5V, que suelen durar entre 6 y 10 meses según el uso del botón de Alexa."
+    },
+    {
+      "question": "¿Puedo usar pilas recargables AAA en el mando de mi TV Sony o Xiaomi?",
+      "answer": "Sí, funcionan perfectamente siempre que sean NiMH de baja autodescarga (como Eneloop AAA). Evita únicamente pilas recargables muy viejas o de marcas desconocidas que pierden carga en pocas semanas en reposo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pilas-llaves-coche-mandos-domotica",
+    "que-pila-lleva-llave-volkswagen-seat-skoda-audi",
+    "que-pila-lleva-mando-garaje-segun-marca",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

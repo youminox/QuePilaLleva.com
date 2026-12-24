@@ -1,0 +1,213 @@
+{
+  "id": 155,
+  "slug": "que-pila-llevan-calculadoras-texas-instruments-hp",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pilas-llaves-mandos-hogar",
+  "title": "Qué Pila Llevan las Calculadoras Texas Instruments y HP",
+  "metaDescription": "Guía de pilas AAA, CR2032 y pila de respaldo SR44 en TI-84 Plus, TI-30X, HP 12C Financiera y HP 50g para no perder tus programas.",
+  "primaryKeyword": "que pila llevan calculadoras texas instruments hp",
+  "secondaryKeywords": [
+    "equivalencia que pila llevan calculadoras texas instruments hp",
+    "pilas llaves mandos hogar guia",
+    "Duracell Plus AAA",
+    "Panasonic CR2032"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a que pila llevan calculadoras texas instruments hp con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Duracell Plus AAA",
+    "Panasonic CR2032"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Alcalina 1.5V (AAA), Litio 3V (CR2032/CR2025) y Óxido de Plata (SR44)",
+    "nominalVoltage": "1.5V (AAA / SR44) | 3.0V (CR2032 / CR2025)",
+    "dimensionsMm": "10.5 × 44.5 mm (AAA) | 20.0 × 3.2 mm (CR2032)",
+    "equivalentCodes": "AAA = LR03 | CR2032 = DL2032 | SR44 = 357 / 303",
+    "keyAlert": "En calculadoras gráficas antiguas como la TI-84 Plus o HP 50g, nunca retires las pilas principales AAA y la pila botón de respaldo al mismo tiempo o borrarás la memoria RAM."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-10",
+  "publishedAt": "2027-03-10",
+  "updatedAt": "2027-03-10",
+  "readTime": "7 min de lectura",
+  "wordCount": 1432,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las calculadoras científicas y gráficas de Texas Instruments y HP combinan principalmente pilas AAA (LR03) con pilas de botón de litio CR2032 o CR2025 como fuente principal o de respaldo. Por ejemplo, la TI-84 Plus clásica lleva 4 pilas AAA más 1 pila de respaldo SR44 (o CR1616 según año), la TI-30X IIS usa 1 CR2025, la HP 12C actual utiliza 2 CR2032 y la HP 50g emplea 4 AAA más 1 CR2032.",
+  "comparisonTable": {
+    "caption": "Tabla de compatibilidad de pilas por modelo de calculadora Texas Instruments y HP",
+    "headers": [
+      "Modelo de calculadora",
+      "Pila principal",
+      "Pila de respaldo (Backup)",
+      "Cantidad total",
+      "Nota de sustitución"
+    ],
+    "rows": [
+      [
+        "TI-84 Plus / TI-83 Plus",
+        "4 × AAA (LR03)",
+        "1 × SR44SW / 303 (o CR1616 en rev. recientes)",
+        "4 + 1",
+        "Cambiar AAA primero con la de respaldo puesta"
+      ],
+      [
+        "TI-84 Plus CE / TI-Nspire CX",
+        "Batería interna Li-ion recargable",
+        "Sin pila botón extraíble",
+        "1 interna",
+        "Carga por puerto Mini-USB o Micro-USB"
+      ],
+      [
+        "TI-30X IIS / TI-36X Pro",
+        "Solar + 1 × CR2025 (o LR44 en viejas)",
+        "No requiere",
+        "1",
+        "Revisar código grabado en la tapa trasera"
+      ],
+      [
+        "HP 12C / HP 12C Platinum (actual)",
+        "2 × CR2032 (3V)",
+        "Integrada en las dos CR2032",
+        "2",
+        "Versiones muy antiguas llevaban 3 × LR44"
+      ],
+      [
+        "HP 50g / HP 49g+",
+        "4 × AAA (LR03)",
+        "1 × CR2032 (3V)",
+        "4 + 1",
+        "Imprescindible CR2032 sana para no perder programas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Duracell Plus AAA (LR03 / MN2400)",
+      "badge": "Recomendada para Gráficas",
+      "bestFor": "Calculadoras gráficas TI-83 Plus, TI-84 Plus, TI-89 Titanium y HP 50g",
+      "chemistry": "Alcalina 1.5V",
+      "voltage": "1.5V",
+      "capacityOrLife": "10 años de conservación / ~1.200 mAh",
+      "priceRange": "9 € – 14 € (pack 8–12 uds) / $10 – $15",
+      "keySpecs": [
+        "Voltaje nominal de 1.5V ideal para pantallas LCD de alto contraste",
+        "Cierre superior antifugas para proteger la placa de la calculadora",
+        "Larga duración en estudio intensivo y exámenes",
+        "Compatible con todas las calculadoras que piden AAA / LR03"
+      ],
+      "pros": [
+        "Mantiene el contraste de la pantalla nítido frente a pilas NiMH de 1.2V",
+        "Muy bajo riesgo de sulfatación si se deja la calculadora guardada en verano",
+        "Pack compacto para tener repuestos en la mochila"
+      ],
+      "cons": [
+        "No es recargable",
+        "En uso diario muy intenso de programación conviene llevar 4 de repuesto"
+      ],
+      "analysis": "En calculadoras gráficas monocromo como la TI-84 Plus o la HP 50g, la tensión de entrada de las cuatro pilas AAA determina directamente el contraste de los píxeles en pantalla y la estabilidad del reloj interno. Usar pilas alcalinas Duracell Plus AAA garantiza partir de 6.0V reales en el bloque de alimentación (frente a los 4.8V de cuatro recargables NiMH), evitando avisos prematuros de batería baja justo antes de un examen. Además, su sellado superior protege los muelles de la calculadora durante las vacaciones escolares.",
+      "queryES": "Duracell Plus AAA pilas alcalinas",
+      "queryUS": "Duracell Coppertop AAA batteries"
+    },
+    {
+      "name": "Panasonic CR2032 Litio 3V (Blíster)",
+      "badge": "Estándar de Respaldo y HP",
+      "bestFor": "HP 12C, HP 10bII+, pila de memoria en HP 50g y científicas Casio/TI",
+      "chemistry": "Litio 3.0V (Li-MnO2)",
+      "voltage": "3.0V",
+      "capacityOrLife": "10 años en almacén / ~225 mAh",
+      "priceRange": "5 € – 8 € (pack 4–5 uds) / $6 – $9",
+      "keySpecs": [
+        "Tensión estable de 3.0V durante años en memorias RAM de respaldo",
+        "Sin recubrimiento amargo que pueda aislar contactos finos",
+        "Baja autodescarga anual inferior al 1 %",
+        "Formato exacto de 20.0 × 3.2 mm"
+      ],
+      "pros": [
+        "Fiabilidad total en calculadoras financieras HP 12C",
+        "Mantiene intactos los programas en HP 50g al cambiar las AAA",
+        "Precio muy accesible en blísteres originales de 4 unidades"
+      ],
+      "cons": [
+        "No sirve para los modelos TI-30X IIS que piden CR2025 más fina",
+        "Requiere destornillador de precisión en muchas tapas traseras"
+      ],
+      "analysis": "La Panasonic CR2032 es la pila de botón más utilizada en calculadoras financieras y científicas modernas, destacando especialmente en la legendaria HP 12C (en sus ediciones actuales de dos pilas) y como pila de memoria de respaldo en la HP 50g. En una calculadora financiera, la estabilidad de la CR2032 durante tres o cuatro años continuos evita pérdidas de registros financieros y fallos de encendido en mitad de una prueba. Al carecer de recubrimiento amargo grueso, encaja sin problemas de contacto en las pestañas laterales de las carcasas HP y Texas Instruments.",
+      "queryES": "Panasonic CR2032 litio 3V",
+      "queryUS": "Panasonic CR2032 3V lithium battery"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo cambiar las pilas de una TI-84 Plus o HP 50g sin borrar la memoria",
+      "level": 2,
+      "paragraphs": [
+        "Las calculadoras gráficas clásicas con pilas AAA disponen de una segunda pila botón oculta bajo una tapita atornillada en la parte superior del compartimento o junto a las pilas principales. Esa pila de respaldo (SR44 en la mayoría de TI-83/84 Plus, o CR2032 en la HP 50g) tiene una única misión: mantener alimentada la memoria RAM durante los segundos que tardas en cambiar las cuatro AAA.",
+        "Para no perder tus fórmulas, programas ni variables guardadas en RAM, sigue siempre la regla de oro del cambio escalonado:"
+      ],
+      "bullets": [
+        "Apaga la calculadora y quita primero solo las cuatro pilas AAA dejando la pila de respaldo instalada.",
+        "Coloca las cuatro pilas AAA nuevas comprobando la polaridad y cierra la tapa principal.",
+        "Si también necesitas cambiar la pila de respaldo, hazlo ahora con las cuatro pilas AAA nuevas ya puestas."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Si tu TI-84 Plus o HP 50g pierde la configuración cada vez que cambias las AAA, es señal inequívoca de que la pila botón de respaldo lleva años agotada. Sustitúyela de inmediato antes del próximo examen."
+      }
+    },
+    {
+      "heading": "Evolución de la HP 12C: ¿lleva 3 pilas LR44 o 2 pilas CR2032?",
+      "level": 2,
+      "paragraphs": [
+        "La HP 12C lleva más de cuatro décadas en producción, por lo que no todas las unidades usan la misma pila. Las versiones clásicas fabricadas antes de 2008 (con placa interna de un solo procesador antiguo) utilizaban tres pilas botón de 1.5V tipo LR44 / A76 / SR44 colocadas en fila bajo una tapa deslizable.",
+        "Por el contrario, las HP 12C y HP 12C Platinum actuales (equipadas con procesador ARM más rápido y etiqueta trasera actualizada) utilizan una o dos pilas de litio CR2032 de 3V. Antes de comprar el repuesto, desliza la tapa trasera de tu unidad: si ves un alojamiento ancho de 20 mm de diámetro es CR2032; si ves tres huecos pequeños apilados de 11.6 mm son LR44/SR44."
+      ]
+    },
+    {
+      "heading": "Calculadoras científicas TI-30X IIS, TI-36X Pro y modelos solares",
+      "level": 2,
+      "paragraphs": [
+        "Muchos estudiantes se sorprenden cuando su calculadora científica 'solar' deja de encender en un aula con poca luz o pierde nitidez en los dígitos. En realidad, casi todas las calculadoras escolares de Texas Instruments (como la TI-30X IIS, TI-30XS MultiView o TI-36X Pro) son híbridas: el panel solar asiste cuando hay iluminación intensa, pero dependen de una pila de litio interna (generalmente una CR2025 o CR2032).",
+        "Para cambiarla suele hacer falta un destornillador Phillips pequeño (#0 o #00) para retirar los tornillos de la carcasa trasera. Al ser consumos de apenas microamperios, una pila Panasonic o Energizer original puede durar entre 4 y 7 años sin volver a abrir la calculadora."
+      ]
+    },
+    {
+      "heading": "Por qué las pilas recargables NiMH a veces dan aviso falso en calculadoras",
+      "level": 2,
+      "paragraphs": [
+        "Aunque usar pilas recargables AAA NiMH parece muy tentador en una TI-84 Plus o TI-89, su voltaje nominal de 1.2V (4.8V en un bloque de cuatro pilas) está muy cerca del umbral en el que el sistema operativo de Texas Instruments interpreta que las pilas están a media carga (frente a los 6.0V de cuatro alcalinas nuevas).",
+        "Si utilizas Eneloop AAA recargables, funcionarás perfectamente durante semanas, pero verás aparecer el icono de batería baja antes de tiempo y tendrás que subir manualmente el contraste de la pantalla LCD. Para la máxima tranquilidad en exámenes universitarios u oposiciones, las pilas alcalinas AAA frescas siguen siendo la opción más predecible."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué pilas tener en la mochila según tu calculadora",
+    "paragraphs": [
+      "Si utilizas una calculadora gráfica de pilas extraíbles (TI-83/84 Plus, TI-89 o HP 50g), lleva siempre un juego de cuatro Duracell Plus AAA nuevas en el estuche y revisa una vez al año la pila botón de respaldo (SR44 o CR2032) para blindar tus programas.",
+      "Si trabajas con una financiera HP 12C actual o una científica escolar híbrida, un pequeño blíster de Panasonic CR2032 (o CR2025 en la TI-30X IIS) te resolverá el problema durante varios cursos académicos con una inversión mínima y cero riesgo de fugas internas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué pila lleva la calculadora TI-84 Plus CE que es tan fina?",
+      "answer": "La TI-84 Plus CE (pantalla a color) no utiliza pilas AAA ni pilas botón extraíbles. Lleva una batería recargable interna de iones de litio de 3.7V (modelo 3.7L12005SPA) que se carga mediante cable USB estándar."
+    },
+    {
+      "question": "¿Puedo poner una LR44 en lugar de una SR44 como pila de respaldo en la TI-84 Plus?",
+      "answer": "Físicamente miden lo mismo (11.6 × 5.4 mm) y la calculadora funcionará, pero las LR44 alcalinas duran menos y tienen mayor riesgo de sulfatar si se olvidan años dentro de la ranura de respaldo. Es preferible usar una SR44 de óxido de plata."
+    },
+    {
+      "question": "¿Cómo sé si mi HP 12C usa dos CR2032 o solo una CR2032?",
+      "answer": "Depende de la generación exacta de la placa: las versiones más recientes llevan dos pilas CR2032 en paralelo/compartimento doble, mientras que algunas revisiones intermedias llevan una sola CR2032. El número de huecos bajo la tapa trasera te lo confirmará al instante."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pilas-llaves-coche-mandos-domotica",
+    "que-pila-lleva-llave-volkswagen-seat-skoda-audi",
+    "que-pila-lleva-mando-garaje-segun-marca",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

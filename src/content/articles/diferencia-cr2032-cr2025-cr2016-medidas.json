@@ -1,0 +1,204 @@
+{
+  "id": 35,
+  "slug": "diferencia-cr2032-cr2025-cr2016-medidas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pilas-de-boton",
+  "title": "Diferencia entre CR2032, CR2025 y CR2016: Medidas y Grosor",
+  "metaDescription": "Comparativa exacta de grosor (3.2 mm vs 2.5 mm vs 1.6 mm), capacidad mAh y riesgos de intercambiar pilas de botón de 20 mm.",
+  "primaryKeyword": "diferencia cr2032 cr2025 cr2016",
+  "secondaryKeywords": [
+    "equivalencia diferencia cr2032 cr2025 cr2016",
+    "pilas de boton guia",
+    "Panasonic CR2032",
+    "Panasonic CR2025"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a diferencia cr2032 cr2025 cr2016 con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Panasonic CR2032",
+    "Panasonic CR2025",
+    "Panasonic CR2016"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Litio-Dióxido de Manganeso (Li-MnO2)",
+    "nominalVoltage": "3.0V (idéntico en las tres)",
+    "dimensionsMm": "20.0 × 3.2 mm (CR2032) | 20.0 × 2.5 mm (CR2025) | 20.0 × 1.6 mm (CR2016)",
+    "equivalentCodes": "DL2032 / ECR2032 | DL2025 / ECR2025 | DL2016 / ECR2016",
+    "keyAlert": "Todas miden 20 mm de ancho y dan 3V, pero solo se diferencian en el grosor: forzar una CR2032 en un hueco de CR2025 puede romper el portapilas."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1297,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La única diferencia física entre las pilas CR2032, CR2025 y CR2016 es su grosor y, en consecuencia, su capacidad energética. Las tres comparten un diámetro exacto de 20.0 mm y un voltaje de 3.0V, pero la CR2032 mide 3.2 mm de alto (~225 mAh), la CR2025 mide 2.5 mm (~165 mAh) y la CR2016 mide 1.6 mm (~90 mAh). Por este motivo no son intercambiables libremente sin comprobar el espacio del compartimento.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de medidas, capacidad y usos entre CR2032, CR2025 y CR2016",
+    "headers": [
+      "Modelo IEC",
+      "Diámetro",
+      "Grosor exacto",
+      "Voltaje",
+      "Capacidad típica",
+      "Usos más frecuentes"
+    ],
+    "rows": [
+      [
+        "CR2032",
+        "20.0 mm",
+        "3.2 mm",
+        "3.0V",
+        "210 – 240 mAh",
+        "Placas base PC, Apple AirTag, llaves coche modernas, básculas"
+      ],
+      [
+        "CR2025",
+        "20.0 mm",
+        "2.5 mm",
+        "3.0V",
+        "150 – 170 mAh",
+        "Llaves Mercedes/Toyota antiguas, Casio AE-1200, mandos LED finos"
+      ],
+      [
+        "CR2016",
+        "20.0 mm",
+        "1.6 mm",
+        "3.0V",
+        "80 – 95 mAh",
+        "Casio F-91W y A168, mandos de coche compactos, placas en parejas (6V)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Panasonic CR2032",
+      "badge": "La Más Usada (3.2 mm)",
+      "bestFor": "Llaves de coche modernas, AirTag, placas base y sensores domóticos",
+      "chemistry": "Litio-Dióxido de Manganeso (Li-MnO2)",
+      "voltage": "3.0V",
+      "capacityOrLife": "225 mAh / 10 años almacenada",
+      "priceRange": "5 € – 9 € (pack 4-6 uds) / $6 – $10",
+      "keySpecs": [
+        "Grosor de 3.2 mm (máxima reserva de la serie 20 mm)",
+        "Equivalente a DL2032 y ECR2032",
+        "Corriente de descarga continua de 0.2 mA",
+        "Estabilidad térmica de -30 °C a +60 °C"
+      ],
+      "pros": [
+        "Mayor autonomía de las tres gracias a su volumen interno",
+        "La más fácil de encontrar en cualquier tienda o supermercado",
+        "Compatible con la gran mayoría de mandos de coche actuales"
+      ],
+      "cons": [
+        "Demasiado gruesa para relojes digitales finos o ranuras de CR2025",
+        "En algunos mandos de coche muy justos impide cerrar la tapa"
+      ],
+      "analysis": "La Panasonic CR2032 es la reina indiscutible de las pilas de botón de 20 mm. Sus 3.2 mm de altura permiten alojar más litio y dióxido de manganeso en su interior, alcanzando unos 225 mAh reales que más que duplican a una CR2016. Es el formato estándar para dispositivos que buscan autonomía prolongada como llaves keyless de coche, localizadores AirTag y memorias CMOS de ordenadores.",
+      "queryES": "Panasonic CR2032",
+      "queryUS": "Panasonic CR2032 Lithium"
+    },
+    {
+      "name": "Panasonic CR2025",
+      "badge": "Perfil Intermedio (2.5 mm)",
+      "bestFor": "Mandos LED infrarrojos, llaves de coche medianas y relojes Casio AE-1200",
+      "chemistry": "Litio-Dióxido de Manganeso (Li-MnO2)",
+      "voltage": "3.0V",
+      "capacityOrLife": "165 mAh / 10 años almacenada",
+      "priceRange": "4 € – 8 € (pack 2-4 uds) / $5 – $9",
+      "keySpecs": [
+        "Grosor intermedio de 2.5 mm",
+        "Equivalente exacto a DL2025 y ECR2025",
+        "165 mAh de capacidad nominal",
+        "Sellado japonés de alta resistencia a fugas"
+      ],
+      "pros": [
+        "Encaja en bandejas deslizantes finas donde la CR2032 no entra",
+        "Ofrece casi el doble de capacidad que una CR2016",
+        "Ideal para mandos multimedia y relojes World Time"
+      ],
+      "cons": [
+        "Apenas 0.7 mm más fina que la CR2032, fácil de confundir a simple vista",
+        "No debe usarse para sustituir una CR2032 de forma permanente si queda holgura"
+      ],
+      "analysis": "La Panasonic CR2025 ocupa el punto medio exacto de la familia de 20 mm. Es habitual encontrarla en mandos a distancia ultrafinos de tiras LED, equipos de sonido, termómetros de cocina y llaves de vehículos que priorizan un cuerpo delgado. Sus 165 mAh ofrecen un equilibrio muy bueno entre grosor contenido y autonomía de varios años.",
+      "queryES": "Panasonic CR2025",
+      "queryUS": "Panasonic CR2025 Lithium"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué significan exactamente los números 2032, 2025 y 2016",
+      "level": 2,
+      "paragraphs": [
+        "Los códigos de estas tres pilas de botón siguen al pie de la letra la norma internacional IEC 60086-3, donde cada dígito tiene un significado físico concreto. Las letras iniciales 'CR' indican pila redonda ('R') de química de litio-dióxido de manganeso ('C') de 3.0V nominales. Los dos primeros números ('20') señalan que el diámetro exterior de la moneda es de 20.0 milímetros.",
+        "Los dos últimos dígitos expresan la altura o grosor en décimas de milímetro: '32' equivale a 3.2 mm, '25' a 2.5 mm y '16' a 1.6 mm. Si pones las tres de canto sobre una mesa verás claramente que una CR2032 mide exactamente el doble de grosor que una CR2016."
+      ],
+      "callout": {
+        "label": "Truco Visual",
+        "text": "Una CR2032 (3.2 mm) tiene exactamente el mismo grosor que dos CR2016 (1.6 + 1.6 mm) apiladas, pero ¡cuidado!: si apilas dos CR2016 en serie sumarás 6.0V en lugar de 3.0V y quemarás el dispositivo."
+      }
+    },
+    {
+      "heading": "¿Se puede poner una CR2032 en lugar de una CR2025 (o viceversa)?",
+      "level": 2,
+      "paragraphs": [
+        "Esta es la duda más frecuente cuando te quedas sin pila en el mando del coche o de la tele. Si tu dispositivo pide una CR2032 (3.2 mm) y solo tienes a mano una CR2025 (2.5 mm) para salir del paso, en muchos portapilas con pestaña metálica flexible funcionará temporalmente, aunque perderás un 25-30 % de duración y corres el riesgo de que la pila baile y pierda contacto con los golpes.",
+        "Hacer el cambio inverso —intentar meter una CR2032 más gruesa en un hueco diseñado para CR2025 o CR2016— casi nunca es buena idea. Esos 0.7 mm extra parecen pocos, pero en la práctica impiden cerrar las bandejas deslizantes de los mandos o doblan la patilla de plástico del portapilas hasta partirla."
+      ],
+      "bullets": [
+        "CR2025 en hueco de CR2032: funciona como solución de emergencia si el contacto hace presión, pero dura menos.",
+        "CR2032 en hueco de CR2025: no recomendado; fuerza la carcasa y puede partir las soldaduras del portapilas.",
+        "Dos CR2016 en hueco de CR2032: PROHIBIDO, entrega 6.0V en lugar de 3.0V y destruye la electrónica."
+      ]
+    },
+    {
+      "heading": "Por qué algunos mandos antiguos llevan dos pilas CR2016 apiladas",
+      "level": 2,
+      "paragraphs": [
+        "En llaves de coche de finales de los años 90 y principios de los 2000 (como ciertos modelos de Toyota, Honda, Ford o Mercedes antiguos), así como en algunos punteros o miras luminosas, es habitual abrir la carcasa y encontrarse dos pilas CR2016 una encima de la otra.",
+        "Al estar conectadas en serie (polo positivo de una contra el negativo de la otra), suman sus voltajes para entregar 6.0V en el mismo espacio que ocuparía una sola CR2032 de 3.0V. Si ves dos CR2016 juntas en un aparato, nunca las sustituyas por una única CR2032 porque el voltaje sería insuficiente y el mando no emitirá señal."
+      ]
+    },
+    {
+      "heading": "Cuidado con el recubrimiento amargo infantil en AirTag y llaves",
+      "level": 2,
+      "paragraphs": [
+        "Desde hace unos años, fabricantes como Duracell y Energizer aplican una capa transparente de sustancia amarga (Bitrex) en la periferia o cara de sus pilas de botón de 20 mm (CR2032, CR2025, CR2016) para evitar que los niños pequeños se las traguen. Aunque es una medida de seguridad excelente, esa película puede generar falsos contactos en dispositivos sensibles cuyos contactos laterales tocan justo esa zona, especialmente en Apple AirTag.",
+        "Si compras pilas con recubrimiento amargo y notas que tu AirTag o mando de coche no enciende, limpia suavemente los bordes de la pila con un paño humedecido en alcohol isopropílico o elige pilas Panasonic estándar sin capa amarga guardándolas siempre bajo llave."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre CR2032, CR2025 y CR2016 sin equivocarte",
+    "paragraphs": [
+      "Mira siempre el código grabado en la tapa del compartimento o en la pila antigua antes de pedir. Aunque todas miden 20 mm de diámetro, respetar el grosor original de fábrica (3.2 mm, 2.5 mm o 1.6 mm) asegura que la tapa cierre sin holguras y que el circuito mantenga el contacto firme frente a caídas y vibraciones.",
+      "Apuesta siempre por marcas de primer nivel como Panasonic, Murata, Energizer o Duracell. Si tienes varios dispositivos en casa (llaves de coche, báscula, termómetros, mandos LED), resulta muy práctico comprar un pack surtido o blísters individuales sellados con fecha de caducidad de al menos 8 a 10 años."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál dura más: CR2032, CR2025 o CR2016?",
+      "answer": "La CR2032 es la que más dura con diferencia (~225 mAh), seguida de la CR2025 (~165 mAh) y por último la CR2016 (~90 mAh). Al tener el mismo diámetro y química, la capacidad depende directamente del volumen que permite su grosor."
+    },
+    {
+      "question": "¿Tienen el mismo voltaje la CR2032, CR2025 y CR2016?",
+      "answer": "Sí, las tres entregan exactamente el mismo voltaje nominal de 3.0V (litio-dióxido de manganeso). La única diferencia física entre ellas es la altura o grosor en milímetros."
+    },
+    {
+      "question": "¿Puedo poner dos pilas CR2016 juntas en lugar de una CR2032?",
+      "answer": "No. Aunque dos pilas CR2016 apiladas suman 3.2 mm de grosor (igual que una CR2032), al estar en serie sumarían 6.0V en lugar de 3.0V, lo que puede dañar de forma irreversible el chip del dispositivo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pilas-boton-cr2032-cr2025-cr2016",
+    "mejores-pilas-cr2032-compatibles-apple-airtag",
+    "panasonic-cr2032-3v-litio-blister-analisis",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "id": 26,
+  "slug": "que-pila-lleva-mando-garaje-segun-marca",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pilas-llaves-mandos-hogar",
+  "title": "Qué Pila Lleva un Mando de Garaje según Marca (12V o 3V)",
+  "metaDescription": "Identifica la pila exacta de mandos Clemsa, Pujol, Erreka, Nice, Sommer y Hörmann: minipila 12V A23 (23A), A27 o botón CR2032.",
+  "primaryKeyword": "que pila lleva mando garaje",
+  "secondaryKeywords": [
+    "equivalencia que pila lleva mando garaje",
+    "pilas llaves mandos hogar guia",
+    "Duracell MN21 A23 12V",
+    "Panasonic CR2032"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a que pila lleva mando garaje con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Duracell MN21 A23 12V",
+    "Panasonic CR2032"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Alcalina 12V (A23 / A27) o Litio 3V (CR2032 / CR2016)",
+    "nominalVoltage": "12V (cilíndricas) / 3.0V (botón)",
+    "dimensionsMm": "10.3 × 28.5 mm (A23) | 8.0 × 28.2 mm (A27) | 20.0 × 3.2 mm (CR2032)",
+    "equivalentCodes": "A23 = MN21 / 23A / V23GA / L1028 | A27 = MN27 / 27A | CR2032 = DL2032",
+    "keyAlert": "Nunca confundas una A23 (10.3 mm de grosor) con una AAA (10.5 × 44.5 mm de 1.5V): no tienen nada que ver en voltaje."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "6 min de lectura",
+  "wordCount": 1186,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mandos de garaje utilizan principalmente dos familias de pilas: minipilas alcalinas cilíndricas de 12V (A23/MN21 en modelos clásicos como Clemsa Mastercode o Pujol antiguos, y A27/MN27 en mandos finos) o pilas de botón de litio de 3V (CR2032 en Nice, Hörmann, Sommer, Erreka y Clemsa Mutancode modernos).",
+  "comparisonTable": {
+    "caption": "Pila exacta según marca y modelo habitual de mando de garaje",
+    "headers": [
+      "Marca de mando",
+      "Modelos populares",
+      "Pila que lleva",
+      "Voltaje",
+      "Códigos equivalentes"
+    ],
+    "rows": [
+      [
+        "Clemsa",
+        "Mutancode T / T1 / T2 / T4",
+        "CR2032 (o 2× CR2016 según versión)",
+        "3V (o 6V)",
+        "DL2032 / ECR2032"
+      ],
+      [
+        "Clemsa",
+        "Mastercode MV / antiguos 433 MHz",
+        "A23 (12V)",
+        "12V",
+        "MN21 / 23A / V23GA"
+      ],
+      [
+        "Pujol",
+        "Vario / Mars / Ocean",
+        "CR2032",
+        "3V",
+        "DL2032 / ECR2032"
+      ],
+      [
+        "Erreka",
+        "Luna / Roller / Iris / Kuadro",
+        "CR2032 (algunos antiguos A23)",
+        "3V / 12V",
+        "DL2032 / MN21"
+      ],
+      [
+        "Nice",
+        "Flor-S / Era / Inti / One",
+        "CR2032",
+        "3V",
+        "DL2032 / ECR2032"
+      ],
+      [
+        "Hörmann",
+        "HSE / HS / HSM (868 MHz)",
+        "CR2032 (HS/HSE) o A23 (HSM antiguos)",
+        "3V / 12V",
+        "DL2032 / MN21"
+      ],
+      [
+        "Sommer",
+        "Pearl / Slider / TX03-868",
+        "CR2032",
+        "3V",
+        "DL2032 / ECR2032"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Duracell MN21 / A23 12V Alcalina (Blíster 2 o 4 uds.)",
+      "badge": "Estándar 12V Para Mandos Clásicos",
+      "bestFor": "Mandos de garaje Clemsa Mastercode, receptores antiguos de 433 MHz y mandos copiadores universales",
+      "chemistry": "Alcalina 12V (8 celdas internas en serie)",
+      "voltage": "12V",
+      "capacityOrLife": "~55 mAh / 2 a 3 años en mando",
+      "priceRange": "4 € – 8 € / $5 – $9",
+      "keySpecs": [
+        "Formato cilíndrico compacto de 10.3 × 28.5 mm",
+        "Equivalente directo a A23, 23A, V23GA y L1028",
+        "Baja autodescarga en almacenamiento con tecnología Duralock",
+        "Entrega estable para transmisores RF de 12V"
+      ],
+      "pros": [
+        "Alcance de apertura firme incluso con puertas metálicas o garajes subterráneos",
+        "Muy fácil de localizar y almacenar en formato blíster"
+      ],
+      "cons": [
+        "No sirve para mandos delgados que requieren la versión más estrecha A27 (8 mm)"
+      ],
+      "analysis": "La Duracell MN21 (A23) es el estándar indiscutible para mandos de garaje de 12V. Al estar compuesta por ocho microceldas alcalinas apiladas en su interior, elegir una marca de calidad evita fugas tempranas que sulfaten los muelles del mando.",
+      "queryES": "Duracell MN21 A23 12V",
+      "queryUS": "Duracell MN21 A23 12V battery"
+    },
+    {
+      "name": "Panasonic CR2032 3V Litio (Blíster multipack)",
+      "badge": "Estándar 3V Para Mandos Modernos",
+      "bestFor": "Mandos modernos de Nice, Sommer, Hörmann, Pujol Vario, Erreka y Clemsa Mutancode",
+      "chemistry": "Litio 3V (Li-MnO2)",
+      "voltage": "3.0V",
+      "capacityOrLife": "225 mAh / 2 a 4 años en mando",
+      "priceRange": "5 € – 10 € / $6 – $11",
+      "keySpecs": [
+        "Dimensiones 20.0 × 3.2 mm compatibles con la gran mayoría de mandos actuales",
+        "Funciona sin pérdida severa de alcance hasta -30 °C",
+        "10 años de conservación en almacenamiento",
+        "Excelente resistencia a picos de radiofrecuencia de 433 y 868 MHz"
+      ],
+      "pros": [
+        "Gran autonomía en mandos de uso diario de comunidad",
+        "Cero riesgo de sulfatación ácida sobre la placa del transmisor"
+      ],
+      "cons": [
+        "Algunos mandos ultracompactos (como ciertos duplicadores) usan dos CR2016 apiladas en lugar de una CR2032"
+      ],
+      "analysis": "Casi todos los mandos de garaje de nueva generación (868 MHz y rolling code modernos) han migrado de las pilas 12V a la CR2032 de litio 3V por su menor tamaño, mayor capacidad (225 mAh frente a 55 mAh) y comportamiento impecable en frío.",
+      "queryES": "Panasonic CR2032 3V litio",
+      "queryUS": "Panasonic CR2032 3V lithium battery"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué existen mandos de garaje de 12V y de 3V",
+      "level": 2,
+      "paragraphs": [
+        "Los transmisores de radiofrecuencia antiguos (433 MHz de código fijo o primeros códigos evolutivos) necesitaban circuitos amplificadores alimentados a 12 voltios para alcanzar los 30 o 50 metros de distancia hasta la antena del motor. De ahí nació la enorme popularidad de las minipilas cilíndricas A23 (10.3 mm de diámetro) y A27 (8.0 mm de diámetro).",
+        "Con la llegada de microcontroladores más eficientes en bandas de 433.92 MHz y 868 MHz, fabricantes como Nice, Hörmann, Sommer o Pujol pasaron a usar pilas de botón CR2032 de litio de 3V. Además de ocupar menos espacio, una CR2032 ofrece cuatro veces más capacidad en miliamperios-hora que una A23 y no sufre fugas alcalinas."
+      ],
+      "bullets": [
+        "Mandos de 12V (A23 / A27): habituales en mandos gruesos antiguos o duplicadores universales.",
+        "Mandos de 3V (CR2032 / CR2016): habituales en mandos modernos planos de marca original."
+      ]
+    },
+    {
+      "heading": "Diferencia entre A23 (MN21) y A27 (MN27): no son intercambiables",
+      "level": 2,
+      "paragraphs": [
+        "A simple vista, una pila A23 y una A27 parecen idénticas porque ambas miden prácticamente lo mismo de largo (~28.5 mm) y entregan 12 voltios. Sin embargo, el diámetro marca la diferencia: la A23 mide 10.3 mm de grosor y la A27 mide solo 8.0 mm.",
+        "Si tu mando usa A27 (muy común en mandos estrechos tipo llavero metálico con tapa deslizante), una A23 no entrará en el hueco. Y si pones una A27 donde va una A23, bailará dentro y perderá contacto con los muelles en cuanto pulses el botón."
+      ],
+      "callout": {
+        "label": "Truco Rápido",
+        "text": "Si tu mando lleva dos pilas de botón apiladas una encima de otra, fíjate bien antes de tirarlas: suele tratarse de dos CR2016 de 3V en serie para sumar 6V, no de una única CR2032."
+      }
+    },
+    {
+      "heading": "Cómo saber qué pila lleva tu mando antes de abrirlo",
+      "level": 2,
+      "paragraphs": [
+        "La forma más segura es retirar el pequeño tornillo trasero (o deslizar la tapa con la uña) y leer el código impreso directamente sobre la pila agotada o en el fondo del portapilas. Ten en cuenta que muchas marcas como Clemsa, Erreka o Hörmann cambiaron de A23 a CR2032 entre generaciones, manteniendo carcasas parecidas.",
+        "Además, si usas un mando copiador comprado en una ferretería en lugar del original del motor, es muy frecuente que lleve una A23, una A27 o dos pilas CR2016, independientemente de la marca que figure en la puerta del garaje."
+      ]
+    },
+    {
+      "heading": "Señales de que la pila del mando está agotándose",
+      "level": 2,
+      "paragraphs": [
+        "Antes de dejar de abrir por completo, un mando de garaje con pila débil suele mostrar tres síntomas claros: tienes que acercarte mucho más a la puerta para que funcione, el LED indicador parpadea con brillo tenue o se apaga mientras mantienes pulsado el botón, o necesitas pulsar dos o tres veces seguidas.",
+        "Cambiar la pila al notar la primera pérdida de alcance evita quedarte esperando frente a la rampa del garaje y previene que una pila alcalina A23 agotada acabe sulfatando el circuito impreso."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Recomendación práctica para tener siempre recambio en casa",
+    "paragraphs": [
+      "Una vez identifiques si tu mando utiliza Duracell MN21/A23 (12V), A27 (12V) o Panasonic CR2032 (3V), te compensa comprar un blíster de 2 a 4 unidades en Amazon. Las pilas de litio CR2032 duran hasta 10 años guardadas sin perder carga, y las alcalinas A23 de marca conservan su energía varios años.",
+      "Guarda siempre una pila de repuesto en la guantera del coche o en casa junto al segundo juego de llaves: si tienes mando en el coche y otro en casa, cambiar ambas a la vez te ahorrará sorpresas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se desprograma el mando del garaje al cambiarle la pila?",
+      "answer": "En la gran mayoría de mandos modernos (Clemsa, Nice, Pujol, Hörmann, Sommer, Erreka) no se pierde el código al cambiar la pila, ya que la memoria es no volátil. Aun así, evita tardar más de unos minutos sin pila en mandos antiguos y no pulses los botones mientras está abierto."
+    },
+    {
+      "question": "¿Qué diferencia hay entre A23, 23A y MN21?",
+      "answer": "Ninguna en tamaño ni en voltaje: A23, 23A, MN21, V23GA y L1028 son distintos nombres comerciales y normativos para exactamente la misma pila alcalina cilíndrica de 12V y 10.3 × 28.5 mm."
+    },
+    {
+      "question": "¿Puedo poner una pila AAA en lugar de una A23 en el mando del garaje?",
+      "answer": "No. Aunque tienen un diámetro parecido (10.5 mm frente a 10.3 mm), la AAA mide 44.5 mm de largo y solo entrega 1.5V, mientras que la A23 mide 28.5 mm y entrega 12V."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pilas-llaves-coche-mandos-domotica",
+    "que-pila-lleva-llave-volkswagen-seat-skoda-audi",
+    "que-pila-lleva-calculadora-cientifica-casio",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

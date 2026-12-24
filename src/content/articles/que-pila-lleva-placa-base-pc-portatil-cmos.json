@@ -1,0 +1,206 @@
+{
+  "id": 113,
+  "slug": "que-pila-lleva-placa-base-pc-portatil-cmos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pilas-de-boton",
+  "title": "Qué Pila Lleva la Placa Base de un PC o Portátil (CMOS)",
+  "metaDescription": "Por qué tu ordenador pierde la hora o la configuración BIOS, qué pila CR2032 usa y cómo diferenciar las CR2032 con cable de 2 pines en portátiles.",
+  "primaryKeyword": "que pila lleva placa base pc bios cmos",
+  "secondaryKeywords": [
+    "equivalencia que pila lleva placa base pc bios cmos",
+    "pilas de boton guia",
+    "Panasonic CR2032 Litio",
+    "Varta CR2032"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a que pila lleva placa base pc bios cmos con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Panasonic CR2032 Litio",
+    "Varta CR2032"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Litio-Dióxido de Manganeso (Li-MnO2)",
+    "nominalVoltage": "3.0V",
+    "dimensionsMm": "20.0 × 3.2 mm (CR2032 estándar o con cable JST 2 pines)",
+    "equivalentCodes": "CR2032 / DL2032 / ECR2032 / CR2032W (con cable)",
+    "keyAlert": "En portátiles ultrafinos la pila CMOS suele venir envuelta en funda amarilla/negra con conector de 2 o 3 pines; comprueba la polaridad (rojo/negro) antes de enchufar."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-09",
+  "publishedAt": "2027-02-09",
+  "updatedAt": "2027-02-09",
+  "readTime": "7 min de lectura",
+  "wordCount": 1470,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El 98% de las placas base de ordenadores de sobremesa (ATX, Micro-ATX, Mini-ITX) utilizan una pila de botón de litio CR2032 de 3 voltios montada en un zócalo circular plano. En ordenadores portátiles, algunos modelos usan una CR2032 estándar en zócalo, mientras que otros montan una CR2032 (o CR1220) envuelta en plástico con un cable y conector de 2 pines.",
+  "comparisonTable": {
+    "caption": "Tipos de pila CMOS según el formato de ordenador o placa base",
+    "headers": [
+      "Tipo de Equipo",
+      "Pila Habitual",
+      "Formato de Montaje",
+      "Voltaje",
+      "Duración Media"
+    ],
+    "rows": [
+      [
+        "PC de sobremesa (ASUS, MSI, Gigabyte, ASRock)",
+        "CR2032",
+        "Zócalo circular horizontal o vertical",
+        "3.0V",
+        "4 – 7 años"
+      ],
+      [
+        "Mini PC (Intel NUC, Lenovo Tiny, HP Mini)",
+        "CR2032W (con cable)",
+        "Cable de 2 pines JST + cinta adhesiva",
+        "3.0V",
+        "3 – 6 años"
+      ],
+      [
+        "Portátil estándar (HP, Dell, Lenovo, Acer)",
+        "CR2032 o CR2032 con cable",
+        "Zócalo en placa o funda con conector",
+        "3.0V",
+        "3 – 6 años"
+      ],
+      [
+        "Portátil ultrabook / Mac antiguos",
+        "CR1220 / ML1220 / Sin pila",
+        "Soldada, zócalo mini o batería principal",
+        "3.0V",
+        "4 – 6 años"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Panasonic CR2032 Litio 3V (Blíster 4 uds)",
+      "badge": "Estándar en Placas Base",
+      "bestFor": "Reemplazar la pila CMOS en placas base de PC de sobremesa y servidores domésticos",
+      "chemistry": "Litio 3V (Li-MnO2)",
+      "voltage": "3.0V",
+      "capacityOrLife": "225 mAh / 10 años en almacenamiento",
+      "priceRange": "5 € – 8 € / $6 – $9",
+      "keySpecs": [
+        "Rango operativo de -30 °C a +60 °C dentro de la torre",
+        "Baja autodescarga anual inferior al 1%",
+        "Diámetro exacto de 20.0 mm para zócalos ajustados",
+        "Fabricación de alta consistencia sin fugas"
+      ],
+      "pros": [
+        "Dura fácilmente entre 5 y 7 años en una placa ATX",
+        "Resiste bien el calor interior de cajas gaming",
+        "Cero riesgo de sulfatación sobre el PCB"
+      ],
+      "cons": [
+        "No incluye cable ni conector si tu portátil usa formato JST",
+        "Conviene comprobar la fecha de caducidad al recibir el blíster"
+      ],
+      "analysis": "Panasonic es una de las marcas más instaladas de fábrica por fabricantes como ASUS, Gigabyte o MSI. Una CR2032 de Panasonic mantiene el reloj en tiempo real (RTC) y la memoria CMOS intactos durante años, incluso si desconectas el ordenador de la regleta cada noche. Su estabilidad térmica es clave dentro de una torre de PC donde la temperatura ambiente junto a la tarjeta gráfica puede superar los 45 °C con frecuencia.",
+      "queryES": "Panasonic CR2032 litio",
+      "queryUS": "Panasonic CR2032 lithium"
+    },
+    {
+      "name": "Varta CR2032 Litio 3V (Pack 2-5 uds)",
+      "badge": "Alternativa Europea Fiable",
+      "bestFor": "Repuesto rápido para PCs de oficina, TPV, placas industriales y portátiles con zócalo",
+      "chemistry": "Litio 3V",
+      "voltage": "3.0V",
+      "capacityOrLife": "230 mAh / 10 años de caducidad",
+      "priceRange": "4 € – 7 € / $5 – $8",
+      "keySpecs": [
+        "Empaquetado individual con sistema anti-apertura infantil",
+        "Capacidad nominal de 230 mAh",
+        "Estabilidad de tensión por encima de 2.9V durante años",
+        "Equivalencia exacta DL2032 / ECR2032"
+      ],
+      "pros": [
+        "Excelente disponibilidad y precio competitivo en Europa",
+        "Contactos limpios y alta resistencia a la oxidación",
+        "Muy fiable para resucitar equipos antiguos con error CMOS"
+      ],
+      "cons": [
+        "El blíster requiere tijeras para abrir cada celda por seguridad",
+        "Tampoco sirve directamente para portátiles con conector soldado"
+      ],
+      "analysis": "La Varta CR2032 ofrece un rendimiento equivalente al de equipo original para cualquier placa base de escritorio. Si tienes un ordenador que estuvo guardado meses y al encenderlo muestra mensajes de error de fecha o reinicia los ventiladores al máximo en cada arranque, instalar una Varta CR2032 fresca devuelve el voltaje necesario al chip RTC/CMOS en segundos.",
+      "queryES": "Varta CR2032 litio",
+      "queryUS": "Varta CR2032 lithium"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Síntomas claros de que la pila CMOS está agotada",
+      "level": 2,
+      "paragraphs": [
+        "La función de la pila CMOS es doble: alimentar el reloj de tiempo real (RTC) cuando el PC está apagado o desenchufado, y conservar la configuración almacenada en la memoria volátil de la BIOS/UEFI (orden de arranque, perfiles XMP de la memoria RAM, virtualización o curvas de ventiladores).",
+        "Cuando la tensión de la CR2032 cae por debajo de ~2.6V, el ordenador empieza a mostrar síntomas inequívocos: la hora de Windows o Linux se atrasa o vuelve al año de fabricación de la placa cada vez que cortas la regleta; aparecen mensajes en pantalla negra al arrancar como 'CMOS Checksum Error', 'CMOS Date/Time Not Set' o 'F1 to Run Setup'; y algunos navegadores web bloquean páginas seguras (error de certificado SSL) porque la fecha del sistema es incorrecta."
+      ],
+      "bullets": [
+        "El PC pierde la hora y fecha solo cuando lo desenchufas de la corriente.",
+        "Los perfiles de memoria RAM (XMP/EXPO) se resetean a la velocidad base.",
+        "El equipo se enciende, apaga y vuelve a encender en bucle dos veces antes de dar imagen."
+      ]
+    },
+    {
+      "heading": "Cómo cambiar la pila CR2032 en un PC de sobremesa sin romper el zócalo",
+      "level": 2,
+      "paragraphs": [
+        "Apaga el ordenador por completo, pon el interruptor de la fuente de alimentación en 'O', desconecta el cable de corriente y pulsa el botón de encendido de la torre durante 5 segundos para descargar los condensadores. Toca una parte metálica del chasis para liberar electricidad estática antes de tocar la placa base.",
+        "Localiza la pila plateada CR2032; en muchas placas modernas queda parcialmente oculta debajo de la tarjeta gráfica, por lo que quizá debas desmontarla primero. Para extraer la pila, empuja suavemente hacia atrás la pequeña pestaña metálica lateral del zócalo con la uña o un destornillador plano envuelto en cinta aislante: la pila saltará sola hacia arriba. Coloca la nueva CR2032 con la cara plana y el símbolo '+' mirando hacia arriba y presiona hasta oír un clic firme."
+      ],
+      "callout": {
+        "label": "Precaución",
+        "text": "Nunca fuerces la pila haciendo palanca contra el borde de plástico del zócalo: si partes el clip de retención de plástico, la pila no hará contacto y tendrás que sujetarla o reparar el zócalo."
+      }
+    },
+    {
+      "heading": "Pilas CMOS con cable de 2 pines en portátiles y Mini PCs",
+      "level": 2,
+      "paragraphs": [
+        "En portátiles delgados, Lenovo ThinkPad, Dell Latitude o Mini PCs tipo Intel NUC no hay espacio en altura para un zócalo rígido sobre la placa. En su lugar, los fabricantes envuelven una pila CR2032 (o una más pequeña CR1220) en una funda termorretráctil amarilla o negra con dos patillas soldadas por puntos y un cable terminado en un microconector JST de 2 pines.",
+        "Si tu portátil lleva este formato, no intentes soldar cables directamente sobre una pila CR2032 normal con un soldador de estaño doméstico: el calor excesivo sobre la carcasa de litio puede hacerla explotar o dañarla internamente. Compra el repuesto ya ensamblado (buscando 'CR2032 2 pin CMOS' junto al modelo de tu portátil) y verifica siempre que el cable rojo (+) y el cable negro (-) coincidan en la misma posición del conector original."
+      ]
+    },
+    {
+      "heading": "Qué pasa con la BIOS tras quitar la pila y modelos sin pila CMOS",
+      "level": 2,
+      "paragraphs": [
+        "Al retirar la pila durante más de 30 segundos, la memoria CMOS se borra por completo y la placa base vuelve a sus valores de fábrica (lo que también sirve como método clásico de 'Clear CMOS' si un overclock fallido impide arrancar el PC). Tras poner la pila nueva, entra en la BIOS pulsando Supr o F2 en el primer arranque para ajustar la fecha, activar de nuevo el perfil XMP de tu RAM o el modo AHCI/RAID del almacenamiento.",
+        "Por último, ten en cuenta que muchos portátiles modernos fabricados en los últimos años ya prescinden de pila CMOS dedicada y alimentan el reloj directamente desde la batería principal interna del portátil. En esos casos, el síntoma de pérdida de hora aparece únicamente cuando la batería principal está muerta del todo o desconectada."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Recomendación práctica para comprar tu pila CMOS de repuesto",
+    "paragraphs": [
+      "Para un ordenador de sobremesa, no necesitas gastar de más en supuestas pilas 'gaming' o repuestos caros de tienda de informática: cualquier Panasonic CR2032 o Varta CR2032 original de 3V cumple exactamente las especificaciones de los fabricantes de placas base y ofrece años de servicio ininterrumpido.",
+      "Si estás reparando un portátil o Mini PC, abre primero la tapa trasera para confirmar si la pila va insertada en un zócalo estándar o si lleva cable con conector de 2 o 3 pines. En el segundo caso, haz una foto clara del conector antes de desenchufarlo para comprar el recambio con la polaridad y el paso de pines (1.25 mm o 2.0 mm) exactos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner una pila CR2025 en la placa base si no tengo una CR2032?",
+      "answer": "En una emergencia sí puede llegar a funcionar porque ambas tienen 20 mm de diámetro y 3 voltios, pero no es recomendable a largo plazo. La CR2025 es más fina (2.5 mm frente a 3.2 mm), por lo que puede quedar floja en el zócalo y además tiene menos capacidad (unos 160 mAh frente a 225 mAh)."
+    },
+    {
+      "question": "¿La pila de la placa base se recarga cuando el ordenador está encendido?",
+      "answer": "No. Las pilas CR2032 estándar de las placas base son de litio primario no recargable. Un diodo de protección en la placa impide que les llegue corriente de carga y simplemente desvía el consumo del reloj a la fuente de alimentación mientras el PC está enchufado. Solo algunas placas muy antiguas o portátiles concretos usan pilas recargables ML1220 o VL2020."
+    },
+    {
+      "question": "¿Cuánto cuesta cambiar la pila de la BIOS?",
+      "answer": "Si compras una pila CR2032 de marca fiable en un pack de 2 o 4 unidades, el coste real por pila es de apenas 1,50 € a 2 €. El cambio en un PC de sobremesa lleva menos de cinco minutos con un destornillador de estrella."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pilas-boton-cr2032-cr2025-cr2016",
+    "mejores-pilas-cr2032-compatibles-apple-airtag",
+    "panasonic-cr2032-3v-litio-blister-analisis",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

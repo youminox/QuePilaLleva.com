@@ -1,0 +1,234 @@
+{
+  "id": 99,
+  "slug": "nitecore-d4-ci4-digicharger-universal-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "cargadores-de-pilas",
+  "title": "Nitecore D4 y Ci4 Digicharger Universal: Análisis",
+  "metaDescription": "Comparamos el clásico Nitecore D4 de enchufe directo y el moderno Nitecore Ci4 USB-C: compatibilidad AA/AAA/18650/21700 y seguridad térmica.",
+  "primaryKeyword": "nitecore d4 ci4 cargador analisis",
+  "secondaryKeywords": [
+    "nitecore d4 ci4 cargador analisis",
+    "cargadores de pilas amazon",
+    "Nitecore D4 Digicharger",
+    "Nitecore Ci4 USB-C"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) en español orientada a nitecore d4 ci4 cargador analisis con productos reales de Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Nitecore D4 Digicharger",
+    "Nitecore Ci4 USB-C",
+    "Nitecore UMS4",
+    "XTAR VC4SL"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Universal: NiMH / NiCd (1.2V) + Li-Ion / IMR (3.6V-3.7V) + LiFePO4 (3.2V en D4)",
+    "nominalVoltage": "1.48V (NiMH) / 4.2V (Li-Ion) / 3.7V (LiFePO4 en D4)",
+    "dimensionsMm": "AA, AAA, AAAA, C, 18650, 21700 (solo Ci4/UMS4/VC4SL), 26650, 14500",
+    "equivalentCodes": "Nitecore D4 (enchufe AC) vs Nitecore Ci4 (USB-C rápido)",
+    "keyAlert": "El Nitecore D4 clásico NO admite celdas largas 21700 con circuito de protección (máx. 70 mm). Si usas baterías 21700 modernas, elige el Nitecore Ci4 o el XTAR VC4SL."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-31",
+  "publishedAt": "2027-01-31",
+  "updatedAt": "2027-01-31",
+  "readTime": "8 min de lectura",
+  "wordCount": 1652,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los cargadores Nitecore D4 y Nitecore Ci4 representan dos generaciones distintas de cargadores universales de 4 bahías. El clásico Nitecore D4 destaca por su pantalla LCD informativa, soporte LiFePO4 y enchufe directo a pared, aunque carga lento (máximo 750 mA x2 / 375 mA x4) y no admite baterías 21700. El moderno Nitecore Ci4 incorpora USB-C QC/PD de hasta 3A en una ranura y sí acepta 21700, aunque prescinde de pantalla detallada.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Nitecore D4 vs Nitecore Ci4 frente a Nitecore UMS4 y XTAR VC4SL",
+    "headers": [
+      "Modelo",
+      "Alimentación",
+      "Corriente Máx. (4 pilas / 1 pila)",
+      "Soporte 21700 protegida",
+      "Pantalla / Funciones"
+    ],
+    "rows": [
+      [
+        "Nitecore D4 Digicharger",
+        "Cable AC directo (100-240V)",
+        "375 mA x4 / 750 mA x2",
+        "No (máx. 18650)",
+        "LCD con voltios, mA, tiempo y química (incluye LiFePO4)"
+      ],
+      [
+        "Nitecore Ci4 USB-C",
+        "USB-C (QC / PD)",
+        "750 mA x4 / 3000 mA x1",
+        "Sí (hasta 77 mm)",
+        "LEDs de nivel; carga ultrarrápida Li-Ion y NiMH"
+      ],
+      [
+        "Nitecore UMS4",
+        "Micro-USB QC 2.0",
+        "1000 mA x4 / 3000 mA x1",
+        "Sí",
+        "LCD avanzada + resistencia interna y mAh cargados"
+      ],
+      [
+        "XTAR VC4SL",
+        "USB-C QC 3.0",
+        "1000 mA x4 / 3000 mA x1",
+        "Sí",
+        "LCD completa + test de capacidad real (Grading) y Storage"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Nitecore D4 Digicharger & Nitecore Ci4 USB-C",
+      "badge": "Dúo Universal de Referencia",
+      "bestFor": "Hogares y aficionados con pilas AA/AAA NiMH y baterías de linterna 18650 o 21700",
+      "chemistry": "NiMH, NiCd, Li-Ion, IMR (y LiFePO4 en D4)",
+      "voltage": "1.2V / 3.6V-3.7V",
+      "capacityOrLife": "4 canales independientes con monitorización térmica y corte automático",
+      "priceRange": "24 € – 38 € / $26 – $42",
+      "keySpecs": [
+        "Detección automática de química Li-Ion vs NiMH en las 4 bahías",
+        "Carcasa de policarbonato ignífugo con disipación térmica optimizada",
+        "Protección contra polaridad inversa y cortocircuito",
+        "D4: enchufe directo AC + LCD | Ci4: USB-C + carga 3A + soporte 21700"
+      ],
+      "pros": [
+        "Extremadamente seguros y respetuosos con la salud de pilas AA y 18650",
+        "El D4 no necesita adaptador de pared externo y muestra voltaje exacto",
+        "El Ci4 carga baterías 21700 modernas hasta 4 veces más rápido por USB-C"
+      ],
+      "cons": [
+        "El Nitecore D4 es muy lento cargando 4 baterías de alta capacidad (375 mA por canal)",
+        "El Nitecore Ci4 sustituye la pantalla LCD por indicadores LED simples"
+      ],
+      "analysis": "Analizar juntos el Nitecore D4 y el Nitecore Ci4 permite entender perfectamente cómo ha evolucionado la carga universal. El D4 es un veterano indestructible: lo conectas directo al enchufe de pared con su cable de ocho, colocas pilas Eneloop AA, AAA o baterías 18650, y su pantalla LCD retroiluminada te muestra al instante los voltios, miliamperios y minutos transcurridos, además de permitir modo lento (Low) para pilas pequeñas 10440 o AAA y modo manual para celdas LiFePO4 de 3.2V. Sin embargo, su límite de 375 mA cuando llenas las cuatro bahías hace que cargar cuatro 18650 de 3500 mAh lleve casi diez horas, y sus carriles son demasiado cortos para las actuales 21700. Ahí entra el Nitecore Ci4: elimina la fuente interna, adopta puerto USB-C compatible con cargadores de móvil QC/PD de 18W, admite celdas 21700 protegidas y entrega hasta 3000 mA en un canal o 750 mA en los cuatro a la vez. Es la evolución lógica si priorizas velocidad y compatibilidad moderna frente a la lectura numérica en pantalla.",
+      "queryES": "Nitecore D4 Ci4 cargador",
+      "queryUS": "Nitecore D4 Ci4 charger"
+    },
+    {
+      "name": "Nitecore UMS4 Cargador Inteligente LCD",
+      "badge": "El Equilibrio Perfecto de Nitecore",
+      "bestFor": "Quienes quieren la pantalla informativa del D4 con la velocidad y soporte 21700 del Ci4",
+      "chemistry": "Li-Ion, IMR, LiFePO4, NiMH, NiCd",
+      "voltage": "1.2V / 3.2V / 3.7V / 3.8V",
+      "capacityOrLife": "Hasta 4000 mA totales (1000 mA x4 con adaptador QC)",
+      "priceRange": "32 € – 44 € / $35 – $48",
+      "keySpecs": [
+        "Pantalla LCD detallada con mAh cargados y resistencia interna (mΩ)",
+        "Compatible con baterías 21700 protegidas de hasta 77 mm",
+        "Ajuste manual de corriente desde 100 mA hasta 3000 mA por canal",
+        "Función de recuperación de baterías Li-Ion sobredescargadas"
+      ],
+      "pros": [
+        "Combina lo mejor del D4 (pantalla) y del Ci4 (velocidad y 21700)",
+        "Mide resistencia interna para detectar pilas envejecidas",
+        "Admite química LiFePO4 y Li-Ion de 4.35V"
+      ],
+      "cons": [
+        "Usa puerto Micro-USB en lugar de USB-C moderno",
+        "Más caro que el Ci4 y el D4"
+      ],
+      "analysis": "Si dudas entre el Nitecore D4 porque quieres ver el voltaje en pantalla y el Ci4 porque necesitas cargar baterías 21700 o hacerlo más rápido, el Nitecore UMS4 es el punto medio exacto dentro de la propia marca. Con un adaptador Quick Charge conectado por USB alcanza 1000 mA simultáneos en las cuatro bahías (o 3000 mA en una sola), admite prácticamente cualquier tamaño cilíndrico del mercado e informa tanto de la resistencia interna en miliohmios como de los miliamperios inyectados. Su única pega frente al Ci4 es conservar conector Micro-USB.",
+      "queryES": "Nitecore UMS4 cargador",
+      "queryUS": "Nitecore UMS4 charger"
+    },
+    {
+      "name": "XTAR VC4SL Cargador Analizador USB-C",
+      "badge": "Mejor Analizador Calidad-Precio",
+      "bestFor": "Usuarios técnicos que quieren medir la capacidad real de sus pilas AA y 18650",
+      "chemistry": "NiMH, NiCd, Li-Ion 3.6V/3.7V",
+      "voltage": "1.2V / 3.7V",
+      "capacityOrLife": "3A x1 / 2A x2 / 1A x4 + Test de descarga (Grading)",
+      "priceRange": "28 € – 39 € / $30 – $42",
+      "keySpecs": [
+        "Puerto USB-C con soporte QC 3.0 de alta potencia",
+        "Modo Grading para medir la capacidad real mediante ciclo carga-descarga-carga",
+        "Modo Storage para dejar baterías Li-Ion al 3.7V de almacenamiento",
+        "Compatible con 21700 protegidas y AA/AAA NiMH"
+      ],
+      "pros": [
+        "Permite comprobar si una pila AA o 18650 conserva su capacidad real",
+        "Conector USB-C moderno y muy rápido (1A en los 4 canales)",
+        "Excelente relación funciones-precio en Amazon"
+      ],
+      "cons": [
+        "No soporta química LiFePO4 (a diferencia del Nitecore D4)",
+        "No incluye enchufe de pared QC 3.0 en el paquete básico"
+      ],
+      "analysis": "El XTAR VC4SL es el competidor directo más fuerte frente a los cargadores de Nitecore en Amazon. Por un precio muy similar al del D4 o Ci4, añade puerto USB-C rápido, compatibilidad total con baterías 21700 protegidas y dos modos avanzados que ningún D4 ni Ci4 tienen: el modo Storage (lleva tus Li-Ion al voltaje ideal de reposo) y el modo Grading, que descarga por completo una pila para medir cuántos miliamperios reales entrega todavía. Si no necesitas cargar celdas LiFePO4, es probablemente el analizador más completo por debajo de 40 euros.",
+      "queryES": "XTAR VC4SL cargador USB-C",
+      "queryUS": "XTAR VC4SL USB-C charger"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Nitecore D4 vs Nitecore Ci4: diferencias clave de diseño y uso diario",
+      "level": 2,
+      "paragraphs": [
+        "El Nitecore D4 nació como un cargador de sobremesa con fuente de alimentación interna: basta enchufar su cable directamente a la toma de pared (100-240V) sin ocupar puertos USB ni buscar adaptadores externos. Sus cuatro carriles independientes vigilan cada celda por separado y muestran en una pantalla LCD muy legible el voltaje exacto, la corriente aplicada y el estado de carga.",
+        "El Nitecore Ci4 apuesta por la portabilidad y la velocidad contemporánea. Al usar alimentación USB-C (hasta 18W QC/PD), puedes usarlo en casa con el cargador de tu smartphone, en el coche o conectado a una powerbank durante un viaje. A cambio de prescindir de pantalla LCD, triplica la potencia de carga respecto al D4 y alarga sus carriles para dar cabida a baterías 21700."
+      ],
+      "bullets": [
+        "Nitecore D4: ideal si cargas pilas por la noche sin prisa y quieres leer voltios en pantalla.",
+        "Nitecore Ci4: ideal si usas linternas 21700, viajas con USB-C o necesitas cargas rápidas."
+      ],
+      "callout": {
+        "label": "Cuidado con el modo NiMH en cargadores rápidos",
+        "text": "Aunque el Nitecore Ci4 puede entregar hasta 3A en una sola batería Li-Ion 21700, para pilas AA o AAA NiMH (como Eneloop o Varta) modera automáticamente la corriente a valores seguros para evitar sobrecalentamientos."
+      }
+    },
+    {
+      "heading": "Compatibilidad real con pilas AA, AAA, 18650 y 21700",
+      "level": 2,
+      "paragraphs": [
+        "Tanto el D4 como el Ci4 cubren sin esfuerzo las pilas recargables domésticas (AA, AAA, AAAA, C) en química NiMH/NiCd y las baterías cilíndricas de litio más comunes como 14500, 16340, 18350, 18650 y 26650 (en este último caso, máximo dos unidades gruesas a la vez por anchura física).",
+        "El punto de ruptura está en las 21700, estándar actual en linternas potentes, cámaras y movilidad ligera. El Nitecore D4 tiene una longitud máxima de bahía cercana a los 70 mm, por lo que no entra ninguna 21700 protegida (que ronda los 75-77 mm). El Ci4 sí está diseñado específicamente para alojarlas con holgura."
+      ]
+    },
+    {
+      "heading": "Seguridad térmica, detección -dV/dt y recuperación de celdas",
+      "level": 2,
+      "paragraphs": [
+        "La razón por la que merece la pena comprar un cargador Nitecore frente a modelos genéricos sin marca reside en sus algoritmos de corte. En pilas NiMH AA/AAA, ambos modelos detectan el ligero descenso de voltaje (-dV/dt) que indica carga completa al 100%, deteniendo la corriente antes de que la pila hierva.",
+        "En baterías Li-Ion de 3.7V aplican perfil CC/CV exacto hasta 4.20V ±1% e incluyen sensores térmicos que reducen la intensidad si detectan calentamiento anómalo. Además, ambos incorporan activación de baterías Li-Ion protegidas con 0V cuyo circuito BMS se hubiera bloqueado tras una descarga profunda."
+      ]
+    },
+    {
+      "heading": "Limitaciones a tener en cuenta antes de comprar en Amazon",
+      "level": 2,
+      "paragraphs": [
+        "Ninguno de los dos modelos incluye baterías ni, en el caso del Ci4, el adaptador de pared USB-C (solo trae el cable). Para que el Nitecore Ci4 alcance su velocidad máxima de carga en las cuatro bahías simultáneas, debes conectarlo a un cargador USB-C de al menos 18W (9V/2A o QC 3.0).",
+        "Asimismo, recuerda que ni el D4 ni el Ci4 realizan test de descarga para medir los miliamperios reales de una pila vieja. Si quieres comprobar la salud real de tus pilas AA o 18650, el XTAR VC4SL es la alternativa más adecuada en ese mismo rango de precios."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuál elegir: Nitecore D4, Nitecore Ci4 o sus alternativas",
+    "paragraphs": [
+      "Compra el Nitecore Ci4 si buscas un cargador moderno con USB-C, rápido y compatible con baterías 21700 para linternas actuales, manteniendo compatibilidad total con tus pilas AA y AAA de casa. Es más compacto, ligero para viajar y reduce drásticamente los tiempos de espera.",
+      "Elige el Nitecore D4 únicamente si valoras por encima de todo enchufarlo directo a la pared sin adaptadores USB, ver los voltios en pantalla LCD o cargar celdas especiales LiFePO4 de 3.2V. Y si quieres pantalla informativa, USB-C y test de capacidad real en un solo equipo, da el salto al XTAR VC4SL."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Nitecore D4 o Ci4 carga pilas AA alcalinas normales?",
+      "answer": "No. Solo cargan pilas y baterías recargables (NiMH, NiCd, Li-Ion/IMR y LiFePO4 en el D4). Nunca intentes cargar pilas alcalinas desechables porque pueden sulfatarse o reventar."
+    },
+    {
+      "question": "¿Qué cargador de móvil necesito para el Nitecore Ci4?",
+      "answer": "Funciona con cualquier cargador USB estándar de 5V/2A, pero para aprovechar la carga rápida simultánea en sus 4 ranuras se recomienda un adaptador USB-C Quick Charge (QC 3.0) o Power Delivery (PD) de 18W o superior."
+    },
+    {
+      "question": "¿Puedo cargar a la vez pilas AA NiMH y baterías 18650 Li-Ion?",
+      "answer": "Sí. Tanto el Nitecore D4 como el Ci4 tienen 4 canales totalmente independientes con detección automática de química, por lo que puedes mezclar distintos tamaños, capacidades y voltajes sin ningún riesgo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cargadores-pilas-recargables-inteligentes",
+    "panasonic-eneloop-bq-cc55-cargador-analisis",
+    "xtar-vc4sl-cargador-analizador-usb-c-analisis",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

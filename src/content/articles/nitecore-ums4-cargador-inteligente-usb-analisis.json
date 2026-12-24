@@ -1,0 +1,235 @@
+{
+  "id": 92,
+  "slug": "nitecore-ums4-cargador-inteligente-usb-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "cargadores-de-pilas",
+  "title": "Nitecore UMS4 Cargador Inteligente LCD: Análisis",
+  "metaDescription": "Análisis técnico del cargador universal Nitecore UMS4 con carga rápida QC 2.0 (hasta 3000 mA), lectura de resistencia interna y multiquímica.",
+  "primaryKeyword": "nitecore ums4 cargador analisis",
+  "secondaryKeywords": [
+    "nitecore ums4 cargador analisis",
+    "cargadores de pilas amazon",
+    "Nitecore UMS4",
+    "XTAR VC4SL USB-C"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) en español orientada a nitecore ums4 cargador analisis con productos reales de Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Nitecore UMS4",
+    "XTAR VC4SL USB-C",
+    "Nitecore D4 Digicharger",
+    "Opus BT-C3100 V2.2"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Universal: Li-ion 3.6/3.7V, IMR, LiFePO4 3.2V, NiMH/NiCd 1.2V",
+    "nominalVoltage": "Entrada Micro-USB 5V/2A o QC 2.0 9V/2A (18W)",
+    "dimensionsMm": "159 × 107 × 41 mm (admite hasta 21700 protegidas de 77 mm)",
+    "equivalentCodes": "UMS4 / 4-Slot QC USB Smart Charger (10440 a 26650 + AA/AAA)",
+    "keyAlert": "Utiliza entrada Micro-USB (no USB-C) y no incluye función de descarga para medir mAh reales; para test de capacidad elige XTAR VC4SL u Opus"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-26",
+  "publishedAt": "2027-01-26",
+  "updatedAt": "2027-01-26",
+  "readTime": "8 min de lectura",
+  "wordCount": 1663,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Nitecore UMS4 es un cargador universal inteligente de 4 ranuras independientes compatible con pilas Li-ion (18650, 21700, 14500), LiFePO4 y NiMH/NiCd (AA, AAA, C). Al conectarlo a un adaptador Quick Charge 2.0/3.0 entrega hasta 4000 mA totales (3000 mA en una sola bahía), ajusta manualmente la corriente, mide la resistencia interna en mΩ y reactiva celdas IMR sobredescargadas.",
+  "comparisonTable": {
+    "caption": "Nitecore UMS4 frente a XTAR VC4SL y Opus BT-C3100 V2.2",
+    "headers": [
+      "Modelo",
+      "Puerto Entrada",
+      "Corriente Máxima",
+      "Lectura Resistencia",
+      "Test Descarga (mAh reales)"
+    ],
+    "rows": [
+      [
+        "Nitecore UMS4",
+        "Micro-USB (QC 2.0 18W)",
+        "3000 mA (×1) / 1000 mA (×4)",
+        "Sí (mΩ en LCD)",
+        "No (solo mide mAh cargados)"
+      ],
+      [
+        "XTAR VC4SL USB-C",
+        "USB-C (QC 3.0 18W)",
+        "3000 mA (×1) / 1000 mA (×4)",
+        "Sí (mΩ en LCD)",
+        "Sí (Modo Grad + Storage)"
+      ],
+      [
+        "Opus BT-C3100 V2.2",
+        "DC 12V 3A (fuente incl.)",
+        "2000 mA (×2) / 1000 mA (×4)",
+        "Sí (Quick Test mΩ)",
+        "Sí (Test descarga + Refresh)"
+      ],
+      [
+        "Nitecore D4 Digicharger",
+        "AC 230V + DC 12V",
+        "750 mA (×2) / 375 mA (×4)",
+        "No",
+        "No"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Nitecore UMS4",
+      "badge": "Modelo Analizado",
+      "bestFor": "Usuarios de linternas 18650/21700 y pilas AA/AAA que buscan carga rápida QC y ajuste manual de mA",
+      "chemistry": "Li-ion / IMR / LiFePO4 / NiMH / NiCd",
+      "voltage": "Entrada USB 5V 2A o QC 9V 2A",
+      "capacityOrLife": "Hasta 3000 mA en 1 bahía / 4000 mA totales",
+      "priceRange": "34 € – 45 € / $35 – $48",
+      "keySpecs": [
+        "4 canales totalmente independientes con pantalla LCD retroiluminada",
+        "Carga rápida hasta 3000 mA en modo QC (1000 mA × 4 simultáneos)",
+        "Detección de resistencia interna (mΩ) para diagnosticar envejecimiento",
+        "Reactivación de baterías Li-ion protegidas a 0V e IMR sobredescargadas"
+      ],
+      "pros": [
+        "Ajuste manual fino de corriente (de 300 mA a 3000 mA) y voltaje de corte (3.7V / 4.2V / 4.35V)",
+        "Admite celdas 21700 protegidas largas de hasta 77 mm sin forzar el muelle",
+        "Aletas de refrigeración eficientes sin ventiladores ruidosos"
+      ],
+      "cons": [
+        "Sigue utilizando conector Micro-USB en lugar de USB-C moderno",
+        "No incluye función de descarga para verificar la capacidad real (mAh) extraída"
+      ],
+      "analysis": "El Nitecore UMS4 supuso un salto enorme frente al veterano Nitecore D4 al multiplicar por cuatro la velocidad de carga cuando se alimenta con un cargador de móvil Quick Charge. Su chasis ignífugo de policarbonato con aletas disipadoras soporta sesiones exigentes cargando cuatro celdas 18650 a 1000 mA cada una sin ruidos de ventilador. La interfaz de dos botones ('C' para cambiar de ranura y 'V' para navegar por voltaje, mAh cargados, tiempo y resistencia interna en mΩ) resulta muy limpia. Además, permite bajar manualmente la corriente a 300 o 500 mA cuando cargas celdas pequeñas como 10440, 16340 o pilas AAA NiMH. Su única pega real en la actualidad es mantener un puerto Micro-USB en lugar de USB-C y carecer de test de descarga.",
+      "queryES": "Nitecore UMS4 cargador",
+      "queryUS": "Nitecore UMS4 charger"
+    },
+    {
+      "name": "XTAR VC4SL USB-C",
+      "badge": "Rival Directo USB-C",
+      "bestFor": "Quienes exigen conector USB-C, test de descarga real y modo Storage de almacenamiento",
+      "chemistry": "Li-ion / NiMH / NiCd",
+      "voltage": "Entrada USB-C QC 3.0 (18W)",
+      "capacityOrLife": "Hasta 3000 mA (×1) / 1000 mA (×4)",
+      "priceRange": "32 € – 42 € / $34 – $44",
+      "keySpecs": [
+        "Conector USB-C moderno con soporte Quick Charge 3.0",
+        "Modo Grad para medir capacidad real mediante ciclo carga-descarga-carga",
+        "Modo Storage para llevar baterías Li-ion a 3.7V antes de guardarlas",
+        "Compatible con baterías 21700 protegidas largas"
+      ],
+      "pros": [
+        "Incluye modo Storage y test real de capacidad en mAh, ausentes en el UMS4",
+        "Puerto USB-C mucho más práctico y duradero que Micro-USB",
+        "Precio prácticamente idéntico al Nitecore UMS4 en Amazon"
+      ],
+      "cons": [
+        "No permite seleccionar el voltaje de corte LiFePO4 (3.6V) ni Li-ion 4.35V como el UMS4",
+        "El ajuste manual de corriente es por pasos fijos (250/500/1000/2000/3000 mA)"
+      ],
+      "analysis": "El XTAR VC4SL es el competidor más feroz del Nitecore UMS4. En potencia pura de carga empatan (hasta 3A en una bahía o 1A en las cuatro), pero el XTAR gana en conectividad gracias al puerto USB-C y añade dos herramientas muy valoradas por los aficionados: el modo Grad (descarga controlada para saber los mAh reales de una 18650 usada) y el modo Storage (deja las celdas a ~3.7V para almacenarlas meses sin degradarlas). Solo si necesitas cargar baterías LiFePO4 de 3.2V o ajustar la corriente en pasos de 100 mA sigue teniendo ventaja el Nitecore UMS4.",
+      "queryES": "XTAR VC4SL cargador USB-C",
+      "queryUS": "XTAR VC4SL USB-C charger"
+    },
+    {
+      "name": "Opus BT-C3100 V2.2",
+      "badge": "Alternativa Analizador",
+      "bestFor": "Quienes reciclan celdas 18650 y necesitan descargar a 1000 mA con fuente AC incluida",
+      "chemistry": "Li-ion / NiMH / NiCd",
+      "voltage": "Adaptador 12V 3A incluido",
+      "capacityOrLife": "Hasta 2000 mA (×2) / 1000 mA (×4)",
+      "priceRange": "42 € – 56 € / $44 – $58",
+      "keySpecs": [
+        "5 modos: Charge, Discharge, Discharge Refresh, Charge Test y Quick Test",
+        "Corriente de descarga seleccionable hasta 1000 mA",
+        "Incluye fuente de alimentación de pared 12V 3A en la caja",
+        "Interruptor interno para LiFePO4 3.2V y Li-ion 4.35V"
+      ],
+      "pros": [
+        "Analizador muy completo para clasificar baterías recicladas de portátiles",
+        "Permite ciclos Refresh automáticos en pilas NiMH",
+        "Viene con su propio transformador de pared incluido"
+      ],
+      "cons": [
+        "El ventilador interno hace ruido apreciable cuando trabaja a plena carga",
+        "No admite celdas 21700 protegidas muy largas (máximo ~71 mm)"
+      ],
+      "analysis": "Si tu objetivo principal es probar, refrescar y medir la capacidad real de baterías 18650 recuperadas o NiMH AA envejecidas, el Opus BT-C3100 V2.2 sigue siendo un clásico de taller. A diferencia del Nitecore UMS4, el Opus trae su propio adaptador de 12V y ejecuta ciclos completos de descarga y refresco. Sin embargo, para uso diario en la mesilla o despacho es ruidoso por su pequeño ventilador y sus bahías quedan cortas para las modernas 21700 protegidas con circuito USB.",
+      "queryES": "Opus BT-C3100 V2.2 cargador",
+      "queryUS": "Opus BT-C3100 V2.2 charger"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Velocidad real de carga: cómo influye el adaptador QC 2.0/3.0",
+      "level": 2,
+      "paragraphs": [
+        "El Nitecore UMS4 no incluye enchufe de pared en la caja, únicamente un cable Micro-USB. Si lo conectas a un puerto USB estándar de ordenador (5V / 0.5A) o a un cargador viejo de 5V/1A, la potencia total queda limitada y el cargador repartirá apenas 500 mA por ranura. Para desbloquear todo su potencial es imprescindible enchufarlo a un adaptador de pared compatible con Quick Charge 2.0 o 3.0 (9V / 2A, 18W).",
+        "Con un adaptador QC conectado, el icono 'Quick Charge' aparece en la esquina de la pantalla LCD y la potencia total sube a 4000 mA. En modo estándar puedes cargar cuatro baterías 18650 o cuatro AA a 1000 mA cada una de forma simultánea. Si necesitas cargar una sola batería de alta capacidad (como una 21700 de 5000 mAh) con máxima urgencia, puedes subir manualmente esa bahía hasta 3000 mA manteniendo pulsado el botón 'V' y ajustando la corriente."
+      ],
+      "bullets": [
+        "Entrada estándar 5V/2A: máximo 2000 mA totales (500 mA × 4 o 2000 mA × 1).",
+        "Entrada QC 9V/2A: máximo 4000 mA totales (1000 mA × 4 o 3000 mA × 1).",
+        "En pilas NiMH AA/AAA se recomienda ajustar manualmente a 500–800 mA."
+      ],
+      "callout": {
+        "label": "Consejo de Uso",
+        "text": "Aunque el UMS4 permite cargar a 2000 o 3000 mA, para celdas pequeñas (10440, 14500, 16340 o AAA) mantén siempre el ajuste manual por debajo de 500 mA para no acortar su vida útil."
+      }
+    },
+    {
+      "heading": "Compatibilidad física: de pequeñas 10440 hasta 21700 protegidas",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los puntos fuertes del diseño mecánico del Nitecore UMS4 es el recorrido largo de sus guías metálicas con resorte. Muchas linternas actuales utilizan baterías 21700 con circuito de protección integrado (PCB) o puerto USB-C en el polo positivo, cuya longitud alcanza los 75–77 mm y no entra en cargadores antiguos.",
+        "Las bahías del UMS4 aceptan holgadamente celdas desde 30 mm hasta más de 77 mm de largo y permiten colocar hasta dos baterías gruesas de 26650 en las ranuras exteriores sin que tropiecen entre sí. En el apartado de pilas domésticas, carga sin problemas AA (HR6), AAA (HR03), AAAA y C (HR14), además de formatos cilíndricos de litio menos comunes como 18350, 16340 (RCR123A) y 14500."
+      ]
+    },
+    {
+      "heading": "Medición de resistencia interna y reactivación de baterías a 0V",
+      "level": 2,
+      "paragraphs": [
+        "Al iniciar la carga, el microprocesador del UMS4 realiza un breve pulso de comprobación y muestra en pantalla la resistencia interna aproximada de la celda en miliohmios (mΩ), junto con una valoración rápida de salud ('Good' o 'Poor'). Aunque los valores de resistencia interna en cargadores de este rango pueden variar ligeramente según la limpieza de los muelles de contacto, resultan muy útiles para detectar baterías 18650 envejecidas que superan los 150–200 mΩ y ya no sirven para linternas potentes.",
+        "También incorpora dos funciones de rescate muy prácticas: el sistema de recuperación de baterías IMR sobredescargadas (por debajo de 2.0V) y la reactivación automática de celdas Li-ion cuyo circuito de protección interno ha saltado marcando 0.00V. Si una batería está realmente dañada, el UMS4 muestra 'EE EE' y corta la corriente."
+      ]
+    },
+    {
+      "heading": "Dónde se queda corto frente a modelos más recientes",
+      "level": 2,
+      "paragraphs": [
+        "A pesar de su solidez eléctrica, el Nitecore UMS4 arrastra dos ausencias notables respecto a rivales recientes de precio similar como el XTAR VC4SL. La primera es seguir empleando un puerto de entrada Micro-USB en plena transición al estándar USB-C, lo que te obliga a conservar un cable específico en la mesa o usar un adaptador.",
+        "La segunda es la falta de función de descarga controlada y modo Storage. La cifra de 'mAh' que aparece en la pantalla del UMS4 indica la energía introducida durante la carga, pero no permite ejecutar un ciclo de descarga para verificar cuántos mAh reales conserva una batería vieja ni llevar automáticamente tus celdas Li-ion al voltaje óptimo de almacenamiento de 3.7V."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "¿Comprar el Nitecore UMS4 o elegir otro cargador?",
+    "paragraphs": [
+      "El Nitecore UMS4 sigue siendo una apuesta muy segura si necesitas un cargador silencioso, bien construido, compatible con baterías 21700 protegidas largas y con capacidad de ajustar manualmente tanto la corriente (hasta 3A) como el voltaje de corte para químicas especiales como LiFePO4 de 3.2V o Li-ion de 4.35V.",
+      "Sin embargo, si tus prioridades son usar un único cable USB-C, medir la capacidad real de descarga de tus baterías y dejarlas en modo Storage a 3.7V cuando no las utilizas, el XTAR VC4SL ofrece esas funciones extra por prácticamente el mismo presupuesto."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Nitecore UMS4 carga pilas recargables AA y AAA normales?",
+      "answer": "Sí. Detecta automáticamente pilas recargables NiMH y NiCd de 1.2V en tamaños AA, AAA, AAAA y C, ajustando el algoritmo de carga -ΔV sin necesidad de configurar nada manualmente."
+    },
+    {
+      "question": "¿Incluye el enchufe de pared Quick Charge en la caja?",
+      "answer": "No, el paquete estándar incluye únicamente el cargador Nitecore UMS4 y el cable USB. Para alcanzar la carga rápida de hasta 3000 mA en una ranura o 1000 mA en las cuatro necesitas usar tu propio cargador de móvil QC 2.0/3.0."
+    },
+    {
+      "question": "¿Sirve el Nitecore UMS4 para baterías 21700 protegidas con USB?",
+      "answer": "Sí, sus guías extensibles admiten celdas de hasta unos 77 mm de longitud, por lo que las 21700 protegidas largas de marcas como Fenix, Nitecore u Olight encajan perfectamente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cargadores-pilas-recargables-inteligentes",
+    "panasonic-eneloop-bq-cc55-cargador-analisis",
+    "xtar-vc4sl-cargador-analizador-usb-c-analisis",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

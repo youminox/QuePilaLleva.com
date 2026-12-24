@@ -1,0 +1,205 @@
+{
+  "id": 34,
+  "slug": "equivalencia-pila-lr44-ag13-a76-sr44-357",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "equivalencias-tecnologia-pilas",
+  "title": "Equivalencia de la Pila LR44: AG13, A76, L1154 y SR44 (357)",
+  "metaDescription": "Todos los nombres comerciales equivalentes a la pila botón LR44 (11.6×5.4 mm) y cuándo conviene subir a óxido de plata SR44 / 357.",
+  "primaryKeyword": "equivalencia pila lr44 ag13 a76 sr44",
+  "secondaryKeywords": [
+    "equivalencia equivalencia pila lr44 ag13 a76 sr44",
+    "equivalencias tecnologia pilas guia",
+    "Duracell LR44 A76",
+    "Energizer 357 SR44"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a equivalencia pila lr44 ag13 a76 sr44 con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Duracell LR44 A76",
+    "Energizer 357 SR44"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Alcalina 1.5V (LR44/AG13/A76) vs Óxido de Plata 1.55V (SR44/357)",
+    "nominalVoltage": "1.5V (Alcalina) / 1.55V (Óxido de Plata)",
+    "dimensionsMm": "11.6 × 5.4 mm",
+    "equivalentCodes": "LR44 = AG13 = A76 = L1154 = V13GA = GPA76 | SR44 = 357 = 303 = S76",
+    "keyAlert": "Si el dispositivo es un pie de rey digital, termómetro o calculadora solar, pasa de LR44 a SR44 (357) para evitar fallos de lectura y sulfataciones."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1261,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La pila de botón LR44 (11.6 × 5.4 mm) es exactamente equivalente en tamaño y voltaje de 1.5V a los códigos comerciales AG13, A76, L1154, V13GA, GPA76 y LR1154. Además, comparte las mismas dimensiones exactas con las pilas de óxido de plata de 1.55V denominadas SR44, 357, 303 y S76, que duran hasta el doble y ofrecen mucha mayor estabilidad en dispositivos de precisión.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica entre LR44 (Alcalina) y SR44 / 357 (Óxido de Plata)",
+    "headers": [
+      "Característica",
+      "LR44 / AG13 / A76 / L1154",
+      "SR44 / 357 / 303 / S76"
+    ],
+    "rows": [
+      [
+        "Química interna",
+        "Alcalina (Zn-MnO2)",
+        "Óxido de Plata (Ag2O)"
+      ],
+      [
+        "Voltaje nominal",
+        "1.50V (cae progresivamente)",
+        "1.55V (meseta plana estable)"
+      ],
+      [
+        "Dimensiones exactas",
+        "11.6 mm diámetro × 5.4 mm grosor",
+        "11.6 mm diámetro × 5.4 mm grosor"
+      ],
+      [
+        "Capacidad típica real",
+        "105 – 145 mAh",
+        "150 – 200 mAh"
+      ],
+      [
+        "Resistencia a fugas",
+        "Media (riesgo si se deja agotada)",
+        "Muy alta (antifugas)"
+      ],
+      [
+        "Uso recomendado",
+        "Juguetes, velas LED, punteros láser",
+        "Calibres digitales, termómetros, relojes, cámaras"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Duracell LR44 A76",
+      "badge": "Mejor Alcalina para Juguetes y LED",
+      "bestFor": "Juguetes infantiles, linternas llavero, velas LED y punteros",
+      "chemistry": "Alcalina (Zn-MnO2)",
+      "voltage": "1.5V",
+      "capacityOrLife": "135 mAh / hasta 5 años almacenada",
+      "priceRange": "5 € – 8 € (pack 4-8 uds) / $6 – $9",
+      "keySpecs": [
+        "Medidas estándar 11.6 × 5.4 mm",
+        "Equivalente directo a AG13, LR44, L1154 y V13GA",
+        "Tecnología Duralock de conservación",
+        "Buena entrega para pequeños LED y zumbadores"
+      ],
+      "pros": [
+        "Muy económica por unidad en packs múltiples",
+        "Calidad muy superior a las AG13 genéricas de bazar",
+        "Suficiente para dispositivos de bajo coste o uso esporádico"
+      ],
+      "cons": [
+        "Su voltaje cae de forma gradual conforme se descarga",
+        "No es la mejor opción para cámaras analógicas clásicas o calibres"
+      ],
+      "analysis": "La Duracell LR44 (también etiquetada como A76 o PX76A en algunos mercados) es la opción equilibrada cuando necesitas alimentar aparatos cotidianos que consumen dos o tres celdas en serie, como pequeños juguetes con sonido, velas decorativas o linternas de bolsillo. Frente a las tiras económicas de AG13 sin marca, ofrece una capacidad real superior y un encapsulado mucho más seguro.",
+      "queryES": "Duracell LR44 A76",
+      "queryUS": "Duracell 76A LR44"
+    },
+    {
+      "name": "Energizer 357 SR44",
+      "badge": "Mejor Óxido de Plata (Precisión)",
+      "bestFor": "Calibres digitales Mitutoyo/estándar, calculadoras Casio fx-991, termómetros y cámaras",
+      "chemistry": "Óxido de Plata (Ag2O)",
+      "voltage": "1.55V",
+      "capacityOrLife": "175 mAh / hasta 5 años en servicio",
+      "priceRange": "5 € – 9 € (pack 2-3 uds) / $6 – $10",
+      "keySpecs": [
+        "Medidas idénticas a la LR44 (11.6 × 5.4 mm)",
+        "Equivalente a SR44, SR44W, 303 y S76",
+        "Curva de voltaje constante a 1.55V",
+        "Construcción antifugas sin mercurio"
+      ],
+      "pros": [
+        "Evita que los pies de rey digitales parpadeen o pierdan el cero",
+        "Dura entre un 50 % y un 100 % más que una LR44 alcalina",
+        "Protege circuitos caros de derrames corrosivos"
+      ],
+      "cons": [
+        "Precio por unidad más elevado que una alcalina",
+        "No compensa gastarla en juguetes baratos que se quedan encendidos"
+      ],
+      "analysis": "La Energizer 357 (SR44) es la actualización directa más inteligente para cualquier aparato que originalmente pida una LR44 o AG13. Al entregar 1.55V de forma casi plana hasta el final de su vida útil, los fotómetros de cámaras analógicas clásicas (como Olympus OM-1 o Canon AE-1 con adaptador) y los calibres digitales miden con total exactitud sin desviaciones por caída de tensión.",
+      "queryES": "Energizer 357 SR44",
+      "queryUS": "Energizer 357 SR44"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué una misma pila tiene tantos nombres distintos (LR44, AG13, A76, L1154)",
+      "level": 2,
+      "paragraphs": [
+        "Pocas pilas generan tanta confusión al ir a comprarlas como la LR44. Si buscas en tu cajón o en Amazon verás el mismo cilindro metálico de 11.6 × 5.4 mm bautizado como LR44 (código estándar IEC europeo y japonés), AG13 (código asiático usado en juguetes y bazar), A76 (nomenclatura ANSI estadounidense usada por Duracell y Rayovac), L1154 o V13GA (código histórico de Varta).",
+        "Todas ellas designan exactamente la misma pila alcalina de 1.5V. No importa qué marca utilices ni cuál de esas siglas venga impresa en el manual de instrucciones de tu termómetro o juguete: son 100 % intercambiables físicamente y eléctricamente."
+      ],
+      "callout": {
+        "label": "Equivalencia Rápida",
+        "text": "LR44 = AG13 = A76 = L1154 = LR1154 = V13GA = GPA76 = KA76. Todas son alcalinas de 1.5V y miden 11.6 × 5.4 mm."
+      }
+    },
+    {
+      "heading": "Cuándo conviene pasar de LR44 (alcalina) a SR44 / 357 (óxido de plata)",
+      "level": 2,
+      "paragraphs": [
+        "Aunque una LR44 y una SR44 (también vendida como 357 o 303) son idénticas por fuera, su interior es muy distinto. En un juguete infantil con luces LED, gastar de más en una SR44 no tiene demasiado sentido porque el consumo es alto y las luces funcionan igual a 1.3V que a 1.55V.",
+        "Sin embargo, en instrumentos de medición y electrónica de precisión la historia cambia por completo. Un pie de rey (calibre digital), un termómetro clínico basal, un fotómetro de cámara réflex antigua o una calculadora Casio fx-991EX necesitan un voltaje estable para no falsear lecturas ni resetearse. Además, si un calibre digital se queda meses guardado en el taller, una LR44 barata puede sulfatarse y arruinar la placa, mientras que una SR44 permanece intacta."
+      ],
+      "bullets": [
+        "Usa LR44 / Duracell A76 en: juguetes con sonido, linternas de llavero, velas LED y pequeños láseres para mascotas.",
+        "Usa SR44 / Energizer 357 en: calibres digitales, relojes de pulsera o mesa, termómetros médicos, miras telescópicas y fotómetros."
+      ]
+    },
+    {
+      "heading": "Cuidado con las pilas apiladas en serie (3×LR44 = 4.5V)",
+      "level": 2,
+      "paragraphs": [
+        "Muchos punteros láser, linternas compactas y juguetes pequeños apilan tres o cuatro pilas LR44 en serie dentro de un tubo de plástico para alcanzar 4.5V o 6.0V. En esos casos, cambia siempre todas las pilas del lote a la vez por unidades de la misma marca y fecha de caducidad.",
+        "Mezclar una pila LR44 nueva con dos pilas gastadas provoca que las celdas débiles se descarguen por completo e incluso sufran inversión de polaridad, lo que dispara el riesgo de fuga de hidróxido de potasio (un polvo blanco corrosivo) dentro del compartimento."
+      ]
+    },
+    {
+      "heading": "Diferencia entre 357 y 303 dentro de la familia SR44",
+      "level": 2,
+      "paragraphs": [
+        "Si eliges dar el salto al óxido de plata, notarás que algunas marcas diferencian entre SR44W (357) y SR44SW (303). Ambas miden 11.6 × 5.4 mm y tienen 1.55V, pero la 357 (SR44W, High Drain) está formulada para entregar pulsos de corriente más altos (como luz de reloj, alarma o motor), mientras que la 303 (SR44SW, Low Drain) está optimizada para relojes analógicos sencillos sin luz.",
+        "En la práctica, muchas marcas actuales como Energizer o Renata fabrican una celda híbrida etiquetada directamente como '357/303' válida para ambos usos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar al comprar pilas LR44 o SR44",
+    "paragraphs": [
+      "Decide primero qué tipo de aparato vas a alimentar. Si necesitas muchas unidades para juguetes navideños, luces de decoración o punteros económicos, un blíster de 4 u 8 Duracell LR44 / A76 te dará un rendimiento muy superior a las pilas AG13 sin marca por un coste contenido.",
+      "Si vas a cambiar la pila de un aparato que quieres conservar muchos años (un calibre digital, una calculadora científica solar o una cámara analógica), compra directamente una Energizer 357 o Renata 357 (SR44). Comprueba siempre que la medida sea 11.6 × 5.4 mm y no la confundas con la LR41 (AG3), que es mucho más pequeña (7.9 × 3.6 mm)."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner una pila SR44 (357) donde el aparato pide LR44 o AG13?",
+      "answer": "Sí, es 100 % compatible y de hecho es una mejora técnica. Tienen exactamente las mismas medidas (11.6 × 5.4 mm) y la mínima diferencia de 1.55V frente a 1.50V es totalmente segura para cualquier circuito, aportando hasta el doble de duración y protección antifugas."
+    },
+    {
+      "question": "¿La pila AG13 es exactamente igual que la LR44?",
+      "answer": "Sí. AG13 es simplemente el código comercial asiático equivalente al estándar internacional LR44 (y al código estadounidense A76 o L1154). No obstante, las pilas etiquetadas como AG13 suelen ser de gama económica con menor capacidad real que una LR44 de marca reconocida."
+    },
+    {
+      "question": "¿Es equivalente la LR44 a la LR41 o a la CR2032?",
+      "answer": "No. La LR41 (AG3) es mucho más pequeña (7.9 × 3.6 mm) y se usa en termómetros digitales finos. La CR2032 es una pila plana de litio de 3.0V mucho más ancha (20 × 3.2 mm). Ninguna de ellas sustituye a la LR44."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-organizadores-adaptadores-kits-pilas",
+    "tabla-equivalencias-pilas-boton-fabricantes",
+    "como-leer-codigos-pilas-cr-lr-sr-pr-iec",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

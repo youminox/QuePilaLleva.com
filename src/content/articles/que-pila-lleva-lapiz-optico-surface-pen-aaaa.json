@@ -1,0 +1,213 @@
+{
+  "id": 62,
+  "slug": "que-pila-lleva-lapiz-optico-surface-pen-aaaa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pilas-alcalinas-litio",
+  "title": "Qué Pila Lleva Microsoft Surface Pen y Lenovo Active Pen",
+  "metaDescription": "Guía técnica sobre la pila extrafina AAAA (LR61) que usan los lápices ópticos Surface, Lenovo y HP, dónde comprarla y cuánto dura.",
+  "primaryKeyword": "que pila lleva surface pen lapiz optico",
+  "secondaryKeywords": [
+    "equivalencia que pila lleva surface pen lapiz optico",
+    "pilas alcalinas litio guia",
+    "Energizer AAAA E96",
+    "Duracell AAAA MX2500"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a que pila lleva surface pen lapiz optico con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Energizer AAAA E96",
+    "Duracell AAAA MX2500"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Alcalina 1.5V (Cilíndrica extrafina)",
+    "nominalVoltage": "1.5V",
+    "dimensionsMm": "8.3 × 42.5 mm (AAAA / LR61)",
+    "equivalentCodes": "LR61 / E96 / MX2500 / MN2500 / LR8D425",
+    "keyAlert": "Tiene 4 As (AAAA), no 3 (AAA); una pila AAA es demasiado gruesa y no cabe en el lápiz"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-05",
+  "publishedAt": "2027-01-05",
+  "updatedAt": "2027-01-05",
+  "readTime": "8 min de lectura",
+  "wordCount": 1545,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El lápiz óptico Microsoft Surface Pen (modelos con clip y sin clip de pila extraíble) y el Lenovo Active Pen utilizan una pila cilíndrica extrafina AAAA (cuatro As) de 1.5V, conocida bajo el código IEC LR61 o las referencias comerciales Energizer E96 y Duracell MX2500. Mide 8.3 mm de diámetro por 42.5 mm de largo y ofrece una autonomía habitual de entre 9 y 12 meses de uso diario.",
+  "comparisonTable": {
+    "caption": "Compatibilidad de pilas AAAA en lápices ópticos digitales",
+    "headers": [
+      "Lápiz óptico / Stylus",
+      "Pila requerida",
+      "Códigos equivalentes",
+      "Voltaje",
+      "Autonomía media"
+    ],
+    "rows": [
+      [
+        "Microsoft Surface Pen (modelos 1776 / 1710)",
+        "1 × AAAA alcalina",
+        "LR61 / E96 / MX2500",
+        "1.5V",
+        "10 – 12 meses"
+      ],
+      [
+        "Lenovo Active Pen / Active Pen 2",
+        "1 × AAAA alcalina (+ 2×SR527SW en tapa en v1)",
+        "LR61 / E96 / MN2500",
+        "1.5V",
+        "8 – 12 meses"
+      ],
+      [
+        "HP Active Pen / Tilt Pen (versiones con pila)",
+        "1 × AAAA alcalina",
+        "LR61 / LR8D425",
+        "1.5V",
+        "9 – 12 meses"
+      ],
+      [
+        "Dell Active Pen (PN350M / PN557W)",
+        "1 × AAAA alcalina",
+        "LR61 / E96 / MX2500",
+        "1.5V",
+        "10 – 12 meses"
+      ],
+      [
+        "Surface Slim Pen / Slim Pen 2",
+        "Batería interna Li-ion",
+        "No usa pila reemplazable",
+        "Carga inalámbrica",
+        "Hasta 15 horas por carga"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Energizer AAAA E96 (Blíster de 2 o 4 unidades)",
+      "badge": "Más Vendida para Stylus",
+      "bestFor": "Microsoft Surface Pen, Lenovo Active Pen y punteros digitales de precisión",
+      "chemistry": "Alcalina (Zn-MnO2)",
+      "voltage": "1.5V",
+      "capacityOrLife": "625 mAh aprox. / hasta 5 años de almacenamiento",
+      "priceRange": "5 € – 9 € / $6 – $10",
+      "keySpecs": [
+        "Formato estándar IEC LR61 / ANSI 25A (8.3 × 42.5 mm)",
+        "Voltaje estable de 1.5V ideal para sensores de presión y Bluetooth",
+        "Diseño antifugas para proteger la electrónica interna del lápiz",
+        "Compatible con Surface Pen, Dell, HP, Asus y Wacom Bamboo Ink"
+      ],
+      "pros": [
+        "Disponibilidad inmediata en Amazon en packs económicos de 2, 4 u 8 unidades",
+        "Dimensiones exactas sin tolerancias que atasquen el tubo del stylus",
+        "Larga fecha de caducidad si guardas una pila de repuesto en la mochila"
+      ],
+      "cons": [
+        "Difícil de encontrar en supermercados de barrio o ferreterías pequeñas",
+        "No es recargable"
+      ],
+      "analysis": "La Energizer E96 es la pila AAAA más utilizada como recambio oficial para los lápices ópticos Microsoft Surface Pen y Lenovo Active Pen. Su capacidad ronda los 625 mAh, suficiente para alimentar el digitalizador de punta durante un curso académico completo o casi un año laboral. Al contar con un sellado robusto contra fugas, reduce el riesgo de que el electrolito dañe el muelle interno del lápiz si dejas el stylus guardado durante las vacaciones.",
+      "queryES": "Energizer AAAA E96",
+      "queryUS": "Energizer AAAA E96"
+    },
+    {
+      "name": "Duracell AAAA MX2500 / MN2500",
+      "badge": "Alternativa Premium",
+      "bestFor": "Uso intensivo en ilustración digital, toma de apuntes y entornos profesionales",
+      "chemistry": "Alcalina",
+      "voltage": "1.5V",
+      "capacityOrLife": "625 mAh aprox. / hasta 5 años en blíster",
+      "priceRange": "6 € – 10 € / $7 – $11",
+      "keySpecs": [
+        "Referencia exacta MX2500 / MN2500 equivalente a LR61",
+        "Voltaje nominal de 1.5V con baja resistencia de contacto",
+        "Cuerpo metálico resistente a variaciones térmicas",
+        "Válida para medidores de glucosa y linternas médicas tipo bolígrafo"
+      ],
+      "pros": [
+        "Entrega de voltaje muy uniforme cuando se acerca el final de su vida útil",
+        "Excelente control de calidad en el polo positivo para hacer buen contacto",
+        "Fácil localización online en paquetes de 2 unidades"
+      ],
+      "cons": [
+        "Precio ligeramente superior por unidad frente a packs grandes de Energizer"
+      ],
+      "analysis": "La Duracell MX2500 (también etiquetada como MN2500 en algunos mercados de Europa y Latinoamérica) ofrece un rendimiento prácticamente gemelo al de la Energizer E96 dentro de cualquier lápiz óptico activo. Resulta especialmente fiable cuando usas a diario el botón superior Bluetooth o tomas apuntes durante varias horas seguidas, manteniendo estable la sensibilidad de los niveles de presión sin cortes intermitentes en el trazo.",
+      "queryES": "Duracell AAAA MX2500",
+      "queryUS": "Duracell AAAA MX2500"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué los lápices ópticos usan pila AAAA y no una AAA común",
+      "level": 2,
+      "paragraphs": [
+        "El motivo es puramente ergonómico y de diseño industrial. Un lápiz digital como el Surface Pen o el Lenovo Active Pen busca imitar el grosor de un bolígrafo tradicional, cuyo diámetro exterior ronda los 9.5 mm. Una pila AAA estándar (LR03) mide 10.5 mm de diámetro, por lo que resultaría físicamente imposible introducirla dentro del chasis metálico del lápiz.",
+        "La pila AAAA (código IEC LR61 o ANSI 25A) reduce ese grosor hasta los 8.3 mm manteniendo 42.5 mm de longitud y los mismos 1.5V de tensión nominal. Aunque a simple vista parece una AAA encogida, sus dimensiones son exclusivas y no existe ningún adaptador físico que permita encajar una AAA en su lugar."
+      ],
+      "callout": {
+        "label": "Precaución",
+        "text": "Si tu lápiz Lenovo Active Pen 2 deja de responder al botón superior pero sigue escribiendo en pantalla, revisa la tapa superior: algunos modelos llevan dos minúsculas pilas de botón SR527SW (319) dedicadas exclusivamente al módulo Bluetooth."
+      }
+    },
+    {
+      "heading": "Cómo cambiar la pila en Microsoft Surface Pen paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Sustituir la pila en un Surface Pen lleva menos de treinta segundos, pero conviene hacerlo con cuidado para no doblar la etiqueta aislante interna ni dañar la rosca superior. En el modelo clásico con clip lateral, sujeta el cuerpo del lápiz y gira suavemente el capuchón superior en sentido contrario a las agujas del reloj hasta liberarlo; en el modelo más reciente sin clip, tira con firmeza en línea recta hacia arriba hasta extraer la pieza superior.",
+        "Al sacar la pila gastada, fíjate en la orientación: el polo positivo (+) debe apuntar hacia la punta de escritura del lápiz y el polo negativo (-) hacia la tapa superior. Respeta la pequeña lámina de plástico o papel protector que rodea las paredes del tubo interior, ya que actúa como aislante eléctrico para evitar cortocircuitos con la carcasa de aluminio."
+      ],
+      "bullets": [
+        "Gira o tira recto del capuchón superior según tu generación de Surface Pen",
+        "Introduce la pila AAAA con el polo positivo (+) mirando hacia la punta del lápiz",
+        "No retires el tubo aislante interno de plástico transparente o papel negro",
+        "Comprueba el nivel de batería restante desde Configuración > Bluetooth y dispositivos en Windows"
+      ]
+    },
+    {
+      "heading": "El mito de abrir una pila de 9V para sacar pilas AAAA",
+      "level": 2,
+      "paragraphs": [
+        "En internet circulan tutoriales que recomiendan desmontar con alicates una pila rectangular alcalina de 9V (6LR61) porque en su interior contiene seis celdas cilíndricas conectadas en serie que tienen prácticamente el tamaño de una pila AAAA. Aunque es cierto que algunas marcas ensamblan sus bloques de 9V usando seis celdas LR61 soldadas entre sí, recurrir a este truco conlleva riesgos innecesarios.",
+        "Al forzar la carcasa metálica de una pila de 9V puedes perforar el recubrimiento de una celda, sufrir contacto con hidróxido de potasio corrosivo o dejar rebabas metálicas en los polos que terminen rayando o cortocircuitando el circuito interno de un lápiz óptico que cuesta más de 80 euros. Comprar un blíster original de Energizer o Duracell AAAA en Amazon cuesta apenas unos pocos euros y garantiza un polo positivo moldeado de fábrica."
+      ]
+    },
+    {
+      "heading": "Cuándo conviene elegir pilas AAAA recargables NiMH",
+      "level": 2,
+      "paragraphs": [
+        "Existen pilas AAAA recargables de níquel-metal hidruro (NiMH) de 1.2V y unos 300 a 400 mAh, pero en lápices ópticos no suelen ser la mejor inversión para la mayoría de usuarios. En primer lugar, su capacidad es casi la mitad que la de una alcalina LR61 (625 mAh), por lo que tendrás que recargarla con el doble de frecuencia; además, necesitarás un cargador específico compatible con el diámetro de 8.3 mm, pues muchos cargadores domésticos estándar dejan suelta la pila AAAA al no hacer tope el muelle.",
+        "A esto se suma que ciertos digitalizadores activos interpretan los 1.2V nominales de una pila NiMH como nivel bajo de batería en Windows desde las primeras semanas. Por el bajo consumo de un stylus moderno, una buena pila alcalina AAAA de marca reconocida sigue siendo la opción más práctica, limpia y fiable."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir y conservar pilas AAAA para tu lápiz digital",
+    "paragraphs": [
+      "Lo más importante al comprar pilas AAAA en internet es verificar la fecha de caducidad o adquirirlas de marcas con alta rotación como Energizer (E96) o Duracell (MX2500/MN2500). Como es un formato mucho menos demandado que las AA o AAA, algunas tiendas físicas mantienen paquetes colgados durante años en los estantes; si una pila lleva demasiado tiempo almacenada, perderá voltaje antes de que la estrenes.",
+      "Si utilizas el Surface Pen o el Lenovo Active Pen para estudiar o trabajar fuera de casa, un pack de 4 unidades te cubrirá entre tres y cuatro años completos por un coste mínimo. Guarda las pilas sobrantes en su blíster cerrado dentro de un lugar fresco y seco, lejos del calor directo de radiadores o del interior del coche en verano, y lleva siempre una unidad de repuesto en el estuche de la tablet o el portátil."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto dura la pila AAAA de un Microsoft Surface Pen?",
+      "answer": "En condiciones normales de uso diario (toma de apuntes, navegación y dibujo ocasional), una pila alcalina AAAA nueva dura entre 9 y 12 meses. El Surface Pen entra automáticamente en modo de suspensión de ultrabajo consumo cuando no detecta movimiento ni proximidad con la pantalla."
+    },
+    {
+      "question": "¿Puedo usar una pila AAA en lugar de una AAAA si la fuerzo un poco?",
+      "answer": "No. Una pila AAA mide 10.5 mm de diámetro frente a los 8.3 mm de una AAAA y es 2 milímetros más larga (44.5 mm frente a 42.5 mm). Es físicamente imposible encajarla en un Surface Pen, Lenovo Active Pen o HP Tilt Pen sin romper la carcasa del lápiz."
+    },
+    {
+      "question": "¿Todos los Surface Pen usan pila AAAA?",
+      "answer": "No todos. Los Surface Pen clásicos (con clip y sin clip, modelos 1710 y 1776) sí usan una pila AAAA reemplazable. En cambio, los modelos modernos Surface Slim Pen y Surface Slim Pen 2 integran una batería recargable de ion-litio interna y se cargan de forma inalámbrica sobre su base o en el teclado Signature."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pilas-alcalinas-calidad-precio-amazon",
+    "energizer-ultimate-lithium-aa-l91-analisis",
+    "duracell-optimum-aa-aaa-analisis-opiniones",
+    "mejores-pilas-recargables-aa-aaa"
+  ]
+}

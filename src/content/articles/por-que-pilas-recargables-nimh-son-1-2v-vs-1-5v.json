@@ -1,0 +1,198 @@
+{
+  "id": 41,
+  "slug": "por-que-pilas-recargables-nimh-son-1-2v-vs-1-5v",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pilas-recargables",
+  "title": "Por Qué las Recargables NiMH son 1.2V y las Alcalinas 1.5V",
+  "metaDescription": "Explicación clara de la curva de descarga plana frente a la caída progresiva: en qué aparatos las 1.2V ganan y en cuáles dan error.",
+  "primaryKeyword": "por que pilas recargables son 1.2v y alcalinas 1.5v",
+  "secondaryKeywords": [
+    "equivalencia por que pilas recargables son 1.2v y alcalinas 1.5v",
+    "pilas recargables guia",
+    "Panasonic Eneloop AA",
+    "XTAR 1.5V AA Li-ion"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a por que pilas recargables son 1.2v y alcalinas 1.5v con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Panasonic Eneloop AA",
+    "XTAR 1.5V AA Li-ion"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "NiMH (1.2V) vs Alcalina (1.5V) vs Li-ion regulada (1.5V)",
+    "nominalVoltage": "1.2V / 1.5V",
+    "dimensionsMm": "14.5 × 50.5 mm (AA) / 10.5 × 44.5 mm (AAA)",
+    "equivalentCodes": "HR6 / LR6 / FR6",
+    "keyAlert": "En mandos Xbox, flashes y juguetes con motor las NiMH de 1.2V rinden más que las alcalinas; solo fallan en equipos con corte fijo alto (1.25V+)."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "6 min de lectura",
+  "wordCount": 1239,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las pilas recargables NiMH son de 1.2 V porque su química interna (hidróxido de níquel e hidruro metálico) genera ese potencial eléctrico natural, frente a los 1.5 V del zinc-dióxido de manganeso alcalino. Aunque su voltaje nominal es menor, las NiMH mantienen una curva plana cerca de 1.20–1.25 V bajo cargas altas, superando a las alcalinas cuyo voltaje cae rápidamente por debajo de 1.1 V cuando se les exige mucha corriente.",
+  "comparisonTable": {
+    "caption": "Comparativa de comportamiento eléctrico: NiMH 1.2V vs Alcalina 1.5V vs Li-ion 1.5V",
+    "headers": [
+      "Tecnología",
+      "Voltaje Inicial",
+      "Voltaje Bajo Carga Alta",
+      "Curva de Descarga",
+      "Ideal Para"
+    ],
+    "rows": [
+      [
+        "Alcalina (LR6)",
+        "1.60V",
+        "Cae rápido a 1.15V – 1.00V",
+        "Descendente continua",
+        "Relojes de pared, mandos TV, bajo consumo"
+      ],
+      [
+        "Recargable NiMH (HR6)",
+        "1.40V",
+        "Estable en 1.20V – 1.25V",
+        "Meseta muy plana",
+        "Mandos Xbox, flashes, juguetes, ratones"
+      ],
+      [
+        "Recargable Li-ion 1.5V (Regulada)",
+        "1.50V",
+        "Fija a 1.50V constantes",
+        "Plana regulada (corte brusco)",
+        "Sensores sensibles, cerraduras, luces LED 1.5V"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Panasonic Eneloop AA (BK-3MCDE, 2000 mAh)",
+      "badge": "Referencia Mundial NiMH 1.2V",
+      "bestFor": "Mandos de consola, juguetes motorizados, ratones inalámbricos y flashes",
+      "chemistry": "NiMH baja autodescarga",
+      "voltage": "1.2V",
+      "capacityOrLife": "2.000 mAh / hasta 2.100 ciclos de recarga",
+      "priceRange": "14 € – 20 € / $15 – $22",
+      "keySpecs": [
+        "Conserva el 70 % de carga tras 10 años guardada",
+        "Baja resistencia interna para picos altos de corriente",
+        "Funciona hasta -20 °C",
+        "Precargadas de fábrica con energía solar"
+      ],
+      "pros": [
+        "Duran más que las alcalinas en aparatos de alto consumo",
+        "Vida útil de muchos años sin efecto memoria",
+        "Cero riesgo de sulfatación corrosiva"
+      ],
+      "cons": [
+        "Requieren cargador NiMH específico",
+        "Algunos aparatos antiguos marcan batería media desde el primer día"
+      ],
+      "analysis": "Las Panasonic Eneloop blancas de 2000 mAh demuestran por qué el mito de «1.2 V es poca potencia» es falso en electrónica moderna. Gracias a su bajísima resistencia interna, mantienen más de 1.22 V estables mientras alimentan un flash o un mando con vibración, superando en autonomía por carga a cualquier alcalina de supermercado que se desploma bajo demanda intensa.",
+      "queryES": "Panasonic Eneloop AA 2000mAh",
+      "queryUS": "Panasonic Eneloop AA rechargeable batteries"
+    },
+    {
+      "name": "XTAR AA 1.5V Li-ion Recargables (4150 mWh)",
+      "badge": "Solución 1.5V Constantes",
+      "bestFor": "Cerraduras electrónicas, cámaras Blink, básculas y equipos que rechazan 1.2V",
+      "chemistry": "Ion-litio 3.7V con reductor buck a 1.5V",
+      "voltage": "1.5V constantes",
+      "capacityOrLife": "4.150 mWh (~2.750 mAh equivalentes a 1.5V)",
+      "priceRange": "22 € – 32 € / $24 – $35",
+      "keySpecs": [
+        "Entrega exactamente 1.50 V desde el 100 % hasta el 5 %",
+        "Indicador LED de carga integrada o cargador USB-C dedicado",
+        "Peso ligero de ~19 gramos por pila",
+        "Más de 1.000 ciclos de carga"
+      ],
+      "pros": [
+        "Elimina avisos falsos de batería baja en cerraduras y sensores",
+        "Linternas y motores giran a máxima velocidad todo el ciclo",
+        "Carga rápida en unas 2 horas"
+      ],
+      "cons": [
+        "No sirven en cargadores NiMH antiguos (requieren cargador 1.5V Li-ion)",
+        "Se apagan de golpe sin aviso progresivo salvo en modelos con aviso 1.1V"
+      ],
+      "analysis": "Para ese pequeño porcentaje de dispositivos mal diseñados que exigen más de 1.3 V por celda, las XTAR AA 1.5V Li-ion son la alternativa definitiva. Integran una celda de litio de 3.7 V con un microcircuito regulador que entrega 1.50 V constantes de principio a fin, combinando la recargabilidad con la compatibilidad total de tensión.",
+      "queryES": "XTAR pilas recargables AA 1.5V",
+      "queryUS": "XTAR 1.5V AA lithium rechargeable batteries"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "El origen químico de los 1.2V frente a los 1.5V",
+      "level": 2,
+      "paragraphs": [
+        "El voltaje de cualquier pila no lo decide el fabricante a capricho: viene fijado por la diferencia de potencial electroquímico entre los dos materiales de sus electrodos. Una pila alcalina combina zinc con dióxido de manganeso, una pareja química que produce exactamente 1.5 V nominales.",
+        "Por su parte, las pilas recargables NiMH emplean oxihidróxido de níquel en el cátodo y una aleación metálica capaz de absorber hidrógeno en el ánodo. Esta reacción reversible genera de forma natural 1.2 V nominales. Subir a 1.5 V con tecnología NiMH es físicamente imposible en una sola celda."
+      ]
+    },
+    {
+      "heading": "Curva plana vs caída progresiva: por qué 1.2V rinde más en alto consumo",
+      "level": 2,
+      "paragraphs": [
+        "Sobre el papel parece que 1.5 V siempre gana a 1.2 V, pero la realidad cambia en cuanto conectas una carga real. Una pila alcalina empieza en 1.60 V en vacío, pero tiene una resistencia interna alta y su tensión cae en picado en forma de rampa inclinada conforme se consume.",
+        "Si alimentas un coche teledirigido, un mando con vibración o un flash de cámara, la alcalina cae por debajo de 1.15 V en pocos minutos y deja el aparato sin fuerza aunque aún conserve la mitad de su energía química. Una NiMH como Eneloop parte de ~1.35 V y se mantiene firme en una meseta plana entre 1.20 V y 1.25 V durante casi toda la descarga, entregando mucha más corriente real."
+      ],
+      "bullets": [
+        "En alto consumo (flashes, motores, mandos gaming): NiMH 1.2V dura hasta 3 veces más por ciclo.",
+        "En consumo muy bajo (relojes de pared, mandos IR): la alcalina dura más tiempo calendario."
+      ]
+    },
+    {
+      "heading": "En qué aparatos las pilas de 1.2V dan error o aviso de batería baja",
+      "level": 2,
+      "paragraphs": [
+        "Casi toda la electrónica moderna está diseñada para operar entre 1.0 V y 1.6 V por celda, por lo que acepta pilas NiMH de 1.2 V sin problema. Sin embargo, existen excepciones notables: dispositivos cuyo medidor de porcentaje está calibrado únicamente sobre la curva descendente de una alcalina.",
+        "Al detectar 1.25 V recién puestas, ciertas cerraduras inteligentes, cámaras de seguridad inalámbricas (como algunos modelos Blink o Arlo), termostatos antiguos, básculas digitales y juguetes con LED de lectura de voltaje interpretan que las pilas están casi agotadas y disparan alertas falsas o se desconectan prematuramente."
+      ],
+      "callout": {
+        "label": "Solución Directa",
+        "text": "Si tu cerradura electrónica o termostato rechaza las pilas NiMH de 1.2V, pasa a pilas recargables Li-ion reguladas a 1.5V (como XTAR) o usa pilas de litio desechables FR6."
+      }
+    },
+    {
+      "heading": "Cómo saber si puedes usar NiMH 1.2V en tu dispositivo",
+      "level": 2,
+      "paragraphs": [
+        "Consulta la tapa del compartimento o el manual de usuario del aparato. Muchos fabricantes indican explícitamente «1.5V Alkaline or 1.2V NiMH» o advierten «Do not use rechargeable batteries» cuando el circuito exige voltaje alto constante.",
+        "En dispositivos que llevan cuatro pilas en serie (4 × 1.5 V = 6.0 V frente a 4 × 1.2 V = 4.8 V), la diferencia acumulada de 1.2 voltios es más notable que en aparatos de una o dos pilas. Si notas que una linterna incandescente brilla menos o un motor gira más lento con cuatro NiMH, ese equipo agradecerá celdas recargables Li-ion de 1.5 V."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo elegir NiMH 1.2V y cuándo dar el salto a Li-ion 1.5V",
+    "paragraphs": [
+      "Para el 90 % de los usos recargables del hogar —mandos de Xbox, ratones y teclados inalámbricos, juguetes, linternas LED reguladas y flashes fotográficos—, las pilas NiMH de baja autodescarga como Panasonic Eneloop siguen siendo la opción más económica, duradera (más de 2.000 ciclos) y fiable.",
+      "Reserva las recargables Li-ion de 1.5 V (como XTAR 4150 mWh) exclusivamente para equipos exigentes con el voltaje mínimo: cerraduras inteligentes, sensores domóticos, micrófonos inalámbricos o aparatos que muestran icono de batería vacía con pilas NiMH recién cargadas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo estropear un aparato de 1.5V por ponerle pilas recargables de 1.2V?",
+      "answer": "No. Un voltaje ligeramente inferior nunca quema ni daña un circuito electrónico; como mucho, el dispositivo no encenderá o marcará batería baja antes de tiempo si su umbral de corte es muy alto."
+    },
+    {
+      "question": "¿Por qué mis pilas recargables NiMH duran tan poco en el reloj de pared?",
+      "answer": "Los relojes de pared consumen poquísimos microamperios durante meses. Algunas pilas NiMH de alta capacidad sin baja autodescarga pierden energía por sí solas antes de que el reloj la consuma, y su voltaje de 1.2V puede quedar justo para mover el segundero tras unos meses. En relojes de pared suele rendir mejor una alcalina o litio 1.5V."
+    },
+    {
+      "question": "¿Las pilas recargables de 1.5V Li-ion se pueden cargar en mi cargador NiMH?",
+      "answer": "No. Las pilas Li-ion de 1.5V requieren un cargador específico de 5V diseñado para ellas (o incluyen puerto USB-C en la propia pila). Un cargador NiMH convencional no detecta su circuito interno y no las cargará correctamente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pilas-recargables-aa-aaa",
+    "panasonic-eneloop-pro-aa-bk-3hcde-analisis",
+    "xtar-pilas-recargables-aa-1-5v-li-ion-4150mwh",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

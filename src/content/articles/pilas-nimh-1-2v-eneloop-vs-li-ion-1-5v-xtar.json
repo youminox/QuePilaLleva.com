@@ -1,0 +1,204 @@
+{
+  "id": 208,
+  "slug": "pilas-nimh-1-2v-eneloop-vs-li-ion-1-5v-xtar",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "pilas-recargables",
+  "title": "NiMH 1.2V (Eneloop) vs Li-ion 1.5V (XTAR): Duelo Técnico",
+  "metaDescription": "Diferencias reales entre recargables NiMH 1.2V y Li-ion reguladas 1.5V: curva de voltaje, aviso de batería baja, interferencias RF y vida útil.",
+  "primaryKeyword": "pilas nimh 1.2v vs li-ion 1.5v",
+  "secondaryKeywords": [
+    "pilas nimh 1.2v vs li-ion 1.5v",
+    "pilas recargables amazon",
+    "Panasonic Eneloop AA BK-3MCCE",
+    "XTAR 1.5V AA Li-ion 4150 mWh"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) en español orientada a pilas nimh 1.2v vs li-ion 1.5v con productos reales de Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Panasonic Eneloop AA BK-3MCCE",
+    "XTAR 1.5V AA Li-ion 4150 mWh"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "NiMH 1.2V vs Li-ion 3.7V regulado a 1.5V",
+    "nominalVoltage": "1.2V (NiMH) vs 1.5V constantes (Li-ion)",
+    "dimensionsMm": "14.5 × 50.5 mm (AA / LR6)",
+    "equivalentCodes": "BK-3MCCE vs XTAR AA 4150mWh",
+    "keyAlert": "Las pilas Li-ion de 1.5V requieren su propio cargador específico de 5V/Li-ion; nunca las metas en un cargador NiMH tradicional como el Panasonic BQ-CC55."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-15",
+  "publishedAt": "2027-04-15",
+  "updatedAt": "2027-04-15",
+  "readTime": "7 min de lectura",
+  "wordCount": 1431,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las pilas NiMH 1.2V como las Panasonic Eneloop BK-3MCCE ganan en vida útil (hasta 2.100 ciclos), cero ruido eléctrico en audio y compatibilidad con cualquier cargador NiMH, siendo ideales para mandos, micrófonos, relojes y uso diario. Las Li-ion 1.5V como las XTAR 4150 mWh ofrecen 1.5V constantes de principio a fin y más energía real (~2.500 mWh útiles), siendo superiores en cerraduras electrónicas, cámaras de fototrampeo o dispositivos sensibles que rechazan los 1.2V.",
+  "comparisonTable": {
+    "caption": "Duelo técnico: NiMH 1.2V (Panasonic Eneloop) vs Li-ion 1.5V (XTAR 4150 mWh)",
+    "headers": [
+      "Parámetro Técnico",
+      "Panasonic Eneloop (NiMH 1.2V)",
+      "XTAR 1.5V Li-ion (4150 mWh)"
+    ],
+    "rows": [
+      [
+        "Voltaje de salida en uso",
+        "1.35V bajando gradualmente a 1.0V",
+        "1.50V constantes (cae a 1.1V al final para avisar)"
+      ],
+      [
+        "Energía real aproximada",
+        "2.400 mWh (2000 mAh × 1.2V)",
+        "~2.500 – 2.750 mWh útiles tras conversión"
+      ],
+      [
+        "Ciclos de recarga estimados",
+        "Hasta 2.100 ciclos",
+        "800 – 1.000 ciclos aprox."
+      ],
+      [
+        "Ruido eléctrico / EMI",
+        "Cero (química pura sin circuito)",
+        "Leve ruido de conmutación del regulador Buck"
+      ],
+      [
+        "Rendimiento en frío (-10 °C)",
+        "Bueno (hasta -20 °C en Eneloop)",
+        "Regular/Bueno (la electrónica pierde eficiencia)"
+      ],
+      [
+        "Cargador requerido",
+        "Cualquier cargador NiMH estándar",
+        "Cargador dedicado Li-ion 1.5V o USB-C"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Panasonic Eneloop AA BK-3MCCE (NiMH 1.2V, 2000 mAh)",
+      "badge": "Rey de la Longevidad",
+      "bestFor": "Uso diario universal, audio, mandos, juguetes y almacenamiento largo",
+      "chemistry": "NiMH Baja Autodescarga (LSD)",
+      "voltage": "1.2V nominal",
+      "capacityOrLife": "2000 mAh mín. / hasta 2.100 ciclos",
+      "priceRange": "14 € – 20 € / $15 – $22 (pack 4 uds)",
+      "keySpecs": [
+        "Retiene el 70% de la carga tras 10 años guardada",
+        "Hasta 2.100 ciclos de carga completos",
+        "Sin circuito regulador interno: cero fallos electrónicos y cero EMI",
+        "Funciona desde -20 °C hasta +50 °C"
+      ],
+      "pros": [
+        "Fiabilidad mecánica y eléctrica prácticamente indestructible",
+        "Compatible con todos los cargadores NiMH del mercado",
+        "Avisa de forma natural cuando se está agotando al bajar el voltaje"
+      ],
+      "cons": [
+        "Su voltaje de 1.2V puede activar avisos prematuros de 'pila baja' en algunos equipos",
+        "Menor tensión en motores de corriente continua sencillos"
+      ],
+      "analysis": "Las Panasonic Eneloop BK-3MCCE siguen siendo la referencia absoluta en pilas recargables domésticas por una razón muy simple: no dependen de ningún microchip interno para funcionar. Entregan energía química directa a 1.2V nominales (alrededor de 1.35V recién cargadas bajando hasta 1.1V al final de su descarga), lo que permite a cualquier cámara, ratón o sensor calcular con precisión cuánta batería queda. Su bajísima autodescarga las hace ideales para mandos a distancia o linternas de emergencia que pasan meses en un cajón. Si bien su voltaje es inferior al de una alcalina de 1.5V, su baja resistencia interna permite mantener mejor la tensión bajo cargas altas que muchas alcalinas baratas.",
+      "queryES": "Panasonic Eneloop AA BK-3MCCE",
+      "queryUS": "Panasonic Eneloop AA BK-3MCCE"
+    },
+    {
+      "name": "XTAR 1.5V AA Li-ion 4150 mWh (Pack con Cargador)",
+      "badge": "Mejor Voltaje Constante 1.5V",
+      "bestFor": "Cerraduras inteligentes, fototrampeo, flashes y sensores exigentes",
+      "chemistry": "Li-ion 3.7V con regulador Buck a 1.5V",
+      "voltage": "1.5V regulados constantes",
+      "capacityOrLife": "4150 mWh brutos (~2500 mWh útiles / ~1650 mAh a 1.5V)",
+      "priceRange": "28 € – 38 € / $29 – $39 (pack 4 uds + cargador)",
+      "keySpecs": [
+        "Salida plana a 1.5V durante casi todo el ciclo de descarga",
+        "Función de aviso de batería baja (baja a 1.1V en el último tramo)",
+        "Incluye cargador dedicado XTAR con indicador LED",
+        "Menor peso que las pilas NiMH equivalentes"
+      ],
+      "pros": [
+        "Resuelve el rechazo a 1.2V en cerraduras, básculas y cámaras",
+        "Mantiene la máxima velocidad en motores de juguetes o dispensadores",
+        "Gran densidad energética y peso ligero"
+      ],
+      "cons": [
+        "No sirve en cargadores NiMH convencionales",
+        "El regulador interno puede generar interferencias en radios o audio sensible"
+      ],
+      "analysis": "Las XTAR AA Li-ion de 4150 mWh representan la evolución más madura de las pilas recargables de 1.5V. En su interior alojan una pequeña celda de litio de 3.7V junto a un circuito reductor (Buck converter) que entrega 1.5V exactos desde el minuto uno hasta casi agotarse. A diferencia de modelos más antiguos que se apagaban de golpe sin avisar dejando al usuario bloqueado, XTAR incorpora una función inteligente de aviso de batería baja: cuando resta poca energía, reduce el voltaje a 1.1V para que el dispositivo muestre el icono de batería baja antes del corte final. Ten en cuenta que la cifra de 4150 mWh corresponde a la celda interna de 3.7V; tras las pérdidas del conversor a 1.5V, la energía útil real ronda los 2.500 mWh (equivalente a unos 1.650–1.700 mAh a 1.5V).",
+      "queryES": "XTAR pilas recargables AA 1.5V 4150mWh",
+      "queryUS": "XTAR 1.5V AA lithium rechargeable 4150mWh"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "La curva de voltaje: por qué 1.2V vs 1.5V cambia el comportamiento del aparato",
+      "level": 2,
+      "paragraphs": [
+        "Una pila alcalina nueva arranca en 1.55V y va cayendo progresivamente hasta 0.9V conforme se vacía. Muchos dispositivos electrónicos económicos (básculas de baño, termómetros infrarrojos, cerraduras inteligentes o cámaras de fototrampeo) miden ese voltaje para calcular el porcentaje de batería. Al insertar una NiMH de 1.2V, el aparato interpreta erróneamente que la pila ya está medio gastada, mostrando el aviso de batería baja a los pocos días o incluso negándose a arrancar.",
+        "Las pilas Li-ion de 1.5V solucionan este problema de raíz manteniendo una meseta plana de 1.50V constantes. Un motor de juguete o un dispensador automático de jabón funcionará siempre al 100% de velocidad hasta el último minuto, mientras que con NiMH irá perdiendo brío paulatinamente."
+      ],
+      "callout": {
+        "label": "Mito de los mWh vs mAh",
+        "text": "No confundas 4150 mWh con 4150 mAh. A 1.5V, 2500 mWh útiles equivalen a ~1660 mAh reales, una cifra muy similar a los 2000 mAh × 1.2V = 2400 mWh de una Eneloop estándar."
+      }
+    },
+    {
+      "heading": "El problema oculto de las Li-ion 1.5V: ruido eléctrico (EMI) y corte brusco",
+      "level": 2,
+      "paragraphs": [
+        "Al integrar un circuito conmutado dentro de la propia pila para bajar de 3.7V a 1.5V, las recargables Li-ion generan un ligero rizado de alta frecuencia (interferencia electromagnética). En un mando de consola o una linterna esto es totalmente irrelevante, pero en receptores de radio AM/FM, micrófonos inalámbricos o pedales de guitarra puede traducirse en un zumbido de fondo audible. En esos equipos, las NiMH puras siguen siendo insustituibles.",
+        "Por otro lado, la electrónica añadida introduce un límite de corriente máxima (habitualmente entre 1.5A y 2A continuos) y una vida útil menor que la de una celda NiMH robusta como la Eneloop, cuyo diseño sin microcomponentes supera con facilidad la década de servicio."
+      ]
+    },
+    {
+      "heading": "Cargadores incompatibles: el error que nunca debes cometer",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambas pilas tienen exactamente el mismo tamaño físico (14.5 × 50.5 mm), sus cargadores son incompatibles. Un cargador NiMH busca la caída de voltaje de una celda de 1.2V; si metes una Li-ion de 1.5V con circuito protector, en el mejor de los casos no cargará y en el peor dañará el regulador interno. Las XTAR 1.5V deben cargarse en su propio cargador de 5V diseñado para Li-ion 1.5V (o mediante su puerto USB-C integrado en versiones con conector directo)."
+      ],
+      "bullets": [
+        "Usa NiMH 1.2V (Eneloop) en mandos de TV, teclados, ratones, relojes, audio y flashes.",
+        "Usa Li-ion 1.5V (XTAR) en cerraduras electrónicas, cámaras de caza, sensores Tuya/Zigbee y juguetes con motores.",
+        "Nunca mezcles una pila NiMH de 1.2V con una Li-ion de 1.5V dentro del mismo compartimento."
+      ]
+    },
+    {
+      "heading": "Durabilidad y coste por ciclo a largo plazo",
+      "level": 2,
+      "paragraphs": [
+        "Si calculamos el coste por año de uso, las Panasonic Eneloop BK-3MCCE resultan mucho más rentables. Cuestan prácticamente la mitad, no requieren comprar un cargador propietario si ya tienes uno NiMH decente y superan los 2.000 ciclos. Las XTAR Li-ion 1.5V tienen un precio de entrada superior y rondan los 800-1.000 ciclos, por lo que compensan específicamente allí donde el voltaje constante de 1.5V marca una diferencia funcional real."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: cuándo elegir Eneloop 1.2V y cuándo XTAR 1.5V",
+    "paragraphs": [
+      "Compra Panasonic Eneloop 1.2V (BK-3MCCE) como tu pila recargable por defecto para el 85% de los dispositivos de casa: mandos a distancia, consolas Xbox, teclados, ratones, linternas domésticas y equipos de sonido. Su fiabilidad a largo plazo, su resistencia al frío extremo y su compatibilidad universal con cargadores inteligentes las mantienen como la inversión más segura.",
+      "Elige las XTAR 1.5V Li-ion 4150 mWh únicamente para aquellos aparatos rebeldes que rechazan los 1.2V o rinden por debajo de lo esperado con NiMH: cerraduras inteligentes de puerta, cámaras de fototrampeo en exteriores, sensores domóticos exigentes o juguetes motorizados que necesitan los 1.5V plenos para funcionar con fuerza hasta el final."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo cargar las pilas XTAR 1.5V Li-ion en mi cargador Panasonic Eneloop?",
+      "answer": "No. Las pilas recargables Li-ion de 1.5V utilizan una celda interna de litio de 3.7V gestionada por electrónica propia y necesitan un cargador específico para Li-ion 1.5V (como el incluido en los packs XTAR). Un cargador NiMH no es compatible."
+    },
+    {
+      "question": "¿Las pilas Li-ion 1.5V duran más horas que una Eneloop de 2000 mAh?",
+      "answer": "En términos de energía total útil están muy parejas (~2500 mWh en las XTAR frente a 2400 mWh en las Eneloop). Sin embargo, en dispositivos que se apagan pronto cuando el voltaje baja de 1.2V, las Li-ion 1.5V sí ofrecen mucha más autonomía aprovechable."
+    },
+    {
+      "question": "¿Por qué las pilas XTAR 1.5V bajan a 1.1V antes de apagarse?",
+      "answer": "Es una función deliberada de aviso de batería baja. Como una pila Li-ion de 1.5V mantiene la tensión clavada en 1.50V casi todo el tiempo, sin esa caída final a 1.1V el usuario no recibiría ninguna alerta en la pantalla de su cámara o cerradura antes del corte."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pilas-recargables-aa-aaa",
+    "panasonic-eneloop-pro-aa-bk-3hcde-analisis",
+    "xtar-pilas-recargables-aa-1-5v-li-ion-4150mwh",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "id": 206,
+  "slug": "panasonic-bq-cc55-vs-bq-cc65-comparativa",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "cargadores-de-pilas",
+  "title": "Panasonic BQ-CC55 vs BQ-CC65: ¿LED Rápido o LCD?",
+  "metaDescription": "Diferencias exactas entre los dos mejores cargadores Panasonic Eneloop: tiempos de carga, pantalla LCD, modo Refresh y salida USB 5V.",
+  "primaryKeyword": "panasonic bq-cc55 vs bq-cc65",
+  "secondaryKeywords": [
+    "panasonic bq-cc55 vs bq-cc65",
+    "cargadores de pilas amazon",
+    "Panasonic Eneloop BQ-CC55",
+    "Panasonic Eneloop BQ-CC65"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) en español orientada a panasonic bq-cc55 vs bq-cc65 con productos reales de Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Panasonic Eneloop BQ-CC55",
+    "Panasonic Eneloop BQ-CC65"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "NiMH (Níquel-Metal Hidruro)",
+    "nominalVoltage": "1.2V (Carga inteligente -ΔV)",
+    "dimensionsMm": "4 bahías independientes AA / AAA",
+    "equivalentCodes": "BQ-CC55E / BQ-CC65E",
+    "keyAlert": "Ambos cargan pilas individuales sin emparejar, pero solo el BQ-CC65 incluye pantalla LCD, modo Refresh (descarga previa) y puerto USB de salida 5V."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-14",
+  "publishedAt": "2027-04-14",
+  "updatedAt": "2027-04-14",
+  "readTime": "8 min de lectura",
+  "wordCount": 1471,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Panasonic Eneloop BQ-CC55 es más rápido (carga 1 o 2 pilas AA en 1,5 horas) y económico, ideal si solo quieres enchufar y cargar sin complicaciones gracias a sus LEDs tricolores. El Panasonic BQ-CC65 cuesta algo más pero incorpora pantalla LCD con voltaje, tiempo y Wh, modo Refresh para recuperar pilas antiguas y salida USB-A de 5V/1A para cargar el móvil.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica directa: Panasonic BQ-CC55 vs Panasonic BQ-CC65",
+    "headers": [
+      "Característica",
+      "Panasonic BQ-CC55",
+      "Panasonic BQ-CC65"
+    ],
+    "rows": [
+      [
+        "Pantalla / Indicadores",
+        "4 LEDs individuales de 3 colores",
+        "Pantalla LCD retroiluminada con datos por celda"
+      ],
+      [
+        "Tiempo de carga (1-2 AA 2000 mAh)",
+        "1,5 horas aprox. (1600 mA)",
+        "1,5 horas aprox. (1600 mA)"
+      ],
+      [
+        "Tiempo de carga (3-4 AA 2000 mAh)",
+        "3 horas aprox. (800 mA)",
+        "3 horas aprox. (750 mA)"
+      ],
+      [
+        "Modo Refresh (Descarga + Carga)",
+        "No",
+        "Sí (botón dedicado por celda o conjunto)"
+      ],
+      [
+        "Puerto de salida USB 5V",
+        "No",
+        "Sí (USB-A 5V / 1A integrado)"
+      ],
+      [
+        "Detección de pilas alcalinas / dañadas",
+        "Sí (parpadeo LED rojo)",
+        "Sí (aviso en pantalla LCD)"
+      ],
+      [
+        "Formato de enchufe",
+        "Enchufe directo a pared integrado",
+        "Cable de alimentación desmontable (C7)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Panasonic Eneloop BQ-CC55 Cargador Rápido Inteligente",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Usuarios domésticos que buscan rapidez y cero menús",
+      "chemistry": "NiMH (AA y AAA)",
+      "voltage": "1.2V por celda (AC 100-240V)",
+      "capacityOrLife": "Carga 4 AA en 3 horas / 2 AA en 1,5 h",
+      "priceRange": "24 € – 32 € / $25 – $35 (suele incluir 4 AA)",
+      "keySpecs": [
+        "4 canales independientes con corte -ΔV (Smart Charge)",
+        "LEDs tricolores: rojo (0-20%), amarillo (20-80%), verde (80-99%)",
+        "Comprobación automática del estado de la batería al insertar",
+        "Enchufe directo a pared sin cables sueltos"
+      ],
+      "pros": [
+        "Muy compacto y ligero para llevar de viaje",
+        "Suele venderse en pack con 4 pilas Eneloop AA a gran precio",
+        "Carga rápida real sin sobrecalentar las Eneloop blancas"
+      ],
+      "cons": [
+        "No muestra el voltaje exacto ni los mAh cargados",
+        "Carece de función de descarga/acondicionamiento (Refresh)"
+      ],
+      "analysis": "El Panasonic BQ-CC55 es el cargador de referencia para quien quiere olvidarse de configuraciones manuales y cuidar sus pilas Eneloop. Su mayor virtud frente a los cargadores lentos básicos (como el BQ-CC51) es que gestiona cada una de las cuatro ranuras de forma independiente mediante detección de caída de voltaje (-ΔV). Esto permite cargar una sola pila o tres impares sin problemas y detiene la corriente en el instante exacto en que cada celda alcanza el 100%. Sus LEDs cambian de rojo a amarillo y verde para indicar el progreso aproximado y se apagan al finalizar. Al conectarse directamente al enchufe sin cable intermedio, resulta comodísimo en regletas y viajes, aunque si tu enchufe está muy pegado al suelo puede resultar algo voluminoso.",
+      "queryES": "Panasonic Eneloop BQ-CC55 cargador",
+      "queryUS": "Panasonic Eneloop BQ-CC55 charger"
+    },
+    {
+      "name": "Panasonic Eneloop BQ-CC65 Cargador Avanzado con LCD",
+      "badge": "Más Completo y Técnico",
+      "bestFor": "Fotógrafos, usuarios avanzados y recuperación de pilas",
+      "chemistry": "NiMH (AA y AAA)",
+      "voltage": "1.2V por celda + Salida USB 5V",
+      "capacityOrLife": "Carga 4 AA en 3 horas + Modo Refresh",
+      "priceRange": "42 € – 55 € / $45 – $58",
+      "keySpecs": [
+        "Pantalla LCD retroiluminada con V, Wh, tiempo y estado",
+        "Función Refresh para descargar y reequilibrar pilas envejecidas",
+        "Salida USB-A de 5V / 1A para cargar smartphones o accesorios",
+        "Cable de alimentación de red desmontable"
+      ],
+      "pros": [
+        "Permite detectar qué pila concreta del juego está perdiendo capacidad",
+        "El modo Refresh alarga la vida útil de juegos usados en flashes",
+        "Al usar cable de red, se apoya cómodamente sobre la mesa"
+      ],
+      "cons": [
+        "No muestra la capacidad en mAh directamente (la expresa en Wh)",
+        "Cuesta casi el doble que el BQ-CC55 si se compra sin pilas"
+      ],
+      "analysis": "El Panasonic BQ-CC65 da un salto hacia el segmento semiprofesional manteniendo la misma electrónica de carga rápida y segura del CC55. Su pantalla LCD muestra en tiempo real el voltaje de cada bahía, el tiempo transcurrido y la energía acumulada en vatios-hora (Wh), permitiendo identificar de inmediato si una de tus cuatro pilas de flash o mando está degradada respecto a las demás. Además, incluye el botón Refresh: al pulsarlo, descarga por completo las pilas antes de recargarlas, ayudando a mitigar el efecto memoria leve o el desequilibrio en celdas NiMH muy usadas. El añadido del puerto USB-A de 5V/1A en el lateral convierte el cargador en un alimentador auxiliar de escritorio, aunque conviene recordar que es una salida de red (solo funciona enchufado a la pared, no convierte las pilas en power bank).",
+      "queryES": "Panasonic Eneloop BQ-CC65 cargador LCD",
+      "queryUS": "Panasonic Eneloop BQ-CC65 LCD charger"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Velocidad de carga y electrónica: en qué son idénticos",
+      "level": 2,
+      "paragraphs": [
+        "Pese a la diferencia estética, ambos cargadores comparten el mismo corazón eléctrico de Panasonic. Tanto el BQ-CC55 como el BQ-CC65 operan con 4 canales independientes y utilizan el algoritmo Smart Charge con detección de pico negativo (-ΔV) y control térmico. Si insertas una o dos pilas AA, aplican unos 1600 mA para completar la carga en aproximadamente 90 minutos; si llenas las cuatro bahías, reparten la potencia entregando alrededor de 750–800 mA por celda para completar el ciclo en unas 3 horas.",
+        "Esta gestión inteligente evita la sobrecarga crónica que sufrían los antiguos cargadores por temporizador fijo. Además, ambos modelos detectan en los primeros segundos si has introducido por error una pila alcalina desechable o una celda NiMH dañada con resistencia interna disparada, interrumpiendo la carga al instante."
+      ],
+      "callout": {
+        "label": "Dato Práctico",
+        "text": "Aunque el BQ-CC65 indica energía en Wh en lugar de mAh, basta dividir los Wh entre 1.2V y multiplicar por 1.000 para estimar los mAh reales (ej. 2.4 Wh ≈ 2.000 mAh)."
+      }
+    },
+    {
+      "heading": "Indicadores LED tricolores vs pantalla LCD retroiluminada",
+      "level": 2,
+      "paragraphs": [
+        "En el uso cotidiano, la mayor diferencia está en la información que recibes. El BQ-CC55 se limita a cuatro pequeños LEDs superiores: rojo por debajo del 20%, amarillo entre el 20% y el 80%, verde por encima del 80% y apagado cuando termina. Si la pila está defectuosa, el LED parpadea en rojo rápido. Para el 80% de los usuarios domésticos, este código visual resulta más que suficiente.",
+        "El BQ-CC65, en cambio, ofrece transparencia total. Su LCD muestra voltaje con dos decimales, barras de carga, tiempo exacto y vatios-hora entregados. Cuando utilizas pilas en serie dentro de dispositivos exigentes (como flashes de estudio, micrófonos inalámbricos o coches RC), poder comprobar que las cuatro celdas aceptan una energía similar evita fallos prematuros en plena sesión."
+      ]
+    },
+    {
+      "heading": "Modo Refresh y salida USB 5V: los extras exclusivos del BQ-CC65",
+      "level": 2,
+      "paragraphs": [
+        "El modo Refresh del BQ-CC65 realiza un ciclo controlado de descarga hasta ~0.9–1.0V seguido de una carga completa. Aunque las Eneloop modernas apenas sufren efecto memoria, este ciclo resulta muy útil cada 6 o 12 meses para recalibrar pilas de alta capacidad como las Eneloop Pro (2500 mAh) o celdas genéricas que han perdido rendimiento tras permanecer guardadas.",
+        "Por su parte, el puerto USB-A lateral del BQ-CC65 entrega 5V y 1A cuando el cargador está conectado a la corriente. Permite aprovechar el mismo enchufe para cargar un reloj inteligente, unos auriculares o un móvil sin ocupar otra toma de pared, aunque no sustituye a un cargador rápido USB-C moderno."
+      ],
+      "bullets": [
+        "El BQ-CC55 se enchufa directamente a la toma de pared (ideal para viajes sin cables).",
+        "El BQ-CC65 usa un cable desmontable tipo 8 (IEC C7), más cómodo sobre una mesa de trabajo.",
+        "En el BQ-CC65 puedes activar el modo Refresh manteniendo pulsado el botón durante 2 segundos."
+      ]
+    },
+    {
+      "heading": "Alternativa frente a cargadores analizadores universales (XTAR / LiitoKala)",
+      "level": 2,
+      "paragraphs": [
+        "Conviene situar ambos Panasonic frente a cargadores multimarca como el XTAR VC4SL. Los Panasonic BQ-CC55 y BQ-CC65 están diseñados exclusivamente para pilas NiMH AA y AAA, priorizando la seguridad, la garantía oficial de fabricante y la máxima compatibilidad con Eneloop. Si también necesitas cargar celdas de litio 18650 o 21700, entonces te conviene un analizador universal USB-C; pero si en tu casa solo usas AA y AAA, la fiabilidad de Panasonic es difícil de igualar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuál comprar según tu perfil: BQ-CC55 o BQ-CC65",
+    "paragraphs": [
+      "Elige el Panasonic BQ-CC55 si buscas un cargador rápido, fiable y sin complicaciones para los mandos de la consola, teclados, ratones o juguetes infantiles. Al venderse habitualmente en packs con cuatro pilas Eneloop AA blancas, ofrece la mejor relación calidad-precio del mercado y su formato compacto de enchufe directo facilita guardarlo en cualquier cajón o maleta de viaje.",
+      "Da el salto al Panasonic BQ-CC65 si utilizas pilas recargables de forma intensiva en fotografía, audio o linternas, o si ya tienes varias docenas de pilas NiMH en casa y quieres saber exactamente cuánta salud conservan. La pantalla LCD con lectura en Wh, el cable de mesa desmontable y el modo Refresh justifican la diferencia de precio cuando quieres exprimir al máximo la vida útil de tus baterías."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Panasonic BQ-CC65 sirve como power bank para cargar el móvil usando las pilas?",
+      "answer": "No. El puerto USB de 5V/1A del BQ-CC65 solo funciona cuando el cargador está enchufado a la corriente eléctrica de la pared. Sirve como salida auxiliar para no ocupar otro enchufe, pero no extrae energía de las pilas AA insertadas."
+    },
+    {
+      "question": "¿Puedo cargar pilas Eneloop Pro negras de 2500 mAh en el BQ-CC55?",
+      "answer": "Sí, ambos modelos son 100% compatibles tanto con las Eneloop estándar (1900-2000 mAh) como con las Eneloop Pro de alta capacidad (2500 mAh) y con cualquier otra pila recargable NiMH AA o AAA de marcas como Duracell, Varta o IKEA Ladda."
+    },
+    {
+      "question": "¿Cuánto tarda el BQ-CC65 en completar un ciclo Refresh?",
+      "answer": "Un ciclo Refresh completo (descarga controlada + carga) suele durar entre 6 y 10 horas dependiendo de la capacidad de las pilas y de cuánta carga residual tuvieran al iniciar el proceso."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cargadores-pilas-recargables-inteligentes",
+    "panasonic-eneloop-bq-cc55-cargador-analisis",
+    "xtar-vc4sl-cargador-analizador-usb-c-analisis",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

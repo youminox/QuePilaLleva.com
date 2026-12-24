@@ -1,0 +1,212 @@
+{
+  "id": 159,
+  "slug": "pila-sr44-357-vs-lr44-ag13-diferencias",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "pilas-de-boton",
+  "title": "Pila SR44 (357) vs LR44 (AG13): Comparativa y Cuál Usar",
+  "metaDescription": "Mismas medidas (11.6×5.4 mm) pero distinta química: comparamos óxido de plata SR44 contra alcalina LR44 en voltaje plano, duración y fugas.",
+  "primaryKeyword": "sr44 vs lr44 diferencias cual comprar",
+  "secondaryKeywords": [
+    "sr44 vs lr44 diferencias cual comprar",
+    "pilas de boton amazon",
+    "Energizer 357 SR44 Óxido de Plata",
+    "Duracell LR44 A76 Alcalina"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) en español orientada a sr44 vs lr44 diferencias cual comprar con productos reales de Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Energizer 357 SR44 Óxido de Plata",
+    "Duracell LR44 A76 Alcalina"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Óxido de Plata 1.55V (SR44) vs Alcalina 1.5V (LR44)",
+    "nominalVoltage": "1.55V (SR44) / 1.50V (LR44)",
+    "dimensionsMm": "11.6 × 5.4 mm (idénticas en tamaño físico)",
+    "equivalentCodes": "SR44 = 357, 303, SR44W, S76 | LR44 = AG13, A76, GPA76",
+    "keyAlert": "Físicamente intercambiables, pero en calibres digitales, relojes y fotómetros de cámara la LR44 alcalina dura menos y puede provocar errores de lectura o fugas."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-13",
+  "publishedAt": "2027-03-13",
+  "updatedAt": "2027-03-13",
+  "readTime": "7 min de lectura",
+  "wordCount": 1466,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Aunque las pilas SR44 (357) y LR44 (AG13) miden exactamente 11.6 × 5.4 mm y encajan en los mismos compartimentos, la SR44 de óxido de plata entrega 1.55V estables hasta agotarse, dura hasta el doble y casi nunca sulfata. La LR44 alcalina (1.5V) es mucho más barata y sirve para juguetes o punteros láser, pero pierde voltaje rápido y es propensa a fugas.",
+  "comparisonTable": {
+    "caption": "Cara a cara técnico: SR44 (357) Óxido de Plata frente a LR44 (AG13) Alcalina",
+    "headers": [
+      "Parámetro Técnico",
+      "SR44 / 357 (Óxido de Plata)",
+      "LR44 / AG13 / A76 (Alcalina)",
+      "Ganador",
+      "Impacto en el Dispositivo"
+    ],
+    "rows": [
+      [
+        "Dimensiones físicas",
+        "11.6 × 5.4 mm",
+        "11.6 × 5.4 mm",
+        "Empate",
+        "Encajan en exactamente los mismos portapilas"
+      ],
+      [
+        "Voltaje nominal y curva",
+        "1.55V plano hasta el final",
+        "1.50V inicial, cae rápido a 1.2V",
+        "SR44",
+        "Precisión constante en calibres y fotómetros"
+      ],
+      [
+        "Capacidad energética",
+        "150 – 200 mAh",
+        "100 – 150 mAh (menos útil bajo carga)",
+        "SR44",
+        "Entre 1.5× y 2× más autonomía real"
+      ],
+      [
+        "Resistencia a fugas",
+        "Muy alta (sellado superior)",
+        "Media-baja tras agotarse",
+        "SR44",
+        "Protege relojes y electrónica cara"
+      ],
+      [
+        "Precio por unidad",
+        "1.20 € – 2.50 € / unidad",
+        "0.25 € – 0.60 € / unidad",
+        "LR44",
+        "Ideal para packs económicos de juguetes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Energizer 357 / 303 (SR44) Óxido de Plata (Pack)",
+      "badge": "Mejor en Precisión y Duración",
+      "bestFor": "Calibres digitales Mitutoyo, relojes analógicos, cámaras réflex clásicas y termómetros médicos",
+      "chemistry": "Óxido de Plata (Silver Oxide) 0 % Mercurio",
+      "voltage": "1.55V nominales",
+      "capacityOrLife": "175 mAh típicos / hasta 5 años de almacenaje",
+      "priceRange": "7 € – 12 € (pack 3–5 uds) / $8 – $13",
+      "keySpecs": [
+        "Equivalente directo a SR44, SR44W, SR44SW, 357 y 303",
+        "Curva de descarga casi plana a 1.55V",
+        "Sellado antifugas para electrónica de precisión",
+        "Medidas exactas 11.6 × 5.4 mm"
+      ],
+      "pros": [
+        "Mantiene la precisión exacta en fotómetros y pies de rey digitales",
+        "Dura prácticamente el doble que una LR44 en uso continuo",
+        "Mínimo riesgo de sulfatación incluso tras meses agotada"
+      ],
+      "cons": [
+        "Precio notablemente superior al de un blíster alcalino",
+        "Innecesaria para juguetes baratos que se pierden o usan poco"
+      ],
+      "analysis": "La Energizer 357 (etiquetada habitualmente como 357/303 o SR44) es la referencia más fácil de encontrar en Amazon tanto en España como en Latinoamérica y Estados Unidos. Su química de óxido de plata mantiene una meseta de voltaje alrededor de 1.55V durante más del 90 % de su vida útil, algo indispensable en instrumentos de medición como calibres digitales, micrómetros o cámaras analógicas clásicas (Pentax K1000, Olympus OM-1, Canon AE-1 con adaptador) donde una caída de tensión altera la lectura del exposímetro o hace parpadear la pantalla.",
+      "queryES": "Energizer 357 SR44 oxido de plata",
+      "queryUS": "Energizer 357 SR44 silver oxide battery"
+    },
+    {
+      "name": "Duracell LR44 / A76 Alcalina (Pack de 4 o 10)",
+      "badge": "Mejor en Precio para Hogar",
+      "bestFor": "Juguetes con luz y sonido, punteros láser, velas LED, libros musicales y calculadoras básicas",
+      "chemistry": "Alcalina (Manganeso-Zinc)",
+      "voltage": "1.50V nominales",
+      "capacityOrLife": "110 – 140 mAh aproximados",
+      "priceRange": "4 € – 8 € / $5 – $9",
+      "keySpecs": [
+        "Equivalente a LR44, AG13, A76, GPA76 y L1154",
+        "Voltaje de 1.5V ideal para LEDs y zumbadores",
+        "Disponibilidad inmediata en packs múltiples",
+        "Medidas 11.6 × 5.4 mm"
+      ],
+      "pros": [
+        "Cuesta menos de la mitad que una SR44 de marca",
+        "Buen control de calidad frente a pilas AG13 genéricas sin marca",
+        "Perfecta para aparatos que usan 3 pilas en serie para LEDs"
+      ],
+      "cons": [
+        "Su voltaje cae de forma progresiva desde 1.5V hacia 1.1V",
+        "No debe dejarse meses agotada dentro de aparatos valiosos por riesgo de fuga"
+      ],
+      "analysis": "La Duracell LR44 (también marcada como A76 o LR44/A76 según mercado) ofrece un equilibrio muy sensato cuando necesitas varias pilas de botón de 11.6 × 5.4 mm sin gastar de más. Muchos juguetes infantiles, linternas llavero y punteros láser llevan tres pilas LR44 apiladas para alcanzar 4.5V; montar tres SR44 en un juguete de 10 euros no tiene sentido económico. Frente a los blísters chinos de 20 pilas AG13 muy baratas —que a menudo llegan medio descargadas o sulfatadas—, Duracell garantiza celdas frescas con fecha de caducidad clara.",
+      "queryES": "Duracell LR44 A76 pilas boton",
+      "queryUS": "Duracell LR44 A76 alkaline button battery"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué tienen el mismo tamaño pero códigos tan distintos",
+      "level": 2,
+      "paragraphs": [
+        "La confusión entre SR44 y LR44 nace de la nomenclatura internacional IEC. La primera letra indica la química interna: la «S» corresponde a óxido de plata (Silver Oxide) y la «L» designa a la pila alcalina (Alkaline). La «R» significa forma redonda (Round) y el número «44» identifica el diámetro de 11.6 mm y la altura de 5.4 mm.",
+        "Además, cada fabricante añadió sus propios códigos comerciales históricos: Energizer popularizó el 357 para su SR44 y A76 para la alcalina, mientras que los fabricantes asiáticos difundieron la etiqueta AG13 o L1154 para la LR44. Todas miden exactamente lo mismo, por lo que encajan físicamente sin adaptadores."
+      ],
+      "bullets": [
+        "Códigos de óxido de plata (1.55V): SR44, SR44W, SR44SW, 357, 303, S76, V357.",
+        "Códigos alcalinos (1.50V): LR44, AG13, A76, GPA76, L1154, LR1154."
+      ]
+    },
+    {
+      "heading": "La diferencia crítica: curva de descarga plana frente a caída progresiva",
+      "level": 2,
+      "paragraphs": [
+        "Si mides con un polímetro una SR44 y una LR44 nuevas, ambas marcarán alrededor de 1.55V en vacío. La diferencia real aparece tras las primeras horas de trabajo. Una pila alcalina LR44 sufre una caída de tensión continua en forma de rampa: baja a 1.4V, luego a 1.3V y sigue descendiendo hasta que el circuito deja de funcionar.",
+        "En cambio, la SR44 de óxido de plata mantiene una meseta casi horizontal en torno a 1.55V durante prácticamente toda su capacidad útil y solo cae bruscamente en el último 5 % de vida. Esa estabilidad es vital en relojes de cuarzo, calibradores digitales y medidores ópticos que utilizan el voltaje de la pila como referencia de lectura."
+      ],
+      "callout": {
+        "label": "Alerta de Compatibilidad",
+        "text": "Si tu calibre digital empieza a mostrar números locos o la pantalla parpadea a las pocas semanas de cambiar la pila, es casi seguro que pusiste una LR44/AG13 alcalina en lugar de una SR44/357."
+      }
+    },
+    {
+      "heading": "Autonomía real y riesgo de sulfatación o fugas",
+      "level": 2,
+      "paragraphs": [
+        "En dispositivos de consumo constante como un calibre digital o un termómetro de uso diario, una SR44 suele durar entre un 50 % y un 100 % más que una LR44 alcalina. Esto se debe tanto a su mayor densidad energética (hasta 175–200 mAh reales frente a ~120 mAh) como a que la electrónica aprovecha toda la energía antes de alcanzar el voltaje de corte.",
+        "En el apartado de seguridad, el óxido de plata ofrece una ventaja enorme: su sellado es más hermético y su química resulta mucho menos propensa a exudar hidróxido potásico cuando la pila se agota. Dejar una LR44 barata olvidada dentro de un reloj o una cámara fotográfica durante dos años suele terminar en contactos verdes corroídos."
+      ]
+    },
+    {
+      "heading": "Cuándo conviene comprar SR44 (357) y cuándo elegir LR44 (AG13)",
+      "level": 2,
+      "paragraphs": [
+        "La regla práctica es sencilla: reserva la SR44 (357) para cualquier instrumento de precisión, dispositivo médico o aparato valioso. Hablamos de relojes analógicos y digitales, calibres o pies de rey, fotómetros, miras ópticas de punto rojo, glucómetros antiguos y cámaras réflex mecánicas.",
+        "Por el contrario, elige la LR44 (A76/AG13) de una marca fiable para todo lo que sea ocio de bajo coste o requiera varias pilas en serie: juguetes infantiles con luces, llaveros LED, velas decorativas, básculas de bolsillo económicas o punteros láser para mascotas. En esos casos, sustituir 3 pilas por un euro tiene mucho más sentido que gastar seis euros en óxido de plata."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar al comprar pilas 357/SR44 o LR44 en Amazon",
+    "paragraphs": [
+      "El error más frecuente en Amazon es comprar packs etiquetados como «AG13 / LR44 / SR44 compatibles» de marcas desconocidas a precio de saldo. Muchas veces son todas pilas alcalinas baratas aunque el título mencione SR44 para atraer búsquedas. Si necesitas óxido de plata auténtico, verifica que el blíster indique expresamente «Silver Oxide» u «Óxido de Plata» y lleve el código 357 o SR44 impreso en el metal.",
+      "También conviene comprobar si tu aparato usa dos pilas apiladas en serie (3.0V en total): en algunos fotómetros antiguos, una sola pila de litio 1/3N (CR1/3N) de 3V sustituye perfectamente a dos SR44 apiladas con mejor rendimiento en frío. Para el resto de equipos de 1.5V, tener un pequeño pack de Energizer 357 para herramientas y otro de Duracell LR44 para juguetes cubre el 100 % de necesidades."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner una pila SR44 (357) donde el fabricante pide una LR44 (AG13)?",
+      "answer": "Sí, prácticamente siempre puedes sustituir una LR44 por una SR44 sin ningún riesgo. Miden exactamente lo mismo (11.6 × 5.4 mm) y la diferencia de 1.55V frente a 1.50V es totalmente segura para cualquier circuito electrónico, ofreciéndote además el doble de duración y menos riesgo de fugas."
+    },
+    {
+      "question": "¿Qué diferencia hay entre la pila 357 y la 303 (SR44W vs SR44SW)?",
+      "answer": "Ambas son pilas SR44 de óxido de plata de 11.6 × 5.4 mm. La 357 (SR44W) está formulada para drenajes algo más altos (luces de reloj, alarmas, calibres), mientras que la 303 (SR44SW) está optimizada para relojes analógicos de bajo consumo continuo. Hoy en día marcas como Energizer venden celdas combinadas 357/303 válidas para ambos usos."
+    },
+    {
+      "question": "¿Por qué mi calibre digital consume tan rápido las pilas LR44?",
+      "answer": "Muchos calibres digitales económicos siguen consumiendo microamperios incluso con la pantalla apagada para mantener la memoria de cero. Al usar una LR44 alcalina, su voltaje cae por debajo del umbral del chip en pocos meses. Cambiar a una SR44 de óxido de plata prolonga notablemente ese intervalo y evita lecturas erráticas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pilas-boton-cr2032-cr2025-cr2016",
+    "mejores-pilas-cr2032-compatibles-apple-airtag",
+    "panasonic-cr2032-3v-litio-blister-analisis",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "id": 13,
+  "slug": "xtar-vc4sl-cargador-analizador-usb-c-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "cargadores-de-pilas",
+  "title": "XTAR VC4SL USB-C: Análisis del Cargador Analizador LCD",
+  "metaDescription": "Análisis profundo del cargador XTAR VC4SL con USB-C: modo Grading de capacidad real (mAh), modo Storage, compatibilidad NiMH/Li-ion y rivales.",
+  "primaryKeyword": "xtar vc4sl analisis cargador",
+  "secondaryKeywords": [
+    "xtar vc4sl analisis cargador",
+    "cargadores de pilas amazon",
+    "XTAR VC4SL USB-C",
+    "Nitecore UMS4"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) en español orientada a xtar vc4sl analisis cargador con productos reales de Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "XTAR VC4SL USB-C",
+    "Nitecore UMS4",
+    "Opus BT-C3100 V2.2",
+    "XTAR VX4 Visible Mixer"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Universal Li-ion 3.6V/3.7V + NiMH/NiCd 1.2V",
+    "nominalVoltage": "Entrada USB-C QC3.0 (5V 2A / 9V 2A)",
+    "dimensionsMm": "156 × 115 × 35 mm (admite hasta 21700 protegidas)",
+    "equivalentCodes": "VC4SL (evolución del VC4S con puerto USB-C y ranuras largas)",
+    "keyAlert": "Para alcanzar 3A en un canal o 1A×4 canales necesitas un adaptador USB-C Quick Charge 3.0 de 18W (no siempre incluido)."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "8 min de lectura",
+  "wordCount": 1512,
+  "requiresImage": true,
+  "image": "/images/articles/xtar-vc4sl-cargador-analizador-usb-c-analisis.webp",
+  "imageAlt": "Cargador analizador universal XTAR VC4SL USB-C negro mate con diales LCD iluminados sobre una mesa de trabajo metálica",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "El XTAR VC4SL es el cargador analizador USB-C con mejor relación prestaciones-precio para quienes usan tanto pilas recargables NiMH (AA/AAA) como celdas de litio cilíndricas (18650, 21700 protegidas, 14500). Permite ajustar la corriente manualmente de 250 mA a 3.000 mA, mide la resistencia interna y ofrece modos Grading (capacidad real en descarga) y Storage.",
+  "comparisonTable": {
+    "caption": "XTAR VC4SL frente a Nitecore UMS4 y Opus BT-C3100 V2.2",
+    "headers": [
+      "Modelo",
+      "Puerto Entrada",
+      "Modos Avanzados",
+      "Longitud Máx. Celda",
+      "Corriente Máx."
+    ],
+    "rows": [
+      [
+        "XTAR VC4SL",
+        "USB-C (QC3.0 18W)",
+        "Charge / Grading (mAh) / Storage",
+        "77 mm (21700 protegidas)",
+        "3A × 1 / 1A × 4"
+      ],
+      [
+        "Nitecore UMS4",
+        "Micro-USB (QC2.0)",
+        "Carga inteligente + recuperación IMR",
+        "73 mm (21700 sin proteger)",
+        "3A × 1 / 1A × 4"
+      ],
+      [
+        "Opus BT-C3100 V2.2",
+        "DC 12V (fuente incluida)",
+        "Charge / Discharge / Refresh / Quick Test",
+        "71 mm (no admite 21700 largas)",
+        "2A × 2 / 1A × 4"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "XTAR VC4SL USB-C",
+      "badge": "Mejor Analizador Calidad-Precio",
+      "bestFor": "Quienes combinan pilas AA/AAA con linternas 18650/21700 y quieren medir mAh reales",
+      "chemistry": "Li-ion 3.6/3.7V, IMR, INR, ICR y NiMH/NiCd 1.2V",
+      "voltage": "Entrada USB-C 5V 2A / 9V 2A (QC3.0)",
+      "capacityOrLife": "Hasta 3.000 mA en 1 bahía / 1.000 mA en 4 bahías",
+      "priceRange": "28 € – 38 € / $30 – $42",
+      "keySpecs": [
+        "Puerto USB-C reversible con soporte QC3.0 (18W)",
+        "Modo Grading: carga, descarga y recarga midiendo mAh reales",
+        "Modo Storage: lleva celdas Li-ion a ~3.7V para guardar meses",
+        "Carriles largos de 77 mm compatibles con 21700 protegidas"
+      ],
+      "pros": [
+        "Detecta pilas falsas o envejecidas mediante test de capacidad real",
+        "Funcionamiento completamente silencioso sin ventiladores ruidosos",
+        "Permite fijar corrientes suaves de 0.25A o 0.5A para pilas AAA"
+      ],
+      "cons": [
+        "No es compatible con baterías LiFePO4 de 3.2V ni pilas Li-ion de 1.5V con regulador",
+        "El modo Grading tarda varias horas porque descarga a unos 300 mA"
+      ],
+      "analysis": "El XTAR VC4SL representa una evolución clave respecto al popular VC4S: sustituye el frágil puerto Micro-USB por un conector USB-C moderno y alarga los carriles deslizantes para alojar baterías 21700 con circuito de protección PCB sin forzar los muelles. En el uso diario, su pantalla tipo tacómetro resulta clara y práctica: muestra simultáneamente el voltaje en tiempo real, la corriente aplicada y los miliamperios-hora acumulados. Lo que de verdad lo separa de un cargador convencional es su doble función de diagnóstico. Con el modo Grading puedes comprobar si una pila AA recargable de 2.500 mAh o una 18650 comprada por internet entrega su capacidad real o está degradada. Además, su modo Storage prepara automáticamente las celdas de litio al voltaje óptimo de almacenamiento (alrededor de 3.7V) para evitar que pierdan vida útil cuando no las usas durante meses.",
+      "queryES": "XTAR VC4SL USB-C",
+      "queryUS": "XTAR VC4SL USB-C"
+    },
+    {
+      "name": "Nitecore UMS4",
+      "badge": "Alternativa Alta Potencia",
+      "bestFor": "Carga rápida de múltiples celdas Li-ion 18650/20700 y recuperación IMR",
+      "chemistry": "Li-ion, LiFePO4, NiMH/NiCd",
+      "voltage": "Entrada Micro-USB QC2.0",
+      "capacityOrLife": "Hasta 3.000 mA × 1 / 2.000 mA × 2 / 1.000 mA × 4",
+      "priceRange": "38 € – 48 € / $42 – $55",
+      "keySpecs": [
+        "Compatible con LiFePO4 (3.2V) además de Li-ion y NiMH",
+        "Pantalla LCD monocroma con lectura numérica detallada",
+        "Aletas traseras de disipación térmica optimizadas",
+        "Reactivación de baterías Li-ion sobredescargadas (0V)"
+      ],
+      "pros": [
+        "Admite baterías LiFePO4, ausentes en el XTAR VC4SL",
+        "Entrega hasta 2A en dos canales simultáneos con fuente QC",
+        "Construcción muy sólida en policarbonato ignífugo"
+      ],
+      "cons": [
+        "Sigue utilizando puerto Micro-USB en lugar de USB-C",
+        "No incluye modo automatizado Grading ni Storage"
+      ],
+      "analysis": "El Nitecore UMS4 es un cargador rápido excelente si priorizas velocidad pura y compatibilidad con químicas LiFePO4 de 3.2V. Sin embargo, para el usuario que busca analizar el estado real de sus pilas AA/AAA o preparar celdas 18650 para guardarlas largo tiempo, la ausencia de los modos Grading y Storage del XTAR VC4SL y su puerto Micro-USB antiguo inclinan la balanza a favor del modelo de XTAR.",
+      "queryES": "Nitecore UMS4",
+      "queryUS": "Nitecore UMS4"
+    },
+    {
+      "name": "Opus BT-C3100 V2.2",
+      "badge": "Veterano de Banco de Pruebas",
+      "bestFor": "Descarga rápida a 1.000 mA y ciclos de refresco NiMH",
+      "chemistry": "Li-ion 3.7V y NiMH/NiCd 1.2V",
+      "voltage": "Adaptador de corriente 12V 3A incluido",
+      "capacityOrLife": "Carga y descarga ajustable hasta 1A / 2A",
+      "priceRange": "39 € – 49 € / $44 – $56",
+      "keySpecs": [
+        "Incluye fuente de alimentación 12V en la caja",
+        "Descarga seleccionable hasta 1.000 mA (Li-ion) y 700 mA (NiMH)",
+        "Modo Charge-Test y Discharge-Refresh",
+        "Ventilador activo integrado"
+      ],
+      "pros": [
+        "Realiza pruebas de capacidad mucho más rápido que el XTAR VC4SL",
+        "Permite fijar corrientes de carga y descarga diferentes por cada bahía"
+      ],
+      "cons": [
+        "El ventilador pequeño integrado genera un zumbido agudo molesto",
+        "No caben baterías largas 21700 protegidas"
+      ],
+      "analysis": "El Opus BT-C3100 V2.2 lleva años siendo una referencia en bancos de pruebas caseros gracias a su capacidad de descargar baterías a mayor amperaje. No obstante, su ventilador ruidoso, su fuente externa propietaria de 12V y sus carriles más cortos hacen que el XTAR VC4SL sea mucho más cómodo y versátil para uso diario en casa.",
+      "queryES": "Opus BT-C3100 V2.2",
+      "queryUS": "Opus BT-C3100 V2.2"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funciona el modo Grading para medir la capacidad real (mAh)",
+      "level": 2,
+      "paragraphs": [
+        "Un error habitual es pensar que los miliamperios-hora que marca un cargador normal al rellenar una pila equivalen a su capacidad real. En realidad, parte de esa energía se pierde en forma de calor durante la carga, especialmente en pilas NiMH envejecidas.",
+        "El modo Grading del XTAR VC4SL ejecuta un ciclo completo de tres pasos: primero carga la pila al 100 %, después la descarga de forma controlada midiendo únicamente la energía que la celda es capaz de entregar (aproximadamente a 300 mA) y finalmente la vuelve a cargar para dejarla lista. Ese dato de descarga es la única cifra honesta para saber si una pila Eneloop de 2.000 mAh sigue en forma o si una 18650 económica cumple lo prometido."
+      ],
+      "callout": {
+        "label": "Consejo de Uso",
+        "text": "Para pilas AA o AAA de NiMH, selecciona manualmente 0.5A o 0.25A pulsando el botón 'Curr' si no tienes prisa: alargarás sus ciclos de vida manteniendo la temperatura baja."
+      }
+    },
+    {
+      "heading": "Modo Storage: el aliado silencioso de tus baterías de litio",
+      "level": 2,
+      "paragraphs": [
+        "Las celdas cilíndricas Li-ion (como las 18650 de linternas o las 14500 de equipos portátiles) se degradan con rapidez si se guardan durante meses al 100 % de carga (4.20V) o casi vacías (por debajo de 3.0V). El voltaje ideal de reposo se sitúa en torno a 3.65V–3.75V.",
+        "Al activar el modo Storage en el XTAR VC4SL, el analizador mide cada celda individualmente: si está llena, la descarga hasta 3.7V; si está vacía, la carga hasta ese mismo punto. Es una función automática que suele encontrarse solo en cargadores de radiocontrol bastante más caros."
+      ]
+    },
+    {
+      "heading": "Compatibilidad real: qué pilas caben y cuáles debes evitar",
+      "level": 2,
+      "paragraphs": [
+        "Gracias a sus muelles de 77 mm de recorrido, el XTAR VC4SL acepta prácticamente cualquier batería cilíndrica habitual: desde pequeñas AAA y 10440 hasta grandes 21700 protegidas o celdas D/C NiMH (en las bahías exteriores). Los carriles deslizan con suavidad y permiten acomodar cuatro pilas AA una al lado de la otra sin rozar.",
+        "Sin embargo, hay dos excepciones importantes que debes conocer antes de comprarlo: no admite baterías LiFePO4 de 3.2V ni pilas recargables de litio de 1.5V con circuito reductor integrado (como XTAR 1.5V o Paleblue), ya que estas últimas requieren su propio cargador específico de 5V y no se llevan bien con la detección de voltaje tradicional."
+      ],
+      "bullets": [
+        "Compatibles Li-ion 3.6V/3.7V: 10440, 14500, 14650, 16340, 17335, 17500, 17670, 18350, 18490, 18500, 18650, 18700, 20700, 21700, 22650, 25500, 26650.",
+        "Compatibles NiMH/NiCd 1.2V: AAAA, AAA, AA, A, SC, C, D (las más gruesas en ranuras externas)."
+      ]
+    },
+    {
+      "heading": "Importancia del adaptador USB-C Quick Charge 3.0",
+      "level": 2,
+      "paragraphs": [
+        "En la caja del XTAR VC4SL viene el cable USB-A a USB-C, pero muchas ofertas en Amazon no incluyen el enchufe de pared. Si lo conectas a un puerto USB antiguo de ordenador (5V 0.5A) o a un cargador básico de móvil de 5W, el VC4SL limitará automáticamente la corriente de carga a niveles muy bajos para no sobrecargar la fuente.",
+        "Para desbloquear los 18W máximos (9V 2A) que permiten cargar cuatro baterías a 1A simultáneamente o una sola 21700 a 3A, asegúrate de usar un cargador de pared compatible con protocolo Quick Charge 3.0 (QC3.0)."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo merece la pena comprar el XTAR VC4SL frente a un cargador básico",
+    "paragraphs": [
+      "Si en tu hogar únicamente utilizas cuatro pilas AA recargables para un mando de consola y un ratón, un cargador sencillo de pared como el Panasonic BQ-CC55 te resultará más rápido de enchufar y no te exigirá pensar en modos ni amperajes. En cambio, el XTAR VC4SL es la herramienta definitiva si tienes linternas potentes con baterías 18650 o 21700, si acumulas decenas de pilas NiMH de distintas marcas y quieres saber cuáles siguen sanas mediante el modo Grading, o si quieres viajar con un único cargador USB-C.",
+      "Antes de finalizar la compra en Amazon, revisa si la ficha del producto corresponde exactamente al modelo 'VC4SL' (con puerto USB-C y carriles largos) y no a la generación anterior 'VC4S' (Micro-USB) o al 'VC4' básico (sin modos de prueba ni Storage). Comprobar si el pack incluye adaptador QC3.0 también te evitará sorpresas si no tienes uno libre por casa."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El XTAR VC4SL puede cargar pilas recargables Li-ion de 1.5V como las XTAR AA 4150 mWh?",
+      "answer": "No. Aunque sean de la misma marca, el VC4SL está diseñado para celdas Li-ion de 3.6V/3.7V nominales y NiMH de 1.2V. Las pilas Li-ion reguladas de 1.5V necesitan un cargador dedicado como el XTAR BC4, BC8 o L4."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el XTAR VC4S y el XTAR VC4SL?",
+      "answer": "El VC4SL mejora al VC4S en dos aspectos clave: sustituye el conector Micro-USB por un puerto USB-C moderno y amplía la longitud de las bahías hasta 77 mm para admitir baterías 21700 con circuito de protección integrado."
+    },
+    {
+      "question": "¿Puedo mezclar pilas NiMH AA y baterías Li-ion 18650 al mismo tiempo?",
+      "answer": "Sí. Cada uno de los cuatro canales del XTAR VC4SL es completamente independiente. El cargador identifica automáticamente si has insertado una NiMH de 1.2V o una Li-ion de 3.7V y aplica el algoritmo de carga adecuado en cada bahía."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cargadores-pilas-recargables-inteligentes",
+    "panasonic-eneloop-bq-cc55-cargador-analisis",
+    "como-recuperar-pilas-recargables-nimh-cargador-rechaza",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

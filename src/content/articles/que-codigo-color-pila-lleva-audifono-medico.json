@@ -1,0 +1,207 @@
+{
+  "id": 144,
+  "slug": "que-codigo-color-pila-lleva-audifono-medico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pilas-relojes-audifonos",
+  "title": "Qué Código y Color de Pila Lleva un Audífono (10/312/13/675)",
+  "metaDescription": "Guía universal de colores Zinc-Aire para audífonos Phonak, Oticon, Signia y Widex: amarillo 10, marrón 312, naranja 13 y azul 675.",
+  "primaryKeyword": "que pila lleva un audifono codigo color",
+  "secondaryKeywords": [
+    "equivalencia que pila lleva un audifono codigo color",
+    "pilas relojes audifonos guia",
+    "Rayovac Extra Advanced 312",
+    "Power One p13"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a que pila lleva un audifono codigo color con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Rayovac Extra Advanced 312",
+    "Power One p13"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Zinc-Aire (Zn-Air) 1.45V sin mercurio",
+    "nominalVoltage": "1.40V – 1.45V",
+    "dimensionsMm": "5.8×3.6 (10) | 7.9×3.6 (312) | 7.9×5.4 (13) | 11.6×5.4 (675)",
+    "equivalentCodes": "10 (PR70) | 312 (PR41) | 13 (PR48) | 675 (PR44)",
+    "keyAlert": "Tras retirar la pegatina de color, espera siempre 60 segundos antes de introducir la pila en el audífono para que el oxígeno active su máxima capacidad."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-02",
+  "publishedAt": "2027-03-02",
+  "updatedAt": "2027-03-02",
+  "readTime": "7 min de lectura",
+  "wordCount": 1364,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Todos los fabricantes de audífonos médicos (Phonak, Oticon, Signia, Widex, Starkey y ReSound) utilizan un código universal de número y color para las pilas Zinc-Aire de 1.45V: Amarillo es el número 10 (PR70), Marrón es el número 312 (PR41), Naranja es el número 13 (PR48) y Azul es el número 675 (PR44). No importa la marca de la pila: si coincide el número y el color, es 100 % compatible.",
+  "comparisonTable": {
+    "caption": "Código universal por color y dimensiones de pilas Zinc-Aire para audífonos",
+    "headers": [
+      "Código",
+      "Color Universal",
+      "Código IEC",
+      "Dimensiones (mm)",
+      "Tipo de Audífono Habitual"
+    ],
+    "rows": [
+      [
+        "10",
+        "Amarillo",
+        "PR70",
+        "5.8 × 3.6 mm",
+        "Intracanal muy discreto (CIC / IIC)"
+      ],
+      [
+        "312",
+        "Marrón",
+        "PR41",
+        "7.9 × 3.6 mm",
+        "Retroauricular fino (RIC / BTE mini) e ITE"
+      ],
+      [
+        "13",
+        "Naranja",
+        "PR48",
+        "7.9 × 5.4 mm",
+        "Retroauricular estándar (BTE) y alta potencia"
+      ],
+      [
+        "675",
+        "Azul",
+        "PR44",
+        "11.6 × 5.4 mm",
+        "Audífonos superpotentes e implantes cocleares"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Rayovac Extra Advanced 312 (Marrón / PR41)",
+      "badge": "Más Vendida en Formato 312",
+      "bestFor": "Audífonos RIC modernos de Phonak, Oticon, Signia y Widex con conexión Bluetooth",
+      "chemistry": "Zinc-Aire (1.45V libre de mercurio)",
+      "voltage": "1.45V",
+      "capacityOrLife": "180 mAh aprox. / 3 a 4 años sellada",
+      "priceRange": "14 € – 22 € / $15 – $24 (caja de 60 pilas)",
+      "keySpecs": [
+        "Lengüeta marrón extralarga fácil de agarrar",
+        "Formulación optimizada para streaming Bluetooth",
+        "Libre de mercurio (Mercury Free)",
+        "Cajas de 60 unidades (10 blísters de 6 pilas)"
+      ],
+      "pros": [
+        "Entrega estable incluso cuando el audífono transmite llamadas o música",
+        "Buena autonomía media de 4 a 7 días por pila según uso",
+        "Excelente relación coste por pila en cajas de 60 unidades"
+      ],
+      "cons": [
+        "Una vez retirada la pegatina marrón se descarga en unas semanas aunque no se use",
+        "Las lengüetas pueden resultar algo pegajosas si se almacenan con calor"
+      ],
+      "analysis": "La Rayovac Extra Advanced 312 es una de las pilas más fiables para audífonos actuales con receptor en el canal (RIC), que suelen usar el tamaño marrón PR41. Los audífonos con Bluetooth consumen picos de corriente mucho mayores que los modelos antiguos, y esta formulación Zinc-Aire responde sin provocar cortes de audio ni pitidos falsos de batería baja. Comprar la caja de 60 unidades en Amazon reduce el coste a una fracción del precio en centros auditivos físicos.",
+      "queryES": "Rayovac Extra Advanced 312 pilas audifono",
+      "queryUS": "Rayovac 312 hearing aid batteries"
+    },
+    {
+      "name": "Power One p13 (Naranja / PR48) Fabricación Alemana",
+      "badge": "Máxima Calidad Europea",
+      "bestFor": "Audífonos retroauriculares BTE de potencia media y alta que usan código naranja 13",
+      "chemistry": "Zinc-Aire (1.45V libre de mercurio)",
+      "voltage": "1.45V",
+      "capacityOrLife": "310 mAh aprox. / 3 a 4 años sellada",
+      "priceRange": "15 € – 24 € / $16 – $25 (caja de 60 pilas)",
+      "keySpecs": [
+        "Fabricadas en Alemania por Varta Microbattery",
+        "Carcasa de acero inoxidable resistente a la corrosión",
+        "Embalaje robusto con rueda dosificadora cómoda",
+        "Gran estabilidad de voltaje en climas húmedos"
+      ],
+      "pros": [
+        "Control de calidad alemán extremadamente consistente entre lotes",
+        "Resiste muy bien la humedad del sudor sin hincharse",
+        "Autonomía excelente de 7 a 12 días por pila en audífonos BTE"
+      ],
+      "cons": [
+        "Algo más cara que marcas genéricas",
+        "El tamaño 13 naranja no encaja en audífonos diseñados para la 312 marrón"
+      ],
+      "analysis": "Fabricadas por Varta en Alemania, las pilas Power One p13 (color naranja, código PR48) son la elección predilecta de muchos audioprotesistas por su baja tasa de fallos y su carcasa anticorrosión. En audífonos retroauriculares que requieren formato 13, sus 310 mAh ofrecen más de una semana de uso continuo con un sonido limpio y sin caídas de volumen al final del día.",
+      "queryES": "Power One p13 pilas audifono naranja",
+      "queryUS": "Power One 13 hearing aid batteries"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué todas las marcas usan el mismo color y número",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de las pilas de reloj donde cada fabricante inventa códigos distintos, la industria auditiva acordó hace décadas un estándar universal basado en cuatro números y cuatro colores: 10 (Amarillo), 312 (Marrón), 13 (Naranja) y 675 (Azul). Esto facilita enormemente la vida a usuarios mayores y familiares, ya que basta con recordar el color del blíster o de la pegatina para no equivocarse nunca al reponerlas.",
+        "Da igual si tu audífono es Phonak, Oticon, Signia, Widex, ReSound, Bernafon o Starkey, e independientemente de si compras Rayovac, Power One, Duracell Activair o Energizer: una pila 312 marrón siempre mide 7.9 × 3.6 mm y funciona exactamente igual en cualquier audífono compatible con 312."
+      ],
+      "bullets": [
+        "Amarillo (10 / PR70): la más pequeña, dura entre 3 y 5 días.",
+        "Marrón (312 / PR41): la más común hoy en día, dura entre 4 y 7 días.",
+        "Naranja (13 / PR48): más gruesa que la 312, dura entre 7 y 12 días.",
+        "Azul (675 / PR44): la de mayor tamaño, dura hasta 14-20 días o alimenta implantes cocleares."
+      ]
+    },
+    {
+      "heading": "La regla de los 60 segundos al retirar la pegatina",
+      "level": 2,
+      "paragraphs": [
+        "Las pilas de audífono funcionan con química Zinc-Aire. En la parte plana de la pila existen diminutos microorificios tapados de fábrica por la lengüeta adhesiva de color. Mientras el precinto está pegado, no entra oxígeno en el interior y la pila permanece inactiva durante años. En el instante en que retiras esa pegatina, el aire penetra en la celda y comienza la reacción química que genera los 1.45 voltios.",
+        "Mucha gente comete el error de quitar la pegatina, meter la pila en el portapilas y cerrar el audífono en dos segundos. Al encerrar la pila tan rápido, le cuesta más oxigenarse y pierde parte de su capacidad útil inicial. Dejarla reposar boca arriba sobre la mesa durante un minuto completo antes de colocarla permite que alcance su voltaje nominal pleno y alarga su duración real."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Nunca vuelvas a pegar la lengüeta de color creyendo que así ahorrarás batería por la noche: una vez activada por el oxígeno, la reacción continúa lentamente aunque la tapes. Para ahorrar batería por la noche, simplemente abre el portapilas del audífono."
+      }
+    },
+    {
+      "heading": "Cuidado con confundir una pila 675 azul con una LR44",
+      "level": 2,
+      "paragraphs": [
+        "Si observas las medidas de la tabla, la pila 675 (Azul / PR44) mide 11.6 × 5.4 mm, exactamente las mismas dimensiones físicas que una pila de botón alcalina LR44 o una SR44 de reloj. Sin embargo, nunca debes colocar una LR44 en un audífono ni en un implante coclear.",
+        "Las pilas LR44 tienen 1.50V (o 1.55V en SR44), una curva de descarga diferente y una capacidad muy inferior a los más de 600 mAh que ofrece una Zinc-Aire 675. Además, las pilas alcalinas pueden sulfatarse con la humedad de la oreja y estropear un audífono médico que cuesta miles de euros."
+      ]
+    },
+    {
+      "heading": "Cómo conservar las pilas de audífono sin perder carga",
+      "level": 2,
+      "paragraphs": [
+        "Guarda siempre las cajas de pilas en un cajón fresco y seco a temperatura ambiente, entre 15 °C y 25 °C. Evita el cuarto de baño —donde el vapor de la ducha humedece el ambiente— y tampoco las metas en la nevera, ya que la condensación puede deteriorar el adhesivo y oxidar la carcasa metálica.",
+        "Tampoco lleves pilas sueltas en el bolsillo junto a monedas o llaves. Si una pila sin blíster entra en contacto con metal, puede cortocircuitarse y descargarse por completo en cuestión de horas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo comprar pilas de audífono ahorrando hasta un 70 %",
+    "paragraphs": [
+      "En centros auditivos y farmacias, un blíster suelto de 6 pilas suele costar entre 5 y 8 euros, lo que supone un gasto anual elevado para quienes usan dos audífonos a diario. Comprando cajas de 60 unidades (10 blísters) de marcas líderes como Rayovac Extra Advanced o Power One en Amazon, el precio por blíster baja a menos de 2 euros con exactamente la misma calidad.",
+      "Antes de pedir una caja grande, verifica el color del blíster actual de tu audífono (amarillo 10, marrón 312, naranja 13 o azul 675) y revisa la fecha de caducidad al recibirlas. Una caja de 60 pilas suele cubrir entre 5 y 10 meses de uso para dos audífonos, tiempo de sobra antes de que caduquen."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar pilas de marca blanca o distinta a la que me dio mi audioprotesista?",
+      "answer": "Sí, siempre que respetes el número y el color (10 amarillo, 312 marrón, 13 naranja o 675 azul). No obstante, marcas especializadas como Rayovac, Power One o Duracell ofrecen mayor estabilidad en audífonos con Bluetooth que las marcas blancas muy baratas."
+    },
+    {
+      "question": "¿Qué hago si mi audífono pitó muy pronto tras poner una pila nueva?",
+      "answer": "Comprueba primero si dejaste respirar la pila 60 segundos tras quitar la pegatina. Si la metiste de inmediato o la pila estaba muy fría, su voltaje inicial tarda en subir. También puede ocurrir si los orificios de ventilación del portapilas están sucios."
+    },
+    {
+      "question": "¿Las pilas 312 y 13 sirven para lo mismo si tienen el mismo diámetro?",
+      "answer": "No. Aunque ambas miden 7.9 mm de diámetro, la 13 (naranja) es mucho más gruesa (5.4 mm) que la 312 (marrón, 3.6 mm), por lo que no cabe en un portapilas diseñado para 312."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-marcas-pilas-relojes-audifonos",
+    "renata-377-sr626sw-oxido-plata-relojes",
+    "que-pila-lleva-reloj-casio-digital-f91w-a168",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "id": 212,
+  "slug": "pilas-en-serie-vs-paralelo-voltaje-capacidad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "equivalencias-tecnologia-pilas",
+  "title": "Pilas en Serie vs en Paralelo: Voltaje (V) y Capacidad (mAh)",
+  "metaDescription": "Por qué 4 pilas AA en serie suman 6V manteniendo los mismos mAh mientras que en paralelo duplican la autonomía a 1.5V.",
+  "primaryKeyword": "pilas en serie vs paralelo voltaje mah",
+  "secondaryKeywords": [
+    "equivalencia pilas en serie vs paralelo voltaje mah",
+    "equivalencias tecnologia pilas guia",
+    "AstroAI AM33D Multímetro",
+    "Panasonic Eneloop AA"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a pilas en serie vs paralelo voltaje mah con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "AstroAI AM33D Multímetro",
+    "Panasonic Eneloop AA"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Aplicable a Alcalinas (1.5V), NiMH (1.2V) y Litio (3V/3.7V)",
+    "nominalVoltage": "Serie: V1 + V2 + V3 | Paralelo: V igual",
+    "dimensionsMm": "Configuración eléctrica de portapilas",
+    "equivalentCodes": "4S (6.0V) vs 4P (1.5V)",
+    "keyAlert": "Nunca conectes pilas de distinto voltaje o carga en paralelo ni mezcles pilas nuevas con viejas en serie: provocarás calentamiento, inversión de polaridad y fugas."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-18",
+  "publishedAt": "2027-04-18",
+  "updatedAt": "2027-04-18",
+  "readTime": "7 min de lectura",
+  "wordCount": 1317,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Al conectar pilas en serie (polo positivo de una con el negativo de la siguiente), se suman los voltajes pero la capacidad en mAh permanece igual que la de una sola pila (4 pilas AA de 1.5V y 2.000 mAh en serie entregan 6.0V y 2.000 mAh). Al conectarlas en paralelo (positivos juntos y negativos juntos), el voltaje se mantiene igual (1.5V) pero se suman los mAh de capacidad (8.000 mAh), multiplicando la autonomía.",
+  "comparisonTable": {
+    "caption": "Ejemplo práctico con 4 pilas AA (1.5V / 2.000 mAh cada una) en serie vs paralelo",
+    "headers": [
+      "Configuración",
+      "Cómo se Conecta",
+      "Voltaje Total (V)",
+      "Capacidad Total (mAh)",
+      "Energía Total (Wh)"
+    ],
+    "rows": [
+      [
+        "1 pila AA sola",
+        "Individual",
+        "1.5 V",
+        "2.000 mAh",
+        "3.0 Wh"
+      ],
+      [
+        "4 pilas en SERIE (4S)",
+        "+ con − encadenados",
+        "6.0 V (1.5 × 4)",
+        "2.000 mAh",
+        "12.0 Wh"
+      ],
+      [
+        "4 pilas en PARALELO (4P)",
+        "Todos los + juntos y − juntos",
+        "1.5 V",
+        "8.000 mAh (2.000 × 4)",
+        "12.0 Wh"
+      ],
+      [
+        "2S2P (Mixto: 2 en serie × 2 en paralelo)",
+        "Dos pares de 3V en paralelo",
+        "3.0 V",
+        "4.000 mAh",
+        "12.0 Wh"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "AstroAI AM33D Multímetro Digital (Medición V, mA y Continuidad)",
+      "badge": "Herramienta Imprescindible",
+      "bestFor": "Comprobar voltaje real de pilas en serie/paralelo y detectar celdas débiles",
+      "chemistry": "Compatible con cualquier pila (1.2V a 600V DC)",
+      "voltage": "Rango DC 200mV / 2V / 20V / 200V / 600V",
+      "capacityOrLife": "Alimentado por pila 9V incluida",
+      "priceRange": "12 € – 18 € / $12 – $16",
+      "keySpecs": [
+        "Lectura exacta con dos decimales (ej. 1.28V o 5.98V)",
+        "Prueba de continuidad acústica para revisar portapilas",
+        "Funda protectora de goma naranja antigolpes",
+        "Incluye cables de prueba con puntas finas"
+      ],
+      "pros": [
+        "Permite identificar al instante qué pila concreta está baja en un grupo en serie",
+        "Muy económico y fácil de usar en corriente continua (DCV)",
+        "Sirve también para enchufes, coche y electrónica doméstica"
+      ],
+      "cons": [
+        "No aplica carga resistiva automática (para medir pilas bajo carga es mejor un tester de pilas)"
+      ],
+      "analysis": "Cuando trabajas con portapilas de 4, 6 u 8 pilas en serie, un fallo en una sola celda apaga todo el aparato. El multímetro AstroAI AM33D te permite comprobar en segundos en escala 20V DC tanto el voltaje total del paquete como el voltaje individual de cada pila para detectar si alguna está descargada o invertida.",
+      "queryES": "AstroAI AM33D multimetro digital",
+      "queryUS": "AstroAI AM33D digital multimeter"
+    },
+    {
+      "name": "Panasonic Eneloop AA (Pack 4 uds NiMH 1.2V 2000 mAh)",
+      "badge": "Máxima Uniformidad para Serie",
+      "bestFor": "Equipos con 4 u 8 pilas en serie (flashes, juguetes, emisoras)",
+      "chemistry": "NiMH Baja Autodescarga",
+      "voltage": "1.2V nominal",
+      "capacityOrLife": "2000 mAh / hasta 2.100 ciclos",
+      "priceRange": "14 € – 20 € / $15 – $22",
+      "keySpecs": [
+        "Control de calidad estricto: capacidad muy homogénea entre celdas",
+        "Resistencia interna muy baja para soportar picos en serie",
+        "Pre-cargadas en fábrica con energía solar"
+      ],
+      "pros": [
+        "Menor riesgo de desequilibrio e inversión de polaridad en packs de 4+ pilas",
+        "Se mantienen emparejadas durante años de uso"
+      ],
+      "cons": [
+        "4 unidades en serie suman 4.8V nominales (5.4V recién cargadas) frente a 6.0V alcalinos"
+      ],
+      "analysis": "En conexiones en serie, la cadena es tan fuerte como su eslabón más débil. Las Panasonic Eneloop AA destacan por su altísima consistencia de fabricación: las cuatro pilas de un blíster tienen prácticamente la misma capacidad y resistencia interna, evitando que una celda se vacíe mucho antes que sus compañeras.",
+      "queryES": "Panasonic Eneloop AA pack 4",
+      "queryUS": "Panasonic Eneloop AA 4 pack"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Conexión en serie: cómo se suman los voltios (V) manteniendo los mAh",
+      "level": 2,
+      "paragraphs": [
+        "La inmensa mayoría de los aparatos domésticos con varias pilas (mandos de TV con 2 AAA, linternas con 3 AA o juguetes con 4 AA) conectan sus pilas en serie. Físicamente lo reconoces porque dentro del compartimento las pilas van colocadas en sentido alterno (una hacia arriba y la de al lado hacia abajo) unidas por chapitas metálicas en los extremos.",
+        "En serie, la misma corriente eléctrica atraviesa todas las pilas una tras otra. Por eso el voltaje total se multiplica por el número de celdas (4 pilas alcalinas de 1.5V = 6.0V), pero la capacidad medida en miliamperios-hora (mAh) sigue siendo exactamente la de una sola pila. Si cada pila tiene 2.000 mAh, el paquete entero tiene 6V y 2.000 mAh."
+      ],
+      "callout": {
+        "label": "La Energía Total (Wh) Nunca Cambia",
+        "text": "Tanto 4 pilas en serie (6V × 2Ah = 12 Wh) como en paralelo (1.5V × 8Ah = 12 Wh) almacenan exactamente la misma cantidad total de energía en vatios-hora."
+      }
+    },
+    {
+      "heading": "Conexión en paralelo: mismo voltaje y suma de autonomía (mAh)",
+      "level": 2,
+      "paragraphs": [
+        "En una conexión en paralelo, todos los polos positivos se unen a un mismo conductor y todos los polos negativos a otro (en un portapilas, todas las pilas apuntan hacia la misma dirección). Aquí el voltaje no varía: si pones dos o cuatro pilas de 1.5V en paralelo, la salida sigue siendo de 1.5V.",
+        "La ventaja del paralelo es que la corriente demandada por el circuito se reparte entre todas las pilas. Al repartir el esfuerzo, la capacidad en mAh se suma (4 pilas de 2.000 mAh = 8.000 mAh) y además se reduce la caída de tensión bajo cargas exigentes. Es el método habitual en power banks y paquetes de baterías 18650 (por ejemplo, 1S4P o 3S2P)."
+      ]
+    },
+    {
+      "heading": "Por qué nunca debes mezclar pilas nuevas y usadas (ni distintas marcas)",
+      "level": 2,
+      "paragraphs": [
+        "En un circuito en serie, todas las pilas entregan la misma corriente. Si colocas tres pilas nuevas junto a una pila medio gastada, esa pila débil llegará a 0V mientras las otras tres todavía tienen fuerza para seguir empujando corriente a través de ella. El resultado se llama inversión de polaridad: las tres pilas buenas cargan al revés a la pila agotada, haciéndola hervir y fugar electrolito corrosivo.",
+        "En paralelo el riesgo también es grave: si conectas una pila cargada (1.55V) en paralelo con una agotada (1.1V), la pila llena descargará corriente de golpe hacia la vacía a máxima intensidad, calentando ambas celdas de forma peligrosa."
+      ],
+      "bullets": [
+        "Cambia siempre todas las pilas del mismo aparato a la vez y usa el mismo modelo exacto.",
+        "En recargables NiMH, intenta mantener emparejados los juegos de 2 o 4 pilas desde el primer día.",
+        "Si una sola pila de un juego de 4 falla, mide las cuatro con un multímetro antes de descartar todo el juego."
+      ]
+    },
+    {
+      "heading": "Cómo leer nomenclaturas tipo 2S, 3S2P o 4S en baterías",
+      "level": 2,
+      "paragraphs": [
+        "En el mundo de los drones, herramientas eléctricas y linternas potentes verás códigos como '3S' o '2S2P'. La letra 'S' indica celdas en Serie y la 'P' indica grupos en Paralelo. Por ejemplo, una batería 2S2P de celdas Li-ion (3.7V / 3.000 mAh cada una) tiene dos pares en paralelo conectados en serie: entrega 7.4V nominales (3.7V × 2) y 6.000 mAh (3.000 mAh × 2)."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Recomendación práctica para gestionar tus juegos de pilas en casa",
+    "paragraphs": [
+      "Si utilizas dispositivos que funcionan con 4 o más pilas en serie —como flashes fotográficos, emisoras o juguetes grandes—, invierte en pilas recargables homogéneas de alta calidad como las Panasonic Eneloop y numéralas con un rotulador permanente por grupos (Grupo A, Grupo B). De este modo siempre trabajarán juntas, se desgastarán al unísono y evitarás que una celda vieja estropee a las demás.",
+      "Tener un multímetro digital básico como el AstroAI AM33D en el cajón de herramientas también te ahorrará mucho dinero: cuando un aparato de 4 pilas deje de encender, podrás medir cada celda por separado en diez segundos y confirmar si realmente están agotadas o si solo hay un fallo de contacto en el portapilas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Si pongo 2 pilas AA en serie, ¿tengo el doble de duración (mAh)?",
+      "answer": "No tienes el doble de mAh, sino el doble de voltaje (3.0V en lugar de 1.5V). Sin embargo, sí tienes el doble de energía total en vatios-hora (Wh), porque el aparato se diseñó para trabajar a 3V y aprovechar la energía de ambas celdas."
+    },
+    {
+      "question": "¿Puedo conectar dos pilas de diferente capacidad (ej. 2000 mAh y 2500 mAh) en paralelo?",
+      "answer": "En paralelo, siempre que tengan exactamente el mismo voltaje inicial y la misma química, pueden equilibrarse, pero es una mala práctica. En serie está totalmente desaconsejado porque la de 2000 mAh se vaciará antes y sufrirá inversión de polaridad."
+    },
+    {
+      "question": "¿Qué ocurre si pongo 4 pilas NiMH de 1.2V en serie en un aparato que pide 4 alcalinas de 1.5V?",
+      "answer": "Las 4 NiMH sumarán 4.8V nominales (unos 5.4V recién cargadas) frente a 6.0V de alcalinas nuevas. La gran mayoría de dispositivos electrónicos funcionan sin problemas porque toleran ese rango, aunque algunos equipos muy sensibles pueden mostrar el aviso de batería baja antes de tiempo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-organizadores-adaptadores-kits-pilas",
+    "tabla-equivalencias-pilas-boton-fabricantes",
+    "equivalencia-pila-lr44-ag13-a76-sr44-357",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

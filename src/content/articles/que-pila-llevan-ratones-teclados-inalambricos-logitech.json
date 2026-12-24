@@ -1,0 +1,205 @@
+{
+  "id": 139,
+  "slug": "que-pila-llevan-ratones-teclados-inalambricos-logitech",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pilas-llaves-mandos-hogar",
+  "title": "Qué Pila Llevan los Ratones y Teclados Logitech (G305/K380)",
+  "metaDescription": "Cómo elegir pilas AA o AAA para ratones inalámbricos Logitech, Microsoft y Apple y cómo aligerar un ratón gaming con litio 1.5V.",
+  "primaryKeyword": "que pila llevan ratones teclados logitech",
+  "secondaryKeywords": [
+    "equivalencia que pila llevan ratones teclados logitech",
+    "pilas llaves mandos hogar guia",
+    "Energizer Ultimate Lithium AA",
+    "Panasonic Eneloop AAA"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a que pila llevan ratones teclados logitech con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Energizer Ultimate Lithium AA",
+    "Panasonic Eneloop AAA"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Litio 1.5V (ligero) / NiMH 1.2V (recargable) / Alcalina 1.5V",
+    "nominalVoltage": "1.5V (AA/AAA) o 1.2V (NiMH)",
+    "dimensionsMm": "14.5 × 50.5 mm (AA) / 10.5 × 44.5 mm (AAA)",
+    "equivalentCodes": "AA = LR6 = FR6 · AAA = LR03 = HR03",
+    "keyAlert": "En un Logitech G305, cambiar una alcalina AA (~23 g) por una Energizer Ultimate Lithium AA (~15 g) reduce el peso total del ratón en ~8 gramos."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-27",
+  "publishedAt": "2027-02-27",
+  "updatedAt": "2027-02-27",
+  "readTime": "7 min de lectura",
+  "wordCount": 1334,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los ratones inalámbricos Logitech de gama oficina y gaming con pila extraíble (como el Logitech G305 Lightspeed, M185, M705 Marathon o MX Anywhere antiguo) usan 1 o 2 pilas AA (LR6) de 1.5V, mientras que los teclados compactos como el Logitech K380 y K400 Plus llevan 2 pilas AAA (LR03) o 2 AA en el K270/MK270. En ratones gaming como el G305, usar una pila de litio Energizer Ultimate Lithium AA ahorra unos 8-15 gramos de peso frente a alcalinas o NiMH.",
+  "comparisonTable": {
+    "caption": "Guía de pilas en los ratones y teclados inalámbricos más populares",
+    "headers": [
+      "Modelo de Periférico",
+      "Pila Exacta que Lleva",
+      "Autonomía Aproximada",
+      "Peso Aprox. de la Pila",
+      "Mejor Elección Recomendada"
+    ],
+    "rows": [
+      [
+        "Logitech G305 Lightspeed (ratón)",
+        "1 × AA (LR6)",
+        "250 horas (modo Performance)",
+        "15 g (Litio) / 23 g (Alcalina)",
+        "Energizer Ultimate Lithium AA (ahorra peso y dura más)"
+      ],
+      [
+        "Logitech M185 / M170 / M220 (ratón)",
+        "1 × AA (LR6)",
+        "12 a 18 meses",
+        "23 g – 27 g",
+        "Panasonic Eneloop AA (recargable) o alcalina estándar"
+      ],
+      [
+        "Logitech M705 Marathon (ratón)",
+        "2 × AA (funciona con 1 sola)",
+        "Hasta 36 meses (con 2)",
+        "30 g – 54 g",
+        "1 sola pila AA si quieres aligerarlo"
+      ],
+      [
+        "Logitech K380 / Pebble Keys 2 (teclado)",
+        "2 × AAA (LR03)",
+        "24 a 36 meses",
+        "~24 g (par)",
+        "Panasonic Eneloop AAA o alcalina antifugas"
+      ],
+      [
+        "Logitech K400 Plus / K270 (teclado)",
+        "2 × AA (K400) / 2 × AAA (K270)",
+        "18 a 24 meses",
+        "~46 g (AA) / ~24 g (AAA)",
+        "Eneloop o alcalina de marca (evitar genéricas baratas)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Energizer Ultimate Lithium AA (L91 1.5V)",
+      "badge": "Favorita Para Ratones Gaming (G305)",
+      "bestFor": "Aligerar ratones inalámbricos Logitech G305, Razer Orochi V2 o Corsair Harpoon",
+      "chemistry": "Litio-Disulfuro de Hierro (no recargable)",
+      "voltage": "1.5V",
+      "capacityOrLife": "~3000 mAh",
+      "priceRange": "9 € – 14 € / $10 – $15 (pack de 4)",
+      "keySpecs": [
+        "Peso ultraligero de solo 14.5 - 15 gramos por pila",
+        "Voltaje plano sin microcortes del sensor óptico HERO",
+        "A prueba de fugas: protege la electrónica del ratón",
+        "Hasta 20 años de vida en almacenamiento"
+      ],
+      "pros": [
+        "Mejora el equilibrio y la agilidad en juegos competitivos FPS",
+        "Dura alrededor de un 30-40% más que una alcalina en uso intensivo",
+        "Cero riesgo de sulfatación en el compartimento del ratón"
+      ],
+      "cons": [
+        "No es recargable",
+        "Coste superior a una pila alcalina convencional"
+      ],
+      "analysis": "En la comunidad de jugadores de PC, el combo Logitech G305 + pila Energizer Ultimate Lithium AA es un clásico indiscutible. Pasar de una NiMH de 28 gramos o una alcalina de 23 gramos a una celda de litio de apenas 15 gramos se nota inmediatamente en la muñeca al hacer desplazamientos rápidos, e incluso muchos jugadores usan un pequeño adaptador AAA-a-AA con una Ultimate Lithium AAA (~7.6 g) para bajar aún más el peso.",
+      "queryES": "Energizer Ultimate Lithium AA",
+      "queryUS": "Energizer Ultimate Lithium AA"
+    },
+    {
+      "name": "Panasonic Eneloop AAA (800 mAh NiMH)",
+      "badge": "Mejor Recargable Para Teclados y Oficina",
+      "bestFor": "Teclados Logitech K380, K270, mandos de presentación y ratones de oficina",
+      "chemistry": "NiMH Baja Autodescarga",
+      "voltage": "1.2V",
+      "capacityOrLife": "800 mAh mínimos / hasta 2100 ciclos",
+      "priceRange": "11 € – 16 € / $12 – $18 (pack de 4)",
+      "keySpecs": [
+        "Conserva el 70% de su carga tras 10 años guardada",
+        "Apenas sufre autodescarga en teclados de bajo consumo",
+        "No se sulfata dentro de teclados que tardan años en gastar pila",
+        "Compatible con cualquier cargador NiMH"
+      ],
+      "pros": [
+        "Nunca volverás a comprar pilas para el teclado ni a sufrir fugas ácidas",
+        "Ideal para aparatos de muy bajo consumo que tardan 1-2 años en vaciarlas",
+        "Durabilidad extrema de hasta 2100 recargas"
+      ],
+      "cons": [
+        "Requiere cargador NiMH si no tienes uno",
+        "Su peso es algo mayor que el de una pila de litio en ratones ligeros"
+      ],
+      "analysis": "Un teclado inalámbrico como el Logitech K380 consume tan poca energía que muchas personas olvidan cambiar las pilas alcalinas durante tres años, momento en el que ya han empezado a sulfatarse. Poner un par de Panasonic Eneloop AAA elimina ese riesgo para siempre y, gracias a su bajísima autodescarga, mantienen la energía de sobra durante dos años de tecleo diario.",
+      "queryES": "Panasonic Eneloop AAA 800 mAh",
+      "queryUS": "Panasonic Eneloop AAA rechargeable batteries"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué el tipo de pila cambia el peso y la respuesta de tu ratón",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de un mando de televisión, un ratón inalámbrico se mueve cientos de veces por hora impulsado por tu muñeca y tus dedos. El peso de la pila representa entre el 15% y el 25% de la masa total del ratón, y además suele ir colocada en la parte trasera, desplazando el centro de gravedad.",
+        "Una pila recargable NiMH AA de alta capacidad pesa unos 28 a 30 gramos; una alcalina estándar ronda los 23 gramos; una pila de litio 1.5V (Energizer Ultimate Lithium AA) baja a 15 gramos; y una AAA de litio con un casquillo adaptador plástico apenas llega a 9 gramos. Para trabajar en oficina esa diferencia es secundaria, pero para jugar o editar durante horas resulta muy perceptible."
+      ],
+      "callout": {
+        "label": "Truco en Ratones de 2 Pilas (Logitech M705)",
+        "text": "Muchos ratones que tienen hueco para 2 pilas AA están cableados en paralelo, no en serie. Eso significa que funcionan perfectamente con 1 sola pila AA colocada en cualquiera de las dos ranuras, reduciendo el peso a la mitad."
+      }
+    },
+    {
+      "heading": "Logitech K380, Pebble Keys y teclados Bluetooth: cuidado con la sulfatación",
+      "level": 2,
+      "paragraphs": [
+        "Los teclados inalámbricos modernos consumen microamperios en reposo y prometen autonomías de entre 24 y 36 meses con dos pilas AAA (como el Logitech K380 o el Microsoft Designer Compact). Paradójicamente, esa enorme eficiencia es el motivo por el que tantas tapas de teclado acaban atascadas por óxido blanco: la pila alcalina pasa más de dos años dentro sin que nadie la revise.",
+        "Si el teclado indica batería baja en Logitech Options+ o empieza a perder pulsaciones Bluetooth, cambia ambas pilas a la vez y no las dejes agotadas semanas enteras. Si instalas pilas recargables Eneloop AAA, el riesgo de corrosión interna desaparece por completo."
+      ],
+      "bullets": [
+        "Teclados Apple antiguos (Wireless Keyboard A1314) y Magic Trackpad 1: llevan 2 pilas AA.",
+        "Teclados Logitech K380 / K270 / K780: llevan 2 pilas AAA.",
+        "Logitech MX Master 3 / MX Keys: llevan batería interna de polímero de litio recargable por USB-C (no usan pilas AA/AAA)."
+      ]
+    },
+    {
+      "heading": "Compatibilidad de pilas recargables NiMH 1.2V en periféricos",
+      "level": 2,
+      "paragraphs": [
+        "Una duda habitual es si los ratones y teclados Logitech funcionan bien con pilas recargables NiMH de 1.2V. La respuesta es sí en la inmensa mayoría de modelos: los sensores ópticos y chips Bluetooth modernos regulan internamente la tensión desde aproximadamente 1.0V hasta 1.6V.",
+        "El único efecto secundario que notarás en el software Logitech G Hub o Logi Options+ es que el porcentaje de batería mostrado en pantalla puede marcar un 60% o 70% nada más poner una NiMH recién cargada, porque el medidor estima la carga midiendo el voltaje. No afecta en absoluto al rendimiento ni a la latencia inalámbrica."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen rápido: qué pila comprar para tu ratón o teclado",
+    "paragraphs": [
+      "Si tienes un ratón gaming con pila extraíble como el Logitech G305 o el Razer Orochi V2 y buscas ligereza máxima y autonomía sin cables, compra un pack de Energizer Ultimate Lithium AA (o AAA con adaptador ligero). Notarás el ratón más ágil al instante.",
+      "Para ratones de oficina, portátiles y teclados inalámbricos como el K380 o K400 Plus, la compra más rentable y segura para evitar fugas tras meses de uso es un juego de pilas recargables Panasonic Eneloop (AA o AAA según el modelo). Te durarán más de diez años y protegerán los contactos de tu teclado."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar una pila AAA con adaptador en el Logitech G305 para que pese menos?",
+      "answer": "Sí, es una modificación muy popular y segura. Colocando una pila AAA (preferiblemente Energizer Lithium AAA de ~7.6 g) dentro de un adaptador plástico AAA-a-AA (o haciendo contacto con una bolita compacta de papel de aluminio en el polo negativo, aunque el adaptador plástico es más limpio), el ratón pasa de ~99 g a ~84-86 g manteniendo los mismos 1.5V."
+    },
+    {
+      "question": "¿Por qué mi ratón inalámbrico Logitech desconecta el cursor si la pila aún tiene carga?",
+      "answer": "SueIe ocurrir cuando se usan pilas alcalinas muy baratas o casi agotadas cuya resistencia interna ha subido, o cuando la lengüeta metálica del compartimento perdió presión. Prueba con una pila fresca de marca o limpia los contactos con un bastoncillo y alcohol."
+    },
+    {
+      "question": "¿Qué pila lleva el ratón Logitech M185 y cuánto dura?",
+      "answer": "El Logitech M185 utiliza exactamente 1 pila AA (LR6) de 1.5V. Con una alcalina de calidad o una Eneloop AA de 2000 mAh ofrece entre 10 y 12 meses de uso de oficina diario."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pilas-llaves-coche-mandos-domotica",
+    "que-pila-lleva-llave-volkswagen-seat-skoda-audi",
+    "que-pila-lleva-mando-garaje-segun-marca",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

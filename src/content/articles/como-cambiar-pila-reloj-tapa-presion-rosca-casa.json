@@ -1,0 +1,226 @@
+{
+  "id": 207,
+  "slug": "como-cambiar-pila-reloj-tapa-presion-rosca-casa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pilas-relojes-audifonos",
+  "title": "Cómo Cambiar la Pila de un Reloj en Casa sin Rayar la Caja",
+  "metaDescription": "Herramientas básicas (navaja relojera, pelota de goma para tapa a rosca), manejo con pinzas de plástico y cuidado de la junta de estanqueidad.",
+  "primaryKeyword": "como cambiar pila reloj en casa sin rayar",
+  "secondaryKeywords": [
+    "equivalencia como cambiar pila reloj en casa sin rayar",
+    "pilas relojes audifonos guia",
+    "Renata 377 SR626SW",
+    "Murata SR626SW 377"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a como cambiar pila reloj en casa sin rayar con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Renata 377 SR626SW",
+    "Murata SR626SW 377"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Óxido de Plata 1.55V (SR) / Litio 3V (CR)",
+    "nominalVoltage": "1.55V (analógicos) / 3.0V (digitales)",
+    "dimensionsMm": "Ejemplo común 377: 6.8 × 2.6 mm",
+    "equivalentCodes": "377 = SR626SW = SR66 = AG4",
+    "keyAlert": "Nunca cojas una pila de reloj con pinzas metálicas tocando ambas caras a la vez: la cortocircuitas al instante y reduces su vida útil a la mitad."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-14",
+  "publishedAt": "2027-04-14",
+  "updatedAt": "2027-04-14",
+  "readTime": "7 min de lectura",
+  "wordCount": 1363,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para cambiar la pila de un reloj en casa sin rayar la caja, identifica primero el tipo de trasera: si es a presión, busca la muesca lateral y usa una navaja relojera protegiendo el acero con cinta de carrocero; si es a rosca, emplea una pelota de goma de fricción en sentido antihorario. Manipula siempre la pila nueva (habitualmente óxido de plata 1.55V como la Renata 377 / SR626SW) con pinzas de plástico para evitar cortocircuitos y grasa de los dedos.",
+  "comparisonTable": {
+    "caption": "Tipos de tapa trasera de reloj y herramienta recomendada para abrirla sin marcas",
+    "headers": [
+      "Tipo de Tapa Trasera",
+      "Cómo Identificarla",
+      "Herramienta Segura en Casa",
+      "Precaución Clave"
+    ],
+    "rows": [
+      [
+        "Tapa a presión (Snap-back)",
+        "Borde liso con una pequeña muesca lateral",
+        "Navaja relojera roma + cinta protectora",
+        "Apoyar el reloj sobre goma blanda y no usar cúter afilado"
+      ],
+      [
+        "Tapa a rosca (Screw-back)",
+        "6 o más muescas/ranuras alrededor del perímetro",
+        "Pelota de goma de fricción o llave Jaxa",
+        "Evitar tijeras o alicates que resbalan y rayan el fondo"
+      ],
+      [
+        "Tapa con tornillos (Casio / Deportivos)",
+        "4 pequeños tornillos en las esquinas",
+        "Destornillador de precisión PH000 / PH00",
+        "Presionar firmemente al girar para no pasar la cabeza"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Renata 377 (SR626SW) Pila de Óxido de Plata 1.55V",
+      "badge": "Estándar Relojería Suiza",
+      "bestFor": "Relojes analógicos de cuarzo estándar",
+      "chemistry": "Óxido de Plata (Zn/Ag2O)",
+      "voltage": "1.55V",
+      "capacityOrLife": "26 – 28 mAh (2 a 3 años en reloj)",
+      "priceRange": "5 € – 8 € / $6 – $9 (blíster 2-5 uds)",
+      "keySpecs": [
+        "Voltaje estable de 1.55V durante toda la descarga",
+        "Fabricación suiza sin mercurio (0% Hg)",
+        "Dimensiones 6.8 × 2.6 mm (estándar IEC SR66)",
+        "Baja tasa de autodescarga y alta protección antifugas"
+      ],
+      "pros": [
+        "Equipada de serie por marcas suizas y japonesas",
+        "Curva de descarga plana que mantiene la precisión del cuarzo",
+        "Blíster individual sellado de larga caducidad"
+      ],
+      "cons": [
+        "Más cara por unidad que las alcalinas AG4 equivalentes"
+      ],
+      "analysis": "La Renata 377 (SR626SW) es la pila más habitual en relojes analógicos de pulsera. Frente a las versiones alcalinas baratas marcadas como LR626 o AG4, la química de óxido de plata mantiene 1.55V constantes casi hasta agotarse y reduce drásticamente el riesgo de fugas corrosivas que arruinarían la maquinaria del reloj.",
+      "queryES": "Renata 377 SR626SW pila reloj",
+      "queryUS": "Renata 377 SR626SW watch battery"
+    },
+    {
+      "name": "Murata (ex Sony) SR626SW / 377 Óxido de Plata",
+      "badge": "Mejor Alternativa Japonesa",
+      "bestFor": "Relojes Seiko, Citizen, Casio analógicos y uso diario",
+      "chemistry": "Óxido de Plata (Zn/Ag2O)",
+      "voltage": "1.55V",
+      "capacityOrLife": "28 mAh aprox.",
+      "priceRange": "6 € – 9 € / $6 – $10 (pack 5 uds)",
+      "keySpecs": [
+        "Tecnología heredada de la división de pilas Sony",
+        "Sellado antifugas de alta fiabilidad",
+        "Voltaje nominal 1.55V libre de mercurio",
+        "Compatible con códigos 377, SR626SW, SR66"
+      ],
+      "pros": [
+        "Excelente estabilidad en cambios de temperatura",
+        "Muy fácil de encontrar en packs económicos sin falsificaciones"
+      ],
+      "cons": [
+        "Asegurarse de elegir la versión SW (bajo consumo) si no es cronógrafo"
+      ],
+      "analysis": "Murata adquirió la fábrica de microbaterías de Sony y conserva exactamente su prestigio en relojería. Sus celdas SR626SW destacan por una junta de estanqueidad excelente que impide exudaciones de electrolito incluso si el reloj pasa meses parado en un cajón.",
+      "queryES": "Murata SR626SW 377 pila reloj",
+      "queryUS": "Murata SR626SW 377 watch battery"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Paso 1: Cómo abrir el reloj según su tapa sin dejar ni un rasguño",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de los rayones al cambiar una pila ocurren por usar cuchillos de cocina o destornilladores planos improvisados. Antes de empezar, apoya el reloj boca abajo sobre una alfombrilla de goma o un paño de microfibra doblado para no marcar el cristal ni el bisel. Si la tapa es a presión, pega un trozo de cinta de carrocero o cinta aislante alrededor de la muesca de apertura: si la navaja relojera resbala, la cinta absorberá el impacto sin tocar el acero pulido.",
+        "Si el fondo es a rosca (con pequeñas muescas en el borde), olvida las tijeras abiertas. Una simple pelota de goma de fricción diseñada para relojería (muy barata en Amazon) se presiona sobre la tapa y se gira hacia la izquierda sin riesgo alguno de arañar el metal. En relojes con cuatro tornillos pequeños como muchos Casio digitales, utiliza un destornillador de precisión PH000 aplicando presión vertical firme para no mellar las cabezas."
+      ]
+    },
+    {
+      "heading": "Paso 2: Extracción y colocación de la pila sin cortocircuitarla",
+      "level": 2,
+      "paragraphs": [
+        "Una vez abierta la tapa, observa si hay una pequeña lámina metálica o un aro de plástico blanco sujetando el movimiento. Retira la pila agotada anotando su código exacto (por ejemplo, SR626SW, 377 o CR2016) y respetando qué cara miraba hacia arriba (casi siempre el polo positivo '+' con las letras grabadas).",
+        "Para manipular la pila nueva, utiliza unas pinzas de plástico o sujétala únicamente por el canto con un dedil o guante fino. Si usas pinzas metálicas y tocas simultáneamente la cara superior (positiva) y la inferior (negativa), provocarás un cortocircuito instantáneo que consumirá parte de su capacidad. Asimismo, la grasa natural de los dedos puede dejar residuos que favorecen la corrosión o crean malos contactos en las patillas doradas."
+      ],
+      "bullets": [
+        "Verifica si tu reloj lleva una pequeña pestaña lateral que debe presionarse para liberar la pila.",
+        "En algunos relojes digitales tras cambiar la pila hay que hacer un 'AC Reset' tocando con una pinza el punto AC y el polo positivo.",
+        "Sustituye siempre pilas alcalinas baratas (AG4/LR626) por óxido de plata (SR626SW/377) para evitar fugas."
+      ]
+    },
+    {
+      "heading": "Paso 3: Cuidado de la junta de estanqueidad y cierre seguro",
+      "level": 2,
+      "paragraphs": [
+        "En el borde de la caja o pegada a la tapa verás una fina junta tórica de goma negra. Limpia suavemente la zona con un bastoncillo seco para retirar polvo o restos de sudor, y comprueba que la junta está bien asentada en su canal antes de cerrar. Si queda pellizcada, entrará humedad en la primera ducha o lluvia.",
+        "Para cerrar una tapa a presión muy dura, no presiones directamente sobre el centro del cristal con los pulgares: podrías fracturarlo. Apoya el bisel sobre una superficie firme y acolchada y presiona de forma uniforme por los bordes de la tapa hasta escuchar el clic, o usa una pequeña prensa relojera doméstica."
+      ],
+      "callout": {
+        "label": "Nota sobre Hermeticidad",
+        "text": "Si tu reloj es sumergible (100M o 200M de buceo) y lo utilizas en el mar o la piscina, tras cambiar la pila en casa conviene realizar una prueba de estanqueidad en relojería antes de mojarlo."
+      }
+    },
+    {
+      "heading": "Tabla rápida de equivalencias para no equivocarte al comprar",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios compran una pila alcalina por error porque en los bazares usan códigos tipo AG o LR. Para relojes de pulsera exige siempre el equivalente en óxido de plata (SR) o litio de 3V (CR)."
+      ],
+      "table": {
+        "caption": "Pilas más comunes en relojes y su equivalente correcto de larga duración",
+        "headers": [
+          "Código Grabado",
+          "Equivalente Óxido de Plata / Litio",
+          "Código Alcalino a Evitar",
+          "Voltaje"
+        ],
+        "rows": [
+          [
+            "377 / SR626SW",
+            "Renata 377 / Murata SR626SW",
+            "AG4 / LR626",
+            "1.55V"
+          ],
+          [
+            "364 / SR621SW",
+            "Renata 364 / Murata SR621SW",
+            "AG1 / LR621",
+            "1.55V"
+          ],
+          [
+            "371 / SR920SW",
+            "Renata 371 / Murata SR920SW",
+            "AG6 / LR920",
+            "1.55V"
+          ],
+          [
+            "CR2016",
+            "Panasonic / Murata CR2016 (Litio)",
+            "No existe alcalina directa",
+            "3.0V"
+          ]
+        ]
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué kit mínimo tener en casa para cambiar pilas de reloj",
+    "paragraphs": [
+      "No necesitas un maletín profesional de cien piezas para cambiar una pila al año. Con una navaja relojera de hoja roma, una pelota de goma antideslizante para tapas roscadas, un destornillador de precisión PH000 y unas pinzas de plástico antiestáticas tendrás cubierto el 95% de los relojes del mercado por menos de lo que cuesta un único cambio en tienda.",
+      "Acompaña ese kit básico con pilas frescas de óxido de plata de marcas contrastadas como Renata, Murata o Maxell. Comprobar la fecha de caducidad en el blíster y evitar packs genéricos sin marca te garantizará que la pila nueva rinda los dos o tres años esperados sin sulfatar la maquinaria."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner una pila alcalina AG4 en lugar de una SR626SW (377)?",
+      "answer": "Físicamente encaja porque mide lo mismo (6.8 × 2.6 mm), pero no es recomendable. La alcalina entrega 1.5V que caen progresivamente haciendo que el reloj atrase o se detenga antes de tiempo, y tiene mayor tendencia a fugar ácido dañando el circuito interno."
+    },
+    {
+      "question": "¿Por qué no funciona mi reloj digital después de ponerle una pila nueva?",
+      "answer": "En muchos relojes digitales (especialmente Casio y modelos con cronómetro) es necesario hacer un reinicio tras cambiar la pila. Busca un pequeño punto marcado como 'AC' en la placa y conéctalo durante un segundo al polo positivo de la pila usando unas pinzas metálicas."
+    },
+    {
+      "question": "¿Qué pasa si toco la pila nueva con los dedos desnudos?",
+      "answer": "No la estropeas de inmediato, pero los aceites y la humedad de la piel pueden dejar huellas que oxidan el contacto con el tiempo o reducen ligeramente la conductividad. Si la tocas sin querer, límpiala suavemente con un paño seco antes de cerrar la tapa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-marcas-pilas-relojes-audifonos",
+    "renata-377-sr626sw-oxido-plata-relojes",
+    "que-pila-lleva-reloj-casio-digital-f91w-a168",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

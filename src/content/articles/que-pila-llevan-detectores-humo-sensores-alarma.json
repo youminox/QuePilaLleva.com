@@ -1,0 +1,221 @@
+{
+  "id": 28,
+  "slug": "que-pila-llevan-detectores-humo-sensores-alarma",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pilas-alcalinas-litio",
+  "title": "Qué Pila Llevan los Detectores de Humo y Alarmas Ajax",
+  "metaDescription": "Evita los pitidos a medianoche: qué detectores llevan 9V de litio (10 años), cuáles llevan CR123A o AA y cada cuánto probarlos.",
+  "primaryKeyword": "que pila llevan detectores de humo alarma",
+  "secondaryKeywords": [
+    "equivalencia que pila llevan detectores de humo alarma",
+    "pilas alcalinas litio guia",
+    "Energizer Ultimate Lithium 9V L522",
+    "Panasonic Photo Power CR123A"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a que pila llevan detectores de humo alarma con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Energizer Ultimate Lithium 9V L522",
+    "Panasonic Photo Power CR123A"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Litio 9V (Li-MnO2) / Litio 3V (CR123A) / Alcalina 9V (6LR61)",
+    "nominalVoltage": "9.0V / 3.0V / 1.5V (AA)",
+    "dimensionsMm": "48.5 × 26.5 × 17.5 mm (9V) / 17.0 × 34.5 mm (CR123A)",
+    "equivalentCodes": "6LR61 / 6F22 / MN1604 / U9VL (9V) | CR17345 / DL123A (CR123A)",
+    "keyAlert": "Nunca uses pilas recargables NiMH de 8.4V en detectores de humo: disparan la alerta de batería baja de forma prematura."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "9 min de lectura",
+  "wordCount": 1748,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La mayoría de los detectores de humo convencionales utilizan una pila rectangular de 9V (6LR61 o litio L522), aunque los modelos modernos de Nest Protect, Xiaomi Honeywell y alarmas inteligentes recurren a pilas de litio CR123A de 3V o AA de litio (FR6). En los sistemas de alarma Ajax, casi todos los sensores inalámbricos (DoorProtect, MotionProtect, FireProtect) emplean pilas CR123A de 3V, mientras que los mandos SpaceControl y ciertos sensores delgados llevan CR2032.",
+  "comparisonTable": {
+    "caption": "Matriz de pilas compatibles según marca y tipo de detector o sensor de alarma",
+    "headers": [
+      "Dispositivo / Marca",
+      "Pila requerida",
+      "Voltaje y química",
+      "Autonomía real",
+      "Código equivalente"
+    ],
+    "rows": [
+      [
+        "Detectores ópticos estándar (Kidde, Brennenstuhl, Garza)",
+        "1 × 9V rectangular",
+        "9.0V Litio o Alcalina",
+        "1-2 años (alcalina) / 5-10 años (litio)",
+        "6LR61 / MN1604 / L522"
+      ],
+      [
+        "Ajax MotionProtect / DoorProtect / CombiProtect",
+        "1 × CR123A",
+        "3.0V Litio (Li-MnO2)",
+        "5 a 7 años",
+        "CR17345 / DL123A / EL123"
+      ],
+      [
+        "Ajax FireProtect / FireProtect Plus",
+        "2 × CR2 + 1 × CR2032 (respaldo)",
+        "3.0V Litio",
+        "Hasta 4 años",
+        "CR15H270 / DL2032"
+      ],
+      [
+        "Ajax SpaceControl (mando) / GlassProtect",
+        "1 × CR2032 / 1 × CR123A",
+        "3.0V Litio",
+        "5 años (mando) / 7 años (sensor)",
+        "DL2032 / CR17345"
+      ],
+      [
+        "Google Nest Protect (versión pilas)",
+        "6 × AA Litio (obligatorio)",
+        "1.5V Litio hierro (Li-FeS2)",
+        "5 años aprox.",
+        "FR6 / L91 (Energizer Ultimate)"
+      ],
+      [
+        "Sensores alarma Sector Alarm / Securitas Direct",
+        "CR123A o ER14505 (según módulo)",
+        "3.0V o 3.6V Litio",
+        "3 a 5 años",
+        "CR17345 / LS14500"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Energizer Ultimate Lithium 9V L522",
+      "badge": "Máxima Duración en Detectores",
+      "bestFor": "Detectores de humo y monóxido de carbono de 9V en techos altos",
+      "chemistry": "Litio-Dióxido de Manganeso (Li-MnO2)",
+      "voltage": "9.0V",
+      "capacityOrLife": "750-1200 mAh / hasta 10 años en espera",
+      "priceRange": "9 € – 14 € / $10 – $15",
+      "keySpecs": [
+        "10 años de vida útil en almacenamiento",
+        "Rango térmico extremo de -40 °C a +60 °C",
+        "Construcción antifugas sin mercurio ni cadmio",
+        "Peso un 25 % menor que una 9V alcalina"
+      ],
+      "pros": [
+        "Elimina los pitidos nocturnos durante varios años seguidos",
+        "Mantiene el voltaje estable por encima de 8.5V casi hasta el final",
+        "Ideal para segundas residencias o habitaciones con calefacción"
+      ],
+      "cons": [
+        "Precio por unidad superior al de una 9V alcalina convencional",
+        "No sirve para sustituir baterías internas selladas no reemplazables"
+      ],
+      "analysis": "La Energizer Ultimate Lithium L522 de 9V es la referencia absoluta para detectores de humo tradicionales que montan conector de clip 6LR61. A diferencia de las pilas alcalinas corrientes, cuya curva de descarga cae de forma progresiva desde el primer mes y provoca el clásico pitido intermitente a las tres de la madrugada cuando baja de 7.8V en noches frías, esta celda de litio entrega una meseta de voltaje muy plana. Su baja tasa de autodescarga permite olvidarse del cambio durante cinco a diez años según el consumo en reposo del sensor fotoeléctrico o electroquímico de CO.",
+      "queryES": "Energizer Ultimate Lithium 9V L522",
+      "queryUS": "Energizer Ultimate Lithium 9V L522"
+    },
+    {
+      "name": "Panasonic Photo Power CR123A",
+      "badge": "Estándar para Alarmas Ajax",
+      "bestFor": "Sensores inalámbricos Ajax, detectores de movimiento y cámaras Arlo",
+      "chemistry": "Litio-Dióxido de Manganeso (Li-MnO2)",
+      "voltage": "3.0V",
+      "capacityOrLife": "1400-1550 mAh / 10 años de almacenamiento",
+      "priceRange": "12 € – 18 € (pack 4-6 uds) / $13 – $19",
+      "keySpecs": [
+        "Voltaje nominal estable de 3.0V",
+        "Baja resistencia interna para picos de transmisión RF",
+        "Vida útil almacenada de 10 años",
+        "Compatible con protocolos Jeweller de Ajax"
+      ],
+      "pros": [
+        "Aguanta sin problemas los picos de corriente al enviar alertas vía radio",
+        "Muy fiable en sensores de puertas y ventanas expuestos a corrientes de aire",
+        "Excelente relación coste por año de servicio en packs múltiples"
+      ],
+      "cons": [
+        "Nunca debe confundirse con la recargable RCR123A de 3.7V",
+        "Algunos sensores Ajax más antiguos requieren abrir la carcasa con destornillador"
+      ],
+      "analysis": "Si gestionas una alarma Ajax o sensores domóticos Z-Wave y Zigbee de alta autonomía, la Panasonic CR123A ofrece la estabilidad química exacta que exige la electrónica de radiofrecuencia. Los sensores inalámbricos pasan el 99 % del tiempo en sueño profundo consumiendo microamperios, pero al detectar movimiento o abrir una puerta generan un pulso de transmisión de varios miliamperios. Esta celda de litio primario responde a esos pulsos sin caídas bruscas de tensión que activarían falsos avisos de batería baja en la aplicación móvil.",
+      "queryES": "Panasonic Photo Power CR123A",
+      "queryUS": "Panasonic CR123A Lithium"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué los detectores de humo pitan siempre de madrugada",
+      "level": 2,
+      "paragraphs": [
+        "No es casualidad ni manía del aparato: la temperatura ambiente de una vivienda alcanza su punto más bajo entre las dos y las cinco de la madrugada. En química electroquímica, cuando el aire se enfría, la resistencia interna de una pila alcalina de 9V aumenta y su voltaje bajo carga cae ligeramente. Si la pila ya se encontraba en el umbral crítico cercano a los 7.5V o 7.8V, esa pequeña bajada térmica dispara el aviso acústico de batería baja justo mientras duermes.",
+        "Además, los detectores de humo realizan autocomprobaciones periódicas del circuito óptico y de la sirena piezoeléctrica cada pocos minutos. Ese breve pico de consumo es suficiente para delatar una pila fatigada. Cambiar a pilas de litio 9V (como la L522) o respetar las celdas de litio CR123A recomendadas por el fabricante reduce drásticamente este fenómeno gracias a su comportamiento térmico estable hasta -40 °C."
+      ],
+      "callout": {
+        "label": "Alerta de Seguridad",
+        "text": "Si tu detector emite un pitido corto cada 30 o 60 segundos, es aviso de batería baja o fin de vida útil del sensor, no alarma de incendio. Cambia la pila cuanto antes y pulsa el botón Test."
+      }
+    },
+    {
+      "heading": "Qué pila llevan los sensores de alarma Ajax paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "El ecosistema Ajax se ha convertido en uno de los más extendidos en viviendas y locales comerciales gracias a su protocolo Jeweller de bajo consumo. Casi toda la gama estándar —incluidos MotionProtect, DoorProtect, CombiProtect, GlassProtect y MotionCam— utiliza pilas de litio CR123A de 3.0V (una o dos unidades según el modelo, especialmente en los detectores con cámara fotográfica). En la aplicación Ajax puedes consultar en tiempo real el nivel de batería de cada sensor antes de que se agote por completo.",
+        "Por su parte, la familia de detección de incendios Ajax FireProtect y FireProtect Plus monta dos pilas CR2 de 3.0V como alimentación principal y una pila de botón CR2032 como respaldo interno para el reloj y la memoria de eventos. Cuando sustituyas cualquier pila en un sensor Ajax, recuerda verificar que la pestaña de sabotaje (tamper) quede bien cerrada y comprobar el estado en la app para confirmar que la comunicación con el Hub vuelve a ser estable."
+      ],
+      "bullets": [
+        "MotionProtect y DoorProtect: 1 × CR123A de 3.0V (autonomía de hasta 5 a 7 años).",
+        "MotionCam (con fotoverificación): 2 × CR123A de 3.0V para alimentar el flash IR y la cámara.",
+        "FireProtect / LeaksProtect: 2 × CR2 (incendio) o 2 × AAA (inundación).",
+        "SpaceControl (llavero): 1 × CR2032 de 3.0V (fácil sustitución abriendo la carcasa)."
+      ]
+    },
+    {
+      "heading": "Por qué nunca debes usar pilas recargables en detectores de humo",
+      "level": 2,
+      "paragraphs": [
+        "Un error frecuente al buscar ahorrar es instalar una pila recargable de 9V NiMH o celdas AA NiMH de 1.2V en un detector de humo o en un Google Nest Protect. Las baterías recargables de 9V en realidad tienen una tensión nominal de 8.4V (siete celdas de 1.2V en serie) o incluso 7.2V en algunos modelos antiguos. Para el microcontrolador del detector, ese voltaje inicial ya está peligrosamente cerca del umbral de alerta, por lo que pitará a las pocas semanas o días.",
+        "Igual ocurre con los modelos AA que exigen pilas de litio hierro (Li-FeS2) de 1.5V, como el Nest Protect. Las recargables NiMH de 1.2V tienen una autodescarga más rápida y un voltaje inferior que impide el funcionamiento seguro de la sirena de 85 dB cuando realmente hay humo. En equipos de seguridad vital, utiliza siempre pilas primarias de litio o alcalinas de marca reconocida."
+      ]
+    },
+    {
+      "heading": "Cuándo conviene revisar, limpiar y cambiar la pila del detector",
+      "level": 2,
+      "paragraphs": [
+        "Incluso si instalas una pila de litio con diez años de vida teórica, los bomberos y fabricantes recomiendan pulsar el botón de prueba (Test) una vez al mes para confirmar que la sirena suena con fuerza y que el circuito no está bloqueado. Cada seis meses conviene pasar suavemente la boquilla del aspirador por las ranuras del detector para retirar polvo o telarañas que puedan provocar falsas alarmas ópticas.",
+        "Ten en cuenta también la fecha de caducidad del propio detector: los sensores ópticos de humo tienen una vida útil de 10 años desde su fabricación, y los sensores de monóxido de carbono (CO) suelen caducar entre los 5 y 7 años porque el gel electroquímico interno se degrada. Si el dispositivo ya superó ese plazo, cambiar la pila no devolverá la sensibilidad original al sensor y deberás reemplazar la unidad completa."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir la pila correcta para tu detector o alarma sin equivocarte",
+    "paragraphs": [
+      "Antes de comprar el recambio, desmonta el detector girándolo en sentido antihorario desde su base en el techo o retira la tapa trasera del sensor de alarma siguiendo las instrucciones del fabricante. Comprueba el código exacto grabado junto al compartimento: si ves 6LR61, 6F22 o MN1604 necesitas una pila de 9V; si indica CR123A o CR17345 debes adquirir litio primario de 3.0V (nunca RCR123A recargable de 3.7V, ya que ese exceso de voltaje puede dañar la placa electrónica del sensor).",
+      "Si el detector exige pilas AA, revisa si el manual especifica expresamente 'Lithium Only' como sucede en Nest Protect o algunos detectores profesionales. En dispositivos de 9V ubicados en techos altos, pasillos o viviendas de alquiler, invertir unos euros adicionales en una Energizer Ultimate Lithium L522 compensa con creces al evitar sustituciones anuales y falsos avisos nocturnos. Guarda siempre un par de unidades de repuesto frescas en un cajón seco con fecha de caducidad visible."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner una pila recargable de 9V o CR123A en un detector o alarma Ajax?",
+      "answer": "No es recomendable. Las pilas de 9V recargables trabajan a 8.4V o 7.2V reales, lo que activa la alerta de batería baja mucho antes de tiempo. En el caso de CR123A, las versiones recargables (RCR123A o 16340) entregan entre 3.7V y 4.2V a plena carga, superando los 3.0V nominales para los que está diseñado el sensor Ajax y pudiendo quemar sus componentes."
+    },
+    {
+      "question": "¿Qué diferencia hay entre una pila 9V alcalina y una 9V de litio en un detector de humo?",
+      "answer": "Una pila alcalina 6LR61 ronda los 500-600 mAh, sufre más con el frío nocturno y suele durar entre 1 y 2 años en un detector de humo. Una pila de litio 9V como la Energizer L522 ofrece hasta 1000-1200 mAh, mantiene un voltaje plano durante años y puede durar entre 5 y 10 años según el consumo del detector."
+    },
+    {
+      "question": "¿Por qué sigue pitando mi detector de humo después de ponerle una pila nueva?",
+      "answer": "Cuando cambias la pila, la electricidad residual en los condensadores del circuito puede mantener activo el aviso de batería baja. Retira la pila nueva, mantén pulsado el botón Test durante 15 a 20 segundos para descargar el circuito por completo y vuelve a colocar la pila. Si tras esto sigue pitando, es posible que el propio sensor haya llegado al fin de su vida útil de 10 años."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pilas-alcalinas-calidad-precio-amazon",
+    "energizer-ultimate-lithium-aa-l91-analisis",
+    "duracell-optimum-aa-aaa-analisis-opiniones",
+    "mejores-pilas-recargables-aa-aaa"
+  ]
+}

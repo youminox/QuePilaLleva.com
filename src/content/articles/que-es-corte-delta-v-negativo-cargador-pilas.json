@@ -1,0 +1,198 @@
+{
+  "id": 106,
+  "slug": "que-es-corte-delta-v-negativo-cargador-pilas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cargadores-de-pilas",
+  "title": "Qué Es el Corte -dV/dt (Delta-V) en un Cargador Inteligente",
+  "metaDescription": "Por qué los cargadores baratos por temporizador cocinan tus pilas NiMH y cómo funciona la detección electrónica de fin de carga.",
+  "primaryKeyword": "que es corte delta v cargador pilas",
+  "secondaryKeywords": [
+    "equivalencia que es corte delta v cargador pilas",
+    "cargadores de pilas guia",
+    "Panasonic Eneloop BQ-CC65",
+    "Nitecore UMS4"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a que es corte delta v cargador pilas con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Panasonic Eneloop BQ-CC65",
+    "Nitecore UMS4"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "NiMH / NiCd (1.2V nominal, fin de carga ~1.45V–1.50V)",
+    "nominalVoltage": "1.2V (corte -dV/dt ~5 a 15 mV)",
+    "dimensionsMm": "Universal (AA / AAA / C / D / 9V NiMH)",
+    "equivalentCodes": "-dV/dt / -ΔV / Peak Detection / Smart Cutoff",
+    "keyAlert": "La detección -dV/dt necesita una corriente de carga mínima (~0.3C a 0.5C); a corrientes muy lentas (100 mA en AA) el pico es demasiado plano y el cargador puede no detectar el corte."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-04",
+  "publishedAt": "2027-02-04",
+  "updatedAt": "2027-02-04",
+  "readTime": "7 min de lectura",
+  "wordCount": 1418,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El corte -dV/dt (Delta-V negativo) es el algoritmo electrónico que utilizan los cargadores inteligentes para detener automáticamente la carga de una pila recargable NiMH justo cuando alcanza el 100%. Al llegar a la saturación completa, el voltaje de la celda deja de subir y sufre una pequeñísima caída de entre 5 y 15 milivoltios; el microprocesador detecta ese descenso y corta la corriente antes de que la pila se sobrecaliente.",
+  "comparisonTable": {
+    "caption": "Comparativa de métodos de corte en cargadores de pilas NiMH (AA / AAA)",
+    "headers": [
+      "Tipo de Cargador / Método",
+      "Cómo Decide Parar",
+      "Riesgo de Sobrecarga",
+      "Canales Independientes",
+      "Vida Útil de tus Pilas"
+    ],
+    "rows": [
+      [
+        "Temporizador fijo (cargador barato)",
+        "Corta tras X horas fijas (ej. 8–12 h)",
+        "Alto (si la pila no estaba vacía del todo)",
+        "Casi nunca (carga en pares)",
+        "Corta (degradación térmica)"
+      ],
+      [
+        "Voltaje fijo simple",
+        "Corta al llegar a ~1.48V",
+        "Medio (corta pronto o tarde según edad de pila)",
+        "Variable",
+        "Media"
+      ],
+      [
+        "Inteligente -dV/dt (Delta-V negativo)",
+        "Detecta la caída de 5–15 mV tras el pico",
+        "Muy bajo (corte preciso al 100%)",
+        "Sí (1 bahía = 1 circuito)",
+        "Larga (hasta 1000–2100 ciclos)"
+      ],
+      [
+        "Combinado -dV/dt + dT/dt (Temperatura)",
+        "Vigila caída de voltaje y subida brusca térmica",
+        "Mínimo (doble protección profesional)",
+        "Sí",
+        "Máxima (ideal para NiMH 2500–2700 mAh)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Panasonic Eneloop BQ-CC65 (Cargador Inteligente LCD)",
+      "badge": "Referencia Doméstica y Pro",
+      "bestFor": "Cargar pilas AA y AAA NiMH con control independiente -dV/dt, pantalla LCD y función Refresh",
+      "chemistry": "NiMH (AA / AAA)",
+      "voltage": "1.2V (4 canales independientes)",
+      "capacityOrLife": "Carga 4×AA a 750 mA en ~3 horas",
+      "priceRange": "42 € – 55 € / $45 – $60",
+      "keySpecs": [
+        "Detección Smart Charge por -dV/dt y temporizador de respaldo",
+        "4 bahías totalmente independientes para mezclar AA y AAA",
+        "Pantalla LCD retroiluminada con voltaje, mAh, tiempo y Wh",
+        "Modo Refresh (descarga/carga) para recuperar pilas perezosas"
+      ],
+      "pros": [
+        "Corte extremadamente fiable adaptado a la curva de las Eneloop y NiMH modernas",
+        "Permite cargar 1, 2, 3 o 4 pilas sin emparejarlas",
+        "Puerto USB lateral de 5V/1A para cargar el móvil cuando no hay pilas"
+      ],
+      "cons": [
+        "Solo admite formatos AA y AAA (no sirve para Li-ion 18650 ni pilas C/D)",
+        "Precio superior a los cargadores básicos sin pantalla"
+      ],
+      "analysis": "El Panasonic Eneloop BQ-CC65 aplica la filosofía exacta que prolonga la vida de cualquier pila recargable NiMH: monitoriza cada celda de forma individual mediante su microprocesador y corta el flujo principal justo al detectar el pico -dV/dt. Además, incluye una corriente equilibrada (unos 750 mA para cuatro pilas AA o 1500 mA si cargas solo dos) que resulta ideal para generar un Delta-V nítido sin recalentar las celdas. Su modo Refresh permite descargar y recargar automáticamente pilas olvidadas para comprobar su salud en la pantalla LCD.",
+      "queryES": "Panasonic Eneloop BQ-CC65 cargador",
+      "queryUS": "Panasonic Eneloop BQ-CC65 advanced charger"
+    },
+    {
+      "name": "Nitecore UMS4 (Cargador Universal USB-C / QC 4 Bahías)",
+      "badge": "Multiquímica Universal",
+      "bestFor": "Usuarios que cargan tanto pilas NiMH (AA/AAA/C/D) como baterías de litio 18650/21700",
+      "chemistry": "NiMH / NiCd (1.2V) + Li-ion (3.7V) + LiFePO4",
+      "voltage": "1.2V / 3.2V / 3.6V / 3.7V",
+      "capacityOrLife": "Hasta 3A en 1 bahía (2A×2 / 1A×4 con QC)",
+      "priceRange": "35 € – 48 € / $38 – $50",
+      "keySpecs": [
+        "Detección automática de química y corte -dV/dt para NiMH",
+        "Medición de resistencia interna (mΩ) en cada ranura",
+        "Pantalla LCD detallada con mAh cargados y temperatura",
+        "Alimentación USB con soporte Quick Charge 2.0/3.0"
+      ],
+      "pros": [
+        "Un solo cargador válido para pilas domésticas AA/AAA y linternas 18650",
+        "Muestra la resistencia interna para detectar pilas envejecidas",
+        "Corriente regulable manualmente para cuidar pilas AAA pequeñas"
+      ],
+      "cons": [
+        "No incluye función de descarga para medir capacidad real (sí carga)",
+        "Requiere un adaptador de pared USB QC 2.0/3.0 para alcanzar su máxima velocidad"
+      ],
+      "analysis": "Si además de pilas AA y AAA NiMH utilizas baterías cilíndricas de iones de litio como las 18650 o 14500, el Nitecore UMS4 es una herramienta muy versátil. Para pilas NiMH aplica algoritmos específicos de detección -dV/dt combinados con control térmico, evitando falsos cortes al inicio de la carga (un fallo típico de cargadores mal calibrados). Su lectura de resistencia interna en miliohmios resulta muy práctica para saber de un vistazo qué pilas de un juego de cuatro ya no rinden igual.",
+      "queryES": "Nitecore UMS4 cargador",
+      "queryUS": "Nitecore UMS4 smart battery charger"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "La Física Química Detrás del -dV/dt: Por Qué Baja el Voltaje al Llenarse",
+      "level": 2,
+      "paragraphs": [
+        "Durante el 95% del proceso de carga de una pila NiMH (níquel-metal hidruro), la energía eléctrica se invierte en una reacción química endotérmica (absorbe calor) y la tensión entre sus polos sube de forma progresiva desde aproximadamente 1.1V hasta superar los 1.45V–1.50V. La pila permanece fresca al tacto porque la electricidad se está almacenando químicamente.",
+        "En el instante exacto en que todo el material activo del ánodo y del cátodo se satura, la energía sobrante ya no puede almacenarse y pasa a disiparse en forma de calor y recombinación de oxígeno interno. Esa reacción exotérmica hace que la resistencia interna disminuya ligeramente y el voltaje caiga entre 5 y 15 milivoltios (de ahí el signo negativo: -dV respecto al tiempo dt). Ese diminuto escalón hacia abajo es la señal inequívoca de que la pila está al 100%."
+      ],
+      "callout": {
+        "label": "Diferencia NiMH vs. Li-ion",
+        "text": "El corte -dV/dt solo se aplica a baterías NiMH y NiCd. Las baterías de iones de litio (Li-ion 3.7V como las 18650 o las AA Li-ion 1.5V) jamás deben cargarse con este método, sino por voltaje constante CC/CV hasta 4.20V."
+      }
+    },
+    {
+      "heading": "Por Qué los Cargadores Baratos por Temporizador Cocinan tus Pilas",
+      "level": 2,
+      "paragraphs": [
+        "Muchos cargadores básicos que vienen incluidos en packs económicos de supermercado carecen de microprocesador de lectura -dV/dt. En su lugar, montan un simple temporizador mecánico o electrónico que inyecta corriente durante 8 o 12 horas seguidas sin importar cómo estaba la pila al principio.",
+        "Si colocas unas pilas que aún conservaban el 60% de su carga, estarán llenas en menos de 4 horas, pero el cargador seguirá forzando corriente durante las 6 horas restantes. Ese exceso de energía se transforma íntegramente en calor por encima de 55–60 °C, evapora el electrolito a través de la válvula de seguridad y destruye la capacidad de retención de la pila en pocas semanas."
+      ],
+      "bullets": [
+        "Carga en serie (por pares): si una pila está llena y su compañera a la mitad, una se sobrecarga y la otra queda incompleta.",
+        "Falta de detección -dV/dt: provoca hinchazón, pérdida de capacidad y oxidación en los polos.",
+        "Falta de corte térmico (dT/dt): impide detener la carga si una celda defectuosa entra en fuga térmica."
+      ]
+    },
+    {
+      "heading": "El Límite del Delta-V: Por Qué las Cargas Demasiado Lentas Fallan en el Corte",
+      "level": 2,
+      "paragraphs": [
+        "Aunque parezca contradictorio, cargar una pila AA de 2500 mAh a una corriente minúscula (por ejemplo, 100 mA o menos) en un cargador inteligente puede ser contraproducente. A tasas inferiores a 0.2C, la reacción química final es tan lenta que la caída de voltaje -dV/dt prácticamente desaparece y la curva queda plana.",
+        "Si el cargador no detecta ese escalón negativo, podría no cortar a tiempo salvo que disponga de un temporizador secundario de seguridad o de sensores térmicos dT/dt por cada bahía. Por eso los cargadores avanzados cargan las pilas AA entre 500 mA y 1000 mA (y las AAA entre 250 mA y 500 mA): es el punto dulce donde la pila se mantiene templada y la señal -dV/dt es nítida."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist para Elegir un Cargador Inteligente con Corte -dV/dt Real",
+    "paragraphs": [
+      "Al revisar la ficha técnica de un cargador de pilas en Amazon, desconfía de los modelos que solo dicen 'cargador rápido con LED rojo/verde' sin mencionar canales independientes ni detección Delta-V. Un cargador verdaderamente inteligente siempre permite cargar una sola pila (1, 2, 3 o 4 unidades indistintamente) y muestra un indicador individual por cada ranura.",
+      "Busca en las especificaciones términos como '-dV/dt', 'Delta-V negativo', 'canales independientes' y 'protección por temperatura'. Si además utilizas baterías de alta capacidad (2500–2700 mAh) o varios formatos en casa, una pantalla LCD que indique voltaje y miliamperios cargados te permitirá detectar al instante cuándo una pila vieja ha llegado al final de su vida útil."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es normal que las pilas se calienten un poco justo antes de que corte el cargador -dV/dt?",
+      "answer": "Sí, es completamente normal que alcancen entre 38 °C y 45 °C (templadas al tacto) durante los últimos minutos de carga, ya que precisamente esa pequeña elevación térmica y recombinación interna es la que provoca la caída de voltaje -dV/dt. Lo peligroso es que quemen al tacto (más de 55 °C), señal de que el cargador no ha cortado."
+    },
+    {
+      "question": "¿Un cargador -dV/dt sirve para pilas recargables AA de litio de 1.5V?",
+      "answer": "No. Las pilas recargables AA de 1.5V basadas en litio (como Xtar o Tenavolts) llevan un circuito reductor interno que mantiene 1.5V constantes, por lo que no generan curva -dV/dt y necesitan su propio cargador específico de 5V o litio."
+    },
+    {
+      "question": "¿Por qué a veces un cargador inteligente corta a los 5 minutos de poner una pila vieja?",
+      "answer": "Ocurre por lo que se conoce como falso pico de voltaje inicial en pilas con alta resistencia interna o muy envejecidas. Algunos cargadores avanzados ignoran los primeros minutos de lectura para evitar este fallo; si persiste, suele indicar que la pila NiMH está dañada o necesita un ciclo de refresco."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cargadores-pilas-recargables-inteligentes",
+    "panasonic-eneloop-bq-cc55-cargador-analisis",
+    "xtar-vc4sl-cargador-analizador-usb-c-analisis",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

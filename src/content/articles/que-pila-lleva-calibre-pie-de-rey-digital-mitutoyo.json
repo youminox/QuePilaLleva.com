@@ -1,0 +1,199 @@
+{
+  "id": 182,
+  "slug": "que-pila-lleva-calibre-pie-de-rey-digital-mitutoyo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pilas-de-boton",
+  "title": "Qué Pila Lleva un Calibre o Pie de Rey Digital (Mitutoyo)",
+  "metaDescription": "Por qué la pantalla del calibre parpadea con LR44 alcalina y cómo resolverlo instalando SR44 (357) de óxido de plata 1.55V o CR2032.",
+  "primaryKeyword": "que pila lleva calibre pie de rey digital",
+  "secondaryKeywords": [
+    "equivalencia que pila lleva calibre pie de rey digital",
+    "pilas de boton guia",
+    "Energizer 357 SR44 Óxido de Plata",
+    "Renata 357 SR44"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a que pila lleva calibre pie de rey digital con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Energizer 357 SR44 Óxido de Plata",
+    "Renata 357 SR44"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Óxido de Plata 1.55V (SR44 / 357) o Litio 3V (CR2032)",
+    "nominalVoltage": "1.55V (SR44) / 3.0V (CR2032)",
+    "dimensionsMm": "11.6 × 5.4 mm (SR44) | 20.0 × 3.2 mm (CR2032)",
+    "equivalentCodes": "SR44 / 357 / 303 / SR44W / V357 (Evitar LR44 alcalina)",
+    "keyAlert": "No instales LR44 alcalina en calibres Mitutoyo: su caída progresiva de voltaje hace parpadear los dígitos y provoca errores de lectura"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-28",
+  "publishedAt": "2027-03-28",
+  "updatedAt": "2027-03-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1399,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La mayoría de calibres o pies de rey digitales profesionales (como los Mitutoyo Digimatic) llevan una pila de botón SR44 (código 357) de óxido de plata de 1.55V, nunca una LR44 alcalina aunque tengan el mismo tamaño. Algunos calibres modernos o genéricos de pantalla grande utilizan en su lugar una pila de litio CR2032 de 3V. Usar SR44 evita el parpadeo prematuro del LCD y previene fugas.",
+  "comparisonTable": {
+    "caption": "Equivalencias y diferencias críticas de pilas para calibre digital",
+    "headers": [
+      "Código",
+      "Química",
+      "Voltaje Nominal",
+      "Dimensiones (mm)",
+      "Rendimiento en Calibre"
+    ],
+    "rows": [
+      [
+        "SR44 / 357 / 303",
+        "Óxido de Plata",
+        "1.55V (curva plana)",
+        "11.6 × 5.4 mm",
+        "Óptimo: recomendado por Mitutoyo (2-3 años)"
+      ],
+      [
+        "LR44 / AG13 / A76",
+        "Alcalina",
+        "1.50V (caída rápida)",
+        "11.6 × 5.4 mm",
+        "Deficiente: parpadeo precoz y riesgo de fuga"
+      ],
+      [
+        "CR2032 / DL2032",
+        "Litio",
+        "3.00V (curva plana)",
+        "20.0 × 3.2 mm",
+        "Óptimo en calibres modernos con compartimento ancho"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Energizer 357 / 303 SR44 Óxido de Plata (1.55V)",
+      "badge": "Más Fiable para Mitutoyo",
+      "bestFor": "Calibres Mitutoyo, Starrett, Tesa y micrómetros digitales de precisión",
+      "chemistry": "Óxido de plata (Silver Oxide)",
+      "voltage": "1.55V",
+      "capacityOrLife": "175 mAh / Hasta 3 años en calibre estándar",
+      "priceRange": "5 € – 9 € / $6 – $10 (pack 3-5 uds)",
+      "keySpecs": [
+        "Voltaje estable de 1.55V durante más del 90% de su vida útil",
+        "Química libre de mercurio con sellado antifugas",
+        "Compatible con códigos 357, 303, SR44, SR44W y SR44SW",
+        "Baja autodescarga en almacenamiento prolongado"
+      ],
+      "pros": [
+        "Elimina el molesto parpadeo de la pantalla LCD típico de las LR44",
+        "Capacidad real superior (~175 mAh) frente a las alcalinas (~110 mAh)",
+        "Segura para la electrónica interna del sensor capacitivo"
+      ],
+      "cons": [
+        "Más cara por unidad que un blíster genérico de LR44",
+        "Asegúrate de comprobar que la fecha de caducidad esté vigente"
+      ],
+      "analysis": "La Energizer 357/303 de óxido de plata es el recambio más buscado por mecánicos, torneros e ingenieros para calibres digitales Mitutoyo. Su curva de descarga plana mantiene los 1.55V estables hasta prácticamente el agotamiento total, garantizando que el sensor capacitivo del pie de rey no pierda precisión ni muestre todos los dígitos parpadeando a los pocos meses de uso.",
+      "queryES": "Energizer 357 SR44 pila oxido de plata",
+      "queryUS": "Energizer 357 303 silver oxide battery SR44"
+    },
+    {
+      "name": "Renata 357 SR44W Óxido de Plata Suiza (1.55V)",
+      "badge": "Estándar de Precisión Suiza",
+      "bestFor": "Instrumentos de metrología de alta gama y uso intensivo en taller",
+      "chemistry": "Óxido de plata (Silver Oxide)",
+      "voltage": "1.55V",
+      "capacityOrLife": "165 mAh / Excelente estabilidad térmica",
+      "priceRange": "4 € – 8 € / $5 – $9",
+      "keySpecs": [
+        "Fabricación suiza con tolerancias dimensionales estrictas",
+        "Sellado hermético de alta resistencia contra exudación alcalina",
+        "Equivalente directo a SR44 / 357 / V357 / D357",
+        "Voltaje constante ideal para circuitos CMOS de bajo consumo"
+      ],
+      "pros": [
+        "Tasa de fugas prácticamente nula incluso tras años instalada",
+        "Contacto perfecto con las pletinas del portapilas del calibre",
+        "Larga vida útil en reposo sin sulfatarse"
+      ],
+      "cons": [
+        "Puede resultar menos común en supermercados físicos que en tiendas especializadas o Amazon",
+        "Precio ligeramente superior a marcas blancas"
+      ],
+      "analysis": "Renata fabrica sus celdas de óxido de plata en Suiza bajo estándares de relojería, lo que se traduce en una estanqueidad sobresaliente para proteger un calibre Mitutoyo que cuesta más de 150 euros. Si dejas el pie de rey guardado en un cajón durante meses, la Renata 357 evita la temida sulfatación que destruye los contactos metálicos.",
+      "queryES": "Renata 357 SR44 pila oxido de plata",
+      "queryUS": "Renata 357 SR44 silver oxide battery"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué el calibre parpadea con una pila LR44 aunque tenga el mismo tamaño",
+      "level": 2,
+      "paragraphs": [
+        "Es una situación muy frecuente: compras un blíster económico de pilas LR44 (también llamadas AG13 o A76) porque miden exactamente 11,6 × 5,4 mm, la instalas en tu calibre Mitutoyo y, a las pocas semanas o incluso días, la pantalla comienza a parpadear o muestra errores de lectura. El motivo no es que la pila esté defectuosa de fábrica, sino su química alcalina.",
+        "Las pilas alcalinas LR44 arrancan en 1.50V pero su voltaje cae en picado de forma lineal conforme se descargan. Los circuitos integrados de los calibres digitales profesionales están calibrados para trabajar cerca de 1.55V; cuando el voltaje desciende por debajo de 1.35V (lo cual ocurre muy pronto en una alcalina), el microcontrolador detecta tensión insuficiente y hace parpadear el LCD como aviso de batería baja."
+      ],
+      "bullets": [
+        "SR44 (Óxido de Plata): mantiene ~1.55V constantes durante casi toda su vida útil y cae bruscamente solo al final.",
+        "LR44 (Alcalina): pierde voltaje desde el primer día de uso y tiene menor capacidad real en miliamperios-hora.",
+        "Riesgo de fuga: las LR44 baratas tienden a exudar electrolito corrosivo si se dejan dentro del calibre olvidado."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Si tu calibre económico (tipo Lidl, Amazon o genérico de 15 euros) gasta la pila SR44 en menos de 2 meses incluso estando apagado, no es culpa de la pila: muchos calibres baratos solo apagan la pantalla LCD pero mantienen el circuito capacitivo consumiendo energía en reposo."
+      }
+    },
+    {
+      "heading": "Qué calibres llevan CR2032 de 3V en lugar de SR44",
+      "level": 2,
+      "paragraphs": [
+        "Aunque Mitutoyo, Starrett e Insize mantienen la pila SR44 (1.55V) en la gran mayoría de sus modelos clásicos por su tamaño compacto, muchos fabricantes modernos han migrado a la pila de botón de litio CR2032 de 3V. Es habitual encontrar compartimentos para CR2032 en calibres con pantallas LCD extragrandes, modelos con transmisión inalámbrica de datos o pies de rey digitales de gama media-alta recientes.",
+        "La ventaja de la CR2032 es doble: ofrece alrededor de 220-240 mAh a 3.0V con una curva de descarga muy plana y soporta mejor temperaturas frías de taller o garaje. Nunca intentes forzar dos SR44 en un hueco de CR2032 ni adaptadores caseros; verifica siempre el grabado en la tapa del compartimento antes de comprar."
+      ]
+    },
+    {
+      "heading": "Cómo identificar si tu pila es SR44 o LR44 y qué códigos equivalen",
+      "level": 2,
+      "paragraphs": [
+        "En el ámbito de la metrología, la nomenclatura suele generar confusión porque cada fabricante bautiza la misma celda de óxido de plata de 11,6 × 5,4 mm con un código distinto. Si lees en el manual de Mitutoyo 'SR44', puedes comprar sin ningún problema cualquier pila etiquetada como 357, 303, SR44W, SR44SW, V357, D357 o SG13.",
+        "La única letra que debes evitar si buscas máxima durabilidad en tu calibre digital es la 'L' inicial: LR44, L1154, AG13 o A76 corresponden siempre a química alcalina. Aunque encajan mecánicamente a la perfección, reducirán la autonomía y aumentarán el riesgo de sulfatación en la placa electrónica del pie de rey."
+      ]
+    },
+    {
+      "heading": "Buenas prácticas para alargar la batería de tu pie de rey",
+      "level": 2,
+      "paragraphs": [
+        "Antes de insertar la pila nueva, limpia los contactos metálicos internos del calibre con un bastoncillo ligeramente humedecido en alcohol isopropílico y evita tocar las dos caras planas de la SR44 con los dedos desnudos. La grasa natural de la piel aumenta la resistencia eléctrica de contacto y puede acelerar la corrosión superficial.",
+        "Además, acostúmbrate a cerrar las mordazas del calibre y apagarlo manualmente tras cada medición, y retira la pila si vas a guardar el instrumento en su estuche durante más de seis meses seguidos sin utilizarlo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué pila comprar según tu modelo de calibre digital",
+    "paragraphs": [
+      "Si posees un calibre profesional Mitutoyo Digimatic (series 500, Absolute AOS o similares), ve directamente a por una pila de óxido de plata 1.55V: Energizer 357/303 o Renata 357 SR44 son las opciones más fiables del mercado. Con una sola celda de calidad tendrás entre dos y tres años de funcionamiento estable sin parpadeos ni sustos en mitad de una medición crítica.",
+      "Si utilizas un calibre digital más reciente cuya tapa trasera indica '3V CR2032', elige pilas de litio de marcas contrastadas como Panasonic, Energizer o Duracell CR2032. Y si usas un pie de rey genérico de bajo coste que devora pilas incluso apagado, guarda siempre un blíster de repuesto y retira la pila cuando termines tu jornada en el taller para evitar que el consumo en reposo la vacíe en cuestión de semanas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre SR44W (357) y SR44SW (303) para un calibre?",
+      "answer": "Ambas son pilas de óxido de plata de 1.55V con las mismas dimensiones exactas (11.6 × 5.4 mm). La 357 (SR44W) está formulada para alto drenaje y la 303 (SR44SW) para bajo drenaje continuo. En un calibre digital ambas funcionan perfectamente, aunque Energizer suele fabricar una celda híbrida '357/303' válida para los dos usos."
+    },
+    {
+      "question": "¿Qué pasa si le pongo una pila LR44 a mi calibre Mitutoyo?",
+      "answer": "No se quemará ni sufrirá daños eléctricos inmediatos porque el voltaje inicial (1.50V) es seguro. Sin embargo, notarás que la pantalla empieza a parpadear mucho antes, la pila durará bastante menos y, si se agota dentro del calibre sin que te des cuenta, tiene muchas más probabilidades de sulfatarse y dañar los contactos."
+    },
+    {
+      "question": "¿Por qué mi calibre nuevo gasta la pila aunque esté apagado?",
+      "answer": "Los calibres económicos sin tecnología Absolute mantienen alimentado el sensor capacitivo de la regla incluso cuando la pantalla LCD está apagada, para recordar la posición del cero. Este consumo vampiro ronda los 10 a 20 microamperios y puede agotar una pila en 2 o 3 meses aunque no uses el calibre."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pilas-boton-cr2032-cr2025-cr2016",
+    "mejores-pilas-cr2032-compatibles-apple-airtag",
+    "panasonic-cr2032-3v-litio-blister-analisis",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

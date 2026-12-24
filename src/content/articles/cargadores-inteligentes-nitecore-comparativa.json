@@ -1,0 +1,262 @@
+{
+  "id": 183,
+  "slug": "cargadores-inteligentes-nitecore-comparativa",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "cargadores-de-pilas",
+  "title": "Cargadores Nitecore: Comparativa UMS4, UMS2, D4 y Ci4",
+  "metaDescription": "Guía de compra de cargadores inteligentes Nitecore para pilas NiMH AA/AAA y baterías de litio 18650/21700: diferencias de corriente y pantalla.",
+  "primaryKeyword": "cargadores nitecore comparativa modelos",
+  "secondaryKeywords": [
+    "cargadores nitecore comparativa modelos",
+    "cargadores de pilas amazon",
+    "Nitecore UMS4",
+    "Nitecore UMS2"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) en español orientada a cargadores nitecore comparativa modelos con productos reales de Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Nitecore UMS4",
+    "Nitecore UMS2",
+    "Nitecore D4 Digicharger",
+    "Nitecore Ci4 USB-C"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Universal: NiMH / NiCd (1.2V) + Li-ion / IMR / LiFePO4 (3.6V-3.7V)",
+    "nominalVoltage": "1.2V / 1.48V / 3.2V / 3.6V / 3.7V",
+    "dimensionsMm": "Carriles deslizantes de 30 mm a 77 mm (AAA hasta 21700 protegidas)",
+    "equivalentCodes": "AA / AAA / C / 18650 / 21700 / 14500 / 16340 / CR123A recargable",
+    "keyAlert": "La serie UMS alcanza carga rápida QC 2.0 (hasta 3A en un canal), mientras que el veterano D4 está limitado a 0.375A en 4 bahías"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-29",
+  "publishedAt": "2027-03-29",
+  "updatedAt": "2027-03-29",
+  "readTime": "10 min de lectura",
+  "wordCount": 2099,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Dentro del catálogo de Nitecore, el UMS4 es el cargador inteligente más equilibrado para quienes combinan pilas NiMH AA/AAA con baterías de litio 18650 y 21700 gracias a su pantalla LCD informativa y carga rápida de hasta 3A. Si solo cargas dos celdas a la vez elige el UMS2; si buscas simplicidad USB-C sin pantalla opta por el Ci4; y reserva el clásico D4 solo si prefieres enchufe de pared directo y cargas lentas.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de los cargadores inteligentes Nitecore UMS4, UMS2, D4 y Ci4",
+    "headers": [
+      "Modelo",
+      "Bahías",
+      "Corriente Máx. (1 / 4 bahías)",
+      "Puerto Entrada",
+      "Pantalla e Información"
+    ],
+    "rows": [
+      [
+        "Nitecore UMS4",
+        "4",
+        "3.0A / 1.0A (con QC 2.0)",
+        "Micro-USB (QC)",
+        "LCD completa: mAh, V, mΩ, tiempo"
+      ],
+      [
+        "Nitecore UMS2",
+        "2",
+        "3.0A / 2.0A (con QC 2.0)",
+        "Micro-USB (QC)",
+        "LCD completa: mAh, V, mΩ, tiempo"
+      ],
+      [
+        "Nitecore D4 Digicharger",
+        "4",
+        "0.75A / 0.375A",
+        "CA pared + 12V coche",
+        "LCD básica: V, mA, tiempo"
+      ],
+      [
+        "Nitecore Ci4",
+        "4",
+        "3.0A / 0.75A (con QC/PD)",
+        "USB-C",
+        "LEDs de estado (sin pantalla LCD)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Nitecore UMS4 Cargador Inteligente 4 Bahías",
+      "badge": "Mejor Modelo Global",
+      "bestFor": "Usuarios avanzados con linternas 21700, 18650 y pilas AA/AAA Eneloop",
+      "chemistry": "Li-ion, IMR, LiFePO4, NiMH, NiCd",
+      "voltage": "1.2V a 3.7V (detección automática + ajuste manual)",
+      "capacityOrLife": "Hasta 4,000 mA totales con adaptador Quick Charge 2.0",
+      "priceRange": "36 € – 46 € / $38 – $48",
+      "keySpecs": [
+        "4 canales independientes con pantalla LCD retroiluminada",
+        "Medición de resistencia interna (mΩ) y capacidad cargada (mAh)",
+        "Compatible con celdas largas 21700 protegidas con PCB",
+        "Modo de recuperación de baterías IMR sobredescargadas"
+      ],
+      "pros": [
+        "Potencia sobresaliente cuando se conecta a un adaptador QC 2.0/3.0",
+        "Muestra datos reales de salud de la batería como la resistencia interna",
+        "Carriles largos y suaves válidos desde AAA hasta 21700"
+      ],
+      "cons": [
+        "Sigue utilizando puerto Micro-USB en lugar de USB-C",
+        "No incluye adaptador de corriente QC en la caja (solo cable)"
+      ],
+      "analysis": "El Nitecore UMS4 es el buque insignia de cuatro bahías con pantalla de la marca. Su mayor salto respecto a generaciones anteriores radica en su potencia y en el diseño ampliado de sus carriles, capaces de alojar baterías 21700 largas con circuito de protección integrado sin forzar los muelles. Al conectarlo a un cargador de móvil compatible con Quick Charge (9V/2A), el UMS4 puede entregar hasta 3A en una sola bahía o 1A simultáneo en las cuatro, reduciendo drásticamente los tiempos de espera frente a cargadores lentos. Su pantalla LCD muestra voltaje en tiempo real, corriente aplicada, miliamperios-hora inyectados, tiempo transcurrido y resistencia interna aproximada en miliohmios, lo que permite detectar celdas envejecidas antes de que fallen. Además, permite ajustar manualmente la corriente de carga y el voltaje de corte para LiFePO4 (3.2V) o Li-ion de 4.35V.",
+      "queryES": "Nitecore UMS4 cargador inteligente",
+      "queryUS": "Nitecore UMS4 smart battery charger"
+    },
+    {
+      "name": "Nitecore UMS2 Cargador Rápido 2 Bahías",
+      "badge": "Mejor Compacto / Viaje",
+      "bestFor": "Quienes cargan 1 o 2 baterías de litio o pares de AA/AAA en viajes",
+      "chemistry": "Li-ion, IMR, LiFePO4, NiMH, NiCd",
+      "voltage": "1.2V a 3.7V",
+      "capacityOrLife": "Hasta 3,000 mA en 1 bahía / 2,000 mA en ambas",
+      "priceRange": "24 € – 32 € / $25 – $33",
+      "keySpecs": [
+        "2 bahías independientes con idéntica electrónica que el UMS4",
+        "Carga hasta 2A simultáneos en cada canal con entrada QC",
+        "Pantalla LCD detallada con diagnóstico de resistencia interna",
+        "Aletas de refrigeración traseras para disipar calor en carga rápida"
+      ],
+      "pros": [
+        "Más rápido por bahía cuando se cargan dos celdas grandes (2A × 2)",
+        "Ocupa la mitad de espacio en la mochila que un modelo de 4 ranuras",
+        "Admite baterías 20700 y 21700 sin problemas de longitud"
+      ],
+      "cons": [
+        "También emplea conector Micro-USB en vez de USB-C",
+        "Limitado si usas mandos o flashes que requieren 4 pilas AA a la vez"
+      ],
+      "analysis": "El Nitecore UMS2 comparte exactamente el mismo cerebro, pantalla LCD y algoritmo de carga que su hermano mayor UMS4, pero condensado en un chasis de dos bahías sumamente portátil. Esta configuración tiene una ventaja oculta: con un adaptador Quick Charge conectado, es capaz de entregar 2A completos en cada una de sus dos ranuras al mismo tiempo (4A totales), cargando dos baterías 21700 de 5000 mAh en aproximadamente tres horas. Para pilas NiMH AA o AAA, puedes bajar manualmente la corriente a 500 mA o 700 mA con un par de pulsaciones para cuidar la vida útil de tus Eneloop. Es el compañero ideal para fotógrafos, usuarios de linternas EDC y viajeros que no quieren cargar con un ladrillo de cuatro ranuras.",
+      "queryES": "Nitecore UMS2 cargador inteligente",
+      "queryUS": "Nitecore UMS2 smart battery charger"
+    },
+    {
+      "name": "Nitecore D4 Digicharger (Enchufe Pared)",
+      "badge": "Clásico para Enchufe Directo",
+      "bestFor": "Cargas nocturnas suaves de NiMH AA/AAA y 18650 sin usar puertos USB",
+      "chemistry": "Li-ion, IMR, LiFePO4, NiMH, NiCd",
+      "voltage": "1.2V a 3.7V",
+      "capacityOrLife": "750 mA (1-2 bahías) / 375 mA (3-4 bahías)",
+      "priceRange": "28 € – 38 € / $29 – $39",
+      "keySpecs": [
+        "Fuente de alimentación interna AC (cable directo a enchufe 220V/110V)",
+        "Entrada adicional de 12V DC para adaptador de mechero de coche",
+        "Modo de baja corriente optimizado para pilas pequeñas AAA o 10440",
+        "Pantalla LCD con lectura de voltaje, corriente y tiempo"
+      ],
+      "pros": [
+        "No depende de adaptadores USB externos; se enchufa directo a la pared",
+        "Carga muy suave (375 mA en 4 bahías) que genera mínimo calor en las pilas",
+        "Construcción muy probada y fiable durante años"
+      ],
+      "cons": [
+        "Extremadamente lento para baterías modernas de alta capacidad (18650/21700)",
+        "Las 21700 protegidas más largas no caben en sus carriles"
+      ],
+      "analysis": "El Nitecore D4 Digicharger es un veterano muy querido en Amazon, pero conviene conocer sus limitaciones frente a la serie UMS antes de comprarlo. Su principal punto a favor es que integra el transformador dentro de la carcasa, por lo que solo necesitas conectar el cable de corriente a la toma de pared sin buscar cargadores USB libres. Sin embargo, su potencia máxima es muy modesta: al ocupar las cuatro bahías, la corriente cae a apenas 375 mA por canal. Esto significa que cargar cuatro pilas AA de 2500 mAh o cuatro 18650 de 3500 mAh puede llevar entre 8 y 11 horas. Además, sus carriles no admiten celdas 21700 largas con protección. Sigue siendo una gran opción si priorizas la carga lenta nocturna y el enchufe directo.",
+      "queryES": "Nitecore D4 Digicharger cargador",
+      "queryUS": "Nitecore D4 Digicharger smart charger"
+    },
+    {
+      "name": "Nitecore Ci4 Cargador USB-C 4 Bahías",
+      "badge": "Mejor USB-C Económico",
+      "bestFor": "Quienes exigen puerto USB-C moderno y manejo automático sin menús",
+      "chemistry": "Li-ion, IMR, NiMH, NiCd",
+      "voltage": "1.2V y 3.6V/3.7V (automático)",
+      "capacityOrLife": "Hasta 3,000 mA en 1 bahía / 750 mA en 4 bahías (QC/PD)",
+      "priceRange": "24 € – 32 € / $25 – $33",
+      "keySpecs": [
+        "Entrada USB-C compatible con protocolos QC y Power Delivery (PD)",
+        "Indicadores LED de barra simples y claros sobre cada canal",
+        "Compatible con 21700 protegidas y pilas AA/AAA",
+        "Cuerpo ligero y minimalista sin botones ni ajustes complejos"
+      ],
+      "pros": [
+        "Puerto USB-C reversible compatible con cargadores de portátil y móvil actuales",
+        "Operación 100% automática: insertar las pilas y olvidarse",
+        "Excelente relación velocidad-precio frente al D4"
+      ],
+      "cons": [
+        "No tiene pantalla LCD ni muestra mAh cargados ni resistencia interna",
+        "No permite seleccionar voltaje manual para baterías LiFePO4 de 3.2V"
+      ],
+      "analysis": "El Nitecore Ci4 llega para cubrir la mayor carencia de los UMS4 y UMS2: incorpora finalmente un puerto USB-C compatible con adaptadores Quick Charge y Power Delivery. A cambio de mantener un precio contenido, prescinde de la pantalla LCD y de los botones de configuración manual, sustituyéndolos por un sistema de tres LEDs verdes y uno rojo sobre cada ranura que indican el porcentaje aproximado de carga y errores de polaridad. Es capaz de entregar hasta 3A en una sola bahía o 750 mA simultáneos en las cuatro, y sus carriles admiten sin problema baterías 21700 protegidas. Si no necesitas medir la resistencia interna de tus pilas y simplemente quieres un cargador USB-C rápido, seguro y automático para casa, el Ci4 es la compra más lógica.",
+      "queryES": "Nitecore Ci4 cargador USB-C",
+      "queryUS": "Nitecore Ci4 USB-C battery charger"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Diferencias clave de potencia: entrada QC/PD frente a 5V estándar",
+      "level": 2,
+      "paragraphs": [
+        "Un aspecto que sorprende a muchos compradores de los Nitecore UMS4, UMS2 y Ci4 es que la velocidad de carga depende directamente del adaptador de pared que utilices. Si los conectas a un puerto USB de ordenador antiguo o a un cargador básico de 5V/1A, la potencia total se reparte y la carga será lenta. Para desbloquear los 3.000 mA en una bahía o los 1.000 mA en cuatro canales del UMS4, es obligatorio usar un adaptador Quick Charge 2.0/3.0 (9V/2A).",
+        "El Nitecore Ci4 da un paso más allá al aceptar también cargadores USB-C Power Delivery (PD) modernos, como los de tablets y teléfonos actuales. En cambio, el Nitecore D4 tiene su propia fuente interna fija y nunca superará los 375 mA cuando llenes sus cuatro ranuras, sin importar a qué enchufe lo conectes."
+      ],
+      "bullets": [
+        "Con adaptador 5V/2A estándar: UMS4 entrega máx. 500 mA por canal en 4 bahías.",
+        "Con adaptador QC 2.0/3.0 (18W): UMS4 sube a 1.000 mA por canal en las 4 bahías simultáneamente.",
+        "Para pilas AAA NiMH: se recomienda mantener la corriente entre 300 mA y 500 mA para evitar sobrecalentamiento."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Si vas a cargar pilas NiMH AAA de 800 mAh en un UMS4 o UMS2, reduce manualmente la corriente a 300-500 mA en el menú de la pantalla. Cargar pilas AAA a 1A o más puede disparar falsos cortes de carga por temperatura."
+      }
+    },
+    {
+      "heading": "Compatibilidad con baterías largas 21700 protegidas vs AA/AAA",
+      "level": 2,
+      "paragraphs": [
+        "El mercado de linternas y equipos electrónicos ha evolucionado desde las clásicas 18650 (65 mm) hacia las celdas 21700 (70 mm sin protección y hasta 76-77 mm cuando incluyen circuito PCB y puerto USB integrado). Mientras que el veterano Nitecore D4 tiene un recorrido máximo de unos 70 mm y deja fuera a las 21700 protegidas, tanto el UMS4, como el UMS2 y el Ci4 fueron rediseñados con carriles extralargos.",
+        "En la parte inferior del espectro, todos estos modelos sujetan con firmeza pilas cortas como las AAA (44,5 mm), las 14500 y las 16340 (RCR123A). Gracias a la detección automática por voltaje, identifican al instante si has insertado una pila NiMH de 1.2V o una batería de litio de 3.7V, aplicando el algoritmo de corte adecuado (-dV/dt para NiMH y CC/CV hasta 4.20V para litio)."
+      ]
+    },
+    {
+      "heading": "Pantalla LCD de diagnóstico vs indicadores LED simples",
+      "level": 2,
+      "paragraphs": [
+        "La pantalla LCD de la serie UMS no es un mero adorno estético. Ofrece datos de diagnóstico reales: al insertar una pila, calcula la resistencia interna en miliohmios (mΩ) y clasifica la celda como 'Good' o 'Poor'. Una pila NiMH AA nueva suele rondar entre 30 y 80 mΩ; cuando supera los 200-300 mΩ, significa que ha perdido capacidad de entregar corriente alta y conviene jubilarla o relegarla a un reloj de pared.",
+        "El Nitecore Ci4 prescinde de esta pantalla para abaratar costes y simplificar la experiencia de uso. Si solo quieres saber cuándo han terminado de cargarse las pilas del mando o del teclado, sus LEDs verdes son más que suficientes y evitan distracciones luminosas en el dormitorio por la noche."
+      ]
+    },
+    {
+      "heading": "Puerto Micro-USB en UMS frente al USB-C del Ci4",
+      "level": 2,
+      "paragraphs": [
+        "El único punto criticable de los excelentes UMS4 y UMS2 en la actualidad es que Nitecore mantuvo el puerto Micro-USB en su chasis. Aunque el cargador incluye su propio cable, obliga a conservar un cable adicional en tu escritorio o mochila si todos tus demás dispositivos ya utilizan USB-C.",
+        "El Nitecore Ci4 corrige esto con un puerto USB-C estándar muy robusto. Si para ti la comodidad de usar el mismo cable de tu teléfono o portátil pesa más que tener pantalla LCD con lectura de mAh, el Ci4 será mucho más práctico en el día a día."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué cargador Nitecore comprar según tu perfil de uso",
+    "paragraphs": [
+      "Elegir entre los cuatro modelos de Nitecore es sencillo si tienes claro cuántas pilas cargas a la vez y qué nivel de control necesitas. El Nitecore UMS4 es el ganador indiscutible para el entusiasta de la electrónica, el usuario de linternas potentes y quien quiere monitorear la salud real (resistencia interna y mAh) de sus pilas AA/AAA y baterías 18650/21700. Si rara vez cargas más de dos baterías simultáneamente y valoras ahorrar espacio en la mochila, el UMS2 te da exactamente las mismas funciones y mayor velocidad por bahía en formato compacto.",
+      "Por otro lado, si estás cansado de los cables Micro-USB y prefieres un cargador moderno USB-C donde solo tengas que colocar las pilas y esperar a que los LEDs queden fijos en verde, el Nitecore Ci4 es la opción más inteligente y económica. Reserva el Nitecore D4 Digicharger únicamente si quieres conectarlo directo a un enchufe de pared sin depender de adaptadores USB y no te importa dejar las pilas cargando suavemente durante toda la noche."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los cargadores Nitecore pueden medir la capacidad real de una pila descargándola?",
+      "answer": "No. Los modelos UMS4, UMS2 y D4 miden únicamente los miliamperios-hora (mAh) que inyectan desde que introduces la pila hasta que completan la carga, lo cual sirve como referencia aproximada si la pila estaba vacía. Si necesitas un test real de descarga (CAP Test) para medir capacidad exacta, deberás optar por rivales como el XTAR VC4SL o el Opus BT-C3100."
+    },
+    {
+      "question": "¿Puedo mezclar pilas NiMH AA y baterías de litio 18650 al mismo tiempo en un Nitecore?",
+      "answer": "Sí, totalmente. Todas las bahías de los cargadores Nitecore UMS4, UMS2, D4 y Ci4 son independientes a nivel de circuito. Puedes cargar una pila AAA NiMH de 1.2V en la ranura 1 y una batería 21700 de litio de 3.7V en la ranura 2 simultáneamente sin riesgo alguno."
+    },
+    {
+      "question": "¿Incluyen adaptador de pared los modelos UMS4, UMS2 y Ci4?",
+      "answer": "Por norma general, los paquetes estándar de Nitecore para UMS4, UMS2 y Ci4 incluyen únicamente el cargador y el cable USB, sin el enchufe de pared. Puedes utilizar cualquier cargador de móvil de buena calidad, preferiblemente compatible con Quick Charge 2.0/3.0 (o USB-C PD en el Ci4) para obtener la máxima velocidad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cargadores-pilas-recargables-inteligentes",
+    "panasonic-eneloop-bq-cc55-cargador-analisis",
+    "xtar-vc4sl-cargador-analizador-usb-c-analisis",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

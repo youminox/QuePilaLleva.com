@@ -1,0 +1,199 @@
+{
+  "id": 196,
+  "slug": "como-viajar-avion-pilas-alcalinas-litio-normativa-iata",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "equivalencias-tecnologia-pilas",
+  "title": "Viajar en Avión con Pilas y Baterías: Normativa IATA",
+  "metaDescription": "Qué pilas AA, botón CR2032, recargables NiMH y baterías de litio deben ir obligatoriamente en equipaje de mano y cómo proteger sus polos.",
+  "primaryKeyword": "viajar avion pilas alcalinas litio equipaje mano",
+  "secondaryKeywords": [
+    "equivalencia viajar avion pilas alcalinas litio equipaje mano",
+    "equivalencias tecnologia pilas guia",
+    "Kiwifotos Estuche Pilas Viaje",
+    "Paleblue Earth AA USB-C"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a viajar avion pilas alcalinas litio equipaje mano con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Kiwifotos Estuche Pilas Viaje",
+    "Paleblue Earth AA USB-C"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Todas las químicas (Alcalina, NiMH, Litio primario, Li-ion / Powerbanks)",
+    "nominalVoltage": "1.2V – 3.7V (Límite IATA estándar: 100 Wh en baterías de litio)",
+    "dimensionsMm": "Estuches protectores aislantes para AA, AAA, CR2032, 18650",
+    "equivalentCodes": "Reglamentación IATA DGR (Mercancías Peligrosas) / FAA / AESA",
+    "keyAlert": "TODA batería o pila de litio suelta (incluidas CR2032, 18650, AA Li-ion USB-C y powerbanks) tiene PROHIBIDO ir en la maleta facturada; debe viajar en equipaje de mano con los polos protegidos."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-07",
+  "publishedAt": "2027-04-07",
+  "updatedAt": "2027-04-07",
+  "readTime": "7 min de lectura",
+  "wordCount": 1408,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Según la normativa internacional IATA, las pilas alcalinas (AA, AAA) y recargables NiMH pueden viajar tanto en cabina como facturadas si están protegidas contra cortocircuitos. En cambio, todas las pilas y baterías de litio sueltas (CR2032, AA/AAA de litio, 18650, baterías de cámara o powerbanks de hasta 100 Wh) deben ir obligatoriamente en el equipaje de mano, nunca en bodega, y en estuches individuales o blíster original.",
+  "comparisonTable": {
+    "caption": "Normativa IATA de transporte aéreo según tipo de pila o batería",
+    "headers": [
+      "Tipo de Pila / Batería",
+      "Equipaje de Mano (Cabina)",
+      "Equipaje Facturado (Bodega)",
+      "Límite y Requisito Obligatorio"
+    ],
+    "rows": [
+      [
+        "Alcalinas AA / AAA / C / D / 9V",
+        "Sí permitido",
+        "Sí permitido",
+        "Protegidas contra cortocircuito (en estuche o blíster)"
+      ],
+      [
+        "Recargables NiMH (Eneloop AA/AAA)",
+        "Sí permitido",
+        "Sí permitido",
+        "Polos aislados; recomendadas en cabina por seguridad"
+      ],
+      [
+        "Botón Litio (CR2032, CR2025, CR123A)",
+        "Sí permitido",
+        "PROHIBIDO sueltas (solo puestas en aparato)",
+        "Máximo 2 g de contenido de litio por pila (cumplen todas)"
+      ],
+      [
+        "AA / AAA Litio Recargable USB-C (Paleblue, XTAR)",
+        "Sí permitido",
+        "PROHIBIDO sueltas",
+        "Son Li-ion: siempre en cabina y en estuche aislante"
+      ],
+      [
+        "Baterías Cámara / Dron / Powerbank (Li-ion)",
+        "Sí permitido",
+        "PROHIBIDO sueltas",
+        "Hasta 100 Wh libre; 100–160 Wh máx. 2 uds con permiso aerolínea"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Kiwifotos Estuche Organizador Rígido de Pilas para Viaje",
+      "badge": "Cumplimiento IATA Seguro",
+      "bestFor": "Fotógrafos, viajeros frecuentes y familias que llevan pilas AA, AAA, CR2032 o 18650 en la mochila de cabina",
+      "chemistry": "Policarbonato rígido + espuma EVA aislante",
+      "voltage": "Compatible con cualquier formato (AA, AAA, CR2032, 9V, baterías de cámara)",
+      "capacityOrLife": "Capacidad modular según versión (ej. 12-24 pilas + ranuras botón)",
+      "priceRange": "12 € – 19 € / $12 – $18",
+      "keySpecs": [
+        "Alojamientos individuales que impiden que los polos se toquen entre sí",
+        "Junta de silicona resistente a salpicaduras y golpes",
+        "Espuma interior antichoque para proteger celdas de litio",
+        "Compacto para pasar sin problemas por el escáner del aeropuerto"
+      ],
+      "pros": [
+        "Cumple al 100% con la exigencia de protección contra cortocircuitos de IATA",
+        "Evita que monedas, llaves o cables toquen los bornes de una pila de 9V o litio",
+        "Permite llevar pilas nuevas y usadas separadas y ordenadas"
+      ],
+      "cons": [
+        "Ocupa algo más de volumen que llevar las pilas en bolsas sueltas (que están prohibidas)",
+        "Hay que elegir la referencia exacta según tus formatos (AA/AAA o botón)"
+      ],
+      "analysis": "La causa número uno de problemas en los controles de seguridad aeroportuarios al llevar pilas no es la cantidad, sino llevarlas sueltas dentro de un bolsillo junto a llaves, monedas o cremalleras metálicas. Un estuche rígido como el Kiwifotos aísla cada celda en su propio compartimento de espuma EVA, cumpliendo a rajatabla la regla de protección de polos de la IATA y evitando sustos con pilas de 9V o celdas de litio.",
+      "queryES": "Kiwifotos estuche pilas viaje",
+      "queryUS": "Kiwifotos battery storage case travel"
+    },
+    {
+      "name": "Paleblue Earth AA Recargables Li-ion USB-C (con Estuche)",
+      "badge": "Prácticas para Viajar sin Cargador",
+      "bestFor": "Viajeros ligeros que usan linternas, ratones o grabadoras AA y no quieren cargar con un cargador de pared extra",
+      "chemistry": "Litio-ion 1.5V regulado con puerto USB-C integrado",
+      "voltage": "1.5V constantes",
+      "capacityOrLife": "1700 mAh (2550 mWh), más de 1000 ciclos",
+      "priceRange": "28 € – 36 € (pack 4 uds + cable 4en1 + estuche) / $29 – $35",
+      "keySpecs": [
+        "Carga directa mediante cable USB-C cuádruple incluido",
+        "Incluye estuche rígido de transporte válido para cabina",
+        "Peso muy ligero frente a las NiMH tradicionales",
+        "Indicador LED de carga integrado en cada pila"
+      ],
+      "pros": [
+        "Ahorras llevar un cargador dedicado de pilas en la maleta de mano",
+        "Al ser Li-ion (< 3 Wh cada una) cumplen de sobra el límite de 100 Wh",
+        "Mantienen 1.5V estables en micrófonos o mandos de viaje"
+      ],
+      "cons": [
+        "Al ser de litio, tienes prohibido meterlas sueltas en la maleta facturada",
+        "Menor capacidad bruta que unas Eneloop Pro en flashes de alta potencia"
+      ],
+      "analysis": "Las Paleblue Earth AA USB-C son una solución muy cómoda para viajar con equipaje de mano reducido: las recargas directamente con el mismo cable o cargador del móvil desde el asiento del avión o en el hotel. Eso sí, recuerda siempre que, a diferencia de unas Eneloop NiMH, estas pilas contienen ion-litio, por lo que deben viajar obligatoriamente contigo en cabina dentro de su estuche protector.",
+      "queryES": "Paleblue Earth AA USB-C",
+      "queryUS": "Paleblue Earth AA USB-C rechargeable batteries"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "La Regla Fundamental: Cabina vs. Bodega en la Normativa IATA",
+      "level": 2,
+      "paragraphs": [
+        "La Asociación de Transporte Aéreo Internacional (IATA) divide las pilas y baterías en dos grandes bloques según su riesgo térmico en caso de cortocircuito o perforación. Las baterías de litio sueltas (tanto las no recargables de metal-litio como CR2032, CR123A o Energizer Ultimate Lithium L91, como las recargables Li-ion de cámaras, drones, portátiles, powerbanks o AA USB-C) tienen terminantemente prohibido viajar en el equipaje facturado.",
+        "El motivo es de pura seguridad aérea: en la bodega presurizada no hay tripulación que pueda detectar y extinguir un posible embalamiento térmico con extintores o agua. En la cabina, en cambio, la tripulación puede actuar en segundos. Si llevas dispositivos con batería integrada (un portátil, un AirTag con su CR2032 puesta o una linterna con pila dentro), pueden ir facturados si el aparato está completamente apagado y protegido contra encendido accidental, aunque siempre es más seguro llevarlos en cabina."
+      ],
+      "callout": {
+        "label": "Regla de Oro en el Aeropuerto",
+        "text": "Si una pila dice 'Lithium' o 'Li-ion' y no está instalada dentro de un aparato, va SIEMPRE en tu mochila de equipaje de mano, nunca en la maleta que facturas."
+      }
+    },
+    {
+      "heading": "Cómo Calcular el Límite de 100 Wh en Baterías de Litio",
+      "level": 2,
+      "paragraphs": [
+        "El límite estándar de la IATA sin necesidad de autorización previa de la aerolínea es de 100 vatios-hora (Wh) por batería, con un límite habitual de hasta 15 dispositivos electrónicos portátiles y 20 baterías de repuesto razonables para uso personal. Las pilas domésticas pequeñas están muy lejos de ese techo: una pila CR2032 tiene apenas 0.66 Wh, una AA de litio unos 2.5–4.5 Wh y una celda 18650 unos 11–13 Wh.",
+        "Para comprobar tus baterías de cámara, dron o powerbanks, multiplica los voltios (V) por los amperios-hora (Ah), o divide los mWh entre 1000. Por ejemplo, un powerbank de 20.000 mAh a 3.7V equivale a 74 Wh (20 Ah × 3.7V), por lo que pasa sin problema el control. Solo las baterías de portátiles workstation antiguos o drones pesados que superan los 100 Wh (hasta 160 Wh máximo) requieren aprobación expresa de la aerolínea antes de volar."
+      ]
+    },
+    {
+      "heading": "Cómo Proteger los Polos Contra Cortocircuitos en el Control",
+      "level": 2,
+      "paragraphs": [
+        "Aunque cumplas con los vatios-hora y lleves las pilas en cabina, los agentes de seguridad pueden requisar cualquier pila suelta cuyos terminales queden expuestos. Una simple pila de 9V (6LR61) tiene el polo positivo y el negativo separados por apenas unos milímetros en la misma cara superior: si roza con una llave o moneda en tu mochila, puede ponerse al rojo vivo en segundos.",
+        "Para cumplir la normativa sin gastar dinero extra si no tienes un estuche rígido como el Kiwifotos, existen tres métodos válidos: mantener las pilas nuevas dentro de su blíster original sin abrir, colocar un trozo de cinta aislante o esparadrapo sobre los polos metálicos de cada batería, o guardar cada pila en una bolsita de plástico individual con cierre zip."
+      ],
+      "bullets": [
+        "Pilas de 9V: protege siempre sus dos bornes superiores con su capuchón plástico o cinta aislante.",
+        "Pilas de botón CR2032: déjalas en su blíster individual o en un pastillero plástico separado; nunca varias sueltas en la misma bolsa."
+      ]
+    },
+    {
+      "heading": "Qué Pasa con las Alcalinas, NiMH y Llaves de Coche en el Avión",
+      "level": 2,
+      "paragraphs": [
+        "Las pilas alcalinas convencionales (AA, AAA, C, D) y las recargables de níquel-hidruro metálico (NiMH como Panasonic Eneloop) no contienen litio y se consideran seguras tanto en equipaje de mano como en bodega, siempre que sus polos estén protegidos para evitar que se calienten si se tocan entre sí.",
+        "En cuanto a aparatos pequeños como llaves de coche, audífonos, relojes o localizadores Apple AirTag con pilas de botón ya instaladas dentro, pueden viajar sin restricción tanto contigo como en la maleta facturada. Eso sí, si llevas pilas de botón CR2032 de repuesto en blíster, mételas siempre en tu bolso de mano para cumplir estrictamente con la normativa de litio suelto."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo llevar pilas AA normales o recargables Eneloop en la maleta facturada?",
+      "answer": "Sí. Tanto las pilas alcalinas AA/AAA como las recargables NiMH (Eneloop) están permitidas por la IATA en el equipaje facturado, siempre que vayan en su envase original o en un estuche rígido donde no puedan hacer cortocircuito."
+    },
+    {
+      "question": "¿Cuántas pilas de botón CR2032 o baterías de cámara puedo llevar en el equipaje de mano?",
+      "answer": "La normativa IATA permite llevar pilas de botón de litio y baterías de repuesto de menos de 100 Wh para uso personal razonable (la mayoría de aerolíneas fijan un máximo práctico de hasta 15–20 baterías de repuesto en cabina) siempre que estén aisladas individualmente."
+    },
+    {
+      "question": "¿Por qué me pueden quitar una pila de 9V o una 18650 en el control de seguridad?",
+      "answer": "Casi siempre ocurre por llevarlas sueltas en un bolsillo sin proteger los bornes metálicos, o por intentar facturarlas en bodega cuando son de litio. Si las llevas en equipaje de mano dentro de un estuche separador o con cinta aislante sobre los contactos, pasan el escáner sin inconvenientes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-organizadores-adaptadores-kits-pilas",
+    "tabla-equivalencias-pilas-boton-fabricantes",
+    "equivalencia-pila-lr44-ag13-a76-sr44-357",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "id": 140,
+  "slug": "por-que-se-sulfatan-pilas-alcalinas-como-evitarlo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "equivalencias-tecnologia-pilas",
+  "title": "Por Qué se Sulfatan las Pilas Alcalinas y Cómo Evitarlo",
+  "metaDescription": "Qué provoca la fuga de gas hidrógeno y polvo blanco corrosivo dentro de tus aparatos y qué 3 químicas eliminan prácticamente ese riesgo.",
+  "primaryKeyword": "por que se sulfatan las pilas alcalinas",
+  "secondaryKeywords": [
+    "equivalencia por que se sulfatan las pilas alcalinas",
+    "equivalencias tecnologia pilas guia",
+    "Energizer Ultimate Lithium AA",
+    "Panasonic Eneloop AA"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a por que se sulfatan las pilas alcalinas con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Energizer Ultimate Lithium AA",
+    "Panasonic Eneloop AA"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Alcalina (riesgo alto) vs NiMH / Litio 1.5V (riesgo mínimo)",
+    "nominalVoltage": "1.5V (Alcalina / Litio) / 1.2V (NiMH)",
+    "dimensionsMm": "AA (14.5×50.5 mm), AAA (10.5×44.5 mm), C, D y LR44",
+    "equivalentCodes": "LR6 / LR03 / LR14 / LR20 / LR44",
+    "keyAlert": "El polvo blanco de una pila sulfatada es carbonato de potasio alcalino (no ácido); neutralízalo con vinagre blanco o zumo de limón usando guantes."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-28",
+  "publishedAt": "2027-02-28",
+  "updatedAt": "2027-02-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1311,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las pilas alcalinas se sulfatan porque, al descargarse o envejecer, la reacción interna entre el zinc y el electrolito de hidróxido de potasio genera gas hidrógeno que aumenta la presión hasta romper el sello de seguridad. Al salir al exterior, el hidróxido de potasio reacciona con el dióxido de carbono del aire formando un polvo blanco cristalino muy corrosivo para los contactos metálicos. Para evitarlo en aparatos valiosos, usa pilas de litio 1.5V, recargables NiMH (Eneloop) o de óxido de plata en formato botón.",
+  "comparisonTable": {
+    "caption": "Riesgo real de fuga y sulfatación según la química de la pila",
+    "headers": [
+      "Química de Pila",
+      "Riesgo de Sulfatación",
+      "Causa Química Principal",
+      "Dónde Conviene Evitarla",
+      "Alternativa Segura"
+    ],
+    "rows": [
+      [
+        "Alcalina (LR6, LR03, LR44)",
+        "Alto (especialmente agotadas o por calor)",
+        "Presión de gas hidrógeno por corrosión del zinc",
+        "Mandos caros, cámaras vintage, termómetros, teclados",
+        "Litio 1.5V, NiMH Eneloop u Óxido de Plata"
+      ],
+      [
+        "Salina / Zinc-Carbón (R6, R03)",
+        "Muy Alto",
+        "El propio cilindro de zinc se consume como ánodo y se perfora",
+        "Cualquier aparato electrónico (solo para relojes de pared baratos)",
+        "Alcalina de marca o NiMH"
+      ],
+      [
+        "NiMH Baja Autodescarga (Eneloop)",
+        "Muy Bajo",
+        "Cuerpo metálico sellado con válvula reversible; sin KOH libre líquido",
+        "Prácticamente segura en cualquier equipo",
+        "Segura para uso doméstico general"
+      ],
+      [
+        "Litio 1.5V (Energizer L91 / FR6)",
+        "Casi Nulo",
+        "Electrolito orgánico anhidro y sellado hermético láser",
+        "Ninguna restricción de fuga",
+        "La opción más segura para guardar años"
+      ],
+      [
+        "Óxido de Plata (SR41, SR626SW)",
+        "Muy Bajo",
+        "Química estable y sellado de precisión relojero",
+        "Ninguna",
+        "Sustituto directo de LR41 / LR44 / LR626"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Energizer Ultimate Lithium AA (L91 / FR6 1.5V)",
+      "badge": "Máxima Seguridad Antifugas",
+      "bestFor": "Equipos caros, cámaras antiguas, mandos de aire acondicionado y dispositivos guardados meses",
+      "chemistry": "Litio / Disulfuro de Hierro (Li/FeS2)",
+      "voltage": "1.5V",
+      "capacityOrLife": "~3000 mAh / 20 años de conservación",
+      "priceRange": "9 € – 14 € / $10 – $15 (pack de 4)",
+      "keySpecs": [
+        "Construcción sellada resistente a fugas",
+        "No contiene electrolito acuoso corrosivo de hidróxido de potasio",
+        "Mantiene su integridad hasta 20 años en almacenamiento",
+        "Operativa de -40 °C a +60 °C"
+      ],
+      "pros": [
+        "Elimina prácticamente el riesgo de arruinar placas base por sulfatación",
+        "Ideal para aparatos de temporada (luces navideñas, sensores, linternas)",
+        "Mayor autonomía que cualquier alcalina"
+      ],
+      "cons": [
+        "No es recargable",
+        "Precio más alto que una pila alcalina estándar"
+      ],
+      "analysis": "Si tienes un mando a distancia difícil de reemplazar, un multímetro, una cámara clásica o un termostato caro, instalar pilas Energizer Ultimate Lithium es el mejor seguro de vida para la electrónica. Al carecer de electrolito acuoso alcalino y contar con un sellado hermético, no sufren la clásica explosión lenta de polvo blanco cuando se agotan.",
+      "queryES": "Energizer Ultimate Lithium AA",
+      "queryUS": "Energizer Ultimate Lithium AA batteries"
+    },
+    {
+      "name": "Panasonic Eneloop AA (2000 mAh NiMH)",
+      "badge": "Solución Recargable Segura Para el Hogar",
+      "bestFor": "Mandos de TV, teclados, juguetes, básculas y relojes de pared de uso diario",
+      "chemistry": "Níquel-Metal Hidruro (NiMH)",
+      "voltage": "1.2V",
+      "capacityOrLife": "2000 mAh / hasta 2100 ciclos",
+      "priceRange": "12 € – 18 € / $14 – $20 (pack de 4)",
+      "keySpecs": [
+        "Sellado metálico robusto sin fugas espontáneas en uso normal",
+        "Mantiene el 70% de carga tras 10 años en reposo",
+        "Ahorra cientos de pilas alcalinas desechables",
+        "Control de calidad japonés"
+      ],
+      "pros": [
+        "Prácticamente inmune a la sulfatación si se usa y recarga con normalidad",
+        "Muy económica por ciclo de uso",
+        "Protege juguetes y mandos que pasan meses con las pilas puestas"
+      ],
+      "cons": [
+        "Requiere cargador NiMH",
+        "Voltaje de 1.2V frente a 1.5V"
+      ],
+      "analysis": "Las Panasonic Eneloop blancas son la forma más económica y ecológica de erradicar la sulfatación en casa. A diferencia de las pilas alcalinas que se vuelven inestables en cuanto bajan de 1.1V, las NiMH pueden descargarse y recargarse cientos de veces sin exudar cristales corrosivos sobre los muelles del portapilas.",
+      "queryES": "Panasonic Eneloop AA 2000 mAh",
+      "queryUS": "Panasonic Eneloop AA batteries"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "La química exacta de la sulfatación: por qué aparece ese polvo blanco",
+      "level": 2,
+      "paragraphs": [
+        "Aunque popularmente decimos que la pila se ha 'sulfatado' o que ha soltado 'ácido', químicamente ocurre lo contrario en una pila alcalina: el líquido que escapa es una base muy cáustica (hidróxido de potasio, KOH). A medida que la pila se descarga —o incluso lentamente mientras está guardada— el zinc del interior reacciona con el agua del electrolito liberando pequeñas cantidades de gas hidrógeno.",
+        "Cuando la pila se queda completamente vacía dentro de un aparato o se expone al calor, esa presión de hidrógeno rompe la junta de nailon o el respiradero de seguridad en la base negativa. El hidróxido de potasio sale al exterior, reacciona con el CO2 del aire y cristaliza formando ese característico polvo blanco (carbonato de potasio) que corroe el cobre, el níquel y las pistas de circuito impreso."
+      ],
+      "callout": {
+        "label": "Las 4 causas que aceleran una fuga",
+        "text": "1) Dejar pilas agotadas dentro del aparato durante meses. 2) Mezclar pilas nuevas con gastadas (provoca inversión de polaridad y gas rápido). 3) Guardar aparatos en lugares calurosos (>30 °C). 4) Usar pilas alcalinas de muy bajo coste con sellado deficiente."
+      }
+    },
+    {
+      "heading": "Las 3 químicas que eliminan prácticamente el riesgo de fugas",
+      "level": 2,
+      "paragraphs": [
+        "Si quieres proteger tus dispositivos, la estrategia más efectiva es dejar de usar pilas alcalinas (y sobre todo pilas salinas baratas) en cualquier aparato de valor o de uso esporádico. Hoy existen tres alternativas químicas mucho más seguras:",
+        "En primer lugar, las pilas de litio 1.5V primarias (como Energizer Ultimate Lithium AA/AAA) utilizan un electrolito orgánico no corrosivo y un cierre hermético de alta presión. En segundo lugar, las recargables NiMH de baja autodescarga (como Panasonic Eneloop) cuentan con carcasa metálica sellada y válvula reversible. Y en tercer lugar, para pilas de botón pequeñas (como LR41 o LR44), sus equivalentes de óxido de plata (SR41 o SR44) ofrecen una estanqueidad muy superior."
+      ],
+      "bullets": [
+        "Para mandos, teclados y juguetes: Panasonic Eneloop NiMH.",
+        "Para equipos caros, cámaras, GPS o emergencias: Energizer Ultimate Lithium 1.5V.",
+        "Para termómetros clínicos o relojes: Óxido de plata (SR) en lugar de alcalina (LR)."
+      ]
+    },
+    {
+      "heading": "Cómo limpiar paso a paso una pila sulfatada sin dañar el aparato",
+      "level": 2,
+      "paragraphs": [
+        "Si abres un mando o juguete y encuentras el polvo blanco pegado a los muelles, ponte unos guantes finos y evita tocarte los ojos. Como el residuo es alcalino, el truco químico para neutralizarlo al instante es aplicar un ácido doméstico suave: vinagre blanco de limpieza o zumo de limón.",
+        "Saca las pilas dañadas (y deséchalas en un punto limpio de reciclaje, nunca en la basura normal), moja un bastoncillo de algodón en vinagre blanco y frota suavemente los contactos oxidados; verás una ligera efervescencia mientras se disuelve el carbonato de potasio. Después, limpia los restos con otro bastoncillo humedecido en alcohol isopropílico para eliminar la humedad y deja secar bien antes de poner pilas nuevas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Hábitos sencillos para no volver a perder un aparato por sulfatación",
+    "paragraphs": [
+      "Adopta una regla doméstica simple: si vas a guardar un juguete, un árbol de Navidad con luces, una cámara o un ventilador portátil hasta la temporada siguiente, retira siempre las pilas alcalinas antes de meterlo en la caja. Hacerlo lleva diez segundos y salva el 100% de las placas electrónicas.",
+      "Para los aparatos que están funcionando todo el año con bajo consumo —como mandos de aire acondicionado, básculas de baño o teclados inalámbricos—, sustituye las alcalinas por Panasonic Eneloop o Energizer Ultimate Lithium. Aunque la inversión inicial sea algo mayor, evitarás tener que comprar un mando nuevo de 40 euros por culpa de una pila sulfatada de 50 céntimos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es tóxico el polvo blanco de una pila sulfatada?",
+      "answer": "Es un compuesto cáustico (carbonato de potasio e hidróxido de potasio) que puede irritar seriamente la piel, las mucosas y los ojos al contacto. No desprende gases mortales en cantidades domésticas, pero conviene usar guantes, evitar inhalar el polvo y lavarse bien las manos al terminar de limpiar."
+    },
+    {
+      "question": "¿Las pilas Duracell o Energizer alcalinas también se sulfatan?",
+      "answer": "Sí. Aunque las marcas líderes tienen mejores sellados y válvulas que las pilas genéricas de bazar, todas las pilas alcalinas comparten la misma química de zinc y KOH. Si se dejan agotadas dentro de un aparato durante meses o se mezclan con pilas nuevas, acabarán fugando igualmente."
+    },
+    {
+      "question": "¿Se puede salvar un aparato si el líquido de la pila entró en la placa electrónica?",
+      "answer": "Si la fuga acaba de empezar y solo afecta a los muelles del portapilas, limpiando con vinagre y alcohol isopropílico suele recuperarse sin problemas. Si el líquido alcalino penetró por los cables hasta la placa verde y disolvió las pistas de cobre, puede requerir resoldar puentes o sustituir el equipo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-organizadores-adaptadores-kits-pilas",
+    "tabla-equivalencias-pilas-boton-fabricantes",
+    "equivalencia-pila-lr44-ag13-a76-sr44-357",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

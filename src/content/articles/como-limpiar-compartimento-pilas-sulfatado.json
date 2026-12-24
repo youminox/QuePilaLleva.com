@@ -1,0 +1,206 @@
+{
+  "id": 38,
+  "slug": "como-limpiar-compartimento-pilas-sulfatado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "equivalencias-tecnologia-pilas",
+  "title": "Cómo Limpiar Pilas Sulfatadas Paso a Paso sin Dañar Nada",
+  "metaDescription": "Protocolo químico seguro: cuándo usar vinagre blanco o zumo de limón para neutralizar el hidróxido potásico alcalino y salvar tu mando o juguete.",
+  "primaryKeyword": "como limpiar pilas sulfatadas mando",
+  "secondaryKeywords": [
+    "equivalencia como limpiar pilas sulfatadas mando",
+    "equivalencias tecnologia pilas guia",
+    "Alcohol Isopropílico 99%",
+    "Energizer Max AA PowerSeal"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a como limpiar pilas sulfatadas mando con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Alcohol Isopropílico 99%",
+    "Energizer Max AA PowerSeal"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Fuga de Hidróxido de Potasio (KOH)",
+    "nominalVoltage": "N/A (Mantenimiento)",
+    "dimensionsMm": "Universal (AA / AAA / C / D / Botón)",
+    "equivalentCodes": "Neutralización Ácido Débil + IPA 99%",
+    "keyAlert": "No toques ni inhales el polvo blanco seco de una pila alcalina fugada: es cáustico e irrita piel y ojos. Usa guantes."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1301,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para limpiar pilas alcalinas sulfatadas, ponte guantes y retira las celdas dañadas. Neutraliza el polvo blanco alcalino (hidróxido potásico) aplicando una gota de vinagre blanco o zumo de limón con un bastoncillo de algodón hasta que deje de burbujear. Raspa suavemente el óxido del muelle, aclara los restos con alcohol isopropílico al 99 % para desplazar la humedad y deja secar por completo antes de montar pilas nuevas.",
+  "comparisonTable": {
+    "caption": "Qué producto usar según el tipo de pila sulfatada y la zona afectada",
+    "headers": [
+      "Tipo de Pila Fugada",
+      "Naturaleza del Residuo",
+      "Neutralizador Correcto",
+      "Limpieza Final",
+      "Riesgo Principal"
+    ],
+    "rows": [
+      [
+        "Alcalina (AA, AAA, 9V, LR44)",
+        "Carbonato / Hidróxido potásico (Base fuerte)",
+        "Vinagre blanco o zumo de limón (Ácido débil)",
+        "Alcohol isopropílico 99 %",
+        "Corrosión de muelles y pistas de cobre"
+      ],
+      [
+        "NiMH recargable (HR6, HR03)",
+        "Hidróxido potásico (Base fuerte)",
+        "Vinagre blanco diluido en bastoncillo",
+        "Alcohol isopropílico 99 %",
+        "Cortocircuito si entra humedad en PCB"
+      ],
+      [
+        "Salina antigua (R6, R20)",
+        "Cloruro de zinc / amonio (Ácido débil)",
+        "Pasta suave de bicarbonato con agua",
+        "Alcohol isopropílico 99 %",
+        "Degradación rápida de plásticos"
+      ],
+      [
+        "Litio (CR2032, Li-ion)",
+        "Sales orgánicas de litio (Reactivo al agua)",
+        "NO usar agua ni vinagre; retirar en seco",
+        "Alcohol isopropílico 99 % exclusivamente",
+        "Gases irritantes o reacción térmica con agua"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Alcohol Isopropílico 99.9% (Spray o Botella 500 ml)",
+      "badge": "Limpiador Electrónico Esencial",
+      "bestFor": "Aclarar contactos, eliminar restos de vinagre y limpiar placas base de mandos",
+      "chemistry": "Isopropanol anhidro 99.9%",
+      "voltage": "No conductor",
+      "capacityOrLife": "Evaporación rápida sin residuos",
+      "priceRange": "7 € – 12 € / $8 – $14",
+      "keySpecs": [
+        "Pureza mínima 99 % (sin agua añadida)",
+        "Seguro sobre plásticos ABS y circuitos impresos",
+        "Desplaza la humedad tras neutralizar con ácido",
+        "No deja película grasa sobre muelles metálicos"
+      ],
+      "pros": [
+        "Evita que el vinagre residual siga oxidando el metal",
+        "Sirve para limpiar botones pegajosos del mando a distancia",
+        "Secado completo en menos de dos minutos"
+      ],
+      "cons": [
+        "Producto inflamable que requiere ventilación",
+        "No neutraliza por sí solo el hidróxido potásico seco"
+      ],
+      "analysis": "Muchos arreglos caseros fallan porque se deja vinagre o agua sobre los muelles tras quitar la costra blanca. El alcohol isopropílico al 99 % es el paso final obligatorio: arrastra el ácido neutralizado, disuelve aceites y se evapora al instante sin dejar agua que oxide los contactos internos del control remoto o juguete.",
+      "queryES": "alcohol isopropilico 99 electronica",
+      "queryUS": "99% isopropyl alcohol electronics cleaner"
+    },
+    {
+      "name": "Energizer Max AA PowerSeal (Pack 12 uds)",
+      "badge": "Prevención Antifugas 2 Años",
+      "bestFor": "Mandos a distancia, relojes de pared y juguetes que se quedan guardados meses",
+      "chemistry": "Alcalina sellada PowerSeal",
+      "voltage": "1.5V",
+      "capacityOrLife": "Hasta 10 años de conservación / garantía antifugas",
+      "priceRange": "9 € – 14 € / $10 – $15",
+      "keySpecs": [
+        "Sellado reforzado contra derrames tras descarga",
+        "Protege dispositivos hasta 2 años después de agotarse",
+        "Formato LR6 estándar 1.5V",
+        "Indicador de fecha de caducidad en el cuerpo"
+      ],
+      "pros": [
+        "Reduce drásticamente el riesgo de sulfatación en mandos",
+        "Buen equilibrio entre precio y duración diaria",
+        "Fácil disponibilidad en packs familiares"
+      ],
+      "cons": [
+        "Para almacenamiento indefinido siguen siendo mejores las de litio FR6",
+        "No son recargables"
+      ],
+      "analysis": "Una vez salvado el compartimento, volver a montar pilas económicas sin sellado repite el problema en pocos meses. La serie Energizer Max con tecnología PowerSeal incorpora un sello de nailon diseñado para contener la presión interna de hidrógeno cuando la pila llega a cero voltios, evitando que el electrolito salga hacia los muelles.",
+      "queryES": "Energizer Max AA pilas alcalinas",
+      "queryUS": "Energizer Max AA batteries"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué se sulfatan las pilas alcalinas (y no es ácido real)",
+      "level": 2,
+      "paragraphs": [
+        "Aunque popularmente se habla de «ácido de pila», el polvo blanco o verdoso que aparece en mandos a distancia, básculas y juguetes proviene de pilas alcalinas y es exactamente lo contrario: una base fuerte llamada hidróxido de potasio (KOH). Cuando una pila alcalina se descarga por completo y permanece meses dentro del aparato, genera gas hidrógeno en su interior.",
+        "Ese aumento de presión termina rompiendo el sello de seguridad del polo negativo. El electrolito líquido se filtra hacia fuera y reacciona con el dióxido de carbono del aire formando cristales blancos de carbonato de potasio, que corroen el recubrimiento de níquel de los muelles y bloquean el paso de corriente."
+      ],
+      "bullets": [
+        "Nunca mezcles pilas nuevas con pilas gastadas: fuerza la descarga inversa y acelera la fuga.",
+        "No dejes pilas alcalinas dentro de adornos navideños o linternas guardadas todo el año.",
+        "El polvo blanco es cáustico: evita frotarte los ojos durante la limpieza."
+      ]
+    },
+    {
+      "heading": "Protocolo paso a paso para limpiar el compartimento sin dañar el circuito",
+      "level": 2,
+      "paragraphs": [
+        "Trabaja sobre una mesa despejada con papel absorbente, guantes de nitrilo o látex y buena ventilación. Extrae las pilas dañadas (si están pegadas, haz palanca suave con un destornillador plano plástico) y sacude los cristales sueltos sobre la basura sin soplar, para no dispersar polvo irritante.",
+        "Humedece un bastoncillo de algodón con vinagre blanco de limpieza o zumo de limón natural. Aplícalo solo sobre los muelles y placas metálicas con costra blanca, sin empapar la placa electrónica interna. Notarás un ligero burbujeo o efervescencia: es la reacción química que neutraliza el álcali. Repite con bastoncillos limpios hasta que cese el burbujeo."
+      ],
+      "callout": {
+        "label": "Precaución",
+        "text": "Si la pila fugada es de litio (como una CR2032 hinchada o húmeda), NO apliques agua ni vinagre; límpiala en seco y usa únicamente alcohol isopropílico al 99 %."
+      }
+    },
+    {
+      "heading": "Cómo restaurar muelles oxidados y limpiar la placa si el líquido entró dentro",
+      "level": 2,
+      "paragraphs": [
+        "Una vez neutralizada la sal blanca, es frecuente que el muelle presente manchas oscuras o verdosas de óxido que impiden el contacto eléctrico. Raspa suavemente la superficie del metal con la punta de un destornillador fino, una goma de borrar tinta azul o un trozo pequeño de lija de grano muy fino (600–1000) hasta recuperar el brillo metálico.",
+        "A continuación, empapa otro bastoncillo o un cepillo de dientes suave en alcohol isopropílico al 99 % para retirar cualquier resto de vinagre y humedad. Si observas que el líquido llegó al circuito impreso del mando, ábrelo con cuidado y limpia las pistas afectadas con alcohol isopropílico; si las pistas de cobre están cortadas por la corrosión, requerirán reparación con estaño o pintura conductiva."
+      ]
+    },
+    {
+      "heading": "Cómo evitar que vuelva a ocurrir en tus mandos y juguetes",
+      "level": 2,
+      "paragraphs": [
+        "La medida más efectiva para no volver a perder un control remoto o un termómetro digital es sustituir las pilas alcalinas tradicionales en dispositivos de bajo consumo que usas poco. Las pilas recargables NiMH de baja autodescarga (como Eneloop) y las pilas de litio de 1.5 V (Energizer Ultimate Lithium FR6/FR03) prácticamente no presentan fugas corrosivas.",
+        "Si prefieres seguir usando pilas alcalinas por coste, retíralas siempre de juguetes, básculas o mandos secundarios cuando vayas a guardarlos más de un mes, y revisa periódicamente aquellos aparatos cuyo rendimiento empiece a fallar en lugar de dejar las pilas agotadas dentro."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Materiales que conviene tener en casa para salvar aparatos sulfatados",
+    "paragraphs": [
+      "No necesitas productos costosos para rescatar un mando a distancia sulfatado: bastoncillos de algodón, vinagre blanco doméstico y un bote de alcohol isopropílico al 99 % resuelven el 90 % de los casos en diez minutos. Evita usar limpiadores multiusos con amoniaco o agua del grifo, ya que dejan minerales y humedad que aceleran el óxido posterior.",
+      "Si el muelle metálico se ha partido por completo debido a la corrosión, busca «muelles de repuesto para portapilas» o «láminas de contacto AA/AAA» en Amazon o tiendas de electrónica: cuestan pocos euros y se sustituyen con facilidad en la mayoría de carcasas plásticas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve el WD-40 para limpiar pilas sulfatadas?",
+      "answer": "No para neutralizar la fuga alcalina. El WD-40 tradicional desplaza humedad y lubrica, pero no neutraliza el hidróxido de potásico ni limpia bien contactos electrónicos finos. Usa primero vinagre blanco, luego alcohol isopropílico al 99 % y, si quieres proteger el metal limpio, un limpiacontactos dieléctrico."
+    },
+    {
+      "question": "¿Puedo usar bicarbonato de sodio en lugar de vinagre?",
+      "answer": "En pilas alcalinas (la inmensa mayoría), no es lo ideal porque el bicarbonato es otra base suave y no neutraliza químicamente el hidróxido de potasio tan bien como un ácido débil (vinagre o limón). El bicarbonato solo se recomienda si se ha fugado una pila salina antigua."
+    },
+    {
+      "question": "¿Es peligroso tocar el polvo blanco de una pila sulfatada?",
+      "answer": "Sí, es un residuo alcalino cáustico que puede causar irritación o pequeñas quemaduras químicas en piel sensible y mucosas. Utiliza siempre guantes desechables, no te toques la cara durante el proceso y lávate las manos al terminar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-organizadores-adaptadores-kits-pilas",
+    "tabla-equivalencias-pilas-boton-fabricantes",
+    "equivalencia-pila-lr44-ag13-a76-sr44-357",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

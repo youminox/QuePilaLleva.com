@@ -1,0 +1,235 @@
+{
+  "id": 117,
+  "slug": "ebl-pilas-recargables-aa-2800mah-aaa-1100mah",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "pilas-recargables",
+  "title": "EBL Pilas Recargables AA 2800 mAh y AAA 1100 mAh: Review",
+  "metaDescription": "Capacidad real medida en descargador, cajas protectoras y durabilidad de las populares pilas recargables EBL AA y AAA vendidas en Amazon.",
+  "primaryKeyword": "ebl pilas recargables aa 2800mah opiniones",
+  "secondaryKeywords": [
+    "ebl pilas recargables aa 2800mah opiniones",
+    "pilas recargables amazon",
+    "EBL AA 2800 mAh NiMH",
+    "EBL AAA 1100 mAh NiMH"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) en español orientada a ebl pilas recargables aa 2800mah opiniones con productos reales de Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "EBL AA 2800 mAh NiMH",
+    "EBL AAA 1100 mAh NiMH",
+    "Amazon Basics Recargables AA",
+    "Panasonic Eneloop AA"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "NiMH (Níquel-Metal Hidruro) Baja Autodescarga",
+    "nominalVoltage": "1.2V (1.42V recién cargada)",
+    "dimensionsMm": "14.5 × 50.5 mm (AA) / 10.5 × 44.5 mm (AAA)",
+    "equivalentCodes": "HR6 / KR6 (AA) / HR03 / KR03 (AAA)",
+    "keyAlert": "La capacidad real medida en descargador ronda los 2350–2550 mAh en AA y 850–950 mAh en AAA; evita cargadores rápidos sin corte -ΔV."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-12",
+  "publishedAt": "2027-02-12",
+  "updatedAt": "2027-02-12",
+  "readTime": "9 min de lectura",
+  "wordCount": 1757,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las pilas recargables EBL AA de 2800 mAh y AAA de 1100 mAh ofrecen una relación capacidad-precio difícil de batir en Amazon, aunque sus cifras nominales son optimistas. En pruebas de descarga controlada entregan alrededor de 2400–2550 mAh reales en AA y 880–940 mAh en AAA, suficientes para mandos de consola, flashes externos y juguetes con un ahorro notable frente a marcas japonesas.",
+  "comparisonTable": {
+    "caption": "EBL AA 2800 mAh y AAA 1100 mAh frente a sus rivales directos en Amazon",
+    "headers": [
+      "Modelo",
+      "Química / Voltaje",
+      "Capacidad Nominal / Real",
+      "Autodescarga",
+      "Cajas Incluidas"
+    ],
+    "rows": [
+      [
+        "EBL AA 2800 mAh NiMH",
+        "NiMH 1.2V",
+        "2800 mAh / ~2450 mAh",
+        "Media-Baja (75% tras 3 años)",
+        "Sí (estuches rígidos de 4)"
+      ],
+      [
+        "EBL AAA 1100 mAh NiMH",
+        "NiMH 1.2V",
+        "1100 mAh / ~900 mAh",
+        "Media-Baja (75% tras 3 años)",
+        "Sí (estuches rígidos de 4)"
+      ],
+      [
+        "Panasonic Eneloop AA (BK-3MCDE)",
+        "NiMH 1.2V",
+        "2000 mAh / ~1980 mAh",
+        "Muy Baja (70% tras 10 años)",
+        "No (blíster cartón)"
+      ],
+      [
+        "Amazon Basics Recargables AA 2000 mAh",
+        "NiMH 1.2V",
+        "2000 mAh / ~1920 mAh",
+        "Baja (80% tras 1 año)",
+        "No (caja cartón)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "EBL Pilas Recargables AA 2800 mAh NiMH (Pack con Estuches)",
+      "badge": "Protagonista Económico",
+      "bestFor": "Mandos Xbox, flashes fotográficos, micrófonos inalámbricos y juguetes de alto consumo",
+      "chemistry": "NiMH ProCyco (Níquel-Metal Hidruro)",
+      "voltage": "1.2V nominales",
+      "capacityOrLife": "2800 mAh nominales / ~2450 mAh reales",
+      "priceRange": "13 € – 19 € / $14 – $20 (pack de 8 o 12)",
+      "keySpecs": [
+        "Formato AA estándar (HR6) de 14.5 × 50.5 mm",
+        "Incluye cajas organizadoras de plástico translúcido",
+        "Pre-cargadas de fábrica (~30%–50% por seguridad)",
+        "Hasta 1200 ciclos teóricos según fabricante"
+      ],
+      "pros": [
+        "Precio por celda muy inferior al de Eneloop Pro",
+        "Estuches protectores incluidos para evitar cortocircuitos en mochilas",
+        "Buena entrega de corriente en flashes y motores de juguetes"
+      ],
+      "cons": [
+        "La capacidad real no alcanza los 2800 mAh impresos en la etiqueta",
+        "Mayor dispersión de resistencia interna entre lotes que Panasonic"
+      ],
+      "analysis": "El pack estrella de EBL domina las listas de más vendidos en Amazon por una razón práctica: cuesta casi la mitad que unas Eneloop Pro de capacidad equivalente y añade cajas rígidas muy útiles para guardar cuatro unidades sin que rueden por el cajón. En ciclos de descarga a 500 mA con analizador dedicado, las celdas AA nuevas suelen estabilizarse entre 2380 y 2560 mAh tras dos o tres cargas de rodaje. No son celdas japonesas de tolerancia milimétrica, pero responden con solvencia en mandos de consola, ratones inalámbricos y flashes de zapata. Su punto débil aparece cuando se almacenan meses sin uso en un control remoto de bajo consumo, donde la autodescarga es algo superior a la de una celda LSD japonesa tradicional.",
+      "queryES": "EBL pilas recargables AA 2800 mAh",
+      "queryUS": "EBL AA rechargeable batteries 2800mAh"
+    },
+    {
+      "name": "Panasonic Eneloop AA (BK-3MCDE) 2000 mAh",
+      "badge": "Referencia en Durabilidad",
+      "bestFor": "Dispositivos críticos, sensores domésticos, mandos a distancia y uso a largo plazo",
+      "chemistry": "NiMH LSD (Low Self-Discharge) fabricada en Japón",
+      "voltage": "1.2V nominales",
+      "capacityOrLife": "2000 mAh nominales / ~1980 mAh reales",
+      "priceRange": "15 € – 22 € / $16 – $24 (pack de 4 u 8)",
+      "keySpecs": [
+        "Retiene hasta el 70% de la carga tras 10 años almacenada",
+        "Capacidad real fiel a la etiqueta (1900–2000 mAh)",
+        "Hasta 2100 ciclos de recarga reales en condiciones óptimas",
+        "Resistencia interna muy baja y homogénea"
+      ],
+      "pros": [
+        "Fiabilidad química insuperable y mínima autodescarga",
+        "Funciona hasta -20 °C sin caídas bruscas de tensión",
+        "Cero inflación en cifras de capacidad"
+      ],
+      "cons": [
+        "Menor capacidad bruta por carga que las EBL en uso continuo inmediato",
+        "Precio por unidad sensiblemente más alto y sin estuche rígido"
+      ],
+      "analysis": "Si comparamos las EBL con el estándar de la industria, Panasonic Eneloop sigue marcando el listón en control de calidad. Aunque declara 2000 mAh frente a los 2800 mAh de EBL, la diferencia real tras una semana en el cajón se reduce drásticamente. Eneloop entrega casi el 100% de lo prometido en el etiquetado y mantiene su resistencia interna baja incluso después de cientos de ciclos. Para controles remotos, básculas digitales o linternas de emergencia que pasan meses guardadas, Eneloop resulta más rentable a cinco años vista.",
+      "queryES": "Panasonic Eneloop AA BK-3MCDE",
+      "queryUS": "Panasonic Eneloop AA rechargeable batteries"
+    },
+    {
+      "name": "Amazon Basics Pilas Recargables AA 2000 mAh",
+      "badge": "Alternativa Equilibrada",
+      "bestFor": "Uso doméstico diario en teclados, relojes de pared y juguetes infantiles",
+      "chemistry": "NiMH Baja Autodescarga",
+      "voltage": "1.2V nominales",
+      "capacityOrLife": "2000 mAh nominales / ~1920 mAh reales",
+      "priceRange": "12 € – 17 € / $13 – $18 (pack de 8)",
+      "keySpecs": [
+        "Pre-cargadas y listas para usar nada más abrir el paquete",
+        "Retención del 80% de carga tras 12 meses de almacenamiento",
+        "Vida útil estimada de hasta 1000 ciclos",
+        "Empaque reciclable sin exceso de plástico"
+      ],
+      "pros": [
+        "Capacidad real honesta y muy constante entre unidades",
+        "Buena disponibilidad en packs grandes de 8, 16 o 24 pilas",
+        "Menor autodescarga que las celdas de alta capacidad económicas"
+      ],
+      "cons": [
+        "No incluye cajas protectoras de plástico",
+        "Diámetro ligeramente grueso por el envoltorio en ciertos compartimentos muy justos"
+      ],
+      "analysis": "Las pilas recargables estándar de Amazon Basics compiten directamente en precio con EBL, aunque apuestan por una química más conservadora de 2000 mAh. Esa decisión técnica les permite ofrecer una curva de descarga estable y menos sorpresas de autodescarga que las celdas etiquetadas por encima de 2600 mAh. Si buscas uniformidad para equipar varios juguetes o mandos a distancia de toda la casa sin gastar en Eneloop, son una opción muy sensata.",
+      "queryES": "Amazon Basics pilas recargables AA 2000 mAh",
+      "queryUS": "Amazon Basics AA rechargeable batteries 2000mAh"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Capacidad real frente a etiqueta: qué miden los descargadores en EBL",
+      "level": 2,
+      "paragraphs": [
+        "Quien busca opiniones sobre las pilas EBL AA de 2800 mAh y AAA de 1100 mAh suele preguntarse si esa cifra es real o puro marketing. En la química NiMH de tamaño AA estándar, el límite físico razonable manteniendo una vida útil decente ronda los 2500–2600 mAh reales; incluso celdas profesionales japonesas como Eneloop Pro declaran 2500 mAh mínimos. Al pasarlas por analizadores con corte a 0.9V o 1.0V, las EBL AA entregan habitualmente entre 2380 y 2550 mAh, mientras que las EBL AAA de 1100 mAh suelen situarse entre 860 y 940 mAh.",
+        "Esto no las convierte en un mal producto, sino en un ejemplo clásico de especificación optimista en el segmento económico. Lo importante es que por cada euro o dólar invertido sigues obteniendo más miliamperios-hora reales que con la mayoría de pilas alcalinas desechables en descargas medias o altas, donde una alcalina cae por debajo de 1000 mAh útiles debido a su elevada resistencia interna."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Haz siempre 2 o 3 ciclos completos de carga y descarga lenta (300–500 mA) cuando estrenes un pack de EBL NiMH; la capacidad suele subir entre un 5% y un 8% respecto al primer ciclo."
+      }
+    },
+    {
+      "heading": "Cajas protectoras, tamaño físico y compatibilidad en dispositivos",
+      "level": 2,
+      "paragraphs": [
+        "Un detalle muy valorado de EBL es la inclusión de estuches rígidos de plástico transparente con capacidad para cuatro pilas AA o AAA. Guardar pilas cargadas sueltas en un cajón o mochila junto a llaves y monedas es un riesgo real de cortocircuito y calentamiento; estos estuches resuelven el problema desde el primer día y permiten separar fácilmente las celdas cargadas de las agotadas.",
+        "En cuanto a dimensiones, el envoltorio plástico blanco y gris de EBL cumple con la norma IEC en longitud (50.5 mm en AA), aunque su diámetro exterior ronda los 14.3–14.5 mm. En el 95% de los mandos de televisión, controles de consola y linternas encajan sin problema, pero en ciertos ratones compactos o cargadores antiguos de ranuras estrechas pueden entrar ligeramente ajustadas."
+      ],
+      "bullets": [
+        "Ideales para mandos Xbox Series, flashes Yongnuo/Godox y micrófonos inalámbricos.",
+        "Adecuadas para juguetes motorizados donde los niños agotan alcalinas cada semana.",
+        "Menos recomendables para sensores Zigbee o relojes de pared de consumo mínimo que duran más de un año."
+      ]
+    },
+    {
+      "heading": "Autodescarga y resistencia interna con el paso de los ciclos",
+      "level": 2,
+      "paragraphs": [
+        "Las celdas NiMH de alta densidad energética —como ocurre también con modelos de 2700–2800 mAh de otras marcas— sacrifican parte de la retención de carga en reposo frente a las celdas de 1900–2000 mAh. Si cargas un juego de EBL AA al 100% y lo guardas en la mochila de fotografía durante tres meses, es normal encontrarlas alrededor del 75%–80% de su capacidad al sacarlas.",
+        "La resistencia interna inicial de las EBL suele moverse entre 35 y 60 mΩ, un valor correcto para uso doméstico y semiprofesional. Con el paso de 150 a 250 ciclos, especialmente si se usan cargadores básicos por temporizador que sobrecalientan las pilas, esa resistencia tiende a subir y alguna celda del lote puede envejecer antes que el resto. Usar un cargador inteligente con canales independientes alarga enormemente su vida útil."
+      ]
+    },
+    {
+      "heading": "EBL AA 2800 mAh vs EBL AAA 1100 mAh: ¿rinden igual las pequeñas?",
+      "level": 2,
+      "paragraphs": [
+        "La versión AAA de 1100 mAh comparte la misma filosofía de diseño que su hermana mayor. En pruebas reales ofrece cerca de 900 mAh a tasas de descarga de 250 mA, superando con holgura a cualquier pila AAA de 600 u 800 mAh incluida de serie con teléfonos inalámbricos DECT. Para mandos a distancia, básculas de cocina y frontales LED ligeros cumplen sin tirones.",
+        "Eso sí, conviene vigilar el voltaje nominal de 1.2V en dispositivos muy sensibles. Aunque una alcalina nueva marca 1.5V en vacío, bajo carga cae rápido hacia 1.2V–1.1V, por lo que casi todos los equipos modernos funcionan perfectamente con NiMH. Las únicas excepciones frecuentes son ciertos tensiómetros antiguos o cerraduras electrónicas que miden el porcentaje de batería por voltaje directo y muestran aviso de pila baja antes de tiempo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo comprar pilas recargables EBL y qué cargador usar con ellas",
+    "paragraphs": [
+      "Comprar EBL AA 2800 mAh o AAA 1100 mAh tiene todo el sentido cuando necesitas equipar muchos dispositivos de uso frecuente con un presupuesto contenido. Si tienes hijos con coches teledirigidos, mandos de consola que devoran pilas cada diez días o varios micrófonos y flashes de apoyo, el ahorro frente a pilas desechables se amortiza en menos de tres meses. Además, los estuches incluidos evitan tener que comprar organizadores aparte.",
+      "Para sacarles el máximo partido, evita los cargadores lentos de pared sin microprocesador que cargan las pilas de dos en dos. Un cargador inteligente de cuatro bahías independientes con detección -ΔV y corriente moderada (entre 400 y 700 mA para AA, y 250 a 400 mA para AAA) evitará sobrecargas térmicas, detectará a tiempo si una celda falla y permitirá que tus EBL superen sin problemas varios años de servicio."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las pilas EBL AA realmente tienen 2800 mAh de capacidad?",
+      "answer": "En la práctica no alcanzan los 2800 mAh impresos; en descargadores electrónicos calibrados suelen medir entre 2380 y 2560 mAh reales tras completar dos ciclos iniciales. Aun así, es una cifra alta dentro del segmento económico y rinde notablemente más que una pila alcalina convencional en equipos de consumo medio o alto."
+    },
+    {
+      "question": "¿Sirven las pilas EBL 1.2V para mandos de Xbox, flashes y juguetes?",
+      "answer": "Sí, funcionan perfectamente en mandos de Xbox, flashes externos, micrófonos inalámbricos y juguetes motorizados. De hecho, al tener una resistencia interna mucho menor que las alcalinas, mantienen el voltaje estable bajo picos de corriente elevados y evitan desconexiones repentinas del mando o recargas lentas en el flash."
+    },
+    {
+      "question": "¿Puedo cargar las pilas EBL en un cargador Panasonic Eneloop o viceversa?",
+      "answer": "Sí, cualquier cargador inteligente NiMH de buena calidad con canales independientes y corte automático -ΔV (como los de Panasonic, XTAR, Maha o Technoline) es totalmente compatible con las pilas EBL. Solo debes evitar cargadores antiguos exclusivos para pilas NiCd o modelos sin corte térmico que las recalienten en exceso."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pilas-recargables-aa-aaa",
+    "panasonic-eneloop-pro-aa-bk-3hcde-analisis",
+    "xtar-pilas-recargables-aa-1-5v-li-ion-4150mwh",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

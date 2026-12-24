@@ -1,0 +1,214 @@
+{
+  "id": 56,
+  "slug": "que-es-baja-autodescarga-lsd-pilas-recargables",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pilas-recargables",
+  "title": "Qué Es la Baja Autodescarga (LSD) en Pilas Recargables",
+  "metaDescription": "Cómo la tecnología LSD (Ready2Use / Eneloop) conserva el 70% de carga tras años en el cajón y por qué superó a las NiMH clásicas.",
+  "primaryKeyword": "que es baja autodescarga lsd pilas",
+  "secondaryKeywords": [
+    "equivalencia que es baja autodescarga lsd pilas",
+    "pilas recargables guia",
+    "Panasonic Eneloop AA BK-3MCCE",
+    "Varta Recharge Accu Power"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a que es baja autodescarga lsd pilas con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Panasonic Eneloop AA BK-3MCCE",
+    "Varta Recharge Accu Power"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "NiMH LSD (Níquel-Metal Hidruro de Baja Autodescarga)",
+    "nominalVoltage": "1.2V",
+    "dimensionsMm": "14.5 × 50.5 mm (AA HR6) / 10.5 × 44.5 mm (AAA HR03)",
+    "equivalentCodes": "LSD / Ready to Use / Pre-charged / StayCharged",
+    "keyAlert": "Una pila NiMH clásica sin LSD pierde hasta el 30% de su carga cada mes en reposo; las pilas LSD conservan el 70% incluso tras 5 a 10 años."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-01",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "readTime": "7 min de lectura",
+  "wordCount": 1278,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La tecnología de Baja Autodescarga o LSD (Low Self-Discharge) en pilas recargables NiMH utiliza un separador interno mejorado y una aleación especial en el electrodo negativo para frenar las reacciones químicas en reposo. Gracias a ello, pilas como las Panasonic Eneloop vienen precargadas de fábrica y conservan hasta el 70 % de su energía tras 5 o 10 años guardadas.",
+  "comparisonTable": {
+    "caption": "Diferencias técnicas entre pilas NiMH convencionales y NiMH LSD (Baja Autodescarga)",
+    "headers": [
+      "Característica",
+      "NiMH Clásica (sin LSD)",
+      "NiMH LSD Estándar (Eneloop)",
+      "NiMH LSD Alta Capacidad (Pro)"
+    ],
+    "rows": [
+      [
+        "Retención tras 1 año en cajón",
+        "10 % – 20 % (casi vacía)",
+        "85 % – 90 %",
+        "~85 %"
+      ],
+      [
+        "Retención tras 5 años",
+        "0 % (riesgo de daño)",
+        "70 % – 75 %",
+        "~70 % (tras 1-2 años)"
+      ],
+      [
+        "Capacidad típica AA",
+        "2.500 – 2.700 mAh",
+        "1.900 – 2.100 mAh",
+        "2.450 – 2.550 mAh"
+      ],
+      [
+        "Ciclos de recarga reales",
+        "300 – 500 ciclos",
+        "Hasta 2.100 ciclos",
+        "~500 ciclos"
+      ],
+      [
+        "Lista para usar al abrir",
+        "No (requiere carga previa)",
+        "Sí (precargada de fábrica)",
+        "Sí (precargada de fábrica)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Panasonic Eneloop AA BK-3MCCE (2000 mAh)",
+      "badge": "Referencia Mundial LSD",
+      "bestFor": "Mandos, linternas, ratones, relojes y uso doméstico general",
+      "chemistry": "NiMH LSD 1.2V",
+      "voltage": "1.2V",
+      "capacityOrLife": "2.000 mAh (mín. 1.900 mAh) / 2.100 ciclos",
+      "priceRange": "12 € – 22 € (pack 4-8 uds) / $14 – $24",
+      "keySpecs": [
+        "Conserva el 70 % de la carga tras 10 años de almacenamiento",
+        "Hasta 2.100 ciclos reales de carga y descarga",
+        "Precargadas con energía solar listas para usar",
+        "Rendimiento estable hasta -20 °C"
+      ],
+      "pros": [
+        "Fiabilidad insuperable año tras año",
+        "Baja resistencia interna sin caídas bruscas de voltaje",
+        "Amortizan su precio en muy pocas recargas"
+      ],
+      "cons": [
+        "Su capacidad de 2.000 mAh es menor que las versiones Pro de 2.500 mAh",
+        "Precio inicial superior al de marcas genéricas"
+      ],
+      "analysis": "Las Panasonic Eneloop blancas (BK-3MCCE) fueron las pioneras que popularizaron la tecnología LSD en todo el mundo bajo el sello original de Sanyo en 2005. Su secreto no está en inflar la cifra de miliamperios en la etiqueta, sino en ofrecer una celda con autodescarga mínima que soporta hasta 2.100 ciclos y entrega energía constante incluso en frío extremo. Son la única alternativa recargable realmente práctica para aparatos de bajo consumo como mandos a distancia o linternas de emergencia.",
+      "queryES": "Panasonic Eneloop AA BK-3MCCE",
+      "queryUS": "Panasonic Eneloop AA BK-3MCCE"
+    },
+    {
+      "name": "Varta Recharge Accu Power AA (2100 mAh)",
+      "badge": "Mejor Calidad-Precio LSD",
+      "bestFor": "Juguetes, controles de consola y packs familiares económicos",
+      "chemistry": "NiMH LSD Ready2Use 1.2V",
+      "voltage": "1.2V",
+      "capacityOrLife": "2.100 mAh / ~1.000 ciclos",
+      "priceRange": "9 € – 15 € (pack 4 uds) / $11 – $17",
+      "keySpecs": [
+        "Tecnología Ready2Use de baja autodescarga",
+        "Retiene el 75 % de carga tras 12 meses en reposo",
+        "Compatible con cualquier cargador NiMH estándar",
+        "Sin efecto memoria"
+      ],
+      "pros": [
+        "Excelente precio por unidad en Amazon España",
+        "Buena capacidad de 2.100 mAh reales",
+        "Listas para usar nada más sacarlas del blíster"
+      ],
+      "cons": [
+        "Menos ciclos totales (1.000) que Eneloop blancas (2.100)",
+        "Vida útil a 10 años algo menos documentada que Panasonic"
+      ],
+      "analysis": "Varta denomina a su tecnología de baja autodescarga 'Ready2Use', presente en la gama Recharge Accu Power. Con 2.100 mAh en formato AA y una retención superior al 75 % al cabo de un año sin uso, ofrecen un equilibrio fantástico para quienes buscan equipar varios mandos de videojuegos, juguetes o teclados inalámbricos con un presupuesto ajustado.",
+      "queryES": "Varta Recharge Accu Power AA",
+      "queryUS": "Varta Ready2Use AA"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué las pilas recargables antiguas se descargaban solas en el cajón",
+      "level": 2,
+      "paragraphs": [
+        "Quienes usaron pilas recargables NiCd o NiMH de primera generación recuerdan la frustración de cargarlas al 100 %, guardarlas en la mochila de la cámara o en un cajón y encontrarlas completamente vacías tres semanas después. Ese fenómeno se llama autodescarga: reacciones electroquímicas parasitarias entre los electrodos y el electrolito que disipan la energía en forma de calor imperceptible.",
+        "Una pila NiMH convencional sin tecnología LSD pierde entre un 1 % y un 2 % de su carga cada día, lo que significa que tras un mes ha desperdiciado casi un tercio de su capacidad. Por esa razón eran inútiles en linternas de coche, mandos de televisión o detectores."
+      ],
+      "bullets": [
+        "Separadores finos antiguos permitían la migración de iones en reposo.",
+        "Las aleaciones de alta capacidad sacrificaban estabilidad química por mAh.",
+        "Si se descargaban por debajo de 0.8V en el cajón, sufrían daños irreversibles."
+      ]
+    },
+    {
+      "heading": "Cómo logra la tecnología LSD conservar la energía durante años",
+      "level": 2,
+      "paragraphs": [
+        "La innovación LSD (Low Self-Discharge) atacó el problema modificando la estructura interna de la celda. Por un lado, se sustituyó la aleación del electrodo negativo por una superred cristalina mucho más estable que retiene los átomos de hidrógeno sin liberarlos espontáneamente. Por otro, se incorporó un separador más denso y resistente a la permeación química.",
+        "El resultado práctico fue revolucionario: aunque la capacidad nominal bajó ligeramente frente a las NiMH extremas (de 2.700 mAh a 2.000 mAh), la energía útil disponible tras meses de espera se multiplicó. Además, mantienen el voltaje por encima de 1.2V durante más tiempo bajo carga."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "Desconfía de pilas recargables NiMH AA que prometan 3.000 mAh o más: suelen ser cifras infladas sin certificación LSD que se descargan solas en pocas semanas."
+      }
+    },
+    {
+      "heading": "Nombres comerciales equivalentes a LSD que verás en Amazon",
+      "level": 2,
+      "paragraphs": [
+        "Cada fabricante bautiza la tecnología de baja autodescarga con su propio eslogan comercial en el embalaje, aunque el principio químico es el mismo. Identificar estas etiquetas te evitará comprar stock antiguo o NiMH convencionales por error.",
+        "Busca siempre en el blíster términos como 'Ready to Use', 'Pre-charged', 'StayCharged' o 'LSD'. Si el paquete indica que debes cargarlas antes del primer uso y no menciona retención de carga a 1 año, probablemente no sean LSD."
+      ],
+      "bullets": [
+        "Panasonic: Eneloop / Eneloop Pro.",
+        "Varta: Ready2Use (Recharge Accu Power).",
+        "Duracell: StayCharged / Pre-charged (Recharge Ultra).",
+        "Energizer: Recharge Universal / Power Plus (precargadas).",
+        "Amazon Basics / IKEA: Ladda (las versiones de 1900 y 2450 mAh fabricadas en Japón son LSD)."
+      ]
+    },
+    {
+      "heading": "¿LSD estándar (2000 mAh) o LSD de alta capacidad (2500 mAh)?",
+      "level": 2,
+      "paragraphs": [
+        "Dentro del propio catálogo LSD existen dos familias bien diferenciadas, representadas por Eneloop blanca (2.000 mAh) y Eneloop Pro negra (2.500 mAh). La versión de alta capacidad exprime más material activo dentro del mismo cilindro AA, lo que aporta un 25 % extra de autonomía en flashes fotográficos o mandos gaming.",
+        "Sin embargo, ese extra tiene un peaje físico: las celdas de 2.500 mAh soportan unos 500 ciclos de recarga y tienen una autodescarga ligeramente más rápida que las de 2.000 mAh (que alcanzan hasta 2.100 ciclos). Para el 90 % de los usuarios domésticos, las LSD estándar de 1.900–2.100 mAh duran muchos más años."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo cuidar tus pilas recargables LSD para que duren más de 10 años",
+    "paragraphs": [
+      "Aunque las pilas NiMH LSD soportan cientos o miles de ciclos, su peor enemigo no es el uso sino los cargadores rápidos baratos sin control individual por canal. Un cargador 'tonto' que carga las pilas por parejas y por tiempo fijo sobrecarga la celda más llena, generando calor excesivo que degrada el separador LSD.",
+      "Invierte una sola vez en un cargador inteligente con canales independientes y detección -dV (como Panasonic BQ-CC55, XTAR o Nitecore). Además, evita mezclar pilas LSD con pilas alcalinas o de distinta antigüedad en el mismo aparato para impedir que una celda se invierta de polaridad al agotarse."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar pilas NiMH LSD en un cargador recargable antiguo?",
+      "answer": "Sí, las pilas LSD son químicamente NiMH y funcionan en cargadores NiMH estándar. No obstante, para no dañar su vida útil por sobrecarga, es muy recomendable usar un cargador moderno con corte automático por canal independiente (-dV) y evitar cargadores antiguos pensados solo para NiCd."
+    },
+    {
+      "question": "¿Las pilas LSD sirven para mandos de TV o relojes de pared?",
+      "answer": "Sí, a diferencia de las recargables antiguas, las NiMH LSD sí son aptas para mandos a distancia, teclados y relojes porque no se vacían solas antes de que el aparato consuma su energía. Solo verifica que el reloj acepte el voltaje nominal de 1.2V sin retrasarse."
+    },
+    {
+      "question": "¿Tienen efecto memoria las pilas recargables LSD?",
+      "answer": "No presentan efecto memoria real. Puedes recargarlas cuando estén al 40 % o al 60 % de carga sin necesidad de descargarlas por completo antes; de hecho, evitar descargas profundas prolonga su longevidad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pilas-recargables-aa-aaa",
+    "panasonic-eneloop-pro-aa-bk-3hcde-analisis",
+    "xtar-pilas-recargables-aa-1-5v-li-ion-4150mwh",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

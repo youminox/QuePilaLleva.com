@@ -1,0 +1,228 @@
+{
+  "id": 30,
+  "slug": "que-pila-lleva-reloj-swatch-tabla-renata",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pilas-relojes-audifonos",
+  "title": "Qué Pila Lleva un Reloj Swatch: Tabla Oficial Renata",
+  "metaDescription": "Lista verificada de pilas Renata (390, 394, 377, 329, 315) según la colección Swatch Gent, New Gent, Irony Chrono y Skin y cómo abrir la tapa.",
+  "primaryKeyword": "que pila lleva reloj swatch tabla",
+  "secondaryKeywords": [
+    "equivalencia que pila lleva reloj swatch tabla",
+    "pilas relojes audifonos guia",
+    "Renata 390 SR1130SW",
+    "Renata 394 SR936SW"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a que pila lleva reloj swatch tabla con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Renata 390 SR1130SW",
+    "Renata 394 SR936SW",
+    "Renata 377 SR626SW"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Óxido de Plata 1.55V (SR)",
+    "nominalVoltage": "1.55V",
+    "dimensionsMm": "11.6 × 3.05 mm (390) / 9.5 × 3.6 mm (394) / 6.8 × 2.6 mm (377)",
+    "equivalentCodes": "390 = SR1130SW / SR54 | 394 = SR936SW / SR45 | 377 = SR626SW",
+    "keyAlert": "Evita las pilas alcalinas LR en relojes Swatch: su voltaje cae rápido y pueden sulfatarse dentro de la caja sellada."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "8 min de lectura",
+  "wordCount": 1552,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los relojes Swatch utilizan pilas suizas Renata de óxido de plata de 1.55V, pero el código exacto depende de la colección: los Swatch Gent y New Gent estándar llevan la Renata 390 (SR1130SW), los Irony Chrono y Big Bold Chrono emplean la Renata 394 (SR936SW), los Swatch Lady y muchos Irony de tres agujas montan la Renata 377 (SR626SW), y los ultrafinos Swatch Skin llevan la Renata 315 (SR716SW) o 317 según generación.",
+  "comparisonTable": {
+    "caption": "Tabla oficial de pilas Renata según colección y tamaño de reloj Swatch",
+    "headers": [
+      "Colección Swatch",
+      "Diámetro caja aprox.",
+      "Pila Renata oficial",
+      "Código IEC / Equivalente",
+      "Dimensiones (mm)"
+    ],
+    "rows": [
+      [
+        "Swatch Gent / Originals Gent",
+        "34 mm",
+        "Renata 390",
+        "SR1130SW / SR54 / V390",
+        "11.6 × 3.05 mm"
+      ],
+      [
+        "Swatch New Gent / Big Bold (3 agujas)",
+        "41 mm / 47 mm",
+        "Renata 390",
+        "SR1130SW / SR54 / V390",
+        "11.6 × 3.05 mm"
+      ],
+      [
+        "Swatch Irony Chrono / Big Bold Chrono",
+        "40 mm / 43 mm / 47 mm",
+        "Renata 394",
+        "SR936SW / SR45 / V394",
+        "9.5 × 3.60 mm"
+      ],
+      [
+        "Swatch Lady / Irony Medium & Lady",
+        "25 mm / 33 mm",
+        "Renata 377",
+        "SR626SW / SR66 / V377",
+        "6.8 × 2.60 mm"
+      ],
+      [
+        "Swatch Chrono (Original plástico)",
+        "37.4 mm",
+        "Renata 394",
+        "SR936SW / SR45 / V394",
+        "9.5 × 3.60 mm"
+      ],
+      [
+        "Swatch Skin Classic / Skin Irony",
+        "34 mm / 38 mm",
+        "Renata 315 (o 317 en Skin antiguo)",
+        "SR716SW / SR516SW",
+        "7.9 × 1.65 mm"
+      ],
+      [
+        "Swatch Pop / Scuba 200",
+        "38 mm / 39 mm",
+        "Renata 329 (o 390 en Pop nuevo)",
+        "SR731SW / SR1130SW",
+        "7.9 × 3.10 mm"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Renata 390 SR1130SW",
+      "badge": "Estándar Gent y New Gent",
+      "bestFor": "Swatch Gent (34 mm), New Gent (41 mm) y Big Bold de 3 agujas",
+      "chemistry": "Óxido de Plata (1.55V) sin mercurio",
+      "voltage": "1.55V",
+      "capacityOrLife": "80 mAh / 2 a 3 años en calibre ETA",
+      "priceRange": "4 € – 7 € (pack 2-5 uds) / $5 – $9",
+      "keySpecs": [
+        "Fabricación suiza oficial del grupo Swatch",
+        "Medidas 11.6 × 3.05 mm (SR1130SW)",
+        "Voltaje constante de 1.55V hasta el agotamiento",
+        "0 % mercurio con sellado antifugas"
+      ],
+      "pros": [
+        "Es exactamente la pila de fábrica de los Swatch Gent y New Gent",
+        "Ajuste milimétrico en la tapa circular de plástico o metal",
+        "No pierde precisión en las agujas conforme se gasta"
+      ],
+      "cons": [
+        "No sirve para versiones Chrono (que requieren 394)",
+        "Su vida útil en blister cerrado es inferior a la de una pila de litio 3V"
+      ],
+      "analysis": "Renata pertenece al propio Grupo Swatch, por lo que sus celdas de óxido de plata están calibradas específicamente para los movimientos de cuarzo ETA que laten dentro de cada Swatch. La Renata 390 (SR1130SW) es la más popular de la marca suiza al alimentar tanto al mítico Swatch Gent de 34 mm como al moderno New Gent de 41 mm. Su descarga lineal a 1.55V asegura que el segundero salte con fuerza sin retrasos.",
+      "queryES": "Renata 390 SR1130SW",
+      "queryUS": "Renata 390 SR1130SW"
+    },
+    {
+      "name": "Renata 394 SR936SW",
+      "badge": "Estándar Irony Chrono",
+      "bestFor": "Swatch Irony Chrono, Chrono Plastic y Big Bold Chrono",
+      "chemistry": "Óxido de Plata (1.55V) sin mercurio",
+      "voltage": "1.55V",
+      "capacityOrLife": "67 mAh / 2 años aprox. con uso de crono",
+      "priceRange": "4 € – 8 € (pack 2-5 uds) / $5 – $9",
+      "keySpecs": [
+        "Medidas exactas 9.5 × 3.60 mm",
+        "Diseñada para motores de cronógrafo múltiple",
+        "Equivalente exacta a SR936SW y V394",
+        "Alta estabilidad frente a fugas químicas"
+      ],
+      "pros": [
+        "Alimenta sin caídas los tres subdiales del cronógrafo ETA",
+        "Sustituye directamente la pila original sin holguras",
+        "Muy fácil de conseguir en packs individuales o múltiples"
+      ],
+      "cons": [
+        "Más gruesa que la 390 (3.6 mm) y de menor diámetro (9.5 mm)",
+        "Si dejas el cronómetro en marcha continua se agotará antes"
+      ],
+      "analysis": "Los relojes Swatch con función de cronógrafo (como los Irony Chrono de acero o aluminio y los Big Bold Chrono) integran varios motores paso a paso independientes para mover las subesferas y el segundero central. Para soportar ese mayor grosor y demanda eléctrica dentro de la caja, Swatch monta de serie la Renata 394 (SR936SW). Es un error común confundirla con la 390: aunque ambas son de 1.55V, tienen diámetros y alturas incompatibles.",
+      "queryES": "Renata 394 SR936SW",
+      "queryUS": "Renata 394 SR936SW"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué Swatch usa exclusivamente pilas Renata y por qué no poner LR alcalinas",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de la mayoría de relojes del mercado, los Swatch clásicos de plástico y los Irony cuentan con una caja monobloque sellada por ultrasonidos: no tienen una tapa trasera completa atornillada, sino únicamente una pequeña trampilla circular del tamaño exacto de la pila. Por esa razón, si una pila barata se sulfata y derrama ácido dentro del calibre ETA, no es posible desmontar y limpiar el mecanismo fácilmente.",
+        "Las pilas alcalinas económicas (códigos LR1130, AG10, LR45 o LR626) empiezan en 1.5V pero caen de forma continua hacia 1.2V, provocando que el reloj se atrase o se detenga en días fríos, además de presentar un riesgo muy superior de fuga cuando se quedan descargadas dentro del reloj. Las celdas Renata de óxido de plata (códigos SR o 3XX) mantienen 1.55V constantes y garantizan la integridad de la maquinaria."
+      ],
+      "callout": {
+        "label": "Dato Clave",
+        "text": "Si tu Swatch lleva meses parado con la pila agotada dentro, retírala cuanto antes aunque no vayas a usarlo todavía para evitar que el electrolito dañe los contactos dorados."
+      }
+    },
+    {
+      "heading": "Cómo abrir la tapa trasera de un Swatch sin rayar la moneda ni la caja",
+      "level": 2,
+      "paragraphs": [
+        "En la parte posterior de cualquier Swatch verás la pequeña tapa redonda de la batería con una ranura recta o ligeramente curvada. La propia marca diseña esa ranura para abrirse con una moneda (una moneda de 5, 10 o 20 céntimos de euro encaja a la perfección), aunque un destornillador plano ancho envuelto en un paño fino ofrece mejor agarre si la tapa está dura.",
+        "Presiona firmemente hacia abajo y gira en sentido contrario a las agujas del reloj apenas un cuarto de vuelta (unos 30 a 45 grados) hasta que las muescas queden alineadas y la tapita salte sola. En muchos Swatch antiguos el código exacto de la pila viene grabado en la propia tapa circular (por ejemplo, '390' o '1.55V'), lo que te sirve como confirmación visual inmediata."
+      ],
+      "bullets": [
+        "Limpia el polvo alrededor de la tapita antes de abrirla para que no entre en el movimiento.",
+        "No uses cuchillos ni puntas afiladas de metal que puedan mellar el plástico o el aluminio.",
+        "Al cerrar, coloca la junta tórica negra en su sitio y gira en sentido horario hasta hacer tope suave."
+      ]
+    },
+    {
+      "heading": "Diferencias entre la Renata 390, 394, 377 y los modelos Swatch Skin",
+      "level": 2,
+      "paragraphs": [
+        "Aunque todas comparten el voltaje de 1.55V, cada familia Swatch requiere un diámetro y espesor distinto. La Renata 390 mide 11.6 mm de ancho por 3.05 mm de alto, mientras que la 394 es más estrecha pero más alta (9.5 × 3.60 mm). Por su parte, los modelos femeninos Lady de 25 mm y varios Irony Medium llevan la diminuta Renata 377 (6.8 × 2.60 mm).",
+        "Mención aparte merecen los ultradelgados Swatch Skin. Con apenas 3.9 mm a 5.4 mm de grosor total de caja, no hay espacio para una pila estándar: las versiones Skin Classic y Skin Irony actuales emplean la Renata 315 (7.9 × 1.65 mm), mientras que las primeras ediciones Skin de los años 2000 llevaban la aún más fina Renata 317 (5.8 × 1.65 mm)."
+      ]
+    },
+    {
+      "heading": "Qué pasa con los relojes Swatch Moonswatch (Omega × Swatch) y Scuba Fifty Fathoms",
+      "level": 2,
+      "paragraphs": [
+        "Los populares MoonSwatch de Bioceramic utilizan un calibre cronógrafo ETA G10.212 de cuatro subesferas y tres agujas. Aunque la tapa trasera imita la escotilla de la batería con la imagen de un planeta, el procedimiento de cambio es idéntico al de un Irony Chrono: su pila oficial es la Renata 394 (SR936SW) de 1.55V.",
+        "En cambio, los modelos Blancpain × Swatch Scuba Fifty Fathoms montan el movimiento mecánico automático Sistem51, por lo que no llevan pila en absoluto y se cargan con el movimiento de la muñeca. Si tienes un MoonSwatch y notas que el segundero salta de cuatro en cuatro segundos, es el indicador EOL (End of Life) avisándote de que debes cambiar su pila 394."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar al comprar el recambio para tu reloj Swatch",
+    "paragraphs": [
+      "Lo más seguro antes de comprar es girar la tapa trasera con una moneda y leer el número de 3 dígitos impreso en la pila vieja o grabado en la propia tapita (390, 394, 377, 329, 315 o 317). Si la pila antigua tiene otro código de otra marca (como SR1130SW, SR936SW o SR626SW), consulta nuestra tabla superior para obtener su equivalente exacto en Renata.",
+      "Compra siempre celdas frescas de óxido de plata (SR / 3XX) fabricadas por Renata, Murata, Maxell o Energizer, y descarta lotes genéricos de 20 pilas alcalinas por dos euros. Si tu reloj es un Swatch antiguo con años sin uso y al poner la pila nueva no arranca, llévalo a una tienda oficial Swatch o relojero para comprobar si los contactos están limpios o si la bobina necesita un pulso desmagnetizador."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto dura la pila de un reloj Swatch aproximadamente?",
+      "answer": "En condiciones normales, una pila Renata de óxido de plata dura entre 2 y 3 años en un Swatch Gent o New Gent de tres agujas. En los modelos cronógrafo (Irony Chrono o MoonSwatch) suele durar alrededor de 2 años, o algo menos si activas el cronómetro con frecuencia."
+    },
+    {
+      "question": "¿Las tiendas oficiales Swatch siguen cambiando la pila gratis?",
+      "answer": "Sí, en la mayoría de boutiques oficiales Swatch ofrecen el cambio de pila gratuito de por vida para relojes Swatch originales (sujeto a disponibilidad de tienda física en tu ciudad). Si no tienes una tienda cerca, cambiarla en casa con una Renata oficial y una moneda lleva menos de un minuto."
+    },
+    {
+      "question": "¿Cuál es la equivalencia de la pila Renata 390 y Renata 394 en otras marcas?",
+      "answer": "La Renata 390 equivale exactamente a SR1130SW, SR54, V390, Maxell SR1130SW o Energizer 390/389. La Renata 394 equivale a SR936SW, SR45, V394, Maxell SR936SW o Energizer 394."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-marcas-pilas-relojes-audifonos",
+    "renata-377-sr626sw-oxido-plata-relojes",
+    "que-pila-lleva-reloj-casio-digital-f91w-a168",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

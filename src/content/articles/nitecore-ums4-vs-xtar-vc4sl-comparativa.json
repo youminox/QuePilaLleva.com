@@ -1,0 +1,220 @@
+{
+  "id": 217,
+  "slug": "nitecore-ums4-vs-xtar-vc4sl-comparativa",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "cargadores-de-pilas",
+  "title": "Nitecore UMS4 vs XTAR VC4SL: Duelo de Cargadores LCD",
+  "metaDescription": "Comparamos paso a paso Nitecore UMS4 y XTAR VC4SL: puerto USB-C vs Micro-USB, modo test de capacidad mAh, velocidad y soporte 21700/NiMH.",
+  "primaryKeyword": "nitecore ums4 vs xtar vc4sl",
+  "secondaryKeywords": [
+    "nitecore ums4 vs xtar vc4sl",
+    "cargadores de pilas amazon",
+    "Nitecore UMS4",
+    "XTAR VC4SL USB-C"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) en español orientada a nitecore ums4 vs xtar vc4sl con productos reales de Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Nitecore UMS4",
+    "XTAR VC4SL USB-C"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Multi-química: Li-ion 3.6V/3.7V, IMR, INR, LiFePO4 y NiMH/NiCd 1.2V",
+    "nominalVoltage": "1.2V / 3.2V / 3.6V / 3.7V (hasta 4.2V y 4.35V)",
+    "dimensionsMm": "4 bahías independientes: 10440 a 26650, AA, AAA, C y 21700 protegidas",
+    "equivalentCodes": "18650 / 21700 / 14500 / AA (HR6) / AAA (HR03)",
+    "keyAlert": "Para alcanzar la potencia máxima de 3A en una bahía, ambos cargadores requieren un adaptador de pared Quick Charge (QC 2.0/3.0) de al menos 18W."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-21",
+  "publishedAt": "2027-04-21",
+  "updatedAt": "2027-04-21",
+  "readTime": "8 min de lectura",
+  "wordCount": 1536,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El XTAR VC4SL gana frente al Nitecore UMS4 para la mayoría de usuarios gracias a su puerto USB-C moderno, su modo integrado de test de capacidad real (Grad) y su modo de almacenamiento (Store) a 3.7V para baterías de litio. El Nitecore UMS4 sigue siendo una alternativa excelente si necesitas configurar manualmente la corriente exacta de carga paso a paso o cargar celdas LiFePO4 de 3.2V y Li-ion de 4.35V.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica detallada: Nitecore UMS4 vs XTAR VC4SL",
+    "headers": [
+      "Especificación",
+      "Nitecore UMS4",
+      "XTAR VC4SL USB-C",
+      "Impacto Práctico",
+      "Ganador"
+    ],
+    "rows": [
+      [
+        "Puerto de Entrada",
+        "Micro-USB (QC 2.0)",
+        "USB-C (QC 3.0)",
+        "El USB-C es reversible, robusto y usa el cable del móvil",
+        "XTAR VC4SL"
+      ],
+      [
+        "Potencia Máxima Total",
+        "4000 mA repartidos (3A en 1 bahía)",
+        "4000 mA repartidos (3A en 1 bahía)",
+        "Misma velocidad tope con adaptador QC de 18W",
+        "Empate"
+      ],
+      [
+        "Test de Capacidad Real (mAh)",
+        "No (solo mide mAh inyectados)",
+        "Sí (modo Grad: carga-descarga-carga)",
+        "El XTAR detecta pilas falsas o degradadas con exactitud",
+        "XTAR VC4SL"
+      ],
+      [
+        "Modo Almacenamiento (Storage)",
+        "No",
+        "Sí (lleva celdas Li-ion a 3.7V)",
+        "Alarga la vida de baterías 18650/21700 guardadas",
+        "XTAR VC4SL"
+      ],
+      [
+        "Soporte 21700 Protegidas Largas",
+        "Sí (hasta ~77 mm)",
+        "Sí (hasta 77 mm)",
+        "Ambos admiten 21700 con circuito PCB de protección",
+        "Empate"
+      ],
+      [
+        "Control Manual de Corriente",
+        "Ajustable de 300 mA a 3000 mA",
+        "Selección por pasos (3A/2A/1A/0.5A/0.25A)",
+        "Nitecore permite ajuste fino individual por bahía",
+        "Nitecore UMS4"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "XTAR VC4SL Cargador Analizador USB-C de 4 Bahías",
+      "badge": "Mejor Elección Global",
+      "bestFor": "Usuarios de linternas 18650/21700 y pilas NiMH que buscan analizador de capacidad y USB-C",
+      "chemistry": "Li-ion 3.6V/3.7V y NiMH/NiCd 1.2V",
+      "voltage": "1.2V / 3.7V (corte 4.2V)",
+      "capacityOrLife": "Hasta 3A en 1 bahía / 2A×2 / 1A×4 con QC 3.0",
+      "priceRange": "28 € – 38 € / $29 – $39",
+      "keySpecs": [
+        "Puerto de entrada USB-C compatible con QC 3.0",
+        "Modo Grad (análisis real de capacidad mediante descarga)",
+        "Modo Store (carga o descarga a 3.7V para almacenaje)",
+        "Admite celdas 21700 protegidas de hasta 77 mm"
+      ],
+      "pros": [
+        "Conector USB-C actual y muy resistente al uso diario",
+        "Test real de capacidad en mAh que revela pilas agotadas",
+        "Modo Storage único en este rango de precio para cuidar baterías Li-ion"
+      ],
+      "cons": [
+        "No admite baterías LiFePO4 de 3.2V ni Li-ion de 4.35V",
+        "El ajuste manual de corriente aplica al grupo y no permite pasos tan finos como Nitecore"
+      ],
+      "analysis": "El XTAR VC4SL es la evolución directa de la famosa serie VC4 y corrige prácticamente todas las carencias de la generación anterior. Su gran baza frente al Nitecore UMS4 es la inclusión de funciones propias de analizadores mucho más caros: el modo 'Grad' ejecuta un ciclo completo de carga, descarga controlada a 300 mA y recarga final para medir la capacidad real que la batería entrega, algo indispensable para comprobar pilas Eneloop envejecidas o celdas 18650 de origen dudoso. Además, el modo 'Store' lleva automáticamente tus baterías de litio al voltaje óptimo de reposo (3.7V) si no vas a usarlas durante meses.",
+      "queryES": "XTAR VC4SL cargador pilas USB-C",
+      "queryUS": "XTAR VC4SL USB-C battery charger"
+    },
+    {
+      "name": "Nitecore UMS4 Cargador Inteligente LCD de 4 Bahías",
+      "badge": "Mejor Control Manual",
+      "bestFor": "Usuarios técnicos que cargan LiFePO4 (3.2V), 4.35V o quieren ajustar mA exactos por ranura",
+      "chemistry": "Li-ion, IMR, LiFePO4 (3.2V), NiMH/NiCd",
+      "voltage": "1.2V / 3.2V / 3.7V / 4.35V",
+      "capacityOrLife": "Hasta 3A en 1 bahía / 2A×2 / 1A×4 con QC 2.0",
+      "priceRange": "32 € – 44 € / $34 – $46",
+      "keySpecs": [
+        "Pantalla LCD de alto contraste con datos detallados",
+        "Ajuste manual independiente de voltaje y amperaje por bahía",
+        "Compatible con LiFePO4 y Li-ion de 4.35V",
+        "Recuperación de baterías IMR sobredescargadas"
+      ],
+      "pros": [
+        "Permite fijar la corriente exacta (desde 300 mA) de forma independiente en cada ranura",
+        "Soporta químicas especiales como LiFePO4 y celdas de alto voltaje 4.35V",
+        "Muestra resistencia interna, voltaje en tiempo real y temperatura"
+      ],
+      "cons": [
+        "Sigue utilizando puerto Micro-USB en lugar de USB-C",
+        "No dispone de modo descarga para medir capacidad real ni modo Storage"
+      ],
+      "analysis": "El Nitecore UMS4 destaca por ofrecer una interfaz de control manual muy completa heredada de la ingeniería de linternas tácticas. Mientras otros cargadores deciden por ti, el UMS4 te permite seleccionar cada bahía de manera independiente para fijar la corriente de carga en incrementos de 100 mA o 500 mA, protegiendo así pilas AAA pequeñas a 300 mA mientras cargas una 21700 a 2000 mA al lado. También es uno de los pocos cargadores de cuatro bahías en su precio compatible con baterías LiFePO4 de 3.2V. Su punto más débil frente al XTAR es mantener el vetusto conector Micro-USB.",
+      "queryES": "Nitecore UMS4 cargador inteligente",
+      "queryUS": "Nitecore UMS4 battery charger"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Conectividad USB-C frente a Micro-USB y velocidad real de carga",
+      "level": 2,
+      "paragraphs": [
+        "En potencia bruta de salida, ambos cargadores empatan sobre el papel: conectados a un adaptador de pared compatible con Quick Charge (QC 2.0 o QC 3.0), tanto el Nitecore UMS4 como el XTAR VC4SL alcanzan un máximo de 3000 mA en una única bahía, 2000 mA simultáneos en dos bahías o 1000 mA en cada una de las cuatro ranuras a la vez. Si los conectas a un puerto USB estándar de 5V y 2A, ambos limitan la potencia total para no sobrecargar la fuente.",
+        "La diferencia práctica aparece en el cableado. El XTAR VC4SL adopta un puerto USB-C moderno, mucho más duradero ante conexiones frecuentes y compatible con los cargadores rápidos de smartphones o portátiles actuales. El Nitecore UMS4 mantiene un puerto Micro-USB que resulta más frágil con los años y te obliga a conservar un cable específico en la mesa de trabajo."
+      ],
+      "callout": {
+        "label": "Aviso de Potencia",
+        "text": "Ninguno de los dos modelos incluye el adaptador de pared en la caja estándar. Para cargar 4 pilas a 1A cada una necesitarás un cargador móvil QC 3.0 de 18W o superior."
+      }
+    },
+    {
+      "heading": "Modo Test de capacidad (Grad) y almacenamiento (Store)",
+      "level": 2,
+      "paragraphs": [
+        "Aquí es donde el XTAR VC4SL saca una ventaja decisiva para quienes quieren cuidar su inversión en baterías. El Nitecore UMS4 muestra en su pantalla los mAh que ha inyectado durante la carga; ese dato sirve como orientación, pero no mide la energía real que la pila es capaz de entregar (una batería vieja o dañada puede absorber 2500 mAh calentándose y devolver apenas 900 mAh útiles).",
+        "El XTAR VC4SL integra un verdadero modo analizador ('Grad'): primero carga la celda al 100%, luego la descarga de forma controlada midiendo con precisión los miliamperios-hora extraídos, y finalmente la vuelve a cargar. Asimismo, su modo 'Store' carga o descarga tus baterías 18650 y 21700 hasta dejarlas en 3.7V exactos, el punto químico ideal para guardarlas meses sin que pierdan capacidad."
+      ],
+      "bullets": [
+        "Modo Grad (XTAR): detecta pilas NiMH fatigadas y baterías de litio falsificadas.",
+        "Modo Store (XTAR): evita degradar celdas Li-ion guardadas al 100% (4.2V) durante el verano.",
+        "Lectura mAh (Nitecore): útil para estimar el consumo, pero sin función de descarga activa."
+      ]
+    },
+    {
+      "heading": "Compatibilidad con 21700 protegidas, LiFePO4 y control por bahía",
+      "level": 2,
+      "paragraphs": [
+        "Un dolor de cabeza habitual en cargadores antiguos de cuatro bahías era que las baterías 21700 con circuito de protección (PCB) no cabían físicamente porque miden entre 74 y 77 mm de largo. Tanto el Nitecore UMS4 como el XTAR VC4SL cuentan con carriles largos de hasta 77 mm, por lo que aceptan sin problema baterías 21700 protegidas de linternas como Fenix, Olight o Nitecore, además de AA, AAA, C, 14500, 16340, 18650 y 26650.",
+        "Donde el Nitecore UMS4 recupera terreno es en el control por ranura y las químicas especiales. Permite ajustar manualmente el amperaje individual en cada una de las cuatro bahías y soporta baterías LiFePO4 (corte a 3.6V) y Li-ion de 4.35V manteniendo pulsado el botón de modo, opciones ausentes en el VC4SL."
+      ]
+    },
+    {
+      "heading": "Precisión en pilas recargables NiMH AA y AAA (1.2V)",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos modelos brillan con baterías cilíndricas de litio, muchos compradores los utilizan a diario para cargar pilas AA y AAA NiMH como Panasonic Eneloop o IKEA Ladda. Tanto el UMS4 como el VC4SL utilizan detección -ΔV/dt y corte por voltaje máximo con baja corriente de mantenimiento, evitando el sobrecalentamiento al final de la carga.",
+        "Sin embargo, conviene vigilar la corriente seleccionada cuando cargas pilas AAA NiMH de 750–900 mAh: en el Nitecore puedes bajar manualmente a 300 o 500 mA por bahía, mientras que en el XTAR VC4SL es recomendable seleccionar 0.5A (500 mA) para no estresar celdas pequeñas ni generar falsos picos térmicos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto: cuándo elegir XTAR VC4SL y cuándo Nitecore UMS4",
+    "paragraphs": [
+      "Para el 85% de los usuarios domésticos y aficionados a las linternas LED, el XTAR VC4SL es la compra superior. Ofrece puerto USB-C moderno, un precio generalmente más ajustado y dos herramientas de mantenimiento que marcan la diferencia a largo plazo: el test real de capacidad por descarga y el modo de almacenamiento a 3.7V.",
+      "Elige el Nitecore UMS4 únicamente si trabajas con baterías LiFePO4 de 3.2V, celdas Li-ion de alto voltaje (4.35V) o si valoras por encima de todo poder fijar una corriente exacta diferente en cada una de las cuatro bahías de forma simultánea."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar un cargador de móvil USB-C normal con el XTAR VC4SL?",
+      "answer": "Sí, funciona con cualquier cargador USB estándar de 5V, pero si quieres aprovechar la carga rápida a 3A en una bahía o 1A en las cuatro simultáneamente, debes conectarlo a un adaptador compatible con Quick Charge 3.0 (QC 3.0) de al menos 18W."
+    },
+    {
+      "question": "¿El Nitecore UMS4 mide la capacidad real de las pilas en mAh?",
+      "answer": "No mediante descarga. El UMS4 indica en pantalla la cantidad de mAh que el cargador ha suministrado a la batería durante el proceso de carga, lo cual es orientativo. El XTAR VC4SL sí realiza un ciclo completo de descarga controlada para medir la capacidad real útil."
+    },
+    {
+      "question": "¿Caben cuatro baterías 21700 o 26650 a la vez en estos cargadores?",
+      "answer": "En longitud caben hasta 4 baterías 21700 (incluidas las protegidas largas de 76-77 mm) sin problema. En anchura, debido a su diámetro de 26 mm, las baterías 26650 solo caben de dos en dos (en las ranuras exteriores) en ambos modelos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cargadores-pilas-recargables-inteligentes",
+    "panasonic-eneloop-bq-cc55-cargador-analisis",
+    "xtar-vc4sl-cargador-analizador-usb-c-analisis",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

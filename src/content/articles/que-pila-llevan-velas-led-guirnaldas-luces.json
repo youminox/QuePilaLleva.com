@@ -1,0 +1,205 @@
+{
+  "id": 195,
+  "slug": "que-pila-llevan-velas-led-guirnaldas-luces",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pilas-llaves-mandos-hogar",
+  "title": "Qué Pila Llevan las Velas LED y Guirnaldas Decorativas",
+  "metaDescription": "Formatos CR2032, LR44, AA y AAA en iluminación decorativa y cómo reducir el gasto anual con pilas recargables de baja autodescarga.",
+  "primaryKeyword": "que pila llevan velas led guirnaldas luces",
+  "secondaryKeywords": [
+    "equivalencia que pila llevan velas led guirnaldas luces",
+    "pilas llaves mandos hogar guia",
+    "Amazon Basics Alcalinas AA",
+    "Panasonic Eneloop AA"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a que pila llevan velas led guirnaldas luces con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Amazon Basics Alcalinas AA",
+    "Panasonic Eneloop AA"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Litio 3V (CR2032) / Alcalina 1.5V (AA, AAA, LR44) / NiMH 1.2V",
+    "nominalVoltage": "3.0V (botón grande) | 1.5V (AA/AAA/LR44) | 1.2V (NiMH)",
+    "dimensionsMm": "CR2032 (20×3.2 mm) | LR44 (11.6×5.4 mm) | AA (14.5×50.5 mm) | AAA (10.5×44.5 mm)",
+    "equivalentCodes": "CR2032 / LR44 (AG13/A76) / AA (LR6) / AAA (LR03)",
+    "keyAlert": "Las guirnaldas de luces con temporizador diario consumen pilas alcalinas en 7–15 días; cambiar a recargables NiMH AA/AAA amortiza la inversión en la primera temporada."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-06",
+  "publishedAt": "2027-04-06",
+  "updatedAt": "2027-04-06",
+  "readTime": "7 min de lectura",
+  "wordCount": 1414,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las velas LED pequeñas (tipo té) suelen llevar una pila de botón CR2032 de 3V o dos o tres pilas LR44/AG13 de 1.5V, mientras que las velas cilíndricas grandes y las guirnaldas de luces decorativas funcionan casi siempre con 2 o 3 pilas AA o AAA. Además, los mandos a distancia incluidos en estos sets utilizan casi invariablemente una pila CR2025 o CR2032.",
+  "comparisonTable": {
+    "caption": "Guía rápida de pilas según el tipo de vela LED o guirnalda decorativa",
+    "headers": [
+      "Tipo de Iluminación",
+      "Pila Habitual",
+      "Voltaje Total",
+      "Autonomía Estimada",
+      "¿Admite Recargables?"
+    ],
+    "rows": [
+      [
+        "Vela LED pequeña tipo té (tealight)",
+        "1 × CR2032 (o 2–3 × LR44)",
+        "3.0V / 3.0V–4.5V",
+        "40 – 100 horas",
+        "No recomendado (usar CR2032 estándar)"
+      ],
+      [
+        "Vela LED cilíndrica de cera (pilar)",
+        "2 × AA (o 3 × AAA / 2 × C)",
+        "3.0V – 4.5V",
+        "120 – 300 horas",
+        "Sí, NiMH AA / AAA funcionan perfecto"
+      ],
+      [
+        "Guirnalda alambre micro-LED (hada)",
+        "2 × CR2032 o 3 × AA",
+        "3.0V / 4.5V",
+        "30 – 90 horas",
+        "Sí en caja de 3 AA (brillo apenas menor)"
+      ],
+      [
+        "Guirnalda LED exterior con caja estanca",
+        "3 × AA (o 4 × AA)",
+        "4.5V – 6.0V",
+        "80 – 150 horas",
+        "Sí, NiMH AA de 2000–2500 mAh"
+      ],
+      [
+        "Mando a distancia infrarrojo de velas/tiras",
+        "1 × CR2025 o CR2032",
+        "3.0V",
+        "1 – 2 años",
+        "No (usar litio 3V primaria)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Panasonic Eneloop AA 2000 mAh (Pack 4 u 8 unidades)",
+      "badge": "Ahorro Máximo en Guirnaldas",
+      "bestFor": "Guirnaldas LED navideñas o de terraza con temporizador diario y velas cilíndricas grandes de 2 o 3 pilas AA",
+      "chemistry": "NiMH Baja Autodescarga (1.2V)",
+      "voltage": "1.2V nominal",
+      "capacityOrLife": "2000 mAh mínimos, hasta 2100 ciclos de recarga",
+      "priceRange": "14 € – 24 € (pack 4-8 uds) / $16 – $26",
+      "keySpecs": [
+        "Retiene el 70% de su carga incluso tras 10 años guardadas",
+        "Sin riesgo de fugas ácidas que estropeen las cajas portapilas",
+        "Compatibles con cualquier cargador NiMH estándar",
+        "Disponibles también en formato AAA (800 mAh) para velas finas"
+      ],
+      "pros": [
+        "Eliminan el gasto continuo de tirar decenas de pilas alcalinas cada invierno",
+        "Aunque guardes la guirnalda 10 meses en el armario, no se sulfatan dentro",
+        "Soportan perfectamente el uso diario con temporizador de 6 horas"
+      ],
+      "cons": [
+        "Desembolso inicial más alto si tienes 5 o 6 guirnaldas a la vez",
+        "Al ser de 1.2V en vez de 1.5V, algunos LED blancos muy sencillos brillan un 10-15% más tenue"
+      ],
+      "analysis": "Quien decora el salón o el balcón con guirnaldas de luces y velas LED con temporizador descubre pronto que las pilas alcalinas se agotan en apenas dos semanas de encendido diario. Las Panasonic Eneloop AA blancas resuelven tanto el coste económico como el problema de la corrosión: puedes recargarlas cientos de veces y dejarlas puestas sin temor a encontrar el portapilas cubierto de polvo blanco corrosivo al año siguiente.",
+      "queryES": "Panasonic Eneloop AA pack 8",
+      "queryUS": "Panasonic Eneloop AA 8 pack"
+    },
+    {
+      "name": "Amazon Basics Pilas Alcalinas AA (Pack Familiar 20 o 36 unidades)",
+      "badge": "Opción Desechable Económica",
+      "bestFor": "Eventos puntuales (bodas, cenas, decoración temporal de Navidad) donde se usan muchas velas o guirnaldas a la vez",
+      "chemistry": "Alcalina 1.5V",
+      "voltage": "1.5V",
+      "capacityOrLife": "Hasta 10 años de conservación en almacén",
+      "priceRange": "9 € – 15 € (pack 20-36 uds) / $10 – $16",
+      "keySpecs": [
+        "Coste muy bajo por unidad (alrededor de 0.35 € – 0.45 €)",
+        "Voltaje inicial de 1.5V para máximo brillo en tiras LED sin regulador",
+        "Disponibles en AA, AAA y también en blísteres de CR2032",
+        "Fáciles de repartir en packs grandes para decoración de eventos"
+      ],
+      "pros": [
+        "Máxima intensidad lumínica en guirnaldas económicas basadas en resistencia simple",
+        "Precio imbatible por pila en cajas de 20, 36 o 48 unidades",
+        "Prácticas si solo pones decoración 15 días al año"
+      ],
+      "cons": [
+        "Debes retirarlas obligatoriamente al guardar los adornos para evitar fugas",
+        "Generan mucho residuo si mantienes las velas encendidas todo el año"
+      ],
+      "analysis": "Si vas a montar una boda, una fiesta puntual o utilizas tus guirnaldas únicamente durante dos semanas en diciembre, comprar un multipack de Amazon Basics Alcalinas AA o AAA resulta más económico que adquirir 24 pilas recargables. Ofrecen el voltaje completo de 1.5V para que los LED luzcan a máxima potencia, pero recuerda siempre vaciar los portapilas antes de guardar las cajas en el trastero.",
+      "queryES": "Amazon Basics pilas alcalinas AA pack",
+      "queryUS": "Amazon Basics AA alkaline batteries"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Velas LED Tipo Té vs. Velas Cilíndricas: Cómo Identificar su Pila",
+      "level": 2,
+      "paragraphs": [
+        "Dentro del mundo de las velas sin llama existen dos familias claras según su tamaño. Las pequeñas velas de té (de unos 3.8 cm de diámetro) casi siempre funcionan con una sola pila de botón CR2032 de 3V alojada bajo una tapita deslizante o con tornillo de seguridad. Algunos modelos muy baratos sustituyen la CR2032 por dos o tres pilas diminutas LR44 (AG13) apiladas, que duran mucho menos y resultan más caras de reponer.",
+        "Las velas cilíndricas grandes de cera auténtica (pilares de 7 a 15 cm de altura) requieren más energía para alimentar tanto el LED cálido como el mecanismo magnético de la llama móvil. Por eso suelen montar 2 o 3 pilas AA en la base, o bien 3 pilas AAA si son velas finas de candelabro."
+      ],
+      "callout": {
+        "label": "Truco de Compra",
+        "text": "Si vas a comprar velas LED nuevas, elige siempre modelos que usen CR2032 (en tamaño té) o AA/AAA (en tamaño grande). Huye de las que usan pilas LR44 o CR2025 por su menor capacidad."
+      }
+    },
+    {
+      "heading": "Por Qué las Guirnaldas LED Consumen Más Pilas de lo Que Parece",
+      "level": 2,
+      "paragraphs": [
+        "Una guirnalda de 50 o 100 micro-LEDs parece consumir poquísimo, pero la suma de todos los diodos en paralelo supone una corriente constante de entre 60 mA y 150 mA. Con una caja de 3 pilas AA alcalinas, eso equivale a unas 20 a 40 horas de encendido continuo antes de que la luz pierda fuerza.",
+        "Además, el modo 'Timer' (temporizador automático de 6 horas encendida y 18 horas apagada) mantiene el microcontrolador interno en espera las 24 horas del día. Aunque el consumo en reposo es pequeño, sigue drenando las pilas semana tras semana incluso cuando crees que la guirnalda está apagada."
+      ]
+    },
+    {
+      "heading": "¿Funcionan las Pilas Recargables NiMH de 1.2V en Velas y Guirnaldas?",
+      "level": 2,
+      "paragraphs": [
+        "En el 95% de las velas LED y guirnaldas AA/AAA, las pilas recargables NiMH de 1.2V (como Eneloop o IKEA Ladda) funcionan perfectamente. De hecho, en luces con varios modos de parpadeo o llama móvil suelen incluir un pequeño regulador o resistencia calculada para trabajar entre 2.4V y 4.5V.",
+        "El único matiz aparece en guirnaldas muy básicas sin electrónica de regulación alimentadas por 2 AA (3.0V nominales en alcalinas frente a 2.4V en NiMH): en LEDs blancos fríos o azules (que necesitan unos 2.8V–3.0V para encenderse con fuerza), el brillo con 2 NiMH puede verse algo más tenue. En cambio, en cajas de 3 AA (3.6V con NiMH frente a 4.5V alcalinas) o en LEDs blanco cálido/ámbar, el resultado visual es prácticamente idéntico y la duración muy superior."
+      ],
+      "bullets": [
+        "Cajas de 3 AA o 3 AAA: las recargables NiMH funcionan de maravilla.",
+        "Cajas de 2 AA con LED blanco frío/azul: prueba primero un juego NiMH para verificar que el brillo te convence."
+      ]
+    },
+    {
+      "heading": "Seguridad Infantil y Cuidado al Guardar la Decoración",
+      "level": 2,
+      "paragraphs": [
+        "Si hay niños pequeños o mascotas en casa, presta especial atención a las velas LED pequeñas con pilas de botón CR2032 o LR44. Asegúrate de que la tapa inferior lleve un tornillo de seguridad o cierre firme; ingerir una pila de botón CR2032 supone una emergencia médica grave en menos de dos horas.",
+        "Por último, nunca guardes las guirnaldas de Navidad o las velas de terraza en el trastero con pilas alcalinas dentro. Los cambios de temperatura aceleran la descarga y provocan que la carcasa se agriete soltando hidróxido de potasio, que corroe los muelles metálicos del portapilas dejándolo inservible."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué pila suele llevar el mando a distancia de las velas LED y guirnaldas?",
+      "answer": "Casi todos los mandos infrarrojos finos de plástico que acompañan a las velas LED y tiras de luces usan una pila de botón de litio de 3V modelo CR2025 (2.5 mm de grosor) o CR2032 (3.2 mm). Comprueba la bandeja trasera antes de comprar el recambio, ya que la CR2032 es ligeramente más gruesa y no siempre entra en mandos hechos para CR2025."
+    },
+    {
+      "question": "¿Por qué mis velas LED parpadean o se apagan rápido con pilas nuevas?",
+      "answer": "Si las pilas son alcalinas nuevas pero la vela falla, revisa si los muelles del compartimento tienen óxido blanco de una pila vieja anterior o si la tapa no presiona bien el contacto negativo. En velas con mando a distancia, el receptor infrarrojo consume batería constantemente aunque la vela esté apagada desde el mando: usa el interruptor físico inferior si no la vas a encender en días."
+    },
+    {
+      "question": "¿Existen pilas CR2032 recargables para velas de té?",
+      "answer": "Existen pilas recargables LIR2032 del mismo tamaño, pero su voltaje es de 3.6V–4.2V (en lugar de 3.0V) y su capacidad es muy baja (unos 40 mAh frente a 220 mAh de una CR2032 normal). Pueden quemar el LED de una vela sencilla o durar apenas unas horas; para formato botón en velas sigue conviniendo la CR2032 desechable en pack multipack."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pilas-llaves-coche-mandos-domotica",
+    "que-pila-lleva-llave-volkswagen-seat-skoda-audi",
+    "que-pila-lleva-mando-garaje-segun-marca",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

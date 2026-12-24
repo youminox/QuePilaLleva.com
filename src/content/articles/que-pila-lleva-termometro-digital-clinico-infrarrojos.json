@@ -1,0 +1,206 @@
+{
+  "id": 135,
+  "slug": "que-pila-lleva-termometro-digital-clinico-infrarrojos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pilas-de-boton",
+  "title": "Qué Pila Lleva un Termómetro Digital Clínico e Infrarrojos",
+  "metaDescription": "Identifica la pila LR41 (AG3 / SR41) de los termómetros de punta flexible frente a las AAA/AA de los termómetros frontales Braun y Omron.",
+  "primaryKeyword": "que pila lleva termometro digital",
+  "secondaryKeywords": [
+    "equivalencia que pila lleva termometro digital",
+    "pilas de boton guia",
+    "Energizer 392 SR41 LR41",
+    "Duracell Plus AAA"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a que pila lleva termometro digital con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Energizer 392 SR41 LR41",
+    "Duracell Plus AAA"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Alcalina 1.5V (LR41) / Óxido de Plata 1.55V (SR41) / Alcalina AAA-AA",
+    "nominalVoltage": "1.5V / 1.55V (botón) o 1.5V (AAA/AA)",
+    "dimensionsMm": "7.9 × 3.6 mm (LR41/SR41) o 10.5 × 44.5 mm (AAA)",
+    "equivalentCodes": "LR41 = AG3 = 192 = SR41 = 392 = 384",
+    "keyAlert": "Para el botiquín, prefiere óxido de plata (SR41/392) frente a alcalinas LR41 baratas porque no se sulfatan ni pierden voltaje con los meses."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-24",
+  "publishedAt": "2027-02-24",
+  "updatedAt": "2027-02-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1469,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La gran mayoría de termómetros digitales clínicos de varilla o punta flexible (axilares y orales) llevan una pila de botón LR41 de 1.5V (equivalente a AG3, 192, SR41 o 392). En cambio, los termómetros de oído y de frente por infrarrojos (como los Braun ThermoScan, Omron o modelos sin contacto) suelen usar 2 pilas AAA o AA de 1.5V, mientras que algunos modelos compactos de frente emplean una pila de litio CR2032 de 3V.",
+  "comparisonTable": {
+    "caption": "Matriz rápida de pilas según tipo y marca de termómetro",
+    "headers": [
+      "Tipo de Termómetro",
+      "Modelos Habituales",
+      "Pila que Lleva",
+      "Códigos Equivalentes",
+      "Recomendación Técnica"
+    ],
+    "rows": [
+      [
+        "Clínico de varilla / punta flexible",
+        "Genéricos farmacia, Omron Eco Temp, Chicco",
+        "1 × LR41 o SR41 (1.5V)",
+        "AG3, 192, L736, SR41SW, 392, 384",
+        "Usar SR41 / 392 de óxido de plata para evitar sulfatación"
+      ],
+      [
+        "De oído (timpánico) infrarrojos",
+        "Braun ThermoScan 3, 5, 7 (IRT)",
+        "2 × AA (1.5V) o 1 × CR2032 (según gen.)",
+        "LR6 / AM3 (AA) o DL2032 (CR2032)",
+        "Revisar tapa inferior; IRT6520 usa 2 × AA"
+      ],
+      [
+        "Frontal sin contacto (pistola)",
+        "Beurer FT, Braun No Touch, Xiaomi iHealth",
+        "2 × AAA (1.5V)",
+        "LR03, AM4, MN2400",
+        "Alcalinas de marca o NiMH si se usa a diario"
+      ],
+      [
+        "Frontal compacto / chupete",
+        "Termómetros de bolsillo antiguos o infantiles",
+        "1 × CR2032 (3V) o LR41",
+        "DL2032, ECR2032 (para 3V)",
+        "Nunca intercambiar 3V con 1.5V"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Energizer 392 / 384 (SR41 Óxido de Plata, equivalente a LR41)",
+      "badge": "Mejor Para Termómetros Clínicos",
+      "bestFor": "Termómetros digitales de punta flexible, axilares y orales guardados en el botiquín",
+      "chemistry": "Óxido de Plata (Silver Oxide)",
+      "voltage": "1.55V estables",
+      "capacityOrLife": "45 mAh reales / hasta 4-5 años en botiquín",
+      "priceRange": "4 € – 8 € / $5 – $9 (pack de 2 a 5 unidades)",
+      "keySpecs": [
+        "Formato exacto 7.9 × 3.6 mm compatible 100% con LR41 y AG3",
+        "Curva de descarga plana sin caídas bruscas de lectura",
+        "Sellado antifugas muy superior al de las pilas botón alcalinas",
+        "Sin mercurio (0% Hg)"
+      ],
+      "pros": [
+        "No sulfata los contactos internos tras meses sin usarse",
+        "Dura aproximadamente el doble que una LR41 alcalina económica",
+        "Evita errores de lectura ('Lo' o pantalla tenue) cuando hace falta de urgencia"
+      ],
+      "cons": [
+        "Más cara por unidad que un blíster de 20 pilas AG3 genéricas",
+        "Solo necesaria si el termómetro usa pila pequeña de 7.9 mm"
+      ],
+      "analysis": "Cuando abres un termómetro clínico de farmacia tras un año guardado, es muy común encontrar la pila LR41 de fábrica sulfatada o muerta. Sustituirla por una Energizer 392 (SR41) de óxido de plata soluciona ese problema de raíz: mantiene las mismas dimensiones (7.9 × 3.6 mm) y un voltaje de 1.55V totalmente compatible, pero con una estabilidad química muy superior.",
+      "queryES": "Energizer 392 SR41 LR41 pila",
+      "queryUS": "Energizer 392 384 SR41 battery"
+    },
+    {
+      "name": "Duracell Plus AAA (LR03 1.5V)",
+      "badge": "Estándar Para Termómetros Infrarrojos",
+      "bestFor": "Termómetros frontales sin contacto y de oído que llevan 2 pilas AAA",
+      "chemistry": "Alcalina de larga duración",
+      "voltage": "1.5V",
+      "capacityOrLife": "Hasta 10 años de conservación en almacenamiento",
+      "priceRange": "6 € – 10 € / $7 – $12 (pack de 4 a 8)",
+      "keySpecs": [
+        "Tamaño estándar AAA / LR03 (10.5 × 44.5 mm)",
+        "Tecnología Duralock de baja autodescarga en espera",
+        "Tensión inicial de 1.5V para pantallas retroiluminadas",
+        "Cierre superior resistente a fugas moderadas"
+      ],
+      "pros": [
+        "Ilumina sin parpadeos las pantallas LED de termómetros infrarrojos",
+        "Fácil de conseguir en cualquier tienda o Amazon",
+        "Buena retención de carga en un aparato de uso esporádico"
+      ],
+      "cons": [
+        "Conviene retirarlas si el termómetro no se usará en más de un año",
+        "En uso pediátrico intensivo diario es más rentable usar pilas AAA recargables"
+      ],
+      "analysis": "Los termómetros de frente por infrarrojos consumen picos de energía mayores durante unos segundos para alimentar el sensor térmico, la retroiluminación de color (verde/rojo) y el pitido. Las Duracell Plus AAA responden bien a esos picos y mantienen su carga durante años en el cajón del botiquín.",
+      "queryES": "Duracell Plus AAA pilas",
+      "queryUS": "Duracell Coppertop AAA batteries"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo identificar si tu termómetro lleva LR41, CR2032 o pilas AAA",
+      "level": 2,
+      "paragraphs": [
+        "La forma externa del termómetro te da la pista casi inmediata antes incluso de abrir la tapa. Si es un termómetro clínico clásico alargado (de punta rígida o flexible, para axila o boca) con pantalla LCD pequeña sin luz, en el 95% de los casos lleva una diminuta pila de botón de 7.9 mm de diámetro llamada LR41 (también marcada como AG3, 192 o SR41).",
+        "Si el termómetro es de tipo pistola o barra ergonómica para medir la fiebre en la frente sin contacto o en el oído, requiere mucha más energía para el sensor infrarrojo y la pantalla iluminada. Por eso utilizan dos pilas cilíndricas AAA (LR03) o dos AA (LR6), salvo contados modelos ultracompactos que montan una pila moneda plana CR2032 de 3V (de 20 mm de diámetro)."
+      ],
+      "callout": {
+        "label": "Cuidado con el modelo Braun ThermoScan",
+        "text": "Los modelos antiguos de Braun ThermoScan (como el IRT 3020) llevaban una pila de botón CR2032 de 3V, mientras que los populares Braun ThermoScan 5 y 7 (IRT 6020 / IRT 6520) funcionan con 2 pilas AA de 1.5V. Comprueba siempre el interior de la tapa."
+      }
+    },
+    {
+      "heading": "LR41 frente a SR41 (392): por qué no todas las pilas de botón rinden igual",
+      "level": 2,
+      "paragraphs": [
+        "Al buscar repuesto para un termómetro clínico, verás dos códigos con exactamente el mismo tamaño (7.9 × 3.6 mm): LR41 (alcalina de 1.5V) y SR41 o 392/384 (óxido de plata de 1.55V). Físicamente son intercambiables sin ningún problema, pero su comportamiento en un botiquín es muy distinto.",
+        "Las LR41 alcalinas baratas pierden voltaje de forma progresiva desde el primer mes y son propensas a exudar un polvo blanco corrosivo si se dejan agotadas dentro del termómetro. En contraste, las SR41 / 392 de óxido de plata mantienen el voltaje plano casi hasta el final y tienen una tasa de fugas muchísimo menor, evitando que tengas que tirar el termómetro cuando lo necesites de madrugada."
+      ],
+      "bullets": [
+        "LR41 / AG3 / 192 / G3A: química alcalina (1.5V), económica pero menor vida útil.",
+        "SR41 / SR41SW / SR41W / 392 / 384: química de óxido de plata (1.55V), recomendada.",
+        "Seguridad infantil: mantén siempre las pilas botón fuera del alcance de niños pequeños."
+      ]
+    },
+    {
+      "heading": "Cómo cambiar la pila de un termómetro digital sin romper los contactos",
+      "level": 2,
+      "paragraphs": [
+        "En los termómetros clínicos de varilla, el compartimento suele estar en el extremo opuesto a la punta metálica. Algunos modelos tienen un capuchón a presión que se desliza tirando hacia atrás, mientras que otros llevan un tornillo diminuto de estrella (PH00) por normativa de seguridad infantil para impedir que los niños accedan a la pila botón.",
+        "Al extraer la pila gastada, evita hacer palanca con un cuchillo o destornillador metálico directamente sobre las pestañas doradas de contacto, ya que podrías doblarlas o hacer un cortocircuito. Usa un palillo de madera o plástico, observa en qué posición estaba el símbolo '+' (normalmente hacia arriba) y encaja la nueva pila con suavidad hasta que la tapa cierre hermética."
+      ]
+    },
+    {
+      "heading": "Por qué un termómetro nuevo falla o marca 'Lo' tras cambiar la pila",
+      "level": 2,
+      "paragraphs": [
+        "Es habitual pensar que el termómetro está estropeado cuando, tras poner una pila nueva, la pantalla parpadea o muestra 'Lo'. En realidad, 'Lo' en un termómetro clínico no significa batería baja (Low Battery), sino temperatura ambiente inferior al rango de medición (menos de 32 °C o 34 °C) antes de colocarlo en la axila.",
+        "Si en cambio la pantalla apenas tiene contraste o se apaga al pitar, revisa que hayas retirado la pequeña pegatina protectora de la pila nueva y que las láminas metálicas internas no tengan restos de sulfatación blanca de la pila anterior; si ves residuos, límpialos cuidadosamente con un bastoncillo humedecido en alcohol isopropílico."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué pila tener de repuesto en el botiquín de casa",
+    "paragraphs": [
+      "Si en casa tienes un termómetro digital clásico de farmacia, merece la pena comprar un blíster pequeño de 2 o 4 pilas de óxido de plata (Energizer 392/384, Renata 392 o Maxell SR41) en lugar de una rueda de 20 pilas AG3 sin marca. Las pilas genéricas suelen caducar en el cajón antes de que uses la tercera, mientras que una SR41 de marca conserva su carga varios años.",
+      "Para termómetros infrarrojos frontales o de oído que usan pilas AA o AAA, evita las pilas recargables NiMH baratas de 1.2V si el fabricante indica expresamente usar alcalinas, porque algunos sensores Braun y Omron muestran el icono de batería agotada antes de tiempo al detectar 2.4V en lugar de 3.0V. Si quieres usar recargables sin ese aviso, opta por alcalinas frescas de marca o litio de 1.5V."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La pila AG3 es exactamente igual que la LR41?",
+      "answer": "Sí. AG3 es la denominación comercial asiática más común para la pila alcalina LR41 (1.5V, 7.9 × 3.6 mm). También es equivalente en tamaño a los códigos 192, L736, SR41, 392 y 384, siendo estas tres últimas su versión mejorada en óxido de plata."
+    },
+    {
+      "question": "¿Se puede poner una pila CR2032 en un termómetro que lleva LR41?",
+      "answer": "No, es imposible y peligroso intentarlo. La CR2032 mide 20 mm de diámetro y entrega 3.0V, mientras que la LR41 mide solo 7.9 mm y entrega 1.5V. Revisa siempre el código grabado en la pila original o en la tapa del compartimento."
+    },
+    {
+      "question": "¿Cuánto dura la pila de un termómetro digital?",
+      "answer": "Una pila LR41 alcalina dura entre 1 y 2 años en uso doméstico ocasional (unas 100-150 mediciones), mientras que una SR41 de óxido de plata puede superar los 3 o 4 años. En termómetros infrarrojos con 2 pilas AAA o AA, la autonomía ronda entre 500 y 1000 mediciones."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pilas-boton-cr2032-cr2025-cr2016",
+    "mejores-pilas-cr2032-compatibles-apple-airtag",
+    "panasonic-cr2032-3v-litio-blister-analisis",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

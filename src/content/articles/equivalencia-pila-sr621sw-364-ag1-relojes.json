@@ -1,0 +1,205 @@
+{
+  "id": 160,
+  "slug": "equivalencia-pila-sr621sw-364-ag1-relojes",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pilas-relojes-audifonos",
+  "title": "Equivalencia de la Pila SR621SW (364) vs LR621 (AG1)",
+  "metaDescription": "Medidas exactas (6.8×2.15 mm) y equivalencias de la pila de relojería fina SR621SW / 364 frente a la 377 más gruesa.",
+  "primaryKeyword": "equivalencia pila sr621sw 364 ag1",
+  "secondaryKeywords": [
+    "equivalencia equivalencia pila sr621sw 364 ag1",
+    "pilas relojes audifonos guia",
+    "Renata 364 SR621SW",
+    "Maxell SR621SW"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a equivalencia pila sr621sw 364 ag1 con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Renata 364 SR621SW",
+    "Maxell SR621SW"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Óxido de Plata 1.55V (SR621SW) / Alcalina 1.5V (LR621)",
+    "nominalVoltage": "1.55V (364) / 1.50V (AG1)",
+    "dimensionsMm": "6.8 × 2.15 mm",
+    "equivalentCodes": "364, SR621SW, SR60, V364, D364, SB-AG | Alcalina: LR621, AG1, LR60",
+    "keyAlert": "No la confundas con la 377 (SR626SW): comparten 6.8 mm de diámetro pero la 377 mide 2.60 mm de grosor y no deja cerrar la tapa del reloj."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-13",
+  "publishedAt": "2027-03-13",
+  "updatedAt": "2027-03-13",
+  "readTime": "7 min de lectura",
+  "wordCount": 1312,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La pila SR621SW equivale exactamente al código de relojería 364 (óxido de plata, 1.55V) y mide 6.8 mm de diámetro por 2.15 mm de grosor. Su equivalente alcalina en tamaño es la LR621 o AG1 (1.5V), pero para relojes de pulsera debes usar siempre la SR621SW / 364 porque mantiene el voltaje estable, dura entre 2 y 3 años y evita fugas corrosivas en la maquinaria.",
+  "comparisonTable": {
+    "caption": "Tabla de equivalencias y comparación de la pila 364 (SR621SW) frente a tamaños cercanos",
+    "headers": [
+      "Código Principal",
+      "Otros Códigos Equivalentes",
+      "Química y Voltaje",
+      "Medidas (Diámetro × Grosor)",
+      "Compatibilidad con Relojes 364"
+    ],
+    "rows": [
+      [
+        "SR621SW (364)",
+        "SR60, V364, D364, SB-AG, 280-34",
+        "Óxido de Plata 1.55V",
+        "6.8 × 2.15 mm",
+        "100 % recomendada (estándar relojero)"
+      ],
+      [
+        "LR621 (AG1)",
+        "LR60, 164, GP164, L621",
+        "Alcalina 1.50V",
+        "6.8 × 2.15 mm",
+        "Encaja, pero dura poco y riesgo de fuga"
+      ],
+      [
+        "SR626SW (377)",
+        "SR66, V377, 280-39",
+        "Óxido de Plata 1.55V",
+        "6.8 × 2.60 mm",
+        "NO compatible (+0.45 mm más gruesa)"
+      ],
+      [
+        "SR616SW (321)",
+        "SR65, V321, 280-73",
+        "Óxido de Plata 1.55V",
+        "6.8 × 1.65 mm",
+        "NO compatible (-0.50 mm más fina)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Renata 364 (SR621SW) Óxido de Plata (Pack de 5 o 10)",
+      "badge": "Estándar Suizo de Relojería",
+      "bestFor": "Relojes analógicos finos suizos y japoneses (Swatch, Tissot, Seiko, Festina, Citizen)",
+      "chemistry": "Óxido de Plata 0 % Mercurio",
+      "voltage": "1.55V nominales",
+      "capacityOrLife": "~20 – 23 mAh / 2 a 3 años en reloj de cuarzo",
+      "priceRange": "6 € – 10 € / $7 – $11",
+      "keySpecs": [
+        "Medidas exactas 6.8 × 2.15 mm",
+        "Fabricación suiza optimizada para bajo drenaje (SW)",
+        "Excelente sellado frente a humedad y sulfatación",
+        "Blíster con corte individual para no perder celdas"
+      ],
+      "pros": [
+        "Marca de equipo original en la mayoría de relojes suizos",
+        "Voltaje estable que no retrasa el movimiento de cuarzo",
+        "Mínima probabilidad de dañar la bobina o el circuito"
+      ],
+      "cons": [
+        "El pack de varias unidades caduca si solo tienes un reloj",
+        "Algo más cara por unidad que las alcalinas AG1"
+      ],
+      "analysis": "Renata es la referencia directa en talleres de relojería cuando un reloj exige la pila 364 / SR621SW. Al tratarse de una celda de 6.8 × 2.15 mm y apenas 20 mAh, la calidad del sellado resulta crítica: una mínima fuga de electrolito en un calibre fino arruina los engranajes y la placa electrónica al instante. Renata ofrece una descarga muy limpia y una vida en estantería fiable si compras packs sellados en distribuidores oficiales dentro de Amazon.",
+      "queryES": "Renata 364 SR621SW pila reloj",
+      "queryUS": "Renata 364 SR621SW watch battery"
+    },
+    {
+      "name": "Maxell SR621SW (364) Óxido de Plata (Pack de 5)",
+      "badge": "Mejor Alternativa Japonesa",
+      "bestFor": "Relojes Casio, Seiko, Citizen y cronógrafos analógicos de uso diario",
+      "chemistry": "Óxido de Plata 0 % Mercurio",
+      "voltage": "1.55V nominales",
+      "capacityOrLife": "~20 mAh / larga retención",
+      "priceRange": "5 € – 9 € / $6 – $10",
+      "keySpecs": [
+        "Fabricación japonesa de alta precisión",
+        "Equivalente a 364, SR60 y V364",
+        "Baja resistencia interna para segunderos estables",
+        "Protección antifugas patentada"
+      ],
+      "pros": [
+        "Excelente relación calidad-precio en packs de 5 unidades",
+        "Muy fiable en movimientos japoneses Miyota, Seiko y Epson",
+        "Fácil de distinguir gracias al grabado nítido en la tapa"
+      ],
+      "cons": [
+        "Conviene revisar la fecha de caducidad al recibir el blíster",
+        "Menos habitual en ferreterías físicas de barrio que Energizer"
+      ],
+      "analysis": "Maxell produce pilas de óxido de plata de primer nivel en Japón, siendo el proveedor habitual de millones de relojes con movimiento Miyota y Seiko. Su modelo SR621SW ofrece una curva de descarga idéntica a la Renata 364 y suele encontrarse a un precio ligeramente más competitivo en Amazon. Es una apuesta segura si buscas fiabilidad japonesa sin pagar sobreprecio.",
+      "queryES": "Maxell SR621SW 364 pila reloj",
+      "queryUS": "Maxell SR621SW 364 watch battery"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué significan las letras SR621SW, 364 y AG1",
+      "level": 2,
+      "paragraphs": [
+        "El código estándar IEC «SR621SW» contiene toda la ficha técnica de la pila. «S» indica óxido de plata, «R» forma redonda, «6» hace referencia a los 6.8 mm de diámetro y «21» señala los 2.15 mm de altura. Las letras finales «SW» significan baja tasa de descarga (Low Drain), diseñada específicamente para relojes analógicos de tres agujas sin luz ni alarma sonora.",
+        "Por su parte, el número «364» es la denominación comercial internacional heredada de los fabricantes suizos y estadounidenses (Renata, Energizer, Duracell) para la misma celda de óxido de plata. En cambio, «AG1» o «LR621» corresponden a la versión alcalina barata con idénticas medidas."
+      ],
+      "bullets": [
+        "SR621SW / 364 = Óxido de plata (1.55V) → Uso recomendado en relojería.",
+        "LR621 / AG1 = Alcalina (1.50V) → Solo para juguetes diminutos o punteros sin valor."
+      ]
+    },
+    {
+      "heading": "Por qué no debes confundir la 364 (SR621SW) con la 377 (SR626SW)",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más frecuentes al abrir un reloj en casa es comprar la famosa pila 377 (SR626SW) pensando que sirve igual. Ambas tienen exactamente 6.8 mm de diámetro, por lo que entran en el hueco circular del movimiento, pero difieren en la altura: la 364 mide 2.15 mm y la 377 mide 2.60 mm.",
+        "Esos 0.45 milímetros adicionales parecen insignificantes a simple vista, pero en un reloj extraplano impiden que la brida metálica sujete la pila o provocan que la tapa trasera presione directamente el circuito al cerrarse, pudiendo partir el cristal de cuarzo o doblar la placa."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "Si tu reloj llevaba una 364 o SR621SW, no fuerces nunca una 377 aunque entre en el hueco. Si necesitas confirmar la medida antes de pedir, consulta el código grabado en la cara plana de la pila vieja con una lupa."
+      }
+    },
+    {
+      "heading": "Riesgos reales de poner una AG1 (LR621) alcalina en un reloj",
+      "level": 2,
+      "paragraphs": [
+        "En muchos bazares y packs surtidos de internet te venden la pila AG1 asegurando que es equivalente a la 364. Físicamente encaja y el reloj echará a andar en el acto, pero estarás asumiendo dos problemas claros. El primero es la duración: una LR621 tiene menos capacidad efectiva y su voltaje cae de forma constante, por lo que el reloj suele pararse en menos de un año.",
+        "El segundo problema es mucho más grave: cuando una pila alcalina diminuta se agota dentro de una caja hermética de reloj, los gases internos aumentan la presión y el sello cede, liberando un líquido alcalino blanco que sulfata y corroe los diminutos engranajes en cuestión de semanas."
+      ]
+    },
+    {
+      "heading": "Consejos al cambiar una pila SR621SW en casa",
+      "level": 2,
+      "paragraphs": [
+        "Cuando manipules una pila tan pequeña como la SR621SW (apenas 0.25 gramos de peso), evita tocar sus dos caras planas a la vez con los dedos desnudos o con pinzas metálicas. Al sujetarla por arriba y por abajo con unas pinzas de acero, la cortocircuitas al instante y reduces drásticamente su vida útil.",
+        "Utiliza pinzas de plástico o sujétala suavemente por el borde lateral con guantes o dediles. Antes de cerrar la tapa del reloj, asegúrate de que la junta tórica de goma esté bien asentada en su ranura para no comprometer la estanqueidad frente a salpicaduras."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir y conservar tus pilas 364 / SR621SW",
+    "paragraphs": [
+      "Si solo tienes un reloj que usa la pila 364, busca packs pequeños de 1, 2 o 5 unidades de marcas contrastadas como Renata, Maxell, Energizer o Seiko (Seizaiken). Evita comprar tiras de 10 o 20 pilas sin marca, ya que una pila de óxido de plata de 20 mAh pierde calidad si pasa cuatro o cinco años almacenada antes de usarse.",
+      "Guarda las pilas sobrantes en su blíster original cerrado, en un lugar fresco y seco alejado de la humedad del baño. Nunca las almacenes sueltas juntas dentro de una caja metálica o cajón donde puedan rozarse entre sí y descargarse por contacto."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es exactamente la equivalencia de la pila 364?",
+      "answer": "La pila 364 equivale exactamente a los códigos SR621SW, SR60, V364, D364, SB-AG y 280-34 (todas de óxido de plata a 1.55V y 6.8 × 2.15 mm). Su equivalente física en versión alcalina económica es la AG1 o LR621 (1.5V), aunque esta última no se recomienda para relojes."
+    },
+    {
+      "question": "¿Puedo usar una SR621W en lugar de una SR621SW?",
+      "answer": "Sí, en la mayoría de los casos son compatibles. La SR621W está preparada para pulsos de mayor consumo (como luz o alarma), mientras que la SR621SW está optimizada para relojes analógicos simples. Si tu reloj tiene luz o cronógrafo, la versión W o multifunción funcionará perfectamente."
+    },
+    {
+      "question": "¿Cuánto dura una pila SR621SW en un reloj de pulsera normal?",
+      "answer": "En un reloj analógico estándar de dos o tres agujas sin funciones adicionales, una SR621SW de marca original (Renata, Maxell o Energizer) suele durar entre 24 y 36 meses. En relojes con cronógrafo usado con frecuencia o alarma, la autonomía baja a unos 18–24 meses."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-marcas-pilas-relojes-audifonos",
+    "renata-377-sr626sw-oxido-plata-relojes",
+    "que-pila-lleva-reloj-casio-digital-f91w-a168",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

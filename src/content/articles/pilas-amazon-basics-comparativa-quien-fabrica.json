@@ -1,0 +1,262 @@
+{
+  "id": 89,
+  "slug": "pilas-amazon-basics-comparativa-quien-fabrica",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "pilas-alcalinas-litio",
+  "title": "Pilas Amazon Basics: Gamas, Fabricante y Cuáles Comprar",
+  "metaDescription": "Analizamos todas las pilas Amazon Basics (alcalinas AA/AAA, recargables NiMH, 9V y CR2032): calidad real, precio por unidad y cuándo compensan.",
+  "primaryKeyword": "pilas amazon basics comparativa opiniones",
+  "secondaryKeywords": [
+    "pilas amazon basics comparativa opiniones",
+    "pilas alcalinas litio amazon",
+    "Amazon Basics Alcalinas AA/AAA",
+    "Amazon Basics Recargables NiMH"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) en español orientada a pilas amazon basics comparativa opiniones con productos reales de Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Amazon Basics Alcalinas AA/AAA",
+    "Amazon Basics Recargables NiMH",
+    "Amazon Basics CR2032",
+    "Amazon Basics 9V"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Alcalina 1.5V/9V, NiMH 1.2V y Litio CR2032 3.0V",
+    "nominalVoltage": "1.5V (Alcalinas) / 1.2V (NiMH) / 3.0V (CR2032) / 9V (6LR61)",
+    "dimensionsMm": "AA (14.5×50.5 mm), AAA (10.5×44.5 mm), CR2032 (20×3.2 mm), 9V",
+    "equivalentCodes": "LR6 / LR03 / HR6 / 6LR61 / DL2032",
+    "keyAlert": "Las Amazon Basics NiMH de 2400 mAh tuvieron origen japonés equivalente a Eneloop Pro, pero los lotes actuales pueden proceder de China según región"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-24",
+  "publishedAt": "2027-01-24",
+  "updatedAt": "2027-01-24",
+  "readTime": "10 min de lectura",
+  "wordCount": 1966,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las pilas Amazon Basics ofrecen una de las mejores relaciones coste-rendimiento por unidad en packs grandes de Amazon España y USA. Sus alcalinas AA/AAA rinden de forma muy similar a marcas tradicionales en consumos bajos y medios, sus recargables NiMH (2000 mAh y 2400 mAh) destacan por su bajo precio, y sus CR2032 de 3V cumplen con solvencia en básculas y mandos domésticos.",
+  "comparisonTable": {
+    "caption": "Catálogo principal de pilas Amazon Basics: especificaciones y precio orientativo",
+    "headers": [
+      "Gama Amazon Basics",
+      "Química y Voltaje",
+      "Capacidad / Duración",
+      "Origen Típico",
+      "Mejor Uso Recomendado"
+    ],
+    "rows": [
+      [
+        "Alcalinas Performance AA / AAA",
+        "Alcalina 1.5V",
+        "~2500 mAh (AA) / 10 años almacén",
+        "China / Indonesia / Bélgica",
+        "Mandos TV, relojes, juguetes, luces LED"
+      ],
+      [
+        "Recargables NiMH AA (2000 / 2400)",
+        "NiMH 1.2V LSD",
+        "2000 mAh (1000 ciclos) / 2400 mAh",
+        "China (lotes previos Japón)",
+        "Mandos consola, ratones, cámaras, flashes"
+      ],
+      [
+        "Litio Botón CR2032",
+        "Litio Li-MnO2 3.0V",
+        "~210–225 mAh / 8–10 años",
+        "China / Indonesia",
+        "Básculas, placas base, mandos de coche"
+      ],
+      [
+        "Alcalinas 9V (6LR61)",
+        "Alcalina 9V",
+        "~500–550 mAh / 5 años almacén",
+        "China / Malasia",
+        "Detectores de humo, multímetros, pedales"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Amazon Basics Pilas Alcalinas Performance AA / AAA",
+      "badge": "Top Coste por Unidad",
+      "bestFor": "Hogares, oficinas y juguetes infantiles que consumen decenas de pilas al año",
+      "chemistry": "Alcalina (Zn-MnO2)",
+      "voltage": "1.5V nominal",
+      "capacityOrLife": "~2400–2700 mAh en bajo drenaje / 10 años de conservación",
+      "priceRange": "10 € – 18 € (pack 20–48 uds) / $11 – $19",
+      "keySpecs": [
+        "Disponibles en cajas industriales de 8, 20, 36, 48 y hasta 100 unidades",
+        "Sellado anticorrosión mejorado y fecha de caducidad de 10 años",
+        "Diseño sin mercurio ni cadmio con recubrimiento metálico plateado",
+        "Coste unitario habitual entre 0,25 € y 0,38 € por pila en multipacks"
+      ],
+      "pros": [
+        "Imbatibles en precio por unidad frente a Duracell Coppertop o Energizer Max",
+        "Rendimiento muy cercano (~90 %) en mandos, relojes y linternas suaves",
+        "Cajas de cartón fáciles de almacenar sin exceso de plástico"
+      ],
+      "cons": [
+        "En dispositivos de alto drenaje (motores o flashes) caen más rápido que una Duracell Optimum",
+        "Si se dejan agotadas dentro de un aparato durante años pueden sulfatarse igual que cualquier alcalina"
+      ],
+      "analysis": "Las alcalinas plateadas y negras de Amazon Basics son el producto estrella de la marca y el motivo por el que muchos hogares han dejado de pagar el sobreprecio de las marcas de supermercado. En pruebas de descarga moderada (50 mA a 200 mA), entregan entre 2200 y 2500 mAh útiles en formato AA, situándose a apenas un 5-10 % de distancia de Duracell Plus o Energizer Max, pero costando menos de la mitad por unidad en cajas de 36 o 48 pilas. Eso sí, conviene distinguir entre la línea 'Performance' (plateada/negra) y la antigua línea 'Industrial' o 'Everyday': para juguetes con motor o cerraduras, las Performance aguantan mejor la caída de tensión. Nunca las dejes olvidadas tras agotarse.",
+      "queryES": "Amazon Basics pilas alcalinas AA pack",
+      "queryUS": "Amazon Basics AA alkaline batteries"
+    },
+    {
+      "name": "Amazon Basics Pilas Recargables NiMH AA / AAA",
+      "badge": "Mejor Recargable Económica",
+      "bestFor": "Mandos de Xbox, teclados, ratones inalámbricos y juguetes de uso intensivo",
+      "chemistry": "NiMH Baja Autodescarga (LSD)",
+      "voltage": "1.2V nominal",
+      "capacityOrLife": "2000 mAh (hasta 1000 ciclos) / 2400 mAh High Capacity",
+      "priceRange": "12 € – 19 € (pack 8 uds) / $13 – $20",
+      "keySpecs": [
+        "Dos versiones claramente diferenciadas: Estándar (2000 mAh) y Alta Capacidad (2400 mAh)",
+        "Precargadas de fábrica y listas para usar al sacar del paquete",
+        "Baja autodescarga: retienen alrededor del 80 % tras 12 meses",
+        "Compatibles con cualquier cargador NiMH inteligente (Panasonic, XTAR, Nitecore)"
+      ],
+      "pros": [
+        "Packs de 8 o 12 unidades a un precio por celda difícil de batir",
+        "La versión de 2000 mAh aguanta cientos de ciclos sin degradación prematura",
+        "Ahorro masivo frente a comprar cajas de alcalinas cada pocos meses"
+      ],
+      "cons": [
+        "Los lotes recientes fabricados en China tienen mayor variabilidad que las antiguas partidas japonesas",
+        "La versión de 2400 mAh presenta mayor autodescarga si pasa meses sin usarse"
+      ],
+      "analysis": "Durante años circuló en foros de fotografía el secreto a voces de que las Amazon Basics negras de 2400 mAh (Made in Japan) eran prácticamente idénticas a las Panasonic Eneloop Pro fabricadas por FDK. Aunque en los últimos años Amazon ha trasladado buena parte de su producción NiMH a plantas en China manteniendo el diseño verde/negro, siguen siendo una compra sobresaliente por su coste por unidad. Si quieres durabilidad a largo plazo y menor autodescarga, la versión estándar de 2000 mAh resulta más fiable que la de 2400 mAh. Recuerda combinarlas siempre con un cargador inteligente de canales independientes.",
+      "queryES": "Amazon Basics pilas recargables AA NiMH",
+      "queryUS": "Amazon Basics rechargeable AA NiMH batteries"
+    },
+    {
+      "name": "Amazon Basics Pilas de Botón Litio CR2032",
+      "badge": "Básico de Hogar",
+      "bestFor": "Básculas digitales, velas LED, mandos de TV, calculadoras y placas base",
+      "chemistry": "Litio-Dióxido de Manganeso (Li-MnO2)",
+      "voltage": "3.0V nominal",
+      "capacityOrLife": "~210–225 mAh / 8 años de almacenamiento",
+      "priceRange": "5 € – 8 € (pack 8–12 uds) / $6 – $9",
+      "keySpecs": [
+        "Dimensiones estándar 20.0 × 3.2 mm compatibles con CR2032 / DL2032",
+        "Voltaje de 3.0V en química de litio sin fugas ácidas",
+        "Blister múltiple de bajo coste para tener repuesto en casa",
+        "Libre de mercurio y cadmio"
+      ],
+      "pros": [
+        "Muy baratas en packs de 8 o 12 unidades frente a una sola pila en ferretería",
+        "Cumplen perfectamente en dispositivos domésticos de interior",
+        "No suelen llevar recubrimiento amargo grueso que bloquee contactos"
+      ],
+      "cons": [
+        "Capacidad ligeramente inferior en frío extremo frente a Panasonic o Renata",
+        "El empaque plástico de algunos lotes requiere tijeras para evitar doblar las celdas"
+      ],
+      "analysis": "Las CR2032 de Amazon Basics son ideales para tener un blister en el cajón y resolver de inmediato el aviso de batería baja de la báscula del baño, el termómetro de cocina o el mando del televisor. Su voltaje inicial en vacío ronda los 3.25V y mantiene buena estabilidad en interiores. Sin embargo, para dispositivos críticos expuestos al frío exterior o llaves Keyless de coche con alto consumo en reposo, marcas especializadas como Varta, Panasonic o Renata ofrecen un control de calidad algo más estricto.",
+      "queryES": "Amazon Basics CR2032 pack pilas",
+      "queryUS": "Amazon Basics CR2032 lithium coin battery"
+    },
+    {
+      "name": "Amazon Basics Pilas Alcalinas 9V (6LR61)",
+      "badge": "Para Detectores y Multímetros",
+      "bestFor": "Detectores de humo ópticos, multímetros digitales, micrófonos y pedales de guitarra",
+      "chemistry": "Alcalina (6 celdas internas en serie)",
+      "voltage": "9.0V nominal",
+      "capacityOrLife": "~500–550 mAh / 5 años de conservación",
+      "priceRange": "8 € – 12 € (pack 4–8 uds) / $9 – $14",
+      "keySpecs": [
+        "Formato prismático 9V estándar (6LR61 / MN1604)",
+        "Cuerpo metálico sellado antifugas con terminales a presión",
+        "5 años de vida útil en almacenamiento",
+        "Pack de 4 u 8 unidades ideal para renovar todos los detectores de casa"
+      ],
+      "pros": [
+        "Precio muy competitivo para un formato que suele ser caro en tienda física",
+        "Entrega estable en equipos de bajo consumo como detectores y testers",
+        "Fácil reposición anual simultánea en viviendas con varios sensores"
+      ],
+      "cons": [
+        "No recomendable para detectores de humo que exigen litio de 10 años",
+        "Menor capacidad en amperios-hora que una Energizer Ultimate Lithium 9V"
+      ],
+      "analysis": "Cambiar las pilas de 9V de varios detectores de humo o tener repuesto para el multímetro suele salir caro en comercios locales. El pack de 4 u 8 unidades de Amazon Basics 9V resuelve ese gasto manteniendo un rendimiento alcalino estándar muy correcto. En detectores de humo convencionales aguanta entre 12 y 18 meses sin emitir pitidos de aviso prematuro. Si tu detector está instalado en un techo muy alto de difícil acceso, sigue siendo mejor invertir en una pila de litio de 9V (como Energizer Ultimate Lithium 9V) para olvidarte durante años.",
+      "queryES": "Amazon Basics pilas 9V alcalinas",
+      "queryUS": "Amazon Basics 9V alkaline batteries"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "¿Quién fabrica realmente las pilas Amazon Basics?",
+      "level": 2,
+      "paragraphs": [
+        "Amazon no posee fábricas propias de baterías; al igual que ocurre con las marcas blancas de grandes cadenas, contrata la producción a fabricantes OEM globales mediante licitaciones por volumen y región. Por eso, si compras un paquete de pilas Amazon Basics en España y otro seis meses después en Estados Unidos o México, es habitual observar distintos países de origen impresos en el cuerpo metálico.",
+        "En las alcalinas AA, AAA y 9V, Amazon ha trabajado históricamente con gigantes asiáticos y europeos (como fábricas de GP Batteries, Zhongyin Ningbo o plantas en Indonesia y Bélgica según el formato). En el caso de las recargables NiMH, los primeros lotes de hace unos años procedían de FDK en Japón (la misma planta que fabrica las Panasonic Eneloop), mientras que la producción actual mayoritaria proviene de plantas especializadas en China bajo especificaciones de baja autodescarga."
+      ],
+      "bullets": [
+        "El país de fabricación aparece grabado en letra pequeña en la base o lateral de cada pila.",
+        "Cambiar de proveedor OEM explica pequeñas variaciones en la curva de descarga entre lotes.",
+        "Todas cumplen normativas de seguridad CE / UL y están libres de mercurio."
+      ]
+    },
+    {
+      "heading": "Alcalinas Amazon Basics frente a Duracell y Energizer: la prueba real",
+      "level": 2,
+      "paragraphs": [
+        "En pruebas de laboratorio independientes a corrientes bajas (50 mA, típico de un mando o reloj) y medias (250 mA, típico de un juguete o linterna LED), las Amazon Basics alcalinas Performance entregan entre un 88 % y un 95 % de la energía total de una Duracell Coppertop o Energizer Max. Dado que el precio por unidad en cajas de 36 o 48 pilas suele ser entre un 50 % y un 65 % inferior, el coste por hora de uso favorece claramente a Amazon Basics.",
+        "¿Dónde se nota la diferencia real? En cargas pulsadas de muy alta intensidad (1000 mA o más), como flashes antiguos, cerraduras motorizadas o coches teledirigidos potentes, donde Duracell Optimum o las pilas de litio Energizer Ultimate Lithium mantienen mejor el voltaje bajo estrés y ofrecen hasta el doble de autonomía útil."
+      ],
+      "callout": {
+        "label": "Consejo de Ahorro",
+        "text": "Si gastas más de 12 pilas AA o AAA al año en mandos de consola, ratones o juguetes, pasa directamente a las Amazon Basics NiMH recargables de 2000 mAh: amortizas la compra en apenas tres ciclos."
+      }
+    },
+    {
+      "heading": "Riesgo de fugas en alcalinas y cómo almacenar packs grandes",
+      "level": 2,
+      "paragraphs": [
+        "Una queja recurrente en las reseñas de cualquier pila alcalina barata —y Amazon Basics no es la excepción— son las fugas de hidróxido de potasio cuando se dejan descargadas dentro de un aparato durante meses. Esto no es un defecto exclusivo de Amazon Basics, sino una limitación química de todas las pilas alcalinas modernas al agotarse por completo y generar gas hidrógeno en su interior.",
+        "Si compras una caja de 48 unidades, guárdalas en su caja original en un armario fresco y seco (lejos de radiadores o del sol directo) y no mezcles nunca pilas nuevas con pilas medio gastadas dentro del mismo compartimento. Además, para mandos de TV antiguos o termostatos que no tocas en años, sustituye las alcalinas cada dos años preventivamente o usa pilas de litio 1.5V (L91) antifugas."
+      ]
+    },
+    {
+      "heading": "Amazon Basics Recargables: 2000 mAh vs 2400 mAh",
+      "level": 2,
+      "paragraphs": [
+        "Dentro de la gama NiMH de Amazon Basics conviene no dejarse llevar únicamente por el número más alto. La versión estándar de 2000 mAh (etiqueta negra/verde) está diseñada para soportar hasta 1000 ciclos de carga y conservar mejor la energía en reposo. La versión de alta capacidad de 2400 mAh aporta un 20 % más de autonomía en una sesión continua, pero su vida útil ronda los 300-500 ciclos y pierde carga antes si pasa varios meses en un cajón.",
+        "Para el 90 % de los usuarios, la versión de 2000 mAh ofrece mejor fiabilidad a lo largo de varios años, mientras que la de 2400 mAh tiene sentido en cámaras o flashes que se recargan justo la noche anterior a usarlos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué pilas Amazon Basics comprar y cuáles evitar según tu caso",
+    "paragraphs": [
+      "Compra Amazon Basics Alcalinas Performance en packs de 20, 36 o 48 unidades para equipar mandos a distancia, relojes de pared, básculas, luces navideñas y juguetes cotidianos donde el bajo coste por pila marca la diferencia. También merecen mucho la pena sus packs de 8 unidades NiMH de 2000 mAh para mandos de videojuegos, ratones y teclados.",
+      "Por el contrario, evita depender de alcalinas Amazon Basics (o de cualquier otra marca) en cerraduras electrónicas inteligentes, cámaras exteriores con temperaturas bajo cero o detectores de humo de techo alto: en esos equipos críticos compensa invertir en Energizer Ultimate Lithium AA/9V para eliminar el riesgo de sulfatación y fallos por frío."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Son buenas las pilas Amazon Basics comparadas con Duracell?",
+      "answer": "En consumos bajos y medios (mandos, relojes, juguetes suaves), rinden aproximadamente al 90 % de una Duracell estándar costando menos de la mitad por unidad. Solo en aparatos de muy alto consumo o frío extremo compensa pagar el extra por gamas premium o pilas de litio."
+    },
+    {
+      "question": "¿Las pilas recargables Amazon Basics siguen siendo Eneloop renombradas?",
+      "answer": "No siempre. Hace años los lotes fabricados en Japón compartían planta con Eneloop, pero actualmente la mayoría de los lotes que vende Amazon proceden de fábricas en China. Siguen ofreciendo buena relación calidad-precio, especialmente las de 2000 mAh."
+    },
+    {
+      "question": "¿Cuánto duran guardadas las pilas alcalinas Amazon Basics?",
+      "answer": "La línea Performance declara hasta 10 años de conservación en almacenamiento (5 años en el formato 9V), siempre que se mantengan en un lugar seco a temperatura ambiente dentro de su embalaje."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pilas-alcalinas-calidad-precio-amazon",
+    "energizer-ultimate-lithium-aa-l91-analisis",
+    "duracell-optimum-aa-aaa-analisis-opiniones",
+    "mejores-pilas-recargables-aa-aaa"
+  ]
+}

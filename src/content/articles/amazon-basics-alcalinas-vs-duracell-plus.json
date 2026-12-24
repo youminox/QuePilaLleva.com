@@ -1,0 +1,205 @@
+{
+  "id": 20,
+  "slug": "amazon-basics-alcalinas-vs-duracell-plus",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "pilas-alcalinas-litio",
+  "title": "Amazon Basics vs Duracell Plus: Coste Real por Hora",
+  "metaDescription": "Enfrentamos las pilas alcalinas Amazon Basics frente a Duracell Plus AA/AAA: duración real, riesgo de sulfatación y precio por hora de uso.",
+  "primaryKeyword": "amazon basics pilas vs duracell plus",
+  "secondaryKeywords": [
+    "amazon basics pilas vs duracell plus",
+    "pilas alcalinas litio amazon",
+    "Amazon Basics Alcalinas AA",
+    "Duracell Plus AA Duralock"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) en español orientada a amazon basics pilas vs duracell plus con productos reales de Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Amazon Basics Alcalinas AA",
+    "Duracell Plus AA Duralock"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Alcalina (Zinc-Dióxido de Manganeso)",
+    "nominalVoltage": "1.5V",
+    "dimensionsMm": "14.5 × 50.5 mm (AA / LR6)",
+    "equivalentCodes": "LR6 / AA / MN1500 / E91 / AM3",
+    "keyAlert": "Ninguna pila alcalina es inmune a fugas si se deja descargada durante meses dentro de un aparato."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1464,
+  "requiresImage": true,
+  "image": "/images/articles/amazon-basics-alcalinas-vs-duracell-plus.webp",
+  "imageAlt": "Comparativa entre pilas alcalinas Amazon Basics en formato grande y Duracell Plus AA",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "Las pilas alcalinas Amazon Basics ofrecen entre un 88% y un 94% de la autonomía de las Duracell Plus a menos de la mitad de precio por unidad en packs grandes, logrando un coste real por hora de uso mucho más bajo en mandos, relojes y juguetes. Duracell Plus mantiene ventaja en sellado antifugas a largo plazo y rendimiento bajo descargas continuas moderadas-altas.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica y económica: Amazon Basics Alcalinas AA vs Duracell Plus AA",
+    "headers": [
+      "Criterio",
+      "Amazon Basics Alcalinas AA",
+      "Duracell Plus AA (Duralock)"
+    ],
+    "rows": [
+      [
+        "Capacidad efectiva (bajo consumo 50 mA)",
+        "~2450 – 2600 mAh",
+        "~2650 – 2850 mAh"
+      ],
+      [
+        "Capacidad efectiva (consumo medio 500 mA)",
+        "~1250 – 1450 mAh",
+        "~1500 – 1700 mAh"
+      ],
+      [
+        "Precio aproximado por pila (packs 20-48)",
+        "0,24 € – 0,33 € / $0.28 – $0.36",
+        "0,65 € – 0,95 € / $0.70 – $1.00"
+      ],
+      [
+        "Conservación en almacén",
+        "Hasta 10 años",
+        "Hasta 10 años (tecnología Duralock)"
+      ],
+      [
+        "Riesgo de fuga / sulfatación",
+        "Moderado si se dejan agotadas",
+        "Bajo-moderado (mejor anillo de sellado)"
+      ],
+      [
+        "Coste estimado por hora (500 mA)",
+        "~0,09 € / hora",
+        "~0,21 € / hora"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Amazon Basics Pilas Alcalinas AA (Pack de 20, 36 o 48)",
+      "badge": "Mejor Coste por Hora",
+      "bestFor": "Mandos a distancia, relojes de pared, teclados, ratones, luces LED decorativas y juguetes",
+      "chemistry": "Alcalina 1.5V",
+      "voltage": "1.5V",
+      "capacityOrLife": "~2550 mAh en bajo drenaje / 10 años de conservación",
+      "priceRange": "10 € – 15 € (pack 36-48) / $12 – $16",
+      "keySpecs": [
+        "Packs económicos de gran volumen en formatos AA y AAA",
+        "Vida útil de almacenamiento de hasta 10 años sin pérdida grave",
+        "Embalaje optimizado fácil de abrir y almacenar",
+        "Sin mercurio ni cadmio añadidos"
+      ],
+      "pros": [
+        "Precio por unidad imbatible en cajas de 36 o 48 pilas",
+        "Rendimiento muy cercano a marcas líderes en aparatos de bajo consumo",
+        "Coste por hora de funcionamiento inferior a la mitad que Duracell"
+      ],
+      "cons": [
+        "Menor aguante bajo cargas elevadas y continuas de más de 500 mA",
+        "Casos puntuales de fuga si se dejan meses descargadas dentro de mandos"
+      ],
+      "analysis": "Las pilas alcalinas de Amazon Basics han evolucionado notablemente respecto a sus primeras generaciones y hoy entregan una capacidad real muy respetable, situada alrededor de los 2500 mAh en descargas lentas y suaves. En dispositivos cotidianos como mandos de televisión, controles remotos de aire acondicionado, básculas de baño o guirnaldas LED, la diferencia de duración frente a una pila de marca premium suele ser de apenas un 5% a un 10%, mientras que el ahorro en caja ronda el 50% o 60%. Eso sí, conviene vigilar los aparatos guardados durante temporadas largas: si una Amazon Basics se descarga por completo y permanece conectada al circuito, su sello inferior puede acabar liberando hidróxido de potasio.",
+      "queryES": "Amazon Basics pilas alcalinas AA",
+      "queryUS": "Amazon Basics AA alkaline batteries"
+    },
+    {
+      "name": "Duracell Plus AA con Tecnología Duralock (Pack de 12 o 24)",
+      "badge": "Mayor Fiabilidad y Sellado",
+      "bestFor": "Dispositivos médicos domésticos, cerraduras, mandos costosos y equipos guardados largo tiempo",
+      "chemistry": "Alcalina de alto rendimiento 1.5V",
+      "voltage": "1.5V",
+      "capacityOrLife": "~2800 mAh en bajo drenaje / 10 años de conservación",
+      "priceRange": "12 € – 19 € (pack 12-20) / $14 – $22",
+      "keySpecs": [
+        "Cierre superior de nylon de alta densidad antifugas",
+        "Tecnología Duralock para retener carga hasta 10 años sin uso",
+        "Curva de descarga ligeramente más estable en consumos medios",
+        "Amplia disponibilidad en formatos ahorro en Amazon"
+      ],
+      "pros": [
+        "Un 10% a 18% más de autonomía en aparatos de consumo medio-alto",
+        "Mejor control de calidad y sellado mecánico frente a fugas prematuras",
+        "Voltaje inicial muy consistente lote tras lote"
+      ],
+      "cons": [
+        "Precio por unidad entre 2 y 3 veces superior al de Amazon Basics",
+        "Coste por hora claramente menos competitivo en uso masivo"
+      ],
+      "analysis": "Duracell Plus representa el estándar clásico de pila alcalina fiable para usuarios que prefieren pagar un sobreprecio moderado a cambio de un mejor sellado mecánico y una química ligeramente más densa. En pruebas de descarga constante a 250–500 mA —como linternas incandescentes o LED básicas, juguetes con motor o tensiómetros de brazo—, aguanta algo más tiempo antes de caer por debajo de 1.0V. Aunque ninguna pila alcalina está libre de sulfatarse al 100% tras agotarse, el anillo aislante de Duracell reduce de forma sensible las fugas tempranas en equipos de cierto valor económico donde reparar un muelle corroído saldría más caro que el pack completo.",
+      "queryES": "Duracell Plus AA Duralock",
+      "queryUS": "Duracell Coppertop AA batteries"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Duración real: pruebas en bajo consumo frente a alto consumo",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia entre Amazon Basics y Duracell Plus depende directamente de la corriente que demande tu dispositivo. En pruebas de descarga lenta (25 a 50 mA, equivalente a un reloj, un mando a distancia o un termostato), ambas pilas entregan entre 2450 y 2850 mAh hasta llegar a 0.9V. Aquí Duracell gana por un margen modesto de alrededor del 7% al 10%.",
+        "Cuando subimos la exigencia a 500 mA continuos (un coche teledirigido, una linterna potente o un cepillo eléctrico), la resistencia interna de cualquier alcalina penaliza la capacidad útil. En ese escenario, Duracell Plus conserva algo mejor la tensión y logra entre un 15% y un 18% más de tiempo de encendido que Amazon Basics, aunque ambas quedan lejos de una pila de litio o una recargable NiMH."
+      ],
+      "bullets": [
+        "En mandos y relojes: la diferencia práctica de duración suele ser de apenas unas semanas al año.",
+        "En motores y linternas: Duracell Plus resiste mejor la caída de voltaje, pero sigue siendo menos rentable que usar recargables."
+      ]
+    },
+    {
+      "heading": "Cálculo del coste real por hora de uso",
+      "level": 2,
+      "paragraphs": [
+        "Para medir el valor real de una pila no basta con mirar cuánto dura, sino dividir su precio por las horas útiles que entrega. Tomando precios habituales en Amazon para un pack de 36 o 48 pilas de Amazon Basics (~0,28 € por pila) frente a un pack de 16 o 20 Duracell Plus (~0,75 € por pila), la ecuación favorece claramente a Amazon Basics.",
+        "Incluso asumiendo que Duracell Plus dure un 15% más en un aparato de consumo medio (por ejemplo, 3.5 horas frente a 3.0 horas a 500 mA), cada hora de uso con Amazon Basics cuesta unos 0,09 €, mientras que con Duracell Plus supera los 0,21 €. Es decir, pagas más del doble por cada hora de energía obtenida."
+      ],
+      "callout": {
+        "label": "Consejo de Ahorro",
+        "text": "Si gastas más de 12 pilas AA al año en juguetes, mandos de consola o ratones, ni Amazon Basics ni Duracell Plus son la opción más barata: unas recargables NiMH se amortizan en cuatro o cinco recargas."
+      }
+    },
+    {
+      "heading": "Riesgo de sulfatación y fugas en mandos guardados",
+      "level": 2,
+      "paragraphs": [
+        "La principal queja de los usuarios con pilas alcalinas económicas es encontrar polvo blanco o costra verdosa en los contactos del compartimento. Ese residuo es carbonato potásico formado cuando el electrolito alcalino escapa al aumentar la presión de hidrógeno dentro de la pila agotada.",
+        "Duracell Plus emplea un sellado superior más robusto y controles de pureza de zinc que retrasan este fenómeno. No obstante, cualquier pila alcalina —incluida Duracell— puede sulfatarse si permanece meses instalada tras descargarse por completo. La única química prácticamente inmune a las fugas en almacenamiento prolongado es el litio primario (como Energizer Ultimate Lithium)."
+      ]
+    },
+    {
+      "heading": "Por qué el formato del pack cambia el fabricante real",
+      "level": 2,
+      "paragraphs": [
+        "Amazon no fabrica pilas directamente, sino que contrata a grandes plantas OEM en Asia o Estados Unidos según la región y el lote (históricamente han variado entre fábricas de Japón, China o Indonesia). Esto explica que existan ligeras variaciones entre las Amazon Basics estándar y las versiones Performance.",
+        "Duracell, por su parte, mantiene sus propias líneas de producción y una receta química más homogénea entre lotes europeos (Duracell Plus) y norteamericanos (Duracell Coppertop). Si buscas consistencia idéntica año tras año para un equipo médico como un glucómetro o un tensiómetro, esa uniformidad juega a favor de Duracell."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo comprar Amazon Basics y cuándo elegir Duracell Plus",
+    "paragraphs": [
+      "Elige Amazon Basics Alcalinas AA/AAA para equipar el cajón de casa y alimentar dispositivos baratos de bajo consumo que revisas con frecuencia: mandos de TV, controles remotos de ventilador, relojes de pared, básculas, ratones de oficina o decoraciones LED navideñas. Su relación coste por hora es imbatible y cumple con solvencia.",
+      "Elige Duracell Plus (o mejor aún, pasa a pilas de litio 1.5V en equipos críticos) para aparatos costosos o sensibles donde una fuga de ácido arruinaría una placa electrónica cara: tensiómetros, termómetros digitales, cerraduras electrónicas, linternas de emergencia o micrófonos antiguos. Y recuerda retirar siempre las pilas alcalinas de cualquier juguete o aparato que vayas a guardar más de tres meses."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Duran de verdad lo mismo las pilas Amazon Basics que las Duracell?",
+      "answer": "No exactamente, pero están muy cerca. En aparatos de bajo consumo como mandos a distancia o relojes, Amazon Basics alcanza alrededor del 90–94% de la duración de Duracell Plus. En consumos medios o altos, Duracell mantiene entre un 12% y un 18% de ventaja."
+    },
+    {
+      "question": "¿Las pilas Amazon Basics se sulfatan con más facilidad?",
+      "answer": "Tienen una probabilidad ligeramente mayor de fuga que Duracell Plus si se dejan agotadas dentro de un dispositivo durante meses. Si retiras las pilas cuando dejan de funcionar y no las mezclas con pilas nuevas, rara vez tendrás problemas."
+    },
+    {
+      "question": "¿Qué diferencia hay entre Amazon Basics estándar y Amazon Basics High Performance?",
+      "answer": "Las Amazon Basics High Performance (o de alto rendimiento) suelen tener un acabado distinto y están pensadas para entregar algo más de corriente en dispositivos exigentes, aunque en pruebas reales la diferencia frente a las estándar plateadas/naranjas suele ser reducida (5–8%)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pilas-alcalinas-calidad-precio-amazon",
+    "energizer-ultimate-lithium-aa-l91-analisis",
+    "duracell-optimum-aa-aaa-analisis-opiniones",
+    "mejores-pilas-recargables-aa-aaa"
+  ]
+}

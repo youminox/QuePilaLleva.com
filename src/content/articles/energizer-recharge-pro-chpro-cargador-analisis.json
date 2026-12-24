@@ -1,0 +1,228 @@
+{
+  "id": 158,
+  "slug": "energizer-recharge-pro-chpro-cargador-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "cargadores-de-pilas",
+  "title": "Energizer Recharge Pro (CHPRO): Análisis del Cargador",
+  "metaDescription": "Analizamos el cargador rápido Energizer Recharge Pro con alertas acústicas, barra LED y corte automático: puntos fuertes y limitaciones reales.",
+  "primaryKeyword": "energizer recharge pro chpro cargador",
+  "secondaryKeywords": [
+    "energizer recharge pro chpro cargador",
+    "cargadores de pilas amazon",
+    "Energizer Recharge Pro CHPRO",
+    "Energizer Recharge Maxi"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) en español orientada a energizer recharge pro chpro cargador con productos reales de Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Energizer Recharge Pro CHPRO",
+    "Energizer Recharge Maxi",
+    "Panasonic Eneloop BQ-CC55",
+    "Varta LCD Plug Charger+"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Cargador NiMH (AA / AAA)",
+    "nominalVoltage": "1.2V NiMH (enchufe pared AC 100–240V)",
+    "dimensionsMm": "4 ranuras (carga de 2 en 2 o 4 pilas en pares)",
+    "equivalentCodes": "CHPRO / CHPROWB4 (incluye 4×AA 2000 mAh según pack)",
+    "keyAlert": "Carga obligatoria por pares (2 o 4 pilas); no permite cargar 1 o 3 pilas sueltas en canales independientes."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-12",
+  "publishedAt": "2027-03-12",
+  "updatedAt": "2027-03-12",
+  "readTime": "8 min de lectura",
+  "wordCount": 1666,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Energizer Recharge Pro (CHPRO) es un cargador de pared rápido y sencillo para 2 o 4 pilas AA/AAA NiMH, pensado para quienes buscan carga en 3 a 5 horas sin menús complejos. Destaca por su barra LED de colores, pitidos de aviso al iniciar o terminar y corte automático Delta-V. Su principal limitación es que carga por pares y no de forma individual por ranura.",
+  "comparisonTable": {
+    "caption": "Energizer Recharge Pro (CHPRO) frente a sus rivales directos en Amazon",
+    "headers": [
+      "Modelo de Cargador",
+      "Canales de Carga",
+      "Tiempo Carga (4×AA 2000 mAh)",
+      "Indicador de Estado",
+      "Característica Diferencial"
+    ],
+    "rows": [
+      [
+        "Energizer Recharge Pro (CHPRO)",
+        "Por pares (2 o 4)",
+        "3 – 5 horas",
+        "Barra LED tricolor + pitido",
+        "Detección de pilas defectuosas y alcalinas"
+      ],
+      [
+        "Energizer Recharge Maxi (CHVCM4)",
+        "Por pares (2 o 4)",
+        "5 – 7 horas",
+        "Barra LED básica sin sonido",
+        "Más económico, carga más lenta y suave"
+      ],
+      [
+        "Panasonic Eneloop BQ-CC55",
+        "4 independientes (1 a 4)",
+        "~3 horas (2×AA en 1.5 h)",
+        "4 LED individuales tricolores",
+        "Carga individual real y 80 % de aviso LED"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Energizer Recharge Pro (CHPRO) con 4 pilas AA 2000 mAh",
+      "badge": "Modelo Analizado",
+      "bestFor": "Usuarios domésticos que cargan pilas AA/AAA siempre en parejas para mandos, juguetes y ratones",
+      "chemistry": "Cargador NiMH con celdas LSD incluidas",
+      "voltage": "Entrada AC 100–240V / Salida 2×(1.4V DC)",
+      "capacityOrLife": "Carga AA de 2000 mAh en ~4 horas",
+      "priceRange": "18 € – 26 € / $19 – $28",
+      "keySpecs": [
+        "Carga 2 o 4 pilas AA o AAA NiMH simultáneamente",
+        "Corte automático por -Delta V y temporizador de seguridad",
+        "Alerta sonora al iniciar, finalizar o detectar pila dañada",
+        "Detección automática de pilas alcalinas no recargables"
+      ],
+      "pros": [
+        "Muy rápido frente a cargadores nocturnos básicos de 8–10 horas",
+        "Barra LED muy visible que cambia de rojo a amarillo y verde",
+        "Incluye 4 pilas Energizer Recharge Universal AA listas para usar"
+      ],
+      "cons": [
+        "No carga 1 ni 3 pilas: exige siempre insertar parejas (2 o 4)",
+        "El pitido acústico al terminar puede resultar molesto si se deja de noche en un dormitorio"
+      ],
+      "analysis": "El Energizer Recharge Pro (CHPRO) ocupa el escalón intermedio-alto dentro del catálogo doméstico de Energizer. A diferencia de los cargadores lentos por temporizador, incorpora microprocesador con corte por variación de voltaje (-Delta V) y sensor de temperatura, evitando sobrecargar las pilas cuando alcanzan el 100 %. Su barra LED frontal es clara desde lejos: rojo al inicio, amarillo en el tramo medio y verde al completar la carga, acompañado de un breve pitido. La única pega arquitectónica importante es su diseño de dos canales compartidos: cada pareja de ranuras trabaja en serie, por lo que no puedes cargar una sola pila AAA de un puntero ni equilibrar pilas con niveles de descarga muy distintos entre sí.",
+      "queryES": "Energizer Recharge Pro cargador pilas CHPRO",
+      "queryUS": "Energizer Recharge Pro battery charger CHPRO"
+    },
+    {
+      "name": "Panasonic Eneloop BQ-CC55 (Cargador Rápido Smart)",
+      "badge": "Alternativa con Carga Individual",
+      "bestFor": "Quienes necesitan cargar 1 o 3 pilas sueltas con control independiente por ranura",
+      "chemistry": "Cargador inteligente NiMH (AA / AAA)",
+      "voltage": "Entrada AC 100–240V / 4 canales independientes",
+      "capacityOrLife": "Carga 1–2×AA en 1.5 h / 3–4×AA en 3 h",
+      "priceRange": "24 € – 32 € / $25 – $35",
+      "keySpecs": [
+        "4 ranuras totalmente independientes (permite mezclar AA y AAA)",
+        "LED individual por pila con diagnóstico de desgaste",
+        "Corte Smart Charge por voltaje y temperatura por celda",
+        "Compatible con Eneloop estándar y Eneloop Pro"
+      ],
+      "pros": [
+        "Permite cargar 1, 2, 3 o 4 pilas sin emparejarlas",
+        "Control térmico independiente que alarga la vida útil de cada celda",
+        "Funcionamiento silencioso sin pitidos"
+      ],
+      "cons": [
+        "Suele costar algo más que el Energizer Pro en packs sin pilas",
+        "No muestra el porcentaje exacto en pantalla LCD"
+      ],
+      "analysis": "Si dudas entre el Energizer Recharge Pro y el Panasonic Eneloop BQ-CC55, la diferencia clave está en los canales independientes. El BQ-CC55 evalúa cada pila por separado: si pones una AA casi llena junto a una AAA vacía, detiene la carga de la primera sin afectar a la segunda. En cambio, el Energizer CHPRO exige cargarlas por parejas y las trata en conjunto. Para mandos de consola Xbox o cámaras que usan 2 pilas siempre juntas el Energizer cumple muy bien, pero para un hogar con dispositivos variados de 1 o 3 pilas el BQ-CC55 es técnicamente superior.",
+      "queryES": "Panasonic Eneloop BQ-CC55 cargador",
+      "queryUS": "Panasonic Eneloop BQ-CC55 charger"
+    },
+    {
+      "name": "Energizer Recharge Maxi (CHVCM4)",
+      "badge": "Opción Más Económica",
+      "bestFor": "Presupuestos ajustados que cargan pilas durante la noche sin prisas",
+      "chemistry": "Cargador NiMH (AA / AAA)",
+      "voltage": "Entrada AC 100–240V / Carga por pares",
+      "capacityOrLife": "Carga 4×AA en 5 – 7 horas",
+      "priceRange": "13 € – 19 € / $14 – $20",
+      "keySpecs": [
+        "Carga 2 o 4 pilas AA o AAA",
+        "Barra LED de estado de carga",
+        "Apagado automático de seguridad",
+        "Diseño compacto de enchufe directo"
+      ],
+      "pros": [
+        "Precio más bajo incluyendo 4 pilas AA en pack",
+        "Sin pitidos molestos durante la carga nocturna",
+        "Menor corriente de carga, ligeramente más suave con pilas antiguas"
+      ],
+      "cons": [
+        "Más lento que el modelo Pro (tarda entre 5 y 7 horas)",
+        "También está limitado a carga por pares"
+      ],
+      "analysis": "El Energizer Recharge Maxi comparte la estética y el sistema de carga por pares del Recharge Pro, pero reduce la corriente de salida para abaratar el coste y simplificar la electrónica. Al tardar entre 5 y 7 horas en completar un juego de 4 pilas AA de 2000 mAh, resulta ideal para enchufarlo antes de dormir sin que el pitido de aviso del modelo Pro te despierte a medianoche. Si no necesitas recargas rápidas en 3 horas, el Maxi ofrece un equilibrio muy razonable.",
+      "queryES": "Energizer Recharge Maxi cargador pilas",
+      "queryUS": "Energizer Recharge Maxi battery charger"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Diseño, construcción y funcionamiento de la barra LED",
+      "level": 2,
+      "paragraphs": [
+        "El Energizer Recharge Pro (CHPRO) está construido como un cargador compacto de enchufe directo a pared, sin cables sueltos que ocupen espacio en el cajón. En el frontal integra una barra LED horizontal bastante ancha que actúa como semáforo de carga: se ilumina en rojo durante el primer tramo (0–50 %), cambia a amarillo en la fase intermedia (50–99 %) y pasa a verde fijo cuando el ciclo finaliza.",
+        "Cuando el cargador detecta una pila alcalina insertada por error o una celda NiMH cuya resistencia interna se ha degradado en exceso, la barra parpadea rápidamente en rojo y emite una serie de pitidos de advertencia para que la retires antes de que se caliente."
+      ],
+      "bullets": [
+        "Enchufe europeo fijo en la versión ES y clavijas abatibles en la versión US.",
+        "Soporte plástico inferior que mantiene firmes tanto pilas AA como AAA.",
+        "Consumo en reposo muy bajo gracias al corte total tras finalizar."
+      ]
+    },
+    {
+      "heading": "Tiempos reales de carga y comportamiento térmico",
+      "level": 2,
+      "paragraphs": [
+        "Con una corriente aproximada de 500 mA para formato AA y unos 200 mA para AAA, el Energizer CHPRO recarga dos o cuatro pilas AA de 2000 mAh en unas 3.5 a 4.5 horas. En pilas de mayor capacidad, como unas de 2500 mAh, el tiempo se aproxima a las 5 horas. Es una velocidad equilibrada: suficientemente rápida para una tarde y no tan agresiva como los cargadores ultrarrápidos de 1 hora que acortan la vida útil de las celdas.",
+        "Durante la fase final de carga es normal notar que las pilas alcanzan entre 40 °C y 45 °C al tacto. Esa subida térmica es precisamente la que ayuda al sensor del cargador a confirmar el pico de carga completa y activar el modo de mantenimiento suave."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Desenchufa el cargador cuando la barra pase a verde si no vas a usar las pilas ese mismo día; aunque entra en corriente de mantenimiento muy baja, guardarlas fuera del cargador preserva mejor su capacidad."
+      }
+    },
+    {
+      "heading": "El límite de la carga por pares: qué debes saber",
+      "level": 2,
+      "paragraphs": [
+        "El punto débil más importante del Energizer Recharge Pro es que sus cuatro huecos están cableados en dos parejas (izquierda y derecha). Esto implica dos consecuencias prácticas: primero, nunca podrás cargar una sola pila ni tres pilas a la vez. Segundo, cada pareja de pilas recibe la misma corriente en serie.",
+        "Si colocas en la misma pareja una pila AA completamente agotada y otra al 70 %, el cargador cortará cuando el conjunto alcance el umbral de voltaje, dejando una pila a medio cargar o sobrecargando ligeramente la más llena. Por ello, es fundamental usar siempre parejas de pilas que trabajen juntas en el mismo aparato, como un mando de consola, un ratón de dos pilas o un flash."
+      ]
+    },
+    {
+      "heading": "Para quién es el Energizer CHPRO y quién debería evitarlo",
+      "level": 2,
+      "paragraphs": [
+        "El CHPRO es una compra muy acertada para usuarios que buscan un kit todo-en-uno fiable de marca conocida en Amazon, con pilas incluidas, que cargue rápido y avise visual y acústicamente cuando están listas. Funciona de maravilla para familias con juguetes, mandos de Xbox, micrófonos inalámbricos o linternas de dos pilas.",
+        "En cambio, deberías evitarlo si utilizas muchos dispositivos de 1 o 3 pilas (como linternas frontales de 3×AAA, ratones de 1×AA o relojes de pared), o si necesitas comprobar la capacidad real en mAh de tus celdas viejas. En esos escenarios te conviene dar el salto a un cargador de 4 canales independientes como el Panasonic BQ-CC55 o un analizador USB-C."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de comprar el Energizer Recharge Pro",
+    "paragraphs": [
+      "Al buscar el Energizer Recharge Pro en Amazon, revisa cuidadosamente el contenido del paquete. El código CHPRO suele venderse tanto solo como en pack con 4 pilas AA de 2000 mAh (a menudo etiquetado como CHPROWB4) o con combinaciones de 2×AA + 2×AAA. Comprar el pack con pilas incluidas suele resultar mucho más rentable que adquirir el cargador suelto.",
+      "Valora también dónde vas a enchufarlo: como emite un pitido al finalizar la carga y al conectarse, resulta muy práctico en la cocina, el despacho o el salón para saber que ya puedes recoger las pilas, pero no es el modelo ideal para dejar junto a la cama por la noche. Si el silencio absoluto y la carga individual por ranura son prioritarios para ti, elige un modelo de 4 canales independientes."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Energizer Recharge Pro puede cargar una sola pila AA o AAA?",
+      "answer": "No. El Energizer Recharge Pro funciona exclusivamente por pares: debes colocar 2 pilas (en el lado izquierdo o en el derecho) o 4 pilas completas. Si insertas una sola pila o tres pilas, la ranura sin pareja no cerrará el circuito y no iniciará la carga."
+    },
+    {
+      "question": "¿Sirve el Energizer CHPRO para cargar pilas Panasonic Eneloop o Amazon Basics?",
+      "answer": "Sí, es totalmente compatible con cualquier pila recargable AA o AAA de química NiMH (níquel-metal hidruro), sin importar la marca. Puedes cargar sin problema pilas Panasonic Eneloop, Varta, Duracell o Amazon Basics dentro del Energizer Recharge Pro."
+    },
+    {
+      "question": "¿Qué significa cuando la barra LED del Energizer Recharge Pro parpadea en rojo?",
+      "answer": "El parpadeo rápido en rojo acompañado de pitidos indica un error en alguna de las pilas de esa pareja. Suele ocurrir porque se ha insertado por accidente una pila alcalina no recargable, porque la pila está colocada con la polaridad invertida o porque una celda NiMH está demasiado dañada y no acepta carga."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cargadores-pilas-recargables-inteligentes",
+    "panasonic-eneloop-bq-cc55-cargador-analisis",
+    "xtar-vc4sl-cargador-analizador-usb-c-analisis",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

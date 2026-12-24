@@ -1,0 +1,226 @@
+{
+  "id": 59,
+  "slug": "que-pila-lleva-mando-peugeot-citroen-opel",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pilas-llaves-mandos-hogar",
+  "title": "Qué Pila Lleva el Mando Peugeot, Citroën y Opel",
+  "metaDescription": "Comprueba si tu llave Stellantis (208, 3008, C3, C4, Corsa) usa CR2032 o CR1620 y los pasos para reinicializar el cierre tras el cambio.",
+  "primaryKeyword": "que pila lleva mando peugeot citroen opel",
+  "secondaryKeywords": [
+    "equivalencia que pila lleva mando peugeot citroen opel",
+    "pilas llaves mandos hogar guia",
+    "Varta CR2032",
+    "Energizer CR1620"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a que pila lleva mando peugeot citroen opel con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Varta CR2032",
+    "Energizer CR1620"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Litio Dióxido de Manganeso (Li-MnO2) 3V",
+    "nominalVoltage": "3.0V",
+    "dimensionsMm": "20.0 × 3.2 mm (CR2032) / 16.0 × 2.0 mm (CR1620)",
+    "equivalentCodes": "CR2032 (DL2032, ECR2032) / CR1620 (DL1620, ECR1620)",
+    "keyAlert": "En muchos mandos PSA / Stellantis antiguos (208 I, 308 I, C3, C4), tras cambiar la pila hay que resincronizar la llave en el contacto durante 10 segundos."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-03",
+  "publishedAt": "2027-01-03",
+  "updatedAt": "2027-01-03",
+  "readTime": "7 min de lectura",
+  "wordCount": 1433,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mandos actuales de Peugeot, Citroën y Opel (grupo Stellantis) con acceso manos libres —como 208, 2008, 3008, C3, C4, Corsa F o Mokka— utilizan casi siempre una pila de botón de litio CR2032 de 3V. En cambio, las llaves plegables de generaciones anteriores (207, 308 I, C3 II, C4 I, Berlingo/Partner y algunos Opel Astra/Corsa) emplean la más pequeña CR1620.",
+  "comparisonTable": {
+    "caption": "Tabla de pilas para llaves Peugeot, Citroën y Opel (Stellantis / PSA)",
+    "headers": [
+      "Marca y Modelos",
+      "Generación / Tipo de mando",
+      "Pila exacta (IEC)",
+      "Medidas",
+      "¿Requiere resincronización?"
+    ],
+    "rows": [
+      [
+        "Peugeot 208 / 2008 / 308 / 3008 / 5008",
+        "Manos libres / Smart Key (2016–2026)",
+        "CR2032",
+        "20.0 × 3.2 mm",
+        "Generalmente automática"
+      ],
+      [
+        "Peugeot 207 / 307 / 308 I / Partner",
+        "Llave plegable 2-3 botones (2006–2015)",
+        "CR1620",
+        "16.0 × 2.0 mm",
+        "Sí, en contacto 10 seg"
+      ],
+      [
+        "Citroën C3 / C4 / C5 Aircross / Berlingo",
+        "Manos libres moderno (2017–2026)",
+        "CR2032",
+        "20.0 × 3.2 mm",
+        "Generalmente automática"
+      ],
+      [
+        "Citroën C3 I-II / C4 I / Xsara Picasso",
+        "Llave plegable clásica (2005–2016)",
+        "CR1620 (o CR2016 en muy antiguos)",
+        "16.0 × 2.0 mm",
+        "Sí, en contacto 10 seg"
+      ],
+      [
+        "Opel Corsa F / Mokka B / Crossland / Grandland",
+        "Plataforma Stellantis (2018–2026)",
+        "CR2032",
+        "20.0 × 3.2 mm",
+        "Generalmente automática"
+      ],
+      [
+        "Opel Corsa D-E / Astra H-J / Insignia A",
+        "Plataforma GM anterior (2007–2017)",
+        "CR2032",
+        "20.0 × 3.2 mm",
+        "No suele requerir"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Varta CR2032 Litio 3V (Blíster)",
+      "badge": "Estándar Mandos Modernos",
+      "bestFor": "Llaves manos libres Peugeot 208/3008, Citroën C3/C4/C5 Aircross y Opel",
+      "chemistry": "Litio 3V (Li-MnO2)",
+      "voltage": "3.0V",
+      "capacityOrLife": "230 mAh / 10 años de conservación",
+      "priceRange": "4 € – 8 € / $5 – $9",
+      "keySpecs": [
+        "Voltaje nominal de 3.0V estable para sistemas manos libres",
+        "230 mAh de capacidad real con baja autodescarga",
+        "Embalaje con seguridad infantil",
+        "Equivalente a DL2032 y ECR2032"
+      ],
+      "pros": [
+        "Rendimiento muy fiable en llaves con sensor de proximidad",
+        "Excelente relación calidad-precio en packs de 2 o 5 unidades",
+        "Sin riesgo de fugas en la placa del mando"
+      ],
+      "cons": [
+        "No encaja en llaves plegables antiguas que piden CR1620",
+        "Requiere tijeras para abrir el blíster de seguridad"
+      ],
+      "analysis": "La Varta CR2032 es una de las opciones más sólidas en Amazon para sustituir la pila de los mandos modernos de Peugeot, Citroën y Opel. Los sistemas de acceso y arranque manos libres de Stellantis consumen energía incluso cuando no pulsas los botones, por lo que una celda de litio con 230 mAh reales marca la diferencia entre cambiarla cada dos años o sufrir fallos de detección cada pocos meses.",
+      "queryES": "Varta CR2032",
+      "queryUS": "Varta CR2032"
+    },
+    {
+      "name": "Energizer CR1620 Litio 3V",
+      "badge": "Para Llaves Plegables PSA",
+      "bestFor": "Mandos plegables clásicos Peugeot 207/308, Citroën C3/C4 y Partner",
+      "chemistry": "Litio 3V (Li-MnO2)",
+      "voltage": "3.0V",
+      "capacityOrLife": "75 mAh / 8 años de conservación",
+      "priceRange": "4 € – 7 € / $5 – $8",
+      "keySpecs": [
+        "Medidas exactas de 16.0 × 2.0 mm",
+        "Voltaje de 3.0V ideal para transmisores RF 433 MHz",
+        "Funcionamiento garantizado entre -30 °C y +60 °C",
+        "Compatible con códigos DL1620 y ECR1620"
+      ],
+      "pros": [
+        "Encaje perfecto en el soporte plástico de llaves PSA antiguas",
+        "Mantiene el alcance original del cierre centralizado",
+        "Larga conservación en el blíster"
+      ],
+      "cons": [
+        "Menor capacidad (75 mAh) por su tamaño compacto",
+        "Menos común en supermercados que la CR2032"
+      ],
+      "analysis": "Si conduces un Peugeot o Citroën de entre 2005 y 2016 con llave de espadín plegable, es muy probable que al abrir la carcasa encuentres una pila más pequeña y fina: la CR1620. Energizer fabrica esta referencia con tolerancias muy precisas, evitando holguras en las patillas de la carcasa PSA donde la pila suele ir encajada en la propia tapa trasera o sobre el circuito impreso.",
+      "queryES": "Energizer CR1620",
+      "queryUS": "Energizer CR1620"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué hay dos pilas distintas entre llaves Peugeot, Citroën y Opel",
+      "level": 2,
+      "paragraphs": [
+        "Tras la integración de Opel en el antiguo grupo PSA (hoy Stellantis), los tres fabricantes comparten prácticamente las mismas plataformas electrónicas y carcasas de llave. La frontera entre usar una pila CR1620 o una CR2032 depende del tipo de cierre y de la generación del vehículo.",
+        "Las llaves plegables clásicas de PSA (con tres botones y espadín metálico retráctil) montaban la pequeña CR1620 de 16 mm porque la placa electrónica iba muy justa de espacio y solo transmitía al pulsar el botón. Con la llegada de los mandos modernos de acceso manos libres (Keyless), el mayor consumo obligó a pasar a la CR2032 de 20 mm, que triplica la capacidad."
+      ],
+      "bullets": [
+        "Si tu mando tiene arranque por botón (Keyless): casi seguro lleva CR2032.",
+        "Si tu llave tiene espadín plegable PSA (2006–2015): revisa si lleva CR1620 o CR2032.",
+        "En Opel Corsa D/E, Astra H/J o Zafira (era GM): llevan CR2032."
+      ]
+    },
+    {
+      "heading": "Cómo abrir la carcasa del mando sin romper las pestañas",
+      "level": 2,
+      "paragraphs": [
+        "En los mandos modernos de Peugeot, Citroën y Opel, la tapa trasera cubre toda la parte posterior de la llave. Si tienes llave manos libres, primero pulsa el pequeño pestillo lateral para extraer la llave mecánica de emergencia; verás una ranura en el borde donde hacer palanca suavemente con un destornillador plano pequeño o una púa de plástico.",
+        "En las llaves plegables antiguas (tipo 207, 308 I o C4), despliega el espadín metálico y busca el rebaje lateral junto a la articulación. No hagas fuerza en el centro del botón de goma o podrías rasgar la membrana exterior; abre siempre por la unión rígida de los dos semicuerpos de plástico."
+      ],
+      "callout": {
+        "label": "Cuidado con el Transpondedor",
+        "text": "En algunas llaves plegables antiguas de Citroën y Peugeot, la pila va sujeta directamente en la placa verde y no en la tapa. Fíjate en la orientación del polo positivo (+) antes de extraerla."
+      }
+    },
+    {
+      "heading": "Cómo reinicializar o resincronizar el mando Peugeot/Citroën tras cambiar la pila",
+      "level": 2,
+      "paragraphs": [
+        "Un susto muy común tras poner una pila nueva en un Peugeot o Citroën es pulsar el botón de abrir y comprobar que el coche no responde. Esto no significa que la pila esté defectuosa ni que el mando se haya descodificado por completo: los sistemas PSA de código evolutivo pierden la sincronía temporal cuando pasan más de unos segundos sin tensión.",
+        "El procedimiento oficial de reinicialización viene en el propio manual del vehículo y se realiza en menos de medio minuto sin herramientas ni máquina de diagnosis."
+      ],
+      "bullets": [
+        "1. Abre la puerta del conductor manualmente con la llave metálica.",
+        "2. Introduce la llave en el bombín y gira hasta la posición de contacto (luces del cuadro encendidas, sin arrancar).",
+        "3. Mantén pulsado el botón de bloqueo (candado cerrado) del mando durante 10 segundos.",
+        "4. Suelta el botón, quita el contacto, retira la llave y espera 10 segundos antes de probar el cierre."
+      ]
+    },
+    {
+      "heading": "Qué hacer si el mando sigue sin funcionar tras cambiar la pila",
+      "level": 2,
+      "paragraphs": [
+        "Si tras realizar la reinicialización el cierre centralizado sigue sin responder, comprueba en primer lugar que la pila nueva no tenga una lámina transparente protectora pegada en su cara trasera (algo cada vez más habitual en pilas con seguridad infantil).",
+        "En segundo lugar, revisa los pequeños pulsadores soldados a la placa electrónica: con los años de uso diario, el botón de goma exterior se hunde y el microinterruptor interno puede haberse desoldado o partido. En ese caso, un cambio de carcasa y microbotón cuesta muy poco frente a pedir una llave nueva en el concesionario."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué pila comprar para tu llave Peugeot, Citroën u Opel",
+    "paragraphs": [
+      "Antes de hacer clic en comprar, dedica 30 segundos a abrir tu mando y confirmar si en la pila actual pone CR2032 o CR1620 (ya que en años de transición como 2015–2017 convivieron ambas referencias según el acabado). Una vez confirmado el código, elige siempre marcas reconocidas de litio 3V como Varta, Energizer, Panasonic o Duracell.",
+      "Evita packs genéricos sin marca de diez pilas por dos euros: su resistencia interna es irregular y en invierno provocan el mensaje 'Llave no detectada' en el cuadro digital de los Peugeot 3008, Citroën C4 o Opel Mokka. Un blíster de 2 unidades de Varta o Energizer en Amazon te asegura energía fiable para varios años y un repuesto listo para la segunda llave."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner una CR2025 en lugar de una CR2032 en el mando de mi Peugeot u Opel?",
+      "answer": "Tienen el mismo diámetro (20 mm) y voltaje (3V), pero la CR2025 es 0.7 mm más delgada y tiene menos capacidad. Aunque puede sacarte de un apuro puntual si la pestaña hace contacto, no es recomendable porque se moverá con los golpes y durará bastante menos."
+    },
+    {
+      "question": "¿El coche arranca si la pila del mando manos libres se agota?",
+      "answer": "Sí. Abre la puerta con el espadín oculto en el mando y acerca la llave al lector de emergencia (normalmente marcado con un icono de llave en la columna de dirección, bajo el volante, o en la consola central) mientras pisas el freno y pulsas el botón Start/Stop."
+    },
+    {
+      "question": "¿Es normal que el cuadro muestre 'Pila del mando descargada' con una pila nueva?",
+      "answer": "Si ocurre nada más cambiarla, limpia los contactos metálicos del mando con un poco de alcohol isopropílico o un paño seco, asegúrate de que no quede pegatina protectora en la pila y comprueba con un polímetro que la pila nueva entregue al menos 3.0V–3.2V."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pilas-llaves-coche-mandos-domotica",
+    "que-pila-lleva-llave-volkswagen-seat-skoda-audi",
+    "que-pila-lleva-mando-garaje-segun-marca",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

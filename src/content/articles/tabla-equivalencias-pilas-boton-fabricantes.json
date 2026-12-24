@@ -1,0 +1,249 @@
+{
+  "id": 33,
+  "slug": "tabla-equivalencias-pilas-boton-fabricantes",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "equivalencias-tecnologia-pilas",
+  "title": "Tabla Maestra de Equivalencias de Pilas de Botón (IEC/ANSI)",
+  "metaDescription": "Guía completa con todas las equivalencias entre Duracell, Energizer, Varta, Renata, Maxell y Murata para pilas CR, LR, SR y AG.",
+  "primaryKeyword": "tabla equivalencias pilas de boton",
+  "secondaryKeywords": [
+    "equivalencia tabla equivalencias pilas de boton",
+    "equivalencias tecnologia pilas guia",
+    "Panasonic CR2032",
+    "Energizer 357 SR44"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a tabla equivalencias pilas de boton con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Panasonic CR2032",
+    "Energizer 357 SR44",
+    "Renata 377 SR626SW"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Litio 3V (CR) / Alcalina 1.5V (LR/AG) / Óxido de Plata 1.55V (SR)",
+    "nominalVoltage": "3.0V (CR) | 1.55V (SR) | 1.5V (LR/AG)",
+    "dimensionsMm": "Codificadas en el nombre IEC: ej. 2032 = 20.0 × 3.2 mm",
+    "equivalentCodes": "CR2032 = DL2032 | LR44 = AG13 = A76 | SR626SW = 377",
+    "keyAlert": "Nunca sustituyas una pila de litio 3V (CR) por dos pilas de 1.5V apiladas salvo que el dispositivo lo permita físicamente y coincida el tamaño."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "8 min de lectura",
+  "wordCount": 1580,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cada fabricante de pilas de botón utiliza su propia nomenclatura comercial para exactamente la misma celda estandarizada por la norma IEC. Por ejemplo, la estándar CR2032 equivale a DL2032 (Duracell) y ECR2032 (Energizer); la alcalina LR44 equivale a AG13, A76, L1154 y V13GA; y en relojería de óxido de plata, la SR626SW corresponde a Renata 377, Varta V377 y Maxell SR626SW.",
+  "comparisonTable": {
+    "caption": "Tabla maestra de equivalencias de pilas de botón más comunes (Litio 3V, Alcalinas 1.5V y Plata 1.55V)",
+    "headers": [
+      "Código IEC estándar",
+      "Dimensiones (mm)",
+      "Duracell / Energizer",
+      "Renata / Varta / Maxell",
+      "Código AG / Otros"
+    ],
+    "rows": [
+      [
+        "CR2032 (Litio 3V)",
+        "20.0 × 3.2",
+        "DL2032 / ECR2032",
+        "CR2032 (todas)",
+        "5004LC / KCR2032"
+      ],
+      [
+        "CR2025 (Litio 3V)",
+        "20.0 × 2.5",
+        "DL2025 / ECR2025",
+        "CR2025 (todas)",
+        "5003LC / KCR2025"
+      ],
+      [
+        "CR2016 (Litio 3V)",
+        "20.0 × 1.6",
+        "DL2016 / ECR2016",
+        "CR2016 (todas)",
+        "5000LC / KCR2016"
+      ],
+      [
+        "CR1632 (Litio 3V)",
+        "16.0 × 3.2",
+        "DL1632 / ECR1632",
+        "CR1632 (todas)",
+        "5052LC / BR1632"
+      ],
+      [
+        "CR2450 (Litio 3V)",
+        "24.5 × 5.0",
+        "DL2450 / ECR2450",
+        "CR2450 (todas)",
+        "5029LC / LM2450"
+      ],
+      [
+        "LR44 (Alcalina 1.5V)",
+        "11.6 × 5.4",
+        "LR44 / A76",
+        "V13GA / LR44",
+        "AG13 / L1154 / GPA76"
+      ],
+      [
+        "SR44 (Plata 1.55V)",
+        "11.6 × 5.4",
+        "357 / 303",
+        "357 / V357 / SR44W",
+        "S76 / SG13 / EPX76"
+      ],
+      [
+        "SR626SW (Plata 1.55V)",
+        "6.8 × 2.6",
+        "377 / 376",
+        "Renata 377 / V377",
+        "AG4 (versión alcalina LR626)"
+      ],
+      [
+        "SR1130SW (Plata 1.55V)",
+        "11.6 × 3.05",
+        "390 / 389",
+        "Renata 390 / V390",
+        "AG10 (versión alcalina LR1130)"
+      ],
+      [
+        "SR936SW (Plata 1.55V)",
+        "9.5 × 3.6",
+        "394",
+        "Renata 394 / V394",
+        "AG9 (versión alcalina LR936)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Panasonic CR2032",
+      "badge": "Referencia Litio 3V",
+      "bestFor": "Llaves de coche, placas base PC, AirTag, básculas y sensores domóticos",
+      "chemistry": "Litio-Dióxido de Manganeso (Li-MnO2)",
+      "voltage": "3.0V",
+      "capacityOrLife": "225 mAh / 10 años en almacenamiento",
+      "priceRange": "5 € – 9 € (pack 4-6 uds) / $6 – $10",
+      "keySpecs": [
+        "Medidas IEC exactas: 20.0 × 3.2 mm",
+        "Equivalente directo a DL2032 y ECR2032",
+        "Baja autodescarga inferior al 1 % anual",
+        "Voltaje estable entre -30 °C y +60 °C"
+      ],
+      "pros": [
+        "Compatibilidad universal con cualquier equipo que pida CR2032 o DL2032",
+        "Sin recubrimiento amargo que pueda interferir en AirTag o llaves",
+        "Excelente fiabilidad antifugas en dispositivos de largo reposo"
+      ],
+      "cons": [
+        "No válida para huecos estrechos de CR2025 o CR2016",
+        "Cuidado con falsificaciones si compras en vendedores no autorizados"
+      ],
+      "analysis": "La Panasonic CR2032 es la pila de botón de litio de 3V más utilizada del mercado doméstico. Gracias a la estandarización IEC, sustituye directamente a cualquier código comercial equivalente como Duracell DL2032, Energizer ECR2032 o Varta CR2032. Sus 225 mAh reales y su sellado japonés de alta precisión la convierten en el recambio más seguro para mandos de coche y electrónica sensible.",
+      "queryES": "Panasonic CR2032",
+      "queryUS": "Panasonic CR2032 Lithium"
+    },
+    {
+      "name": "Renata 377 SR626SW",
+      "badge": "Referencia Relojería 1.55V",
+      "bestFor": "Relojes analógicos de pulsera (Seiko, Festina, Lotus, Swatch Lady)",
+      "chemistry": "Óxido de Plata (1.55V) sin mercurio",
+      "voltage": "1.55V",
+      "capacityOrLife": "28 mAh / 2 a 3 años en relojes de cuarzo",
+      "priceRange": "4 € – 7 € (pack 2-5 uds) / $5 – $8",
+      "keySpecs": [
+        "Medidas exactas 6.8 × 2.6 mm (SR626SW)",
+        "Equivalente a V377, Energizer 377 y Maxell SR626SW",
+        "Curva de descarga plana a 1.55V",
+        "Fabricación suiza antifugas"
+      ],
+      "pros": [
+        "Sustituye de forma segura a cualquier 377, V377 o LR626/AG4 en relojes",
+        "Mantiene la marcha exacta del segundero hasta el último día",
+        "Protege el calibre frente a sulfataciones"
+      ],
+      "cons": [
+        "Tamaño muy pequeño: requiere pinzas de plástico o madera al manipular",
+        "Más cara que una AG4 alcalina, aunque infinitamente más segura"
+      ],
+      "analysis": "La Renata 377 (SR626SW) ilustra a la perfección por qué conviene entender la tabla de equivalencias. En un bazar te ofrecerán una AG4 o LR626 para tu reloj porque tiene las mismas medidas (6.8 × 2.6 mm), pero esa versión alcalina dura la mitad y puede sulfatar la maquinaria. Elegir su equivalente exacto en óxido de plata 377 garantiza la precisión y la salud del reloj.",
+      "queryES": "Renata 377 SR626SW",
+      "queryUS": "Renata 377 SR626SW"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo descifrar cualquier código de pila de botón sin tablas delante",
+      "level": 2,
+      "paragraphs": [
+        "El sistema de codificación de la Comisión Electrotécnica Internacional (IEC) es sorprendentemente lógico una vez conoces sus dos prefijos y cuatro cifras. La primera letra indica la química y el voltaje: 'C' significa Litio-Manganeso de 3.0V (ej. CR2032), 'S' indica Óxido de Plata de 1.55V (ej. SR626SW) y 'L' señala Alcalina de 1.5V (ej. LR44). La segunda letra 'R' significa simplemente 'Round' (redonda).",
+        "En las pilas de litio CR, los cuatro dígitos siguientes revelan las dimensiones exactas: los dos primeros números son el diámetro en milímetros y los dos últimos el grosor en décimas de milímetro. Así, una CR2032 mide 20 mm de ancho por 3.2 mm de alto, una CR1632 mide 16 × 3.2 mm y una CR2450 mide 24.5 × 5.0 mm. En las pilas SR y LR de pequeño tamaño (como SR626 o LR1130), el formato sigue una lógica similar: 626 equivale a 6.8 × 2.6 mm y 1130 equivale a 11.6 × 3.0 mm."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "Si no encuentras el código de cuatro cifras en una pila antigua de reloj, busca el número de 3 dígitos (377, 390, 394, 364, 357) o mídela con un calibre digital en milímetros para localizarla al instante en la tabla."
+      }
+    },
+    {
+      "heading": "Equivalencias peligrosas: cuándo NO son intercambiables aunque midan igual",
+      "level": 2,
+      "paragraphs": [
+        "Que dos pilas de botón compartan exactamente el mismo tamaño físico no significa siempre que debas intercambiarlas sin pensar. El caso más habitual es el salto entre pilas alcalinas baratas (LR / AG) y pilas de óxido de plata (SR / serie 300). Por ejemplo, LR44 (AG13) y SR44 (357) miden 11.6 × 5.4 mm: pasar de LR44 a SR44 es una mejora excelente, pero hacer el cambio inverso en un reloj o micrómetro de precisión hará que falle por caída de voltaje.",
+        "También debes prestar atención a las baterías recargables de botón LIR (como LIR2032 frente a CR2032). Aunque miden idénticos 20 × 3.2 mm, una LIR2032 entrega 3.6V a 4.2V a plena carga, frente a los 3.0V de una CR2032 desechable. Meter una LIR2032 en una llave de coche o báscula puede quemar el microcontrolador, y poner una CR2032 en un circuito que intenta recargarla puede provocar que reviente."
+      ],
+      "bullets": [
+        "CR vs BR (ej. CR2032 vs BR2032): mismo tamaño y 3V, pero la serie BR soporta temperaturas extremas (hasta 85 °C) con menor pico de corriente.",
+        "SW vs W en relojes (ej. SR626SW vs SR626W): la 'SW' es para relojes analógicos normales (bajo drenaje); la 'W' soporta luz o alarma (alto drenaje).",
+        "AG0 a AG13: nomenclatura asiática genérica para pilas alcalinas LR; equivale físicamente a la serie SR de plata, pero con mucha menor calidad."
+      ]
+    },
+    {
+      "heading": "Por qué Duracell y Energizer usan DL, ECR y números propios",
+      "level": 2,
+      "paragraphs": [
+        "Si alguna vez te has preguntado por qué en un blíster de Duracell pone 'DL2032' o en uno de Energizer aparece 'ECR2032' en lugar de CR2032, la respuesta es puramente comercial: 'DL' viene de Duracell Lithium y 'ECR' de Energizer Coin Round. Técnicamente cumplen exactamente las mismas tolerancias dimensionales y eléctricas que la norma IEC CR2032.",
+        "Lo mismo ocurre con los códigos numéricos de tres cifras (como 357, 364, 371, 377, 390, 394 o 395). Ese sistema fue popularizado por fabricantes suizos y estadounidenses (Renata, Energizer, Maxell) para simplificar la identificación en relojerías antes de que el código IEC largo (como SR621SW o SR920SW) se generalizara en los envases."
+      ]
+    },
+    {
+      "heading": "Cómo medir una pila de botón borrada o sin código legible",
+      "level": 2,
+      "paragraphs": [
+        "Cuando abres un juguete antiguo, un puntero láser o un reloj olvidado en un cajón, es frecuente encontrar la pila oxidada o con la inscripción ilegible. Para identificarla sin margen de error, mide primero el diámetro total de borde a borde con una regla o pie de rey y después su altura (grosor) en milímetros.",
+        "Con esas dos cifras ya puedes acotar la familia: si mide 20 mm de diámetro es serie 20XX (2016, 2025 o 2032); si mide 11.6 mm de diámetro y 5.4 mm de alto es LR44 / AG13 / SR44; y si mide 6.8 × 2.6 mm es una 377 / SR626SW. Comprueba por último si el aparato lleva una sola celda o varias apiladas en serie para sumar el voltaje necesario."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Consejos para comprar pilas de botón equivalentes con total seguridad",
+    "paragraphs": [
+      "Siempre que busques un recambio usando nuestra tabla de equivalencias, prioriza el código IEC oficial (CR2032, SR626SW, SR44, CR1632) porque es universal en todas las tiendas y marketplaces. Si tu dispositivo original traía una pila AG (como AG13, AG10 o AG4), te recomendamos dar el salto a su equivalente en óxido de plata (357/SR44, 390/SR1130SW o 377/SR626SW) si se trata de un reloj, calibre digital o instrumento médico.",
+      "Revisa también la fecha de caducidad del blíster antes de almacenarlo y mantén todas las pilas de botón fuera del alcance de niños pequeños y mascotas. Si compras pilas CR2032 para Apple AirTag, recuerda que algunas marcas recubren la cara negativa con una sustancia amarga infantil que puede impedir el contacto eléctrico si no se limpia o se elige una versión compatible."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es exactamente lo mismo una pila CR2032 que una DL2032 o ECR2032?",
+      "answer": "Sí, son 100 % idénticas e intercambiables. CR2032 es la denominación estándar internacional IEC, mientras que DL2032 es el código comercial de Duracell y ECR2032 el de Energizer. Todas miden 20 × 3.2 mm y entregan 3.0V de litio."
+    },
+    {
+      "question": "¿Qué diferencia hay entre una pila LR y una SR con el mismo número?",
+      "answer": "Las siglas LR indican química alcalina de 1.5V (más barata, pero con caída progresiva de voltaje y mayor riesgo de fuga). Las siglas SR indican química de óxido de plata de 1.55V (voltaje constante, hasta el doble de duración y mucho más segura para relojes)."
+    },
+    {
+      "question": "¿A qué pila equivale el código AG13 y el código AG4?",
+      "answer": "La pila AG13 equivale exactamente a la alcalina LR44 / A76 / L1154 (11.6 × 5.4 mm), y su versión superior en óxido de plata es la SR44 / 357. Por su parte, la AG4 equivale a la alcalina LR626 (6.8 × 2.6 mm), siendo su equivalente en óxido de plata la Renata 377 / SR626SW."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-organizadores-adaptadores-kits-pilas",
+    "equivalencia-pila-lr44-ag13-a76-sr44-357",
+    "como-leer-codigos-pilas-cr-lr-sr-pr-iec",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

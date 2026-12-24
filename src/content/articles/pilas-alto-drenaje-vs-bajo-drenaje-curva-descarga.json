@@ -1,0 +1,206 @@
+{
+  "id": 185,
+  "slug": "pilas-alto-drenaje-vs-bajo-drenaje-curva-descarga",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pilas-alcalinas-litio",
+  "title": "Pilas de Alto Drenaje vs Bajo Drenaje: Curva de Descarga",
+  "metaDescription": "Por qué una pila excelente para un reloj de pared rinde fatal en un juguete motorizado o flash y cómo emparejar química y consumo.",
+  "primaryKeyword": "pilas alto drenaje vs bajo drenaje",
+  "secondaryKeywords": [
+    "equivalencia pilas alto drenaje vs bajo drenaje",
+    "pilas alcalinas litio guia",
+    "Duracell Optimum AA",
+    "Panasonic Eneloop Pro AA"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a pilas alto drenaje vs bajo drenaje con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Duracell Optimum AA",
+    "Panasonic Eneloop Pro AA"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Alcalina (bajo/medio drenaje) vs NiMH / Litio (alto drenaje)",
+    "nominalVoltage": "1.2V (NiMH) / 1.5V (Alcalina y Litio FeS2)",
+    "dimensionsMm": "14.5 × 50.5 mm (AA) | 10.5 × 44.5 mm (AAA)",
+    "equivalentCodes": "LR6 (Alcalina) / HR6 (NiMH) / FR6 (Litio 1.5V)",
+    "keyAlert": "Una pila alcalina estándar pierde hasta el 50% de su capacidad real cuando se somete a descargas continuas de 500 mA o más"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-30",
+  "publishedAt": "2027-03-30",
+  "updatedAt": "2027-03-30",
+  "readTime": "8 min de lectura",
+  "wordCount": 1497,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las pilas de bajo drenaje (como alcalinas básicas o salinas) están optimizadas para dispositivos que consumen microamperios durante meses, como relojes de pared o mandos a distancia. En cambio, las de alto drenaje (NiMH recargables, litio 1.5V o alcalinas reforzadas) tienen baja resistencia interna y mantienen el voltaje estable bajo demandas intensas de corriente en flashes, juguetes motorizados y cerraduras inteligentes.",
+  "comparisonTable": {
+    "caption": "Comportamiento de cada química según el nivel de drenaje del dispositivo",
+    "headers": [
+      "Química de Pila",
+      "Resistencia Interna",
+      "Capacidad a Bajo Drenaje (25 mA)",
+      "Capacidad a Alto Drenaje (500+ mA)",
+      "Dispositivos Ideales"
+    ],
+    "rows": [
+      [
+        "Alcalina Estándar (LR6)",
+        "Alta (150-300 mΩ)",
+        "2,500 – 2,800 mAh",
+        "900 – 1,300 mAh (cae rápido)",
+        "Relojes, mandos TV, termómetros"
+      ],
+      [
+        "Alcalina Reforzada (Optimum)",
+        "Media-Baja",
+        "2,800 mAh",
+        "1,600 – 1,900 mAh",
+        "Mandos Xbox, tensiómetros, juguetes"
+      ],
+      [
+        "NiMH Recargable (Eneloop Pro)",
+        "Muy Baja (20-40 mΩ)",
+        "2,450 – 2,550 mAh",
+        "2,300 – 2,450 mAh (estable)",
+        "Flashes, cámaras, coches RC"
+      ],
+      [
+        "Litio 1.5V (FR6)",
+        "Baja (80-120 mΩ)",
+        "3,000+ mAh",
+        "2,800+ mAh (curva plana)",
+        "Cámaras de seguridad, GPS, frío extremo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Duracell Optimum AA Alcalina de Alto Rendimiento",
+      "badge": "Mejor Alcalina Alto Drenaje",
+      "bestFor": "Mandos de consola, juguetes motorizados y dispensadores automáticos sin usar cargador",
+      "chemistry": "Alcalina de cátodo optimizado",
+      "voltage": "1.5V",
+      "capacityOrLife": "Hasta 2,800 mAh / Mayor retención de voltaje bajo carga",
+      "priceRange": "12 € – 18 € / $13 – $19 (pack 8-12 uds)",
+      "keySpecs": [
+        "Formulación con aditivos activos para reducir la caída de tensión",
+        "Empaque tipo libro resellable para guardar pilas nuevas",
+        "Compatible con cualquier dispositivo AA estándar de 1.5V",
+        "Rendimiento superior en dispositivos de drenaje medio-alto"
+      ],
+      "pros": [
+        "Entrega más energía útil que una alcalina convencional en motores y LEDs potentes",
+        "No requiere invertir en cargador externo",
+        "Voltaje inicial de 1.5V ideal para aparatos sensibles a tensión baja"
+      ],
+      "cons": [
+        "Sigue siendo desechable y más cara por ciclo que una NiMH recargable",
+        "Aun mejorada, sufre si se descarga de forma continua por encima de 1A"
+      ],
+      "analysis": "La gama Duracell Optimum representa el techo tecnológico de la química alcalina desechable. Al modificar la densidad y composición del cátodo, consigue mantener un voltaje más alto cuando un juguete motorizado o un mando de Xbox solicita picos de corriente elevados. Si prefieres usar pilas de un solo uso pero notas que las alcalinas económicas se agotan en pocas horas, Optimum ofrece un salto claro de autonomía.",
+      "queryES": "Duracell Optimum AA pilas",
+      "queryUS": "Duracell Optimum AA batteries"
+    },
+    {
+      "name": "Panasonic Eneloop Pro AA (2500 mAh NiMH)",
+      "badge": "Reina del Alto Drenaje Recargable",
+      "bestFor": "Flashes fotográficos, micrófonos inalámbricos, ratones gaming y juguetes exigentes",
+      "chemistry": "Níquel-Metal Hidruro (NiMH) LSD",
+      "voltage": "1.2V (curva muy plana bajo carga)",
+      "capacityOrLife": "2,500 mAh reales / 500 ciclos de recarga",
+      "priceRange": "18 € – 26 € / $19 – $28 (pack 4 uds)",
+      "keySpecs": [
+        "Resistencia interna ultrabaja (~25 mΩ) ideal para picos de amperaje",
+        "Conserva hasta el 85% de la carga tras 1 año almacenada",
+        "Funciona de forma fiable hasta -20 °C",
+        "Fabricación japonesa con control estricto de capacidad mínima (2450 mAh)"
+      ],
+      "pros": [
+        "Recicla un flash externo mucho más rápido que cualquier pila alcalina",
+        "Mantiene casi el 100% de sus mAh aunque el aparato consuma 1A o 2A",
+        "Ahorro económico masivo frente a comprar pilas desechables"
+      ],
+      "cons": [
+        "Voltaje nominal de 1.2V (algunos sensores viejos marcan batería media pronto)",
+        "Requiere un cargador inteligente NiMH de calidad"
+      ],
+      "analysis": "En dispositivos de alto drenaje como flashes de cámara, emisores de radio o coches teledirigidos, una Panasonic Eneloop Pro AA humilla por completo a la mejor pila alcalina del mercado. Aunque su etiqueta marca 1.2V frente a 1.5V, su resistencia interna es tan baja que bajo una carga de 1.5 amperios mantiene el voltaje real más alto que una alcalina LR6, que se desploma por debajo de 1.0V.",
+      "queryES": "Panasonic Eneloop Pro AA 2500 mAh",
+      "queryUS": "Panasonic Eneloop Pro AA high capacity"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué es la curva de descarga y por qué importa la resistencia interna",
+      "level": 2,
+      "paragraphs": [
+        "Cuando miras el empaque de una pila AA alcalina, casi nunca verás impresa su capacidad en miliamperios-hora (mAh). Esto no es casualidad: en una pila alcalina, la capacidad útil cambia drásticamente según la velocidad a la que le pidas la energía. Si alimentas un reloj de pared que consume 0.05 miliamperios, la pila entregará sus 2,700 mAh completos durante dos años. Pero si la pones en una linterna o flash que exige 1,000 miliamperios, su elevada resistencia interna convierte parte de la energía en calor y el voltaje cae por debajo del umbral de apagado cuando apenas has consumido 1,000 mAh.",
+        "La curva de descarga es la gráfica que muestra cómo desciende el voltaje a medida que la pila se vacía. Las pilas alcalinas tienen una curva inclinada: empiezan en 1.58V y bajan de forma constante. Por el contrario, las pilas recargables NiMH (1.2V) y las de litio 1.5V presentan una curva plana, manteniendo su tensión prácticamente intacta hasta que alcanzan el 90% de descarga."
+      ],
+      "bullets": [
+        "Bajo drenaje (< 50 mA): relojes, mandos a distancia de TV, termómetros, básculas o balanzas.",
+        "Medio drenaje (50 - 300 mA): ratones inalámbricos, tensiómetros, teclados retroiluminados.",
+        "Alto drenaje (> 500 mA): flashes fotográficos, juguetes con motor, cerraduras motorizadas, cámaras digitales."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Nunca juzgues una pila recargable NiMH por marcar 1.2V en vacío frente a los 1.5V de una alcalina. Bajo una carga real de alto consumo, una alcalina cae rápidamente a 1.1V mientras la NiMH se sostiene firme en 1.22V."
+      }
+    },
+    {
+      "heading": "Por qué una pila excelente en un reloj falla en un juguete o flash",
+      "level": 2,
+      "paragraphs": [
+        "El ejemplo más claro ocurre en las cámaras fotográficas compactas antiguas y en los flashes Speedlite. Un usuario compra pilas alcalinas de marca premium que duraron tres años en su mando a distancia, las instala en el flash y tras apenas veinte disparos el aparato se apaga indicando batería agotada. Si luego saca esas mismas pilas y las prueba en un comprobador, verá que todavía marcan 1.35V y funcionan meses en un reloj de cocina.",
+        "Lo que ocurre es el efecto de caída de tensión por resistencia interna (V = I × R). Al pedir un pico de 2 amperios para cargar el condensador del flash, la resistencia interna de la alcalina provoca un desplome instantáneo del voltaje que dispara el corte de protección del circuito. La pila no está vacía; simplemente es incapaz de entregar la energía tan rápido como el dispositivo la exige."
+      ]
+    },
+    {
+      "heading": "Alcalinas de bajo drenaje vs litio 1.5V y NiMH en climas fríos",
+      "level": 2,
+      "paragraphs": [
+        "La temperatura ambiental amplifica todavía más la brecha entre químicas de alto y bajo drenaje. Las pilas alcalinas dependen de una reacción química en pasta acuosa que se vuelve extremadamente lenta por debajo de 0 °C; a -10 °C, una alcalina pierde más del 70% de su capacidad efectiva incluso en consumos moderados.",
+        "Para cámaras de fototrampeo, estaciones meteorológicas exteriores o cerraduras en puertas expuestas al invierno, las pilas de litio 1.5V (FeS2, como Energizer Ultimate Lithium) o las NiMH Eneloop mantienen una resistencia interna baja incluso a -20 °C, evitando apagones repentinos durante la noche."
+      ]
+    },
+    {
+      "heading": "Cómo emparejar cada aparato doméstico con la química correcta",
+      "level": 2,
+      "paragraphs": [
+        "Aplicar la regla de emparejamiento ahorra dinero y evita frustraciones. En aparatos de bajo drenaje que tardan años en gastar un juego de pilas (mandos de TV, relojes analógicos, detectores de humo), usar pilas alcalinas de calidad o litio de larga vida útil tiene todo el sentido porque la autodescarga es mínima y no inmovilizas pilas recargables caras.",
+        "En cambio, todo aparato que tenga un motor, un emisor de radio frecuente, pantalla iluminada o flash debe funcionar con pilas recargables NiMH de baja autodescarga (Eneloop o Eneloop Pro) o, si necesitas obligatoriamente 1.5V estables, con pilas de litio 1.5V desechables o recargables Li-ion reguladas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida para elegir entre NiMH, Litio 1.5V y Alcalinas",
+    "paragraphs": [
+      "Si el dispositivo mueve motores, dispara flashes o consume un juego de pilas en menos de dos semanas (coches teledirigidos, mandos de consola con vibración, micrófonos inalámbricos), elige sin dudarlo pilas recargables NiMH como las Panasonic Eneloop Pro AA (2500 mAh) o las Eneloop blancas estándar (2000 mAh). Recuperarás la inversión en pocos meses y disfrutarás de una entrega de potencia muy superior.",
+      "Si necesitas pilas desechables para un dispositivo de consumo medio-alto que además exige 1.5V estrictos (como ciertos tensiómetros digitales o cerraduras inteligentes), opta por alcalinas reforzadas como Duracell Optimum o da el salto a pilas de litio 1.5V si el aparato está a la intemperie. Reserva las alcalinas convencionales exclusivamente para relojes, mandos a distancia y sensores de bajo consumo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las pilas de alto drenaje pueden dañar un aparato de bajo consumo?",
+      "answer": "No, en absoluto. El aparato solo toma la corriente (amperios) que necesita según su propio circuito. Poner una Eneloop Pro o una pila de litio 1.5V en un reloj de pared no lo estropeará ni hará que vaya más rápido; simplemente es una solución sobredimensionada y menos económica que usar una alcalina estándar."
+    },
+    {
+      "question": "¿Por qué algunos juguetes dicen 'No usar pilas recargables' en la caja?",
+      "answer": "En la mayoría de casos se debe a dos motivos: algunos juguetes antiguos con motores sin limitador se sobrecalientan porque las NiMH entregan mucha más corriente que las alcalinas, o bien el circuito del juguete tiene un corte de voltaje calibrado a 1.25V y confunde el voltaje nominal de 1.2V de la NiMH con una pila agotada."
+    },
+    {
+      "question": "¿Qué diferencia hay entre alto drenaje en pilas AA y en pilas de botón (W vs SW)?",
+      "answer": "En pilas de botón de óxido de plata (como SR626W vs SR626SW), el principio es el mismo: la versión 'W' (alto drenaje) incorpora un electrolito de hidróxido de sodio que soporta picos de luz LED o alarma en relojes cronógrafos, mientras que la 'SW' (bajo drenaje) usa hidróxido de potasio para relojes analógicos simples."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pilas-alcalinas-calidad-precio-amazon",
+    "energizer-ultimate-lithium-aa-l91-analisis",
+    "duracell-optimum-aa-aaa-analisis-opiniones",
+    "mejores-pilas-recargables-aa-aaa"
+  ]
+}

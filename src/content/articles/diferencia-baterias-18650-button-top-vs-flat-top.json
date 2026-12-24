@@ -1,0 +1,206 @@
+{
+  "id": 112,
+  "slug": "diferencia-baterias-18650-button-top-vs-flat-top",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "equivalencias-tecnologia-pilas",
+  "title": "Baterías 18650 Button Top vs Flat Top y Circuito Protegido",
+  "metaDescription": "Cómo elegir una 18650 segura para linternas LED y cargadores Nitecore/XTAR: diferencias de longitud real (65 mm vs 70 mm) y corriente CDR.",
+  "primaryKeyword": "diferencia 18650 protegida button top flat top",
+  "secondaryKeywords": [
+    "equivalencia diferencia 18650 protegida button top flat top",
+    "equivalencias tecnologia pilas guia",
+    "Nitecore UMS4",
+    "XTAR VC4SL USB-C"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a diferencia 18650 protegida button top flat top con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Nitecore UMS4",
+    "XTAR VC4SL USB-C"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Ion-Litio Cilíndrica (INR / IMR / ICR)",
+    "nominalVoltage": "3.6V – 3.7V (4.2V carga completa)",
+    "dimensionsMm": "18.3 × 65.0 mm (Flat Top) / hasta 18.6 × 70.0 mm (Protegida)",
+    "equivalentCodes": "18650 / 18650B / 18650P (No confundir con 21700)",
+    "keyAlert": "Una 18650 protegida mide entre 68.5 y 70 mm de largo; no cabe en compartimentos diseñados solo para Flat Top de 65 mm ni en portapilas rígidos."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-09",
+  "publishedAt": "2027-02-09",
+  "updatedAt": "2027-02-09",
+  "readTime": "7 min de lectura",
+  "wordCount": 1443,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia entre una batería 18650 Flat Top, Button Top y Protegida está en su polo positivo y en la presencia de un circuito de seguridad (PCB) que cambia su longitud real: la Flat Top tiene el polo plano y mide 65 mm exactos; la Button Top añade un pequeño tetón saliente (66-67 mm); y la Protegida incorpora un chip PCB en la base que eleva el largo hasta 69-70 mm para evitar sobrecargas y cortocircuitos.",
+  "comparisonTable": {
+    "caption": "Diferencias físicas y eléctricas entre variantes de baterías 18650",
+    "headers": [
+      "Tipo de 18650",
+      "Longitud Real",
+      "Polo Positivo",
+      "Circuito PCB",
+      "Uso Principal Recomendado"
+    ],
+    "rows": [
+      [
+        "Flat Top (No protegida)",
+        "65.0 mm",
+        "Plano",
+        "No",
+        "Packs soldados, herramientas, mods y linternas con doble muelle"
+      ],
+      [
+        "Button Top (No protegida)",
+        "66.5 – 67.5 mm",
+        "Saliente (tetón)",
+        "No",
+        "Linternas con protección mecánica anti-inversión de polaridad"
+      ],
+      [
+        "Button Top Protegida (PCB)",
+        "68.5 – 70.5 mm",
+        "Saliente (tetón)",
+        "Sí (2.5V – 4.25V)",
+        "Linternas LED tácticas, frontales y uso doméstico seguro"
+      ],
+      [
+        "18650 USB-C integrada",
+        "70.0 – 71.0 mm",
+        "Saliente",
+        "Sí + BMS USB",
+        "Viajes y usuarios sin cargador externo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Nitecore UMS4 Cargador Inteligente 4 Ranuras USB QC",
+      "badge": "Mejor para 18650 Largas",
+      "bestFor": "Cargar 18650 protegidas de hasta 70 mm, 21700 protegidas y NiMH en el mismo equipo",
+      "chemistry": "Multi-química (Li-ion / IMR / LiFePO4 / NiMH / NiCd)",
+      "voltage": "3.6V/3.7V Li-ion y 1.2V NiMH",
+      "capacityOrLife": "Hasta 3A en una ranura / 4A totales con QC 2.0",
+      "priceRange": "32 € – 44 € / $35 – $48",
+      "keySpecs": [
+        "Carriles extra largos compatibles con 21700 y 18650 protegidas",
+        "Pantalla LCD con voltaje, corriente, mAh cargados y resistencia interna",
+        "Función de recuperación para baterías Li-ion sobre-descargadas (0V)",
+        "Detección automática de química y protección térmica"
+      ],
+      "pros": [
+        "Admisión holgada para baterías protegidas de 70 mm sin forzar muelles",
+        "Carga rápida USB-C/QC fiable",
+        "Muestra la resistencia interna aproximada para detectar celdas viejas"
+      ],
+      "cons": [
+        "No incluye adaptador de corriente QC en la caja",
+        "La pantalla es densa si solo buscas algo básico"
+      ],
+      "analysis": "El Nitecore UMS4 es uno de los cargadores favoritos entre usuarios de linternas tácticas porque sus bahías deslizantes tienen recorrido de sobra para alojar celdas 18650 Button Top protegidas (de 69-70 mm) e incluso baterías 21700 con circuito PCB. Su electrónica analiza la resistencia interna de cada celda y ajusta la corriente de carga automáticamente para no castigar las baterías, además de permitir reactivar celdas protegidas cuyo PCB haya saltado por sobredescarga.",
+      "queryES": "Nitecore UMS4 cargador",
+      "queryUS": "Nitecore UMS4 charger"
+    },
+    {
+      "name": "XTAR VC4SL USB-C Cargador Analizador",
+      "badge": "Mejor Analizador de Capacidad",
+      "bestFor": "Comprobar la capacidad real (mAh) de tus 18650 y prepararlas para almacenamiento",
+      "chemistry": "Li-ion 3.6V/3.7V y NiMH 1.2V",
+      "voltage": "4.2V máx Li-ion / 1.45V NiMH",
+      "capacityOrLife": "Hasta 3A en ranura única (entrada USB-C QC3.0)",
+      "priceRange": "28 € – 38 € / $30 – $40",
+      "keySpecs": [
+        "Modo Grad (Descarga-Carga) para medir los mAh reales",
+        "Modo Store (lleva la batería a 3.7V ideales para guardarla)",
+        "Compatible con 18650 Flat Top, Button Top y 21700 protegidas",
+        "Puerto de entrada moderno USB-C"
+      ],
+      "pros": [
+        "Detecta al instante baterías 18650 falsas o degradadas",
+        "El modo almacenamiento alarga años la vida de tus celdas",
+        "Muy silencioso y con baja generación de calor"
+      ],
+      "cons": [
+        "La función de test completo tarda varias horas en 4 celdas",
+        "Los botones laterales requieren acostumbrarse al menú"
+      ],
+      "analysis": "El XTAR VC4SL es el complemento ideal cuando acumulas varias baterías 18650 de distintos dispositivos. Su gran ventaja frente a un cargador básico es el modo 'Grad', que descarga la batería a corriente controlada y mide los mAh reales almacenados: así descubres enseguida si una celda sigue sana o ha perdido capacidad. También incluye un modo 'Store' que carga o descarga la 18650 hasta unos 3.7V exactos si vas a guardarla varios meses sin usar.",
+      "queryES": "XTAR VC4SL cargador USB-C",
+      "queryUS": "XTAR VC4SL USB-C charger"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué significan las cifras 18650 y por qué cambia la longitud",
+      "level": 2,
+      "paragraphs": [
+        "El código 18650 describe las dimensiones teóricas de la celda desnuda: 18 mm de diámetro y 65.0 mm de longitud (el '0' final indica formato cilíndrico). Esa medida de 65 mm corresponde únicamente a una batería industrial Flat Top, es decir, sin tetón en el polo positivo ni electrónica añadida.",
+        "Cuando un fabricante de linternas o equipos de consumo convierte esa celda industrial en una batería segura para el usuario final, añade dos elementos: un capuchón saliente en el positivo (Button Top) para garantizar el contacto con placas planas, y un pequeño disco electrónico (PCB) en la base negativa conectado mediante una tira metálica hasta el positivo. Todo ese conjunto envuelto en funda termorretráctil suma entre 3.5 y 5.5 mm extra de largo y hasta 0.5 mm de grosor."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "Antes de comprar una 18650 de repuesto, mide con una regla la longitud máxima que admite el muelle de tu linterna o aparato: 65 mm (Flat Top) frente a 70 mm (Protegida) marca la diferencia entre que cierre la tapa o no."
+      }
+    },
+    {
+      "heading": "Button Top vs Flat Top: cuándo importa el contacto físico",
+      "level": 2,
+      "paragraphs": [
+        "Muchas linternas modernas (como modelos de Fenix, Nitecore, Olight o Sofirn) incorporan un aro de plástico elevado alrededor del contacto positivo interno del cabezal. Ese diseño actúa como protección mecánica contra inversión de polaridad: si metes una batería al revés, el polo plano no toca el contacto.",
+        "El problema es que si introduces una batería 18650 Flat Top en una linterna con ese aro protector, el polo plano tampoco llegará a tocar el contacto metálico central y la linterna no encenderá. En esos equipos necesitas obligatoriamente una Button Top. Por el contrario, si el dispositivo tiene muelles en ambos extremos o es una herramienta eléctrica de montaje en serie, una Flat Top encaja sin forzar el compartimento."
+      ]
+    },
+    {
+      "heading": "Circuito protegido (PCB) y corriente continua de descarga (CDR)",
+      "level": 2,
+      "paragraphs": [
+        "El circuito de protección (PCB) integrado en las 18650 protegidas vigila cuatro parámetros críticos: corta la corriente si el voltaje supera los 4.25V al cargar, desconecta la celda si baja de ~2.5V para no destruir su química, frena picos de cortocircuito y limita el amperaje máximo.",
+        "Aquí aparece un dato clave que mucha gente pasa por alto: la corriente continua de descarga (CDR), medida en amperios (A). Una celda de alta capacidad de 3500 mAh suele tener un CDR de unos 8A a 10A, suficiente para casi cualquier linterna LED de un solo emisor. Sin embargo, si tienes una linterna extrema de 4000+ lúmenes que exige 15A o 20A en modo Turbo, el PCB de una batería protegida estándar saltará y apagará la linterna de golpe. Para equipos de altísimo consumo existen baterías no protegidas de alto drenaje (como Samsung 30Q o Molicel P28A de 15A-35A) o celdas protegidas de alto amperaje específicas."
+      ],
+      "bullets": [
+        "Linterna estándar (500–1500 lm): 18650 Button Top Protegida (3400–3500 mAh, 8A–10A).",
+        "Linterna extrema (3000+ lm): 18650 High-Drain (2500–3000 mAh, 15A–25A) si el fabricante pide celda sin proteger.",
+        "Cargadores portátiles o packs DIY: siempre Flat Top idénticas en capacidad y lote."
+      ]
+    },
+    {
+      "heading": "Seguridad básica: fundas dañadas y almacenamiento en estuches",
+      "level": 2,
+      "paragraphs": [
+        "En una batería 18650, toda la carcasa metálica bajo la funda de plástico de colores forma parte del polo negativo. Si la funda termorretráctil se rasga cerca del borde superior (el polo positivo), basta el roce con una pieza metálica o con el tubo de la linterna para provocar un cortocircuito violento.",
+        "Inspecciona siempre el aislante plástico superior antes de meter la batería en un cargador como el Nitecore UMS4 o el XTAR VC4SL, y nunca lleves baterías 18650 sueltas en el bolsillo junto a llaves o monedas. Guárdalas siempre en cajas de plástico rígido o fundas de silicona individuales."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida para elegir tu 18650 y su cargador sin errores",
+    "paragraphs": [
+      "Para uso doméstico en linternas LED, frontales de montaña o ventiladores portátiles, la opción más segura es una 18650 Button Top Protegida de fabricante reconocido (Panasonic/Sanyo NCR18650GA protegida por Keeppower, Nitecore o XTAR), siempre verificando que el tubo de tu aparato admite los 69-70 mm de longitud.",
+      "Evita comprar baterías 18650 que anuncien cifras imposibles como '5000 mAh' o '9900 mAh': el límite físico real de la química 18650 actual ronda los 3500-3600 mAh (y hasta ~4000 mAh en celdas muy recientes de baja descarga). Acompaña tus celdas de un cargador fiable con ranuras largas como el Nitecore UMS4 o el XTAR VC4SL para alargar su vida útil con total seguridad."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la capacidad máxima real de una batería 18650?",
+      "answer": "El máximo real verificado en baterías 18650 comerciales fiables es de 3500 a 3600 mAh (y hasta unos 4000 mAh en celdas de última generación para baja descarga). Cualquier 18650 que anuncie 4500, 6000 o 9900 mAh en su etiqueta es falsa y suele tener menos de 1200 mAh reales."
+    },
+    {
+      "question": "¿Puedo usar una 18650 Flat Top en una linterna que traía Button Top?",
+      "answer": "Depende del contacto interno de la linterna. Si el cabezal tiene un muelle metálico en el polo positivo, la Flat Top funcionará bien si el muelle hace suficiente presión. Si tiene una placa plana rodeada por un aro de plástico protector, la Flat Top no hará contacto y necesitarás Button Top."
+    },
+    {
+      "question": "¿Por qué no cabe mi 18650 nueva en el cargador o en la linterna?",
+      "answer": "Seguramente has comprado una versión con circuito de protección (PCB) o con puerto USB integrado, que mide entre 69 y 71 mm de largo, para un compartimento diseñado únicamente para celdas Flat Top sin proteger de 65 mm exactos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-organizadores-adaptadores-kits-pilas",
+    "tabla-equivalencias-pilas-boton-fabricantes",
+    "equivalencia-pila-lr44-ag13-a76-sr44-357",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

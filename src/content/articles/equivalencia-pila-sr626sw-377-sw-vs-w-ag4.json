@@ -1,0 +1,212 @@
+{
+  "id": 36,
+  "slug": "equivalencia-pila-sr626sw-377-sw-vs-w-ag4",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pilas-relojes-audifonos",
+  "title": "Equivalencia SR626SW (377): Qué Significa SW vs W y AG4",
+  "metaDescription": "Explicamos todos los equivalentes de la pila de reloj SR626SW (377), por qué SW es bajo consumo y por qué evitar alcalinas AG4/LR626.",
+  "primaryKeyword": "equivalencia pila sr626sw 377 ag4",
+  "secondaryKeywords": [
+    "equivalencia equivalencia pila sr626sw 377 ag4",
+    "pilas relojes audifonos guia",
+    "Renata 377 SR626SW",
+    "Murata SR626SW 377"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a equivalencia pila sr626sw 377 ag4 con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Renata 377 SR626SW",
+    "Murata SR626SW 377"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Óxido de Plata (Ag2O)",
+    "nominalVoltage": "1.55V",
+    "dimensionsMm": "6.8 × 2.6 mm",
+    "equivalentCodes": "377 / SR626SW / SR66 / V377 / SG4 / 606",
+    "keyAlert": "Evita montar una AG4/LR626 alcalina en relojes de cuarzo de precisión: su voltaje cae rápido y tiene mayor riesgo de fuga corrosiva."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1463,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La pila SR626SW equivale exactamente al código 377 (y también a SR66, V377, SB-AW o SG4). Mide 6.8 mm de diámetro por 2.6 mm de grosor y entrega 1.55 V estables gracias a su química de óxido de plata. El sufijo SW indica bajo consumo continuo para relojes analógicos simples. Aunque la AG4 (LR626) comparte tamaño, es alcalina de 1.50 V con curva descendente y menor vida útil.",
+  "comparisonTable": {
+    "caption": "Tabla de equivalencias técnicas y diferencias entre SR626SW (377), SR626W (376) y AG4 (LR626)",
+    "headers": [
+      "Código Principal",
+      "Otros Nombres Comerciales",
+      "Química",
+      "Voltaje Nominal",
+      "Uso Recomendado"
+    ],
+    "rows": [
+      [
+        "SR626SW",
+        "377, V377, SR66, SG4, 606, SB-AW",
+        "Óxido de Plata (bajo drenaje)",
+        "1.55V",
+        "Relojes analógicos de 2 o 3 agujas sin alarma ni luz"
+      ],
+      [
+        "SR626W",
+        "376, V376, SB-GW, 619",
+        "Óxido de Plata (alto drenaje)",
+        "1.55V",
+        "Relojes con cronógrafo, luz LED o alarma integrada"
+      ],
+      [
+        "LR626",
+        "AG4, 177, G4, L626, SR626 (genérica)",
+        "Alcalina (MnO2)",
+        "1.50V",
+        "Juguetes baratos, punteros láser y llaveros LED"
+      ],
+      [
+        "CR626",
+        "No estándar en relojería clásica",
+        "Litio (no compatible)",
+        "3.00V",
+        "Incompatible por duplicar el voltaje de trabajo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Renata 377 SR626SW (Pack 5 unidades)",
+      "badge": "Estándar Suizo de Relojería",
+      "bestFor": "Relojes analógicos de pulsera suizos y japoneses de 2 o 3 agujas",
+      "chemistry": "Óxido de Plata 0% Mercurio",
+      "voltage": "1.55V",
+      "capacityOrLife": "24 – 28 mAh / hasta 3 años de autonomía",
+      "priceRange": "5 € – 9 € / $6 – $10",
+      "keySpecs": [
+        "Medidas exactas 6.8 × 2.6 mm",
+        "Sellado antifugas de alta densidad",
+        "Curva de descarga plana a 1.55V",
+        "Fabricación suiza bajo estándar relojero"
+      ],
+      "pros": [
+        "Voltaje estable hasta el último día de carga",
+        "Mínimo riesgo de sulfatación dentro del calibre",
+        "Compatible directo con 377, V377 y SR66"
+      ],
+      "cons": [
+        "Precio por unidad superior a un blíster alcalino AG4",
+        "No pensada para picos altos de luz o alarma"
+      ],
+      "analysis": "Renata es el proveedor de referencia para calibres ETA, Ronda y gran parte de la relojería tradicional. Su modelo 377 (SR626SW) ofrece una resistencia interna calibrada para consumos de pocos microamperios, garantizando que el motor paso a paso del segundero mantenga la precisión sin saltos. Su sellado perimetral evita la salida de electrolito alcalino incluso cuando la celda permanece meses agotada dentro de la caja.",
+      "queryES": "Renata 377 SR626SW pila reloj",
+      "queryUS": "Renata 377 SR626SW watch battery"
+    },
+    {
+      "name": "Murata SR626SW 377 (antes Sony)",
+      "badge": "Mejor Estabilidad Japonesa",
+      "bestFor": "Relojes Seiko, Citizen, Casio analógicos y calibres Miyota",
+      "chemistry": "Óxido de Plata libre de mercurio",
+      "voltage": "1.55V",
+      "capacityOrLife": "28 mAh / baja autodescarga (<2% anual)",
+      "priceRange": "6 € – 11 € / $7 – $12",
+      "keySpecs": [
+        "Tecnología original Sony heredada por Murata",
+        "Diámetro 6.8 mm, altura 2.6 mm",
+        "Estabilidad térmica de -10 °C a +60 °C",
+        "Blíster individual sellado"
+      ],
+      "pros": [
+        "Capacidad real ligeramente superior a la media",
+        "Excelente conservación en almacenamiento prolongado",
+        "Cero variaciones bruscas de tensión"
+      ],
+      "cons": [
+        "Existen falsificaciones en vendedores externos no verificados",
+        "Embalaje muy compacto difícil de abrir sin tijeras"
+      ],
+      "analysis": "Murata adquirió la división de microbaterías de Sony y mantuvo intacta la formulación de óxido de plata sin mercurio que utilizan de fábrica marcas como Seiko o Citizen. La Murata SR626SW entrega 28 mAh reales con una caída de tensión casi imperceptible durante más de dos años de uso continuo. Es la opción más fiable si buscas un reemplazo equivalente exacto para calibres japoneses.",
+      "queryES": "Murata SR626SW 377 pila boton",
+      "queryUS": "Murata SR626SW 377 watch battery"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué significa cada letra y número en SR626SW",
+      "level": 2,
+      "paragraphs": [
+        "La nomenclatura IEC 60086 convierte las propiedades físicas y químicas de una pila de botón en un código corto que no deja lugar a dudas. La primera letra, S, indica que el sistema químico es óxido de plata con electrolito alcalino (1.55 V nominales). La segunda letra, R, define su geometría cilíndrica o redonda tipo botón.",
+        "Los dígitos 626 codifican las dimensiones físicas en milímetros: el 6 inicial corresponde a un diámetro aproximado de 6.8 mm (la norma redondea hacia abajo la parte entera entre 6.5 y 6.9 mm), mientras que el 26 señala una altura exacta de 2.6 mm. Si ves el código SR66 en un manual antiguo, se trata del código IEC abreviado para exactamente la misma celda de 6.8 × 2.6 mm."
+      ],
+      "bullets": [
+        "S = Óxido de plata (1.55 V), mucho más estable que L (Alcalina, 1.50 V).",
+        "R = Formato redondo tipo botón.",
+        "626 = ~6.8 mm de diámetro y 2.6 mm de grosor.",
+        "377 = Código comercial numérico estadounidense/suizo equivalente a SR626SW."
+      ]
+    },
+    {
+      "heading": "Diferencia real entre SW (377) y W (376): bajo vs alto consumo",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios dudan al ver en una tienda las siglas SR626SW junto a SR626W, o los números 377 frente a 376. Aunque ambas comparten exactamente las mismas dimensiones de 6.8 × 2.6 mm y química de óxido de plata de 1.55 V, su arquitectura interna de separadores y electrolito está optimizada para demandas de corriente opuestas.",
+        "El sufijo SW (Silver Watch / Low Drain) emplea un electrolito de hidróxido de sodio (NaOH) con mayor resistencia interna. Está diseñada para entregas muy pequeñas y constantes (entre 1 y 10 microamperios), ideales para mover dos o tres agujas durante 24 a 36 meses. En cambio, la variante W (376, High Drain) utiliza hidróxido de potasio (KOH) para soportar picos de varios miliamperios cuando activas la luz, la alarma o el cronógrafo."
+      ],
+      "callout": {
+        "label": "Regla Práctica",
+        "text": "Puedes usar una W (376) de forma puntual en un reloj simple de 3 agujas, aunque durará algo menos; pero si montas una SW (377) en un reloj con alarma o iluminación intensa, la pantalla se atenuará o el reloj se detendrá al pulsar el botón."
+      }
+    },
+    {
+      "heading": "Por qué no debes poner una pila alcalina AG4 (LR626) en un reloj",
+      "level": 2,
+      "paragraphs": [
+        "En bazares, ferreterías y multipacks económicos es muy habitual encontrar la pila AG4 o LR626 vendida como equivalente universal de la 377. Físicamente entra sin problemas en el alojamiento del reloj, porque mide los mismos 6.8 × 2.6 mm. Sin embargo, su química es alcalina de dióxido de manganeso, con un voltaje nominal de 1.50 V que cae de forma lineal desde el primer día.",
+        "Un reloj de cuarzo necesita una tensión mínima constante cercana a 1.45 V para excitar el cristal oscilador a 32.768 Hz con precisión. La alcalina AG4 cae por debajo de ese umbral a mitad de su vida útil, provocando retrasos o paradas prematuras. Además, las pilas alcalinas económicas tienen una tasa de fuga de electrolito muy superior al óxido de plata, capaz de corroer la bobina y las pistas de cobre del circuito en pocos meses."
+      ],
+      "bullets": [
+        "Capacidad real: ~18 mAh en AG4 alcalina frente a 26–28 mAh en SR626SW de óxido de plata.",
+        "Curva de voltaje: caída inclinada en AG4 frente a meseta plana en 377 hasta el 95 % de descarga.",
+        "Seguridad: las celdas Renata, Murata o Energizer 377 sellan mejor contra fugas ácidas/alcalinas."
+      ]
+    },
+    {
+      "heading": "Cómo identificar qué pila lleva tu reloj antes de comprar",
+      "level": 2,
+      "paragraphs": [
+        "Antes de pedir el repuesto, abre la tapa trasera con una llave Jaxa (si es roscada) o una navaja relojera (si es a presión) y observa la inscripción grabada sobre la superficie metálica de la pila vieja. Si lees 377, SR626SW, V377 o SB-AW, necesitas exactamente óxido de plata de bajo consumo.",
+        "Si el reloj ya llevaba puesta una AG4 o LR626 porque se la cambiaron anteriormente en un puesto rápido, no repitas el error: sustitúyela directamente por una SR626SW de marca reconocida. Manipula siempre la pila nueva con pinzas de plástico o guantes limpios; sujetarla por ambas caras con los dedos desnudos crea un pequeño puente eléctrico por la humedad de la piel y deja grasa que puede generar falsos contactos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar al comprar una pila 377 / SR626SW sin equivocarte",
+    "paragraphs": [
+      "Al elegir un repuesto para tu reloj de pulsera, comprueba en primer lugar que el código impreso en el blíster incluya explícitamente las siglas SR626SW o el número 377, evitando paquetes genéricos etiquetados solo como AG4/377/LR626. Cuando un fabricante mezcla en el mismo cartón el código alcalino y el de óxido de plata, en el 99 % de los casos el contenido real es alcalino barato.",
+      "Verifica también la fecha de caducidad en el reverso del envase y prioriza marcas con fabricación reciente en Suiza o Japón como Renata, Murata, Seiko o Energizer Silver Oxide. Un blíster sellado de óxido de plata conserva más del 90 % de su carga durante 3 a 5 años si se guarda a temperatura ambiente, garantizando que el cambio de pila en tu reloj dure el máximo previsto por el fabricante del calibre."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La pila 377 es exactamente igual que la SR626SW?",
+      "answer": "Sí. 377 es el código numérico tradicional de la industria relojera para la pila IEC SR626SW. Ambas identifican exactamente una celda de óxido de plata de 1.55 V con dimensiones de 6.8 mm de diámetro y 2.6 mm de grosor diseñada para bajo consumo."
+    },
+    {
+      "question": "¿Puedo usar una SR626W (376) si no encuentro la SR626SW (377)?",
+      "answer": "Sí, en caso de necesidad puedes montar una SR626W (376) en un reloj analógico estándar sin que sufra daños, ya que tiene el mismo tamaño y voltaje de 1.55 V. Sin embargo, su resistencia interna menor hace que se agote ligeramente antes en relojes simples."
+    },
+    {
+      "question": "¿Cuánto dura una pila SR626SW en un reloj de pulsera?",
+      "answer": "En un reloj analógico de 2 o 3 agujas sin calendario complejo ni cronógrafo, una pila SR626SW original de marca reconocida suele durar entre 24 y 36 meses, dependiendo del estado mecánico de los engranajes y la limpieza del movimiento."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-marcas-pilas-relojes-audifonos",
+    "renata-377-sr626sw-oxido-plata-relojes",
+    "que-pila-lleva-reloj-casio-digital-f91w-a168",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

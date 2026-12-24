@@ -1,0 +1,205 @@
+{
+  "id": 94,
+  "slug": "que-pila-llevan-relojes-seiko-citizen-tissot-festina",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pilas-relojes-audifonos",
+  "title": "Qué Pila Llevan Relojes Seiko, Citizen, Tissot y Festina",
+  "metaDescription": "Los códigos de óxido de plata más usados en movimientos Miyota, Ronda y ETA (SR626SW, SR621SW, SR920SW, SR927SW) y marcas sin fugas.",
+  "primaryKeyword": "que pila llevan relojes seiko tissot festina",
+  "secondaryKeywords": [
+    "equivalencia que pila llevan relojes seiko tissot festina",
+    "pilas relojes audifonos guia",
+    "Murata SR626SW 377",
+    "Renata 364 SR621SW"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a que pila llevan relojes seiko tissot festina con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Murata SR626SW 377",
+    "Renata 364 SR621SW"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Óxido de Plata (Ag2O) 1.55V — Cero Mercurio",
+    "nominalVoltage": "1.55V",
+    "dimensionsMm": "6.8 × 2.6 mm (377) / 6.8 × 2.15 mm (364) / 9.5 × 2.0 mm (371)",
+    "equivalentCodes": "377=SR626SW | 364=SR621SW | 371=SR920SW | 395=SR927SW",
+    "keyAlert": "Nunca sustituyas una pila SR (óxido de plata 1.55V) por una LR o AG alcalina barata: las alcalinas pierden voltaje rápido y suelen sulfatarse dañando la maquinaria."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-27",
+  "publishedAt": "2027-01-27",
+  "updatedAt": "2027-01-27",
+  "readTime": "7 min de lectura",
+  "wordCount": 1354,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los relojes Seiko, Citizen, Tissot y Festina de cuarzo utilizan pilas de óxido de plata de 1.55V según su calibre interno (Miyota, Seiko Hattori, ETA o Ronda). Los cuatro códigos más habituales son 377 (SR626SW), 364 (SR621SW), 371 (SR920SW) y 395 (SR927SW). Para evitar fugas corrosivas en el movimiento, utiliza siempre marcas japonesas o suizas como Murata (antes Sony) o Renata.",
+  "comparisonTable": {
+    "caption": "Matriz de equivalencias más frecuentes en relojes Seiko, Citizen, Tissot y Festina",
+    "headers": [
+      "Código Común",
+      "Código IEC (Óxido de Plata)",
+      "Medidas (mm)",
+      "Movimientos Frecuentes",
+      "Tipo de Reloj"
+    ],
+    "rows": [
+      [
+        "377",
+        "SR626SW",
+        "6.8 × 2.6 mm",
+        "Miyota 2035, Seiko PC21, ETA 955.112",
+        "Relojes de vestir y 3 agujas clásicos"
+      ],
+      [
+        "364",
+        "SR621SW",
+        "6.8 × 2.15 mm",
+        "Miyota 5Y20, Ronda 762, ETA 901.001",
+        "Relojes extraplanos y cajas finas"
+      ],
+      [
+        "371",
+        "SR920SW",
+        "9.5 × 2.0 mm",
+        "Seiko 7N42, Ronda 515, ETA F06.111",
+        "Relojes con calendario, Tissot PR100"
+      ],
+      [
+        "395 / 399",
+        "SR927SW / SR927W",
+        "9.5 × 2.7 mm",
+        "Miyota OS10/OS20, Seiko 7T92",
+        "Cronógrafos Festina, Lotus y Seiko"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Murata 377 (SR626SW) Óxido de Plata 1.55V",
+      "badge": "Estándar Japonés OEM",
+      "bestFor": "Relojes Seiko, Citizen y Festina de tres agujas con calibre Miyota o Hattori",
+      "chemistry": "Óxido de Plata (Ag2O)",
+      "voltage": "1.55V",
+      "capacityOrLife": "28 mAh — 2 a 4 años de marcha continua",
+      "priceRange": "5 € – 8 € / $6 – $9 (blíster de 5 unidades)",
+      "keySpecs": [
+        "Fabricación japonesa (sucesora directa de la división Sony Micro Battery)",
+        "Voltaje plano de 1.55V libre de mercurio",
+        "Sellado antifugas de alta resistencia",
+        "Válida como sustituta directa de SG4, AG4 y V377"
+      ],
+      "pros": [
+        "Cero fugas incluso tras agotarse por completo dentro del reloj",
+        "Máxima estabilidad de marcha para calibres de cuarzo de precisión",
+        "Excelente relación calidad-precio en packs de 5 pilas"
+      ],
+      "cons": [
+        "Imprescindible confirmar que el calibre no requiera versión W (alta descarga)"
+      ],
+      "analysis": "Murata adquirió la fábrica japonesa de microbaterías de Sony y conserva exactamente la misma tecnología de sellado que montan de serie millones de relojes Seiko y Citizen. La referencia 377 (SR626SW) es la pila más demandada en relojería analógica de uso diario. Su curva de descarga plana mantiene los 1.55V hasta el último suspiro, evitando que el reloj atrase segundos antes de detenerse.",
+      "queryES": "Murata SR626SW 377 pila reloj",
+      "queryUS": "Murata SR626SW 377 watch battery"
+    },
+    {
+      "name": "Renata 364 (SR621SW) Swiss Made 1.55V",
+      "badge": "Estándar Relojería Suiza",
+      "bestFor": "Relojes Tissot, Certina, Swatch y cajas extraplanas con calibre ETA o Ronda",
+      "chemistry": "Óxido de Plata (Ag2O)",
+      "voltage": "1.55V",
+      "capacityOrLife": "20 mAh — 2 a 3 años de autonomía",
+      "priceRange": "5 € – 9 € / $6 – $10 (pack de 2 a 5 unidades)",
+      "keySpecs": [
+        "Fabricada en Suiza por Renata (Grupo Swatch)",
+        "Grosor ultracompacto de 2.15 mm",
+        "Compatible con códigos 364, SR621SW, V364 y D364",
+        "Protección química contra sulfatación del circuito"
+      ],
+      "pros": [
+        "Es la pila instalada de fábrica en Tissot y relojes suizos del grupo",
+        "Tolerancia exacta de altura para no presionar la bobina al cerrar la tapa",
+        "Muy fiable en movimientos de bajo consumo"
+      ],
+      "cons": [
+        "Capacidad ligeramente menor que la 377 por su menor grosor"
+      ],
+      "analysis": "Si vas a cambiar la pila de un Tissot, un Festina extraplano o cualquier reloj con maquinaria ETA o Ronda delgada, la Renata 364 (SR621SW) es la apuesta más segura. Al pertenecer al mismo grupo industrial que Tissot, sus dimensiones coinciden al micrómetro con el alojamiento original, evitando que la tapa trasera presione el portapilas o deforme el puente del circuito.",
+      "queryES": "Renata 364 SR621SW pila reloj",
+      "queryUS": "Renata 364 SR621SW watch battery"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué no existe una única pila para cada marca de reloj",
+      "level": 2,
+      "paragraphs": [
+        "Un error muy habitual es buscar qué pila lleva un reloj solo por la marca de la esfera. Tanto Seiko y Citizen como Tissot y Festina fabrican cientos de colecciones con calibres internos distintos: un reloj de vestir ultrafino necesita una celda delgada de 2.15 mm como la 364, mientras que un cronógrafo deportivo con varias subesferas exige una pila más ancha y con mayor reserva de energía como la 395 o 399.",
+        "La forma infalible de acertar consiste en abrir la tapa trasera con una llave Jaxa o navaja relojera y leer el número grabado sobre la pila antigua, o bien localizar el código del movimiento (por ejemplo, Miyota 2035, Ronda 715 o ETA G10.211) grabado en la platina metálica del calibre."
+      ],
+      "bullets": [
+        "Seiko cuarzo clásico: suele montar SR626SW (377), SR920SW (371) o SR927SW (395).",
+        "Citizen cuarzo estándar (no Eco-Drive): habitual encontrar 377, 364 o 371 en calibres Miyota.",
+        "Tissot cuarzo: predomina 371 (SR920SW) en modelos de 3 agujas y 394 (SR936SW) en cronógrafos ETA G10.",
+        "Festina: combina calibres Miyota y Ronda que usan masivamente 377, 364 y 395/399."
+      ],
+      "callout": {
+        "label": "Atención Citizen Eco-Drive y Seiko Kinetic",
+        "text": "Si tu Citizen es Eco-Drive (solar) o tu Seiko es Kinetic o Solar, NO lleva una pila convencional desechable, sino un acumulador recargable especial (como MT920 o 3023-24Y). Colocar una pila de óxido de plata normal en un reloj solar puede dañarlo."
+      }
+    },
+    {
+      "heading": "Diferencia entre códigos SW y W en relojes analógicos y cronógrafos",
+      "level": 2,
+      "paragraphs": [
+        "Al consultar tablas de equivalencias verás pares casi idénticos como SR927SW (395) y SR927W (399), o SR626SW (377) y SR626W (376). Ambos comparten exactamente las mismas medidas físicas y voltaje de 1.55V, pero cambian en la composición del electrolito interno.",
+        "Las siglas SW (Low Drain) están formuladas para relojes analógicos sencillos con consumo mínimo constante durante años. Las siglas W (High Drain) incorporan hidróxido de potasio para entregar picos de corriente más altos en cronógrafos con luz trasera, alarma sonora o motores múltiples. Hoy en día, fabricantes como Murata y Renata producen versiones 'Multi-Drain' válidas para ambos usos, aunque en cronógrafos exigentes conviene respetar la versión W si así lo indica el manual."
+      ]
+    },
+    {
+      "heading": "El peligro de usar pilas alcalinas LR626 o AG4 en un reloj bueno",
+      "level": 2,
+      "paragraphs": [
+        "En bazares y packs muy baratos se venden pilas LR626 o AG4 como equivalentes de la 377 (SR626SW). Aunque encajan en el hueco porque miden 6.8 × 2.6 mm, su química es alcalina de 1.5V, no de óxido de plata de 1.55V. La diferencia parece mínima, pero su voltaje cae en picado conforme se descargan.",
+        "Peor aún que perder precisión horaria es el riesgo de fuga: las pilas alcalinas de botón tienden a exudar hidróxido potásico cuando se agotan y permanecen dentro del reloj. Ese líquido corroe en cuestión de semanas la bobina de cobre del movimiento y convierte un cambio de pila de pocos euros en una reparación costosa."
+      ]
+    },
+    {
+      "heading": "Consejos de manipulación al cambiar la pila en casa",
+      "level": 2,
+      "paragraphs": [
+        "Nunca toques las dos caras de una pila de reloj nueva con los dedos desnudos: la grasa de la piel deja residuos que aumentan la resistencia de contacto, y además puedes cortocircuitar la celda brevemente descargando parte de su energía. Utiliza siempre pinzas de plástico o madera no conductoras.",
+        "Antes de cerrar la tapa trasera, revisa que la junta tórica de goma negra esté bien asentada en su canal y sin pellizcos. Si el reloj es sumergible a 100 metros o más y lo usas en piscina o mar, tras abrirlo es recomendable realizar una prueba de estanqueidad en relojería."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir la pila correcta para tu reloj sin equivocarte",
+    "paragraphs": [
+      "Lo primero es confirmar el código exacto grabando o fotografiando la pila vieja antes de desecharla, o buscando la referencia del calibre inscrita en el puente metálico interno. Asegúrate de elegir siempre pilas de óxido de plata con prefijo SR (Murata, Renata, Maxell o Energizer Silver Oxide) y rechaza cualquier equivalente alcalino LR o AG.",
+      "Si tienes un reloj japonés como Seiko o Citizen, Murata ofrece un rendimiento sobresaliente y gran longevidad. Para relojes suizos como Tissot o Certina, Renata sigue siendo el estándar de fábrica. Comprar un blíster de 2 a 5 unidades en Amazon suele costar menos que un solo cambio en tienda física y te garantiza pilas frescas con años de vigencia."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner una pila AG4 en lugar de una SR626SW (377) en mi Seiko o Festina?",
+      "answer": "Físicamente cabe, pero no es recomendable. La AG4 (LR626) es alcalina de 1.5V, dura menos de la mitad y tiene un riesgo elevado de sulfatarse y dañar el circuito del reloj. Usa siempre una SR626SW / 377 de óxido de plata."
+    },
+    {
+      "question": "¿Qué pila suele llevar un Tissot PR100 o PRC200 de cuarzo?",
+      "answer": "Los Tissot de tres agujas con fecha (calibres ETA F06.111 o 955.112) suelen llevar Renata 371 (SR920SW) o Renata 377 (SR626SW). Los cronógrafos PRC200 con calibre ETA G10.211 utilizan habitualmente la pila Renata 394 (SR936SW)."
+    },
+    {
+      "question": "¿Por qué se para el segundero dando saltos de 4 segundos en mi reloj?",
+      "answer": "Es el indicador de fin de vida útil (función EOL, End of Life) presente en calibres ETA, Ronda y Seiko modernos. Avisa de que la pila de óxido de plata ha bajado de umbral y debes reemplazarla en las próximas semanas antes de que el reloj se detenga."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-marcas-pilas-relojes-audifonos",
+    "renata-377-sr626sw-oxido-plata-relojes",
+    "que-pila-lleva-reloj-casio-digital-f91w-a168",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "id": 201,
+  "slug": "peligro-pilas-boton-ninos-mascotas-seguridad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pilas-de-boton",
+  "title": "Seguridad de Pilas de Botón con Niños: Envases y Prevención",
+  "metaDescription": "Cómo funcionan los blísteres Child-Safe y el recubrimiento Bitrex, normas de seguridad doméstica y actuación médica urgente ante ingesta.",
+  "primaryKeyword": "peligro pilas de boton ninos que hacer",
+  "secondaryKeywords": [
+    "equivalencia peligro pilas de boton ninos que hacer",
+    "pilas de boton guia",
+    "Duracell Specialty CR2032 Baby Secure",
+    "Varta CR2032 Child Safety"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a peligro pilas de boton ninos que hacer con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Duracell Specialty CR2032 Baby Secure",
+    "Varta CR2032 Child Safety"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Litio 3V (CR2032 / CR2025) y Alcalina 1.5V (LR44)",
+    "nominalVoltage": "3.0V / 1.5V",
+    "dimensionsMm": "20.0 × 3.2 mm (CR2032, diámetro de alto riesgo)",
+    "equivalentCodes": "CR2032 / DL2032 / ECR2032 (Litio 3V)",
+    "keyAlert": "Una pila CR2032 de 3V atascada en el esófago puede provocar quemaduras químicas graves en menos de 2 horas. Acude a urgencias de inmediato."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-10",
+  "publishedAt": "2027-04-10",
+  "updatedAt": "2027-04-10",
+  "readTime": "8 min de lectura",
+  "wordCount": 1495,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las pilas de botón de litio de 3V (especialmente la CR2032 de 20 mm) representan un riesgo médico grave si un niño o mascota las traga, ya que la saliva cierra el circuito y genera sosa cáustica que quema el tejido en menos de dos horas. Para prevenir accidentes, compra pilas con envase resistente a niños y recubrimiento amargo Bitrex (como Duracell Baby Secure) y acude a urgencias de inmediato ante cualquier sospecha de ingesta sin provocar el vómito.",
+  "comparisonTable": {
+    "caption": "Nivel de riesgo según tamaño y voltaje de las pilas de botón más comunes en casa",
+    "headers": [
+      "Tipo de pila",
+      "Diámetro (mm)",
+      "Voltaje",
+      "Riesgo de atasco esofágico",
+      "Dispositivos habituales en casa"
+    ],
+    "rows": [
+      [
+        "CR2032 / CR2025 / CR2016",
+        "20.0 mm",
+        "3.0V (Litio)",
+        "Muy alto (diámetro similar al esófago infantil)",
+        "Llaves de coche, básculas, AirTag, mandos planos"
+      ],
+      [
+        "CR2450 / CR2477",
+        "24.5 mm",
+        "3.0V (Litio)",
+        "Muy alto",
+        "Sensores domóticos, velas LED grandes, ciclocomputadores"
+      ],
+      [
+        "CR1632 / CR1620",
+        "16.0 mm",
+        "3.0V (Litio)",
+        "Alto (3V genera electrólisis rápida)",
+        "Llaves de automóvil compactas, podómetros"
+      ],
+      [
+        "LR44 / AG13 / SR44",
+        "11.6 mm",
+        "1.5V (Alcalina/Plata)",
+        "Moderado-alto (riesgo tóxico y de atragantamiento)",
+        "Juguetes pequeños, punteros láser, termómetros"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Duracell Specialty CR2032 con Tecnología Baby Secure (Bitrex)",
+      "badge": "Máxima Seguridad Infantil",
+      "bestFor": "Hogares con bebés, niños pequeños y mascotas",
+      "chemistry": "Litio Dióxido de Manganeso",
+      "voltage": "3.0V",
+      "capacityOrLife": "220–240 mAh / hasta 10 años de conservación",
+      "priceRange": "5 € – 9 € / $6 – $10 (blíster 4 unidades)",
+      "keySpecs": [
+        "Recubrimiento de sabor extremadamente amargo (Bitrex) en forma de anillo en la cara negativa",
+        "Doble blíster plástico imposible de abrir con los dedos sin tijeras",
+        "Voltaje de 3.0V compatible con AirTag, llaves de coche y sensores",
+        "Cumple normativas internacionales de seguridad infantil"
+      ],
+      "pros": [
+        "El sabor amargo provoca rechazo instantáneo si un niño intenta llevársela a la boca",
+        "El envase requiere tijeras para extraer cada pila de forma individual",
+        "Excelente durabilidad y estanqueidad frente a fugas"
+      ],
+      "cons": [
+        "En dispositivos con contactos muy sensibles como AirTag hay que retirar la pegatina infantil si la trae o limpiar el polo si hace falso contacto",
+        "Algo más cara que los packs a granel sin protección"
+      ],
+      "analysis": "La serie Duracell Baby Secure fue pionera en integrar una doble barrera de seguridad en pilas de botón CR2032, CR2025 y CR2016. Por un lado, su blíster sellado impide que un niño saque la pila presionando el cartón; por otro, incorpora benzoato de denatonio (Bitrex), la sustancia más amarga conocida, para provocar que un niño pequeño la escupa de inmediato al contacto con la lengua. Aunque esta capa no sustituye la vigilancia ni un buen compartimento atornillado, añade un margen de protección muy valioso en casa.",
+      "queryES": "Duracell CR2032 Baby Secure",
+      "queryUS": "Duracell CR2032 bitter coating"
+    },
+    {
+      "name": "Varta CR2032 Litio Child Safety",
+      "badge": "Envase Seguro Europeo",
+      "bestFor": "Almacenamiento seguro de repuestos de litio 3V en cajones domésticos",
+      "chemistry": "Litio 3V",
+      "voltage": "3.0V",
+      "capacityOrLife": "230 mAh / 10 años en almacenamiento",
+      "priceRange": "5 € – 8 € / $6 – $9 (pack 5 unidades)",
+      "keySpecs": [
+        "Blíster Child-Safe reforzado que exige tijeras para su apertura",
+        "Diseño de celdas individuales separadas por perforación",
+        "Baja tasa de autodescarga (menos del 1% anual)",
+        "Rango térmico operativo amplio de -20 °C a +70 °C"
+      ],
+      "pros": [
+        "Embalaje muy robusto y difícil de rasgar por niños o perros",
+        "No añade recubrimientos que puedan interferir en contactos delicados",
+        "Gran estabilidad de voltaje en mandos y llaves de coche"
+      ],
+      "cons": [
+        "No incorpora recubrimiento amargo Bitrex en la propia pila",
+        "Una vez abierta la cápsula individual, hay que vigilar dónde se deja la pila usada"
+      ],
+      "analysis": "Las Varta CR2032 con empaque Child Safety apuestan por un blíster plástico de alta resistencia en lugar de recubrimientos químicos sobre la superficie metálica. Esto resulta especialmente práctico para dispositivos como el Apple AirTag o placas base de ordenador, donde ciertos recubrimientos amargos pueden interferir ocasionalmente con los pines de contacto. Su envase obliga a usar tijeras para liberar cada celda, manteniendo las unidades de reserva aisladas y seguras.",
+      "queryES": "Varta CR2032 Child Safety",
+      "queryUS": "Varta CR2032 lithium battery"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué una pila de botón es tan peligrosa si se ingiere",
+      "level": 2,
+      "paragraphs": [
+        "El peligro de una pila de botón no radica únicamente en el riesgo de atragantamiento físico ni en una intoxicación por metales pesados, sino en una reacción electroquímica inmediata. Cuando una pila de litio de 3V queda atascada en el esófago húmedo de un niño o de un perro, la mucosa y la saliva cierran el circuito eléctrico entre el polo positivo y el negativo.",
+        "Esa corriente eléctrica produce electrólisis del agua corporal y genera hidróxido de sodio (sosa cáustica) justo en el punto de contacto. En apenas dos horas puede producirse una quemadura química profunda y perforación esofágica, incluso si la pila parecía 'gastada' en un mando o báscula, ya que las pilas desechadas conservan carga suficiente para generar corriente en tejido húmedo."
+      ],
+      "callout": {
+        "label": "Alerta Médica",
+        "text": "Una pila CR2032 que ya no sirve para encender la llave del coche suele conservar entre 2,5V y 2,7V: más que suficiente para provocar lesiones graves en el esófago."
+      }
+    },
+    {
+      "heading": "Qué hacer (y qué NO hacer) ante sospecha de ingesta",
+      "level": 2,
+      "paragraphs": [
+        "Si sospechas que un niño ha tragado una pila de botón —o si falta una pila de un juguete, mando o vela LED sin explicación—, acude de inmediato a un servicio de urgencias hospitalarias para realizar una radiografía de tórax y abdomen. No esperes a que aparezcan síntomas como dolor, babeo o fiebre, porque la lesión avanza en silencio.",
+        "En niños mayores de 12 meses (nunca en bebés menores de un año por riesgo de botulismo), algunos protocolos médicos internacionales recomiendan administrar una pequeña dosis de miel mientras se va camino al hospital si la ingesta ocurrió hace menos de 12 horas, ya que recubre la pila y frena temporalmente la quemadura. En mascotas, acude de urgencia al veterinario."
+      ],
+      "bullets": [
+        "NO provoques el vómito bajo ningún concepto: la pila puede quemar dos veces al subir.",
+        "NO des comida sólida ni agua en cantidad antes de la valoración médica.",
+        "Lleva contigo el blíster o una pila idéntica de repuesto para que el médico conozca el tamaño y voltaje exactos.",
+        "Si fue una mascota, contacta de inmediato con urgencias veterinarias e indica si masticó la pila."
+      ]
+    },
+    {
+      "heading": "Dónde se esconden las pilas de botón en el hogar",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de accidentes domésticos no ocurren con pilas nuevas guardadas en la caja de herramientas, sino con aparatos cotidianos cuya tapa de pila se abre con facilidad tras una caída al suelo. Los mandos a distancia ultrafinos de tiras LED, luces navideñas, velas sin llama, básculas de cocina, termómetros digitales, libros musicales y tarjetas de felicitación con sonido suelen llevar pilas CR2032 o LR44 tras tapas sin tornillo.",
+        "Las normas de seguridad actuales (como la ley Reese's Law en EE. UU. y los estándares europeos) exigen que los compartimentos de pilas de botón en productos infantiles cuenten con tornillo o un doble mecanismo de apertura independiente. Aun así, en casa conviene revisar mandos antiguos y asegurar con un trozo de cinta americana o aislante cualquier tapa floja."
+      ]
+    },
+    {
+      "heading": "Cómo desechar pilas usadas de forma segura",
+      "level": 2,
+      "paragraphs": [
+        "El momento en que cambias una pila usada es uno de los instantes de mayor riesgo, porque la pila vieja suele quedar unos minutos sobre la encimera o dentro de una papelera accesible para un niño curioso o un perro. Antes de tirarla al bote de reciclaje doméstico, envuelve completamente la pila usada con un trozo de cinta adhesiva transparente o cinta aislante.",
+        "De este modo consigues un doble beneficio: aislas eléctricamente ambos polos para evitar cortocircuitos o incendios si se juntan varias pilas en el recipiente de recogida, y evitas que la pila brille o llame la atención de los más pequeños hasta llevarla al punto limpio o contenedor de pilas del supermercado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Recomendaciones prácticas para comprar y almacenar pilas de botón",
+    "paragraphs": [
+      "Siempre que compres pilas CR2032, CR2025 o CR2016 en Amazon para un hogar con niños o animales, evita los paquetes económicos a granel donde las pilas vienen sueltas o en blísters de cartón blando fáciles de perforar con el dedo. Elige formatos con envase Child-Safe que requieran tijeras para liberar cada celda individualmente.",
+      "Modelos como Duracell Specialty Baby Secure (con recubrimiento amargo Bitrex) o Varta Child Safety ofrecen una barrera física muy eficaz por apenas unos euros adicionales. Guarda tanto los paquetes nuevos como el bote de pilas usadas en un estante alto o en un organizador cerrado con pestillo fuera del alcance infantil."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El recubrimiento amargo Bitrex afecta al funcionamiento de la pila en mi aparato?",
+      "answer": "En la gran mayoría de mandos, básculas y llaves de coche funciona perfectamente porque el anillo amargo se aplica en el borde exterior sin cubrir el centro del contacto. Sin embargo, en dispositivos muy específicos como el Apple AirTag, algunos usuarios notan que el recubrimiento puede dificultar el contacto inicial; en ese caso basta pasar un paño seco o usar modelos sin recubrimiento en envase Child-Safe como Varta."
+    },
+    {
+      "question": "¿Una pila de botón gastada sigue siendo peligrosa si la traga un niño?",
+      "answer": "Sí. Aunque el voltaje haya caído por debajo del umbral necesario para encender un mando o un reloj (por ejemplo, 2,5V en una CR2032), sigue teniendo energía residual suficiente para generar electrólisis y quemaduras químicas graves en el esófago."
+    },
+    {
+      "question": "¿Qué hago si mi perro muerde una pila AA o de botón?",
+      "answer": "Lleva al perro al veterinario de urgencia de inmediato. Si mordió y perforó la carcasa metálica, el electrolito alcalino o de litio provoca quemaduras químicas rápidas en lengua, encías y esófago; no intentes darle leche ni inducir el vómito sin indicación veterinaria."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pilas-boton-cr2032-cr2025-cr2016",
+    "mejores-pilas-cr2032-compatibles-apple-airtag",
+    "panasonic-cr2032-3v-litio-blister-analisis",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

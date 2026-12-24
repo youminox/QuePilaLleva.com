@@ -1,0 +1,205 @@
+{
+  "id": 90,
+  "slug": "que-pila-lleva-llave-ford-fiesta-focus-kuga",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pilas-llaves-mandos-hogar",
+  "title": "Qué Pila Lleva la Llave Ford (Fiesta, Focus, Puma, Kuga)",
+  "metaDescription": "Tabla por año y carrocería de pilas CR2032, CR2450 y doble CR2025 en llaves KeyFree de Ford y cómo sustituirla en dos minutos.",
+  "primaryKeyword": "que pila lleva llave ford fiesta focus kuga",
+  "secondaryKeywords": [
+    "equivalencia que pila lleva llave ford fiesta focus kuga",
+    "pilas llaves mandos hogar guia",
+    "Renata CR2450",
+    "Panasonic CR2032"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a que pila lleva llave ford fiesta focus kuga con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Renata CR2450",
+    "Panasonic CR2032"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Litio-Dióxido de Manganeso (Li-MnO2)",
+    "nominalVoltage": "3.0V (o 2 × 3.0V en llaves modernas con sensor de movimiento)",
+    "dimensionsMm": "20.0×3.2 mm (CR2032) / 24.5×5.0 mm (CR2450) / 20.0×2.5 mm (CR2025)",
+    "equivalentCodes": "CR2032 = DL2032 | CR2450 = DL2450 | CR2025 = DL2025",
+    "keyAlert": "Algunos Ford Focus Mk4, Puma y Kuga Mk3 llevan CR2450 gruesa o DOS CR2025 apiladas con separador; abre la tapa antes de comprar si dudas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-25",
+  "publishedAt": "2027-01-25",
+  "updatedAt": "2027-01-25",
+  "readTime": "7 min de lectura",
+  "wordCount": 1333,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La mayoría de las llaves plegables clásicas de Ford (Fiesta Mk7, Focus Mk2/Mk3, Mondeo, C-Max y Kuga Mk1/Mk2) llevan una pila de botón CR2032 de 3V. Sin embargo, las llaves inteligentes KeyFree modernas de Ford Focus Mk4, Fiesta Mk8, Puma y Kuga Mk3 utilizan una pila más grande CR2450 (3V) o, en determinadas variantes de 3 botones con sensor de reposo, dos pilas CR2025.",
+  "comparisonTable": {
+    "caption": "Pila exacta por modelo, generación y tipo de llave Ford",
+    "headers": [
+      "Modelo Ford",
+      "Años Aprox.",
+      "Tipo de Llave",
+      "Pila Exacta",
+      "Cantidad"
+    ],
+    "rows": [
+      [
+        "Ford Fiesta Mk7 / Focus Mk2 y Mk3",
+        "2008 – 2018",
+        "Mando plegable o KeyFree ovalado",
+        "CR2032 (3V)",
+        "1 unidad"
+      ],
+      [
+        "Ford Kuga Mk1 / Mk2 / EcoSport",
+        "2008 – 2019",
+        "Mando plegable / Keyless estándar",
+        "CR2032 (3V)",
+        "1 unidad"
+      ],
+      [
+        "Ford Fiesta Mk8 / Puma / Focus Mk4",
+        "2018 – presente",
+        "Llave inteligente KeyFree (sin espadín visible)",
+        "CR2450 (3V)",
+        "1 unidad"
+      ],
+      [
+        "Ford Kuga Mk3 / Mondeo Mk5 / Edge",
+        "2015 – presente",
+        "Llave inteligente 3-4 botones (según versión)",
+        "CR2450 o CR2025",
+        "1 (CR2450) o 2 (CR2025)"
+      ],
+      [
+        "Ford Transit / Tourneo Custom",
+        "2014 – presente",
+        "Mando plegable 3 botones (recargable en antiguos)",
+        "CR2032 (3V)",
+        "1 unidad (o VL2020 soldada en antiguos)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Panasonic CR2032",
+      "badge": "Para Llaves Plegables y Mk2/Mk3",
+      "bestFor": "Ford Fiesta Mk7, Focus Mk2/Mk3, Kuga Mk1/Mk2, C-Max y mandos plegables de 3 botones",
+      "chemistry": "Litio-Dióxido de Manganeso (Li-MnO2)",
+      "voltage": "3.0V nominal",
+      "capacityOrLife": "225 mAh / 18 a 30 meses en uso diario",
+      "priceRange": "5 € – 9 € (pack 4–6 uds) / $6 – $10",
+      "keySpecs": [
+        "Tamaño estándar 20.0 × 3.2 mm",
+        "Voltaje estable de 3.0V incluso en mañanas bajo cero",
+        "Sin recubrimiento amargo aislante sobre el contacto negativo",
+        "Equivalente directo a DL2032 y ECR2032"
+      ],
+      "pros": [
+        "Resistencia interna muy baja para apertura a distancia sin retrasos",
+        "Cero problemas de falso contacto en las pestañas del mando Ford",
+        "Pack múltiple útil para cambiar también la segunda llave de repuesto"
+      ],
+      "cons": [
+        "No sirve para las llaves KeyFree más recientes que exigen CR2450",
+        "Hay que revisar que el espadín no oculte una llave de doble CR2025"
+      ],
+      "analysis": "La Panasonic CR2032 es la pila más compatible y fiable para la inmensa mayoría de llaves Ford fabricadas entre 2008 y 2018 (tanto las plegables de espadín retráctil como las primeras KeyFree de forma ovalada). Al carecer de capa química amarga en su cara negativa, asegura contacto eléctrico limpio con los pines metálicos del mando y evita que aparezca el mensaje 'Pila de llave baja' en el cuadro de instrumentos a los pocos meses.",
+      "queryES": "Panasonic CR2032 pack pilas",
+      "queryUS": "Panasonic CR2032 lithium battery"
+    },
+    {
+      "name": "Renata CR2450",
+      "badge": "Para Llaves KeyFree Modernas",
+      "bestFor": "Ford Focus Mk4, Fiesta Mk8, Puma, Kuga Mk3 y llaves Keyless de gran tamaño",
+      "chemistry": "Litio-Dióxido de Manganeso (Li-MnO2)",
+      "voltage": "3.0V nominal",
+      "capacityOrLife": "540 mAh / 18 a 24 meses en sistemas KeyFree",
+      "priceRange": "5 € – 9 € (pack 2–4 uds) / $6 – $10",
+      "keySpecs": [
+        "Dimensiones 24.5 × 5.0 mm (más ancha y gruesa que la CR2032)",
+        "Más del doble de capacidad (540 mAh) para soportar transmisión Keyless continua",
+        "Fabricación suiza de alta precisión dimensional",
+        "Equivalente exacto a DL2450 y ECR2450"
+      ],
+      "pros": [
+        "Aguanta el alto consumo de las llaves inteligentes con sensor de movimiento",
+        "Tolerancias exactas que evitan holguras en la tapa trasera Ford",
+        "Muy estable ante cambios bruscos de temperatura en el bolsillo"
+      ],
+      "cons": [
+        "No cabe en mandos diseñados para CR2032",
+        "En algunos Focus Mk4 / Kuga con soporte plástico intermedio van dos CR2025 en vez de una CR2450"
+      ],
+      "analysis": "Las llaves Ford modernas con acceso sin llave y sensor de reposo (que desconectan la señal cuando dejas la llave quieta sobre la mesa para evitar robos por amplificación) consumen más energía que un mando antiguo. Por eso Ford adoptó la Renata/Panasonic CR2450 de 540 mAh en modelos como el Puma, Fiesta Mk8 y Focus Mk4. Su diámetro de 24.5 mm aporta la autonomía necesaria para superar fácilmente el año y medio de uso diario.",
+      "queryES": "Renata CR2450 pila boton",
+      "queryUS": "Renata CR2450 lithium battery"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo saber en 10 segundos si tu Ford lleva CR2032, CR2450 o doble CR2025",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la tabla por años cubre la mayoría de los casos, Ford ha utilizado hasta tres diseños de carcasa distintos dentro de una misma generación según el acabado (Trend, ST-Line, Titanium o Vignale) y si el coche equipa arranque por botón Ford Power. El método más rápido para no equivocarte es extraer el espadín de emergencia o retirar la tapa trasera con una uña o moneda antes de pedir la pila.",
+        "Al abrir el compartimento verás al instante el tamaño de la celda: si cabe una moneda de 20 céntimos pequeña y fina, es una CR2032 (20 mm). Si el hueco es notablemente más ancho y profundo (casi como una moneda de 1 euro), monta una CR2450 (24.5 mm). Y si al levantar la tapa encuentras dos pilas finas separadas por una lámina aislante de plástico negro, tu mando lleva dos CR2025 en serie (6V en total)."
+      ],
+      "bullets": [
+        "Llave plegable clásica (2008–2018): casi siempre 1 × CR2032.",
+        "Llave KeyFree ovalada (Fiesta Mk7 / Focus Mk3 / Kuga Mk2): 1 × CR2032.",
+        "Llave KeyFree trapezoidal nueva (Puma / Focus Mk4 / Kuga Mk3): 1 × CR2450 o 2 × CR2025."
+      ]
+    },
+    {
+      "heading": "Cómo cambiar la pila de la llave Ford sin romper las pestañas",
+      "level": 2,
+      "paragraphs": [
+        "En los mandos plegables antiguos (Focus Mk2/Mk3, Fiesta Mk7), presiona el botón lateral que libera el espadín metálico, busca la pequeña muesca rectangular en el lateral de la carcasa plástica e introduce un destornillador plano fino envuelto en un paño para hacer palanca suave y separar las dos mitades. No hace falta desarmar la placa electrónica ni los botones de goma.",
+        "En las llaves modernas KeyFree (Focus Mk4, Puma, Kuga Mk3), desliza primero el pestillo trasero o lateral para extraer la llave mecánica de emergencia. Con la punta de un destornillador pequeño en la ranura que queda al descubierto, levanta la tapa trasera superior con un giro suave. Retira la pila vieja, coloca la nueva con el polo positivo (+) mirando hacia abajo o según el símbolo grabado en el plástico y vuelve a presionar la tapa hasta oír el clic."
+      ],
+      "callout": {
+        "label": "Aviso Ford Transit",
+        "text": "Si tienes una Ford Transit antigua (2006–2014) de llave azul sellada sin tornillos ni tapa, no lleva CR2032 reemplazable sino un acumulador recargable VL2020 soldado que se carga en el bombín del contacto."
+      }
+    },
+    {
+      "heading": "Qué hacer si el coche sigue diciendo 'Pila de llave baja' o no arranca",
+      "level": 2,
+      "paragraphs": [
+        "Si acabas de instalar una pila nueva y el cuadro de instrumentos sigue mostrando el aviso de batería baja, comprueba dos detalles: primero, que no hayas colocado una pila con recubrimiento amargo (Bitter Coating) que impide el contacto correcto en las patillas laterales; segundo, que hayas respetado la orientación exacta de la polaridad.",
+        "En caso de que la pila muera por completo en un aparcamiento y necesites arrancar tu Ford con botón Ford Power, no te preocupes: todas las llaves KeyFree integran un transpondedor pasivo RFID que funciona sin batería. Basta con abrir la puerta usando el espadín metálico oculto y apoyar la llave directamente sobre el símbolo de llave en la columna de dirección o en el fondo del posavasos central (según modelo) mientras pulsas el botón de arranque."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué pila comprar para tener repuesto en la guantera",
+    "paragraphs": [
+      "Una vez confirmes si tu llave Ford utiliza CR2032, CR2450 o doble CR2025, elige marcas de primer nivel como Panasonic, Renata o Varta. Estas pilas tienen una vida útil almacenada de hasta 10 años y evitan tener que repetir el cambio cada pocos meses.",
+      "Es buena práctica comprar un blister de 2 o 4 unidades para renovar al mismo tiempo la pila de la llave principal y la de la segunda llave de repuesto, ya que las llaves KeyFree consumen energía aunque pasen meses guardadas en un cajón."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se desprograma la llave de Ford al cambiar la pila?",
+      "answer": "No. El código del inmovilizador y la sincronización del cierre centralizado se guardan en memoria no volátil dentro del chip de la llave. Puedes cambiar la pila tranquilamente en casa sin necesidad de reprogramar nada en el taller."
+    },
+    {
+      "question": "¿Qué pila lleva el Ford Focus Mk4 y el Ford Puma?",
+      "answer": "La gran mayoría de los Ford Focus Mk4 (desde 2018) y Ford Puma equipados con llave inteligente KeyFree utilizan una pila CR2450 de 3V. Algunas variantes de tres botones con separador interno montan dos pilas CR2025."
+    },
+    {
+      "question": "¿Puedo poner una CR2032 en el lugar donde van dos CR2025?",
+      "answer": "No. Dos pilas CR2025 en serie suministran 6.0V (3V + 3V), mientras que una sola CR2032 entrega únicamente 3.0V y además no hará presión suficiente en el compartimento, haciendo que el mando falle."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pilas-llaves-coche-mandos-domotica",
+    "que-pila-lleva-llave-volkswagen-seat-skoda-audi",
+    "que-pila-lleva-mando-garaje-segun-marca",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

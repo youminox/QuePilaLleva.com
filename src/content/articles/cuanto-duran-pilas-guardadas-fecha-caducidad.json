@@ -1,0 +1,215 @@
+{
+  "id": 156,
+  "slug": "cuanto-duran-pilas-guardadas-fecha-caducidad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "equivalencias-tecnologia-pilas",
+  "title": "Cuánto Duran las Pilas Guardadas y Qué Indica la Caducidad",
+  "metaDescription": "Vida en estante real de alcalinas (5–10 años), litio 1.5V (20 años), botón CR2032 (10 años) y NiMH LSD, más cómo leer lotes de fabricación.",
+  "primaryKeyword": "cuanto duran pilas guardadas sin usar caducidad",
+  "secondaryKeywords": [
+    "equivalencia cuanto duran pilas guardadas sin usar caducidad",
+    "equivalencias tecnologia pilas guia",
+    "Energizer Ultimate Lithium AA",
+    "Duracell Plus AA"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a cuanto duran pilas guardadas sin usar caducidad con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Energizer Ultimate Lithium AA",
+    "Duracell Plus AA"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Alcalina (5–10 años) | Litio 1.5V (20 años) | Litio 3V (10 años) | NiMH LSD (5–10 años)",
+    "nominalVoltage": "1.2V / 1.5V / 3.0V / 9.0V",
+    "dimensionsMm": "Todos los formatos domésticos (AA, AAA, C, D, 9V, botón)",
+    "equivalentCodes": "EXP / Best Before / Código de lote YYYY-MM",
+    "keyAlert": "La fecha de caducidad impresa supone almacenamiento a temperatura ambiente (15–25 °C); guardar pilas en un coche al sol o junto a radiadores reduce su vida útil a la mitad."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-11",
+  "publishedAt": "2027-03-11",
+  "updatedAt": "2027-03-11",
+  "readTime": "7 min de lectura",
+  "wordCount": 1428,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las pilas alcalinas de marca reconocida duran guardadas entre 5 y 10 años, las pilas botón de litio 3V (como la CR2032) entre 8 y 10 años, las de litio cilíndricas de 1.5V (Energizer Ultimate Lithium) hasta 20 años, y las recargables NiMH de baja autodescarga mantienen un 70 % de carga tras 5–10 años. La fecha de caducidad indica el plazo hasta el cual el fabricante garantiza al menos el 80 % de la capacidad original y ausencia de fugas.",
+  "comparisonTable": {
+    "caption": "Vida útil real en almacenamiento (Shelf Life) según química de la pila",
+    "headers": [
+      "Química de la pila",
+      "Vida guardada (sin usar)",
+      "Autodescarga anual aprox.",
+      "Qué pasa al caducar",
+      "Uso ideal en reserva"
+    ],
+    "rows": [
+      [
+        "Litio 1.5V (Energizer Ultimate L91)",
+        "Hasta 20 años",
+        "< 0.5 % al año",
+        "Pierde carga muy lentamente; casi nunca fuga",
+        "Kits de emergencia, sensores, linternas"
+      ],
+      [
+        "Litio Botón 3V (CR2032 / CR123A)",
+        "8 a 10 años",
+        "~1 % al año",
+        "Baja por debajo de 2.95V; rara vez sulfata",
+        "Llaves de coche, placas base, AirTags"
+      ],
+      [
+        "Alcalina de marca (LR6 / LR03)",
+        "5 a 10 años",
+        "2 % – 3 % al año",
+        "Pierde capacidad y aumenta riesgo de fuga",
+        "Mandos, juguetes, uso doméstico rotativo"
+      ],
+      [
+        "NiMH Baja Autodescarga (Eneloop)",
+        "5 a 10 años (recargable)",
+        "3 % – 5 % al año",
+        "Solo hay que volver a cargarla en cargador",
+        "Equipos de uso frecuente en casa"
+      ],
+      [
+        "Zinc-Aire Audífonos (con precinto)",
+        "3 a 4 años",
+        "Mínima mientras esté sellada",
+        "Se seca el electrolito si entra humedad",
+        "Stock de 6 a 12 meses máximo"
+      ],
+      [
+        "Salina / Zinc-Carbón (R6 / R03)",
+        "2 a 3 años",
+        "8 % – 15 % al año",
+        "Alta probabilidad de sulfatación interna",
+        "No recomendable almacenar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Energizer Ultimate Lithium AA (L91)",
+      "badge": "Récord de Almacenamiento (20 Años)",
+      "bestFor": "Mochilas de emergencia, linternas del coche, detectores y sensores remotos",
+      "chemistry": "Litio Bisulfuro de Hierro (Li-FeS2)",
+      "voltage": "1.5V",
+      "capacityOrLife": "20 años de vida útil en almacén / ~3.000 mAh",
+      "priceRange": "11 € – 17 € (pack 4–8 uds) / $12 – $18",
+      "keySpecs": [
+        "Garantía de almacenamiento de hasta 20 años sin perder carga útil",
+        "Construcción antifugas probada incluso tras descarga completa",
+        "Funciona de -40 °C a +60 °C (perfecta para la guantera del coche)",
+        "Un 33 % más ligera que una pila alcalina AA"
+      ],
+      "pros": [
+        "La única pila de 1.5V que puedes guardar dos décadas sin preocuparte",
+        "No se sulfata ni estropea linternas olvidadas",
+        "Soporta heladas invernales y calor de verano mucho mejor que las alcalinas"
+      ],
+      "cons": [
+        "Cuesta más del doble que una alcalina convencional",
+        "No es recargable"
+      ],
+      "analysis": "Si buscas pilas para guardar en un botiquín, en el maletero del coche o en dispositivos críticos que apenas tocas en años, las Energizer Ultimate Lithium AA (código L91) no tienen rival en el mercado. Su química de litio-bisulfuro de hierro presenta una autodescarga prácticamente nula, permitiendo almacenarlas durante 20 años manteniendo su voltaje listo para arrancar al instante. Además, su sellado hermético elimina el clásico drama de abrir una linterna de emergencia tras tres inviernos y encontrar los contactos comidos por el óxido de unas alcalinas caducadas.",
+      "queryES": "Energizer Ultimate Lithium AA L91",
+      "queryUS": "Energizer Ultimate Lithium AA batteries"
+    },
+    {
+      "name": "Duracell Plus AA (LR6 / Duralock)",
+      "badge": "Estándar 10 Años",
+      "bestFor": "Stock doméstico rotativo para juguetes, mandos y relojes",
+      "chemistry": "Alcalina 1.5V",
+      "voltage": "1.5V",
+      "capacityOrLife": "Hasta 10 años guardada en su envase",
+      "priceRange": "12 € – 18 € (pack 12–24 uds) / $14 – $20",
+      "keySpecs": [
+        "Conservación garantizada hasta 10 años en almacenamiento",
+        "Fecha de caducidad (MM/YYYY) impresa claramente en cada pila",
+        "Anillo superior de nailon para prevenir fugas en el cajón",
+        "Relación equilibrada entre coste y durabilidad"
+      ],
+      "pros": [
+        "Fácil de controlar su caducidad gracias a la impresión directa en la celda",
+        "Mucho más económica que el litio 1.5V para consumo habitual",
+        "Mantiene muy buena capacidad durante los primeros 5–7 años"
+      ],
+      "cons": [
+        "El calor extremo acelera su autodescarga y riesgo de fuga",
+        "No conviene dejarla puesta indefinidamente en aparatos olvidados"
+      ],
+      "analysis": "Para el consumo rotativo de una vivienda, la Duracell Plus AA demuestra cuánto ha mejorado la tecnología alcalina frente a las pilas de hace veinte años. Gracias a ingredientes de mayor pureza que reducen la generación interna de gas hidrógeno en reposo, ofrece hasta 10 años de vida en estante siempre que se guarde a temperatura ambiente. Lo más práctico es comprar packs de tamaño acorde a tu consumo anual real (por ejemplo, 12 o 24 unidades) para ir rotando el stock mucho antes de acercarse a la fecha impresa en el cuerpo metálico.",
+      "queryES": "Duracell Plus AA pilas pack",
+      "queryUS": "Duracell Coppertop AA batteries pack"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué significa exactamente la fecha de caducidad impresa en una pila",
+      "level": 2,
+      "paragraphs": [
+        "La fecha de caducidad (indicada como EXP, 'Best Before' o simplemente mes y año como 03-2034) no es una fecha de 'autodestrucción' a partir de la cual la pila deja de funcionar de golpe al día siguiente. Es el plazo de garantía durante el cual el fabricante asegura que la pila, almacenada sin usar a unos 20 °C, conservará al menos el 80 % de su capacidad nominal y no presentará fugas.",
+        "Una pila alcalina caducada hace uno o dos años puede seguir midiendo 1.50V en vacío y funcionar perfectamente en un mando a distancia o un reloj de pared. Sin embargo, su resistencia interna habrá aumentado, entregará menos horas de uso en aparatos exigentes y el riesgo de que el sello superior ceda habrá crecido."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Si encuentras pilas alcalinas caducadas en un cajón, pruébalas con un comprobador digital bajo carga (como el Dlyfull B2/B3) y revisa con lupa el polo negativo: ante la mínima mancha blanca o verdosa, recíclalas directamente."
+      }
+    },
+    {
+      "heading": "Cómo leer códigos de fabricación cuando no aparece la fecha clara",
+      "level": 2,
+      "paragraphs": [
+        "Mientras las pilas alcalinas europeas y americanas suelen mostrar directamente el mes y año de caducidad (por ejemplo, MAR 2035), muchas pilas de botón Panasonic o Maxell y pilas recargables Eneloop imprimen únicamente el código de fecha de fabricación para ahorrar espacio.",
+        "En pilas botón Panasonic recientes suele figurar un código de dos caracteres o cuatro dígitos (año y mes, por ejemplo '2508' o '58' para agosto de 2025), a partir del cual debes sumar 10 años de vida útil en litio 3V. En los blísteres originales de cartón, la fecha de vencimiento completa siempre aparece troquelada o impresa en la parte trasera."
+      ]
+    },
+    {
+      "heading": "El mito de guardar las pilas en la nevera: por qué es mala idea",
+      "level": 2,
+      "paragraphs": [
+        "Durante décadas circuló el consejo de meter las pilas en el frigorífico o el congelador para frenar su autodescarga. Aunque las reacciones químicas efectivamente se ralentizan con el frío, en los hogares modernos esa práctica causa más problemas que beneficios.",
+        "El interior de una nevera tiene humedad relativa elevada, y al sacar la pila fría al aire cálido de la habitación se produce condensación microscópica sobre los polos metálicos y juntas, acelerando la corrosión y las fugas. La temperatura óptima de conservación para cualquier pila doméstica es entre 15 °C y 25 °C en un cajón seco o en un organizador rígido cerrado."
+      ]
+    },
+    {
+      "heading": "Reglas de almacenamiento seguro para evitar cortocircuitos en el cajón",
+      "level": 2,
+      "paragraphs": [
+        "Guardar pilas sueltas mezcladas con llaves, clips, monedas o tornillos es una de las causas más frecuentes de descarga prematura e incluso de calentamiento peligroso, especialmente en pilas de 9V cuyos dos bornes están juntos en la parte superior.",
+        "Mantén las pilas nuevas dentro de su blíster original hasta el momento de usarlas, o utiliza una caja organizadora con ranuras individuales donde los polos positivos y negativos nunca puedan tocarse entre sí."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo dimensionar tu reserva de pilas sin que caduquen",
+    "paragraphs": [
+      "El error más común al aprovechar ofertas de Amazon es comprar cajas gigantes de 48 o 100 pilas alcalinas cuando en casa apenas gastas 10 unidades al año. Aunque las marcas líderes prometen 10 años de vida en estante, almacenar pilas durante ocho años en un armario que en verano alcanza 32 °C reduce notablemente su vida real.",
+      "Calcula tu consumo aproximado de los próximos 2 o 3 años y compra packs acordes a ese ritmo. Si además quieres tener un kit de supervivencia o linternas de emergencia guardadas durante una década sin mantenimiento, invierte exclusivamente en Energizer Ultimate Lithium (20 años) para ese fin concreto."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las pilas recargables NiMH como las Eneloop tienen fecha de caducidad?",
+      "answer": "No caducan como las desechables, pero sí llevan impresa su fecha de fabricación. Una Eneloop guardada sin usar pierde algo de carga (conserva ~70 % tras 10 años), pero basta colocarla en el cargador para devolverla al 100 % de su capacidad operativa."
+    },
+    {
+      "question": "¿Es peligroso usar una pila de botón CR2032 que caducó hace un año?",
+      "answer": "No es peligroso si su envase estaba intacto y no presenta abombamiento ni óxido, pero en llaves de coche o AirTags probablemente te durará menos meses de lo normal porque su tensión en reposo habrá bajado por debajo de 3.10V."
+    },
+    {
+      "question": "¿Cuánto duran las pilas de 9V guardadas en comparación con las AA?",
+      "answer": "Las pilas alcalinas de 9V (6LR61) suelen tener una vida en estante ligeramente menor que las AA, en torno a 5 años, porque están formadas internamente por seis pequeñas celdas en serie; si quieres 10 años para detectores de humo, elige pilas de 9V de litio."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-organizadores-adaptadores-kits-pilas",
+    "tabla-equivalencias-pilas-boton-fabricantes",
+    "equivalencia-pila-lr44-ag13-a76-sr44-357",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

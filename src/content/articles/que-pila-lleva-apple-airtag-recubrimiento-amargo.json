@@ -1,0 +1,239 @@
+{
+  "id": 27,
+  "slug": "que-pila-lleva-apple-airtag-recubrimiento-amargo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pilas-de-boton",
+  "title": "Qué Pila Lleva el Apple AirTag y el Fallo del Recubrimiento",
+  "metaDescription": "Todo sobre la pila CR2032 del Apple AirTag: por qué algunas marcas nuevas no emiten sonido al cerrar la tapa y cuáles son 100% compatibles.",
+  "primaryKeyword": "que pila lleva apple airtag",
+  "secondaryKeywords": [
+    "pila airtag recubrimiento amargo",
+    "airtag no enciende pila nueva",
+    "cr2032 compatible airtag",
+    "cambiar pila apple airtag"
+  ],
+  "searchIntentSummary": "Guía técnica para identificar la pila exacta del Apple AirTag (CR2032 3V), entender por qué el recubrimiento amargo infantil impide el contacto eléctrico y elegir repuestos compatibles.",
+  "amazonBrandsModels": [
+    "Panasonic CR2032 Sin Recubrimiento",
+    "Energizer CR2032 AirTag"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Litio 3V (Li-MnO2)",
+    "nominalVoltage": "3.0V",
+    "dimensionsMm": "20.0 × 3.2 mm (CR2032)",
+    "equivalentCodes": "CR2032 / DL2032 / ECR2032 / BR2032 (menor capacidad)",
+    "keyAlert": "Apple advierte oficialmente que las pilas CR2032 con recubrimiento amargo (como algunas Duracell) pueden impedir que el AirTag haga contacto y suene al cerrarlo."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "8 min de lectura",
+  "wordCount": 1631,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Apple AirTag lleva exactamente una pila de botón de litio CR2032 de 3 voltios (20.0 mm de diámetro por 3.2 mm de grosor). Su autonomía media ronda los 12 meses de uso normal. Sin embargo, si al instalar una pila nueva el AirTag no emite el pitido de encendido, suele deberse al recubrimiento amargo infantil aplicado en algunas marcas como Duracell, que aísla los contactos internos.",
+  "comparisonTable": {
+    "caption": "Compatibilidad de pilas CR2032 populares con el Apple AirTag",
+    "headers": [
+      "Marca / Modelo",
+      "Química y voltaje",
+      "Recubrimiento amargo",
+      "Compatibilidad AirTag",
+      "Observación técnica"
+    ],
+    "rows": [
+      [
+        "Panasonic CR2032 (blíster estándar)",
+        "Litio 3.0V",
+        "No (metal limpio)",
+        "100% compatible",
+        "Contacto inmediato en ambos polos"
+      ],
+      [
+        "Energizer CR2032 (sin capa amarga / AirTag)",
+        "Litio 3.0V",
+        "No o solo en borde",
+        "100% compatible",
+        "Ojo: revisar si el pack indica bitter coating"
+      ],
+      [
+        "Varta CR2032 Lithium",
+        "Litio 3.0V",
+        "No (en mayoría de lotes)",
+        "Compatible",
+        "Buena estabilidad de voltaje hasta el final"
+      ],
+      [
+        "Duracell CR2032 (con Baby Secure)",
+        "Litio 3.0V",
+        "Sí (anillo transparente)",
+        "Problemática",
+        "La capa amarga coincide con los pines del AirTag"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Panasonic CR2032 3V Litio (Blíster 4 o 6 uds sin recubrimiento)",
+      "badge": "Más Compatible",
+      "bestFor": "Apple AirTag, llaves de coche y sensores domésticos sin riesgo de falsos contactos",
+      "chemistry": "Litio dióxido de manganeso (Li-MnO2)",
+      "voltage": "3.0V",
+      "capacityOrLife": "220 – 225 mAh / hasta 10 años de conservación",
+      "priceRange": "5 € – 9 € / $6 – $10",
+      "keySpecs": [
+        "Superficie metálica limpia sin recubrimiento amargo aislante",
+        "Voltaje nominal estable de 3.0V durante todo el ciclo",
+        "Formato estándar IEC CR2032 (20.0 × 3.2 mm)",
+        "Excelente retención de carga en almacenamiento prolongado"
+      ],
+      "pros": [
+        "Funciona a la primera en Apple AirTag sin necesidad de lijar ni limpiar la pila",
+        "Baja tasa de autodescarga ideal para cambiarla una vez al año",
+        "Precio económico en blíster de varias unidades"
+      ],
+      "cons": [
+        "Al no llevar sabor amargo, requiere especial cuidado lejos de niños pequeños",
+        "Cuidado en Amazon con vendedores terceros que envían lotes antiguos"
+      ],
+      "analysis": "Panasonic CR2032 en su versión tradicional sin recubrimiento amargo es la recomendación más directa y libre de dolores de cabeza para cualquier usuario de Apple AirTag. Al tener los polos positivo y negativo completamente libres de barnices protectores, los dos pequeños pines dorados del interior del localizador hacen contacto eléctrico limpio en cuanto giras la tapa de acero inoxidable. Además, su capacidad real cercana a 225 mAh garantiza alrededor de un año completo de funcionamiento antes de recibir la notificación de batería baja en el iPhone.",
+      "queryES": "Panasonic CR2032 pila litio 3V",
+      "queryUS": "Panasonic CR2032 3V lithium battery"
+    },
+    {
+      "name": "Energizer CR2032 3V Litio (Versión compatible AirTag)",
+      "badge": "Alternativa Fiable",
+      "bestFor": "Usuarios que buscan alta resistencia térmica y disponibilidad en packs familiares",
+      "chemistry": "Litio 3V (Li-MnO2)",
+      "voltage": "3.0V",
+      "capacityOrLife": "235 – 240 mAh / hasta 10 años de vida útil",
+      "priceRange": "6 € – 10 € / $7 – $11",
+      "keySpecs": [
+        "Alta capacidad nominal de hasta 240 mAh",
+        "Amplio rango térmico operativo (-30 °C a +60 °C)",
+        "Equivalente directo DL2032 / ECR2032",
+        "Comprobar etiqueta frontal para confirmar ausencia de recubrimiento en zona de contacto"
+      ],
+      "pros": [
+        "Excelente autonomía incluso en AirTags colocados en maletas o bicicletas al aire libre",
+        "Muy resistente a variaciones de temperatura",
+        "Empaque seguro resistente a apertura accidental infantil"
+      ],
+      "cons": [
+        "Algunos lotes recientes en EE. UU. incluyen capa amarga localizada",
+        "Precio algo superior al de Panasonic en packs pequeños"
+      ],
+      "analysis": "Energizer CR2032 destaca por ofrecer una capacidad ligeramente superior y un comportamiento sobresaliente cuando el AirTag viaja en equipajes facturados o permanece en el exterior sujeto a frío intenso. En los envases etiquetados como compatibles con AirTag o sin recubrimiento en la zona central, el encendido es inmediato. Si compras un pack reciente con tecnología infantil, conviene revisar en qué zona exacta está aplicada la película para evitar sorpresas al cerrar la carcasa.",
+      "queryES": "Energizer CR2032 3V litio",
+      "queryUS": "Energizer CR2032 3V lithium battery"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué las pilas CR2032 con recubrimiento amargo fallan en el Apple AirTag",
+      "level": 2,
+      "paragraphs": [
+        "Para prevenir accidentes graves por ingestión infantil, varios fabricantes líderes comenzaron a aplicar una fina capa transparente de benzoato de denatonio —la sustancia más amarga conocida— sobre la cara negativa o alrededor del borde de sus pilas de botón CR2032. Aunque la intención es excelente desde el punto de vista de seguridad en el hogar, ese recubrimiento plástico o resinoso no conduce la electricidad.",
+        "En la mayoría de llaves de coche o placas base de ordenador, la pestaña metálica ejerce suficiente presión o raspa un punto del borde, por lo que la pila funciona sin problemas. En cambio, el Apple AirTag utiliza dos contactos muy pequeños y delicados que apoyan precisamente en la zona donde marcas como Duracell aplican su anillo amargo. Como resultado, el usuario coloca una pila completamente nueva, cierra la tapa, no escucha el sonido de confirmación y el iPhone sigue indicando batería agotada o sin señal."
+      ],
+      "callout": {
+        "label": "Aviso Oficial de Apple",
+        "text": "En su documentación de soporte técnico, Apple especifica literalmente que las pilas CR2032 con recubrimiento amargo pueden no funcionar con el AirTag según la alineación exacta del recubrimiento respecto a los contactos."
+      }
+    },
+    {
+      "heading": "Cómo saber si tu pila CR2032 tiene recubrimiento amargo y qué hacer si ya la compraste",
+      "level": 2,
+      "paragraphs": [
+        "Antes de abrir el blíster, fíjate en el frontal del cartón: marcas como Duracell suelen incluir un icono visible que indica sabor amargo o tecnología Baby Secure, y en la cara trasera de la propia pila suele verse un anillo ligeramente mate o grabado con la advertencia infantil. Si ya compraste un paquete por error y necesitas salir del paso de inmediato, es posible retirar esa película invisible antes de instalarla.",
+        "Para limpiar la zona de contacto sin dañar la celda ni provocar un cortocircuito, frota suavemente ambas caras planas de la pila con un algodón o papel humedecido en alcohol isopropílico durante unos segundos y sécala por completo antes de introducirla en el AirTag. En casos muy persistentes, pasar una goma de borrar escolar limpia por el anillo exterior elimina el residuo aislante sin rayar el metal ni liberar polvo conductor."
+      ],
+      "bullets": [
+        "Nunca uses cuchillas ni lijas metálicas agresivas sobre la pila para no dañar el sellado.",
+        "Lávate bien las manos después de manipular una pila con benzoato de denatonio: el sabor amargo se transfiere fácilmente a los dedos.",
+        "Si puedes elegir al comprar, opta directamente por Panasonic o Varta sin recubrimiento."
+      ]
+    },
+    {
+      "heading": "Cómo cambiar la pila del Apple AirTag paso a paso sin dañar la junta",
+      "level": 2,
+      "paragraphs": [
+        "Sustituir la batería del AirTag no requiere herramientas especiales y lleva menos de treinta segundos. Sujeta el dispositivo con la tapa de acero inoxidable pulido mirando hacia arriba, apoya dos dedos sobre el logotipo de Apple, presiona hacia abajo con firmeza y gira en sentido contrario a las agujas del reloj hasta que la tapa se detenga y se suelte. Retira la pila gastada y comprueba que el compartimento esté limpio y seco.",
+        "Coloca la nueva pila CR2032 con el lado positivo (+) mirando hacia arriba, es decir, hacia ti y en contacto con la tapa metálica. Al alinear las tres pestañas de la tapa y presionar suavemente hacia abajo, el AirTag emitirá un sonido agudo característico confirmando que recibe energía. Finalmente, gira la tapa en sentido horario hasta notar el tope mecánico que asegura la resistencia al agua y al polvo IP67."
+      ]
+    },
+    {
+      "heading": "Equivalencias y por qué no debes usar una CR2025 ni CR2016 en el AirTag",
+      "level": 2,
+      "paragraphs": [
+        "En la nomenclatura internacional IEC para pilas de botón de litio, los dos primeros dígitos indican el diámetro en milímetros y los dos últimos el grosor en décimas de milímetro. Así, una CR2032 mide 20.0 mm de diámetro y 3.2 mm de espesor. Aunque una CR2025 (2.5 mm) o una CR2016 (1.6 mm) tienen exactamente el mismo diámetro de 20 mm y el mismo voltaje nominal de 3.0V, son más delgadas.",
+        "Si introduces una CR2025 en un AirTag, la tapa no presionará la pila contra los pines internos, provocando cortes intermitentes con cada movimiento o impidiendo directamente que el localizador encienda. Tampoco conviene forzar monedas o papeles de aluminio para rellenar el hueco, ya que se anula el sellado estanco y se corre el riesgo de cortocircuitar la celda."
+      ],
+      "table": {
+        "caption": "Comparativa dimensional de pilas de botón de 20 mm",
+        "headers": [
+          "Código IEC",
+          "Diámetro",
+          "Grosor",
+          "Capacidad típica",
+          "¿Sirve para AirTag?"
+        ],
+        "rows": [
+          [
+            "CR2032",
+            "20.0 mm",
+            "3.2 mm",
+            "220 - 240 mAh",
+            "Sí (medida oficial)"
+          ],
+          [
+            "CR2025",
+            "20.0 mm",
+            "2.5 mm",
+            "150 - 170 mAh",
+            "No (queda holgada)"
+          ],
+          [
+            "CR2016",
+            "20.0 mm",
+            "1.6 mm",
+            "85 - 95 mAh",
+            "No (no hace contacto)"
+          ]
+        ]
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué pila CR2032 comprar en Amazon para no tener fallos con el AirTag",
+    "paragraphs": [
+      "Si vas a reponer las pilas de uno o varios AirTags, la compra más segura y económica en Amazon es un blíster de Panasonic CR2032 estándar de 4 o 6 unidades. Su superficie metálica sin barniz amargo garantiza que el localizador pite al instante de cerrar la tapa y ofrece alrededor de un año de autonomía estable sin falsas alertas de batería baja en iOS.",
+      "Como alternativa, las Energizer CR2032 especificadas sin recubrimiento amargo en la zona de contacto rinden excelente tanto en AirTags de uso urbano como en equipajes o bicicletas expuestas a frío. Recuerda guardar siempre las pilas de botón sobrantes en un armario alto y cerrado si hay niños pequeños o mascotas en casa."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué mi AirTag no pita después de ponerle una pila nueva?",
+      "answer": "En la inmensa mayoría de casos se debe a dos motivos: o has instalado una pila CR2032 con recubrimiento amargo infantil que bloquea la conducción en los pines internos, o la pila se ha colocado al revés. El lado positivo (+) con las letras grabadas debe quedar siempre mirando hacia arriba, hacia la tapa de acero."
+    },
+    {
+      "question": "¿Cuánto dura realmente la pila de un Apple AirTag?",
+      "answer": "Apple estima alrededor de un año de autonomía con una pila CR2032 de buena calidad en condiciones normales de uso. Si el AirTag emite sonidos con mucha frecuencia porque lo haces sonar a diario, o si permanece en zonas con temperaturas muy bajas bajo cero, la duración puede reducirse a unos 8 o 10 meses."
+    },
+    {
+      "question": "¿Puedo usar pilas recargables LIR2032 en un AirTag?",
+      "answer": "No es recomendable. Aunque una LIR2032 tiene las mismas dimensiones que una CR2032, su voltaje nominal es de 3.6V (hasta 4.2V recién cargada) frente a los 3.0V de la CR2032 de litio primario, y su capacidad ronda apenas los 40 mAh. Además de durar muy pocos días, el exceso de voltaje puede dañar la electrónica del AirTag."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pilas-boton-cr2032-cr2025-cr2016",
+    "mejores-pilas-cr2032-compatibles-apple-airtag",
+    "panasonic-cr2032-3v-litio-blister-analisis",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

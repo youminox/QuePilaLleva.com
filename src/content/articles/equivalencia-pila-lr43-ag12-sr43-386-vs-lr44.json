@@ -1,0 +1,213 @@
+{
+  "id": 126,
+  "slug": "equivalencia-pila-lr43-ag12-sr43-386-vs-lr44",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "equivalencias-tecnologia-pilas",
+  "title": "Equivalencia Pila LR43 (AG12 / 186) y SR43 (386) vs LR44",
+  "metaDescription": "Mismo diámetro de 11.6 mm que la LR44 pero más plana (4.2 mm): todos los códigos equivalentes y cómo evitar comprar la medida equivocada.",
+  "primaryKeyword": "equivalencia pila lr43 ag12 sr43 386",
+  "secondaryKeywords": [
+    "equivalencia equivalencia pila lr43 ag12 sr43 386",
+    "equivalencias tecnologia pilas guia",
+    "Renata 386 SR43",
+    "Varta V12GA LR43"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a equivalencia pila lr43 ag12 sr43 386 con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Renata 386 SR43",
+    "Varta V12GA LR43"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Alcalina 1.5V (LR43) / Óxido de Plata 1.55V (SR43)",
+    "nominalVoltage": "1.5V (LR43/AG12) / 1.55V (SR43/386)",
+    "dimensionsMm": "11.6 × 4.2 mm",
+    "equivalentCodes": "LR43 / AG12 / 186 / V12GA / GP86A | SR43 / SR43W / SR43SW / 386 / 301 / D386 / SG12",
+    "keyAlert": "No confundas LR43 (4.2 mm de alto) con LR44 (5.4 mm de alto): tienen exactamente el mismo diámetro de 11.6 mm, pero la LR44 no cabe en compartimentos diseñados para LR43."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-18",
+  "publishedAt": "2027-02-18",
+  "updatedAt": "2027-02-18",
+  "readTime": "7 min de lectura",
+  "wordCount": 1447,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La pila LR43 es equivalente directa en tamaño (11.6 × 4.2 mm) a los códigos AG12, 186, L1142, V12GA, GP86A y RW84 en química alcalina de 1.5V. Su versión de mayor duración y estabilidad en óxido de plata de 1.55V corresponde a SR43, SR43W, SR43SW, 386, 301 y SG12. Aunque comparte exactamente los 11.6 mm de diámetro con la popular LR44, es 1.2 mm más delgada, por lo que no son intercambiables.",
+  "comparisonTable": {
+    "caption": "Equivalencias completas de la serie 11.6 × 4.2 mm frente a LR44",
+    "headers": [
+      "Código Principal",
+      "Química y Voltaje",
+      "Dimensiones (mm)",
+      "Códigos Equivalentes",
+      "Uso Recomendado"
+    ],
+    "rows": [
+      [
+        "LR43 (IEC)",
+        "Alcalina 1.5V",
+        "11.6 × 4.2 mm",
+        "AG12, 186, L1142, V12GA, GP86A, G12A",
+        "Calculadoras, juguetes, luces LED, mandos simples"
+      ],
+      [
+        "SR43 / SR43W",
+        "Óxido de plata 1.55V (Alto drenaje)",
+        "11.6 × 4.2 mm",
+        "386, D386, V386, SR1142W, SG12, 280-41",
+        "Relojes con alarma/luz, calibres digitales, miras ópticas"
+      ],
+      [
+        "SR43SW",
+        "Óxido de plata 1.55V (Bajo drenaje)",
+        "11.6 × 4.2 mm",
+        "301, D301, V301, SR1142SW, 280-01",
+        "Relojes analógicos de cuarzo sin retroiluminación"
+      ],
+      [
+        "LR44 (Comparativa)",
+        "Alcalina 1.5V",
+        "11.6 × 5.4 mm",
+        "AG13, A76, L1154, V13GA, PX76A",
+        "¡NO es equivalente! Es 1.2 mm más gruesa"
+      ],
+      [
+        "LR1130 (Comparativa)",
+        "Alcalina 1.5V",
+        "11.6 × 3.1 mm",
+        "AG10, 189, L1131, V10GA",
+        "¡NO es equivalente! Es 1.1 mm más fina"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Renata 386 / SR43W Óxido de Plata 1.55V",
+      "badge": "Precisión Suiza",
+      "bestFor": "Relojes analógicos y digitales, calibres pie de rey Mitutoyo antiguos y visores ópticos",
+      "chemistry": "Óxido de plata (Ag2O)",
+      "voltage": "1.55V",
+      "capacityOrLife": "125 – 130 mAh / 3 años de vida útil estable",
+      "priceRange": "5 € – 9 € (pack) / $6 – $10",
+      "keySpecs": [
+        "Medidas exactas 11.6 × 4.2 mm (IEC SR43)",
+        "Voltaje constante de 1.55V hasta el final de carga",
+        "0% mercurio con sellado antifugas suizo",
+        "Sustituye tanto a 386 como a LR43 / AG12"
+      ],
+      "pros": [
+        "Evita que el reloj atrase o que la pantalla del calibre parpadee",
+        "Resistencia superior frente a sulfatación dentro de cajas metálicas",
+        "Mayor capacidad real (~130 mAh) que una alcalina AG12 (~80 mAh)"
+      ],
+      "cons": [
+        "Precio unitario superior frente a packs económicos alcalinos",
+        "Excesiva para un juguete barato o llavero LED"
+      ],
+      "analysis": "La Renata 386 (SR43W) es la alternativa profesional cuando quieres olvidarte de fugas ácidas y caídas de tensión. Su química de óxido de plata mantiene 1.55V estables durante casi toda su descarga, lo que la hace ideal para relojería de cuarzo e instrumentos de medición que fallan con pilas alcalinas LR43.",
+      "queryES": "Renata 386 SR43 pila oxido plata",
+      "queryUS": "Renata 386 SR43W silver oxide battery"
+    },
+    {
+      "name": "Varta Electronics V12GA / LR43 Alcalina 1.5V",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Calculadoras básicas, termómetros digitales, libros sonoros y linternas pequeñas",
+      "chemistry": "Alcalina (Zn-MnO2)",
+      "voltage": "1.5V",
+      "capacityOrLife": "75 – 85 mAh",
+      "priceRange": "4 € – 7 € / $5 – $8",
+      "keySpecs": [
+        "Código Varta V12GA equivalente a LR43 / AG12 / 186",
+        "Voltaje nominal de 1.5V",
+        "Dimensiones 11.6 × 4.2 mm",
+        "Embalaje seguro por unidades"
+      ],
+      "pros": [
+        "Económica para dispositivos que usan dos o tres pilas en serie",
+        "Fácil disponibilidad en blíster pequeño",
+        "Calidad de fabricación alemana más consistente que AG12 sin marca"
+      ],
+      "cons": [
+        "Menor capacidad y curva de voltaje descendente frente a SR43",
+        "Mayor riesgo de fuga si se deja agotada dentro del aparato muchos meses"
+      ],
+      "analysis": "Para aparatos cotidianos que consumen varias pilas en pila (como punteros láser o pequeños juguetes que apilan tres AG12 para sumar 4.5V), la Varta V12GA ofrece un equilibrio muy sensato. Ofrece mejor sellado que las pilas chinas genéricas AG12 a una fracción del coste del óxido de plata.",
+      "queryES": "Varta V12GA LR43 pila boton",
+      "queryUS": "Varta V12GA LR43 alkaline button cell"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué existen tantos códigos para la misma pila de 11.6 × 4.2 mm",
+      "level": 2,
+      "paragraphs": [
+        "La confusión alrededor de la pila LR43 se debe a que cada organismo de estandarización y cada fabricante histórico acuñó su propio código antes de que la norma IEC se impusiera. El estándar internacional IEC utiliza la letra L para indicar química alcalina (LR43) y la S para óxido de plata (SR43), mientras que el número 43 es un código de serie histórico vinculado a su tamaño de 11.6 mm de diámetro por 4.2 mm de altura.",
+        "En paralelo, fabricantes asiáticos popularizaron la nomenclatura AG (Alkaline Gold) asignándole el número AG12, mientras que marcas relojeras como Energizer, Maxell o Renata emplearon códigos numéricos de tres cifras como 186 (alcalina), 386 (óxido de plata de alto drenaje) y 301 (óxido de plata de bajo drenaje). Otros fabricantes simplemente reflejan sus dimensiones en milímetros, como L1142 o SR1142."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "Si ves grabado '1142' en una pila o en el manual, significa 11.6 mm de diámetro y 4.2 mm de grosor: es exactamente el formato LR43 / SR43."
+      }
+    },
+    {
+      "heading": "LR43 vs LR44: el error más frecuente al medir a simple vista",
+      "level": 2,
+      "paragraphs": [
+        "A simple vista sobre una mesa, una LR43 (AG12) y una LR44 (AG13) parecen idénticas porque ambas tienen exactamente el mismo diámetro exterior de 11.6 milímetros. De hecho, forman parte de la misma familia dimensional junto con la LR1130 (AG10) y la LR54 (AG10 también, 3.05 mm), diferenciándose únicamente en su altura o espesor.",
+        "La LR43 mide 4.2 mm de alto, mientras que la LR44 mide 5.4 mm. Esa diferencia de 1.2 milímetros impide cerrar la tapa roscada de un calibre o reloj si intentas meter una LR44 en un hueco de LR43. A la inversa, si colocas una LR43 en un dispositivo pensado para LR44, la pila quedará floja y perderá contacto eléctrico salvo que el muelle tenga mucho recorrido, algo desaconsejable porque reduce la capacidad disponible a la mitad."
+      ],
+      "bullets": [
+        "LR1130 / AG10: 11.6 mm × 3.1 mm (la más fina del trío habitual).",
+        "LR43 / AG12 / 386: 11.6 mm × 4.2 mm (altura intermedia).",
+        "LR44 / AG13 / 357: 11.6 mm × 5.4 mm (la más gruesa y común)."
+      ]
+    },
+    {
+      "heading": "Diferencia práctica entre LR43 alcalina y SR43 (386 vs 301) de plata",
+      "level": 2,
+      "paragraphs": [
+        "Aunque una LR43 y una SR43 comparten dimensiones físicas exactas, su comportamiento eléctrico interno es muy distinto. Una LR43 alcalina arranca en 1.50V pero cae progresivamente hacia 1.20V conforme se descarga; además, su capacidad ronda los 75–85 mAh. En un juguete con luces LED esto solo reduce un poco el brillo, pero en un reloj o medidor digital provoca lecturas erróneas.",
+        "La SR43 de óxido de plata entrega 1.55V de forma plana casi hasta el final de su vida útil y almacena alrededor de 125–130 mAh. Dentro de las SR43 existe un matiz relojero importante: la 386 (SR43W) está optimizada para relojes con luz, alarma o cronógrafo (alto drenaje), mientras que la 301 (SR43SW) se diseña para relojes analógicos simples de agujas (bajo drenaje). Hoy día la mayoría de marcas modernas como Renata o Murata ofrecen la 386 como versión universal compatible."
+      ]
+    },
+    {
+      "heading": "Cómo verificar si tu aparato lleva LR43 sin tener la pila vieja",
+      "level": 2,
+      "paragraphs": [
+        "Si perdiste la pila original y la tapa del compartimento no tiene grabado ningún código, puedes determinarlo midiendo la profundidad del alojamiento con un pie de rey o regla milimetrada. Si el diámetro del hueco ronda los 11.6–12 mm y la profundidad hasta el borde de la tapa (sin contar el muelle comprimido) es de aproximadamente 4.2 a 4.5 mm, necesitas una LR43 / SR43.",
+        "Presta especial atención cuando el dispositivo apila tres pilas juntas en un tubo de plástico, algo muy habitual en punteros láser y mirillas. Multiplica la profundidad útil por tres: un tubo diseñado para tres LR43 medirá unos 12.6 mm de longitud de celda, mientras que tres LR44 ocuparán 16.2 mm."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo comprar LR43 alcalina y cuándo invertir en SR43 (386)",
+    "paragraphs": [
+      "La regla para no malgastar dinero ni dañar tus dispositivos es sencilla: reserva las pilas de óxido de plata (SR43 / 386) para relojes de pulsera, instrumentos de precisión como micrómetros, miras de rifle o termómetros clínicos de calidad. La estabilidad de sus 1.55V y su sellado superior protegen circuitos caros contra fugas corrosivas.",
+      "Por el contrario, si solo necesitas alimentar una calculadora básica de escritorio, una linterna llavero o un libro infantil musical que utiliza dos o tres pilas en serie, compra un blíster de LR43 / AG12 alcalinas de marca reconocida como Varta, Energizer o Duracell. Evita los packs de veinte pilas genéricas sin marca: suelen venir con voltaje bajo de fábrica y se sulfatan en pocos meses."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo sustituir una pila AG12 o LR43 por una 386 (SR43)?",
+      "answer": "Sí, en prácticamente todos los casos es una mejora directa. Tienen exactamente las mismas dimensiones (11.6 × 4.2 mm). La diferencia de 1.50V (LR43) a 1.55V (SR43/386) es totalmente segura para la electrónica y proporciona un 50% más de autonomía con menor riesgo de fugas."
+    },
+    {
+      "question": "¿Qué diferencia hay entre la pila 386 y la 301?",
+      "answer": "Ambas son pilas SR43 de óxido de plata de 11.6 × 4.2 mm y 1.55V. La 386 (SR43W) está formulada para soportar picos de corriente en relojes con alarma o luz, mientras que la 301 (SR43SW) está pensada para consumo continuo muy bajo en relojes analógicos de solo hora."
+    },
+    {
+      "question": "¿Sirve una pila LR44 en lugar de una LR43 si aprieto bien la tapa?",
+      "answer": "No debes hacerlo. La LR44 es 1.2 mm más gruesa (5.4 mm frente a 4.2 mm). Forzar la tapa puede partir el plástico del compartimento, doblar los contactos de la placa electrónica o mantener la pila comprimida en cortocircuito."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-organizadores-adaptadores-kits-pilas",
+    "tabla-equivalencias-pilas-boton-fabricantes",
+    "equivalencia-pila-lr44-ag13-a76-sr44-357",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

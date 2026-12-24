@@ -1,0 +1,205 @@
+{
+  "id": 171,
+  "slug": "que-pila-lleva-timbre-inalambrico-cerradura-inteligente",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pilas-llaves-mandos-hogar",
+  "title": "Qué Pila Lleva un Timbre Inalámbrico y Cerradura Nuki/Yale",
+  "metaDescription": "Guía de pilas A23 12V, CR2032 para pulsadores exteriores con lluvia y 4×AA de alta corriente para cerraduras inteligentes Nuki y Yale.",
+  "primaryKeyword": "que pila lleva timbre inalambrico cerradura inteligente",
+  "secondaryKeywords": [
+    "equivalencia que pila lleva timbre inalambrico cerradura inteligente",
+    "pilas llaves mandos hogar guia",
+    "Duracell MN21 A23 12V",
+    "Energizer Ultimate Lithium AA"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a que pila lleva timbre inalambrico cerradura inteligente con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Duracell MN21 A23 12V",
+    "Energizer Ultimate Lithium AA"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Alcalina 12V (A23) / Litio 3V (CR2032) / Litio 1.5V o NiMH (4×AA)",
+    "nominalVoltage": "12V (timbres RF) | 3.0V (timbres finos) | 6.0V pack 4×AA (cerraduras)",
+    "dimensionsMm": "A23: 10.3 × 28.5 mm | CR2032: 20.0 × 3.2 mm | AA: 14.5 × 50.5 mm",
+    "equivalentCodes": "A23 = MN21 = 23A = V23GA = LRV08 | CR2032 = DL2032 | AA = LR6 / FR6",
+    "keyAlert": "No confundas la pila A23 (12V, 28.5 mm) con una AAA (1.5V, 44.5 mm) ni con una A27 (12V más delgada). En cerraduras Nuki o Yale, mezcla prohibida de marcas o pilas viejas con nuevas."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-21",
+  "publishedAt": "2027-03-21",
+  "updatedAt": "2027-03-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1342,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La mayoría de timbres inalámbricos tradicionales llevan una minipila de 12V modelo A23 (equivalente a MN21 o 23A) en el pulsador exterior, mientras que los modelos modernos planos usan una CR2032 de 3V. Por su parte, las cerraduras inteligentes como Nuki Smart Lock y Yale Linus funcionan con 4 pilas AA de alta corriente, siendo las Energizer Ultimate Lithium AA o las NiMH Eneloop las opciones más seguras frente a fugas.",
+  "comparisonTable": {
+    "caption": "Matriz rápida de pilas para timbres inalámbricos y cerraduras inteligentes",
+    "headers": [
+      "Dispositivo",
+      "Pila habitual",
+      "Códigos equivalentes",
+      "Voltaje",
+      "Duración media estimada"
+    ],
+    "rows": [
+      [
+        "Pulsador timbre clásico RF (Chacon, Byron)",
+        "1 × A23",
+        "MN21 / 23A / V23GA / LRV08",
+        "12V",
+        "12 a 24 meses"
+      ],
+      [
+        "Pulsador timbre moderno ultrafino (Avantek, TeckNet)",
+        "1 × CR2032",
+        "DL2032 / ECR2032",
+        "3.0V",
+        "24 a 36 meses"
+      ],
+      [
+        "Cerradura Nuki Smart Lock (3.0 / 4 / Go)",
+        "4 × AA (o Power Pack)",
+        "LR6 / FR6 / HR6",
+        "1.5V (o 1.2V NiMH)",
+        "4 a 8 meses según aperturas"
+      ],
+      [
+        "Cerradura Yale Linus / Conexis",
+        "4 × AA",
+        "LR6 / FR6 (Energizer Litio)",
+        "1.5V",
+        "6 a 12 meses"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Duracell MN21 / A23 12V (Pack 2 unidades)",
+      "badge": "Estándar para Timbres RF",
+      "bestFor": "Pulsadores exteriores de timbres inalámbricos y mandos de garaje antiguos",
+      "chemistry": "Alcalina de alto voltaje (8 celdas apiladas)",
+      "voltage": "12V",
+      "capacityOrLife": "55 mAh / Hasta 5 años almacenada",
+      "priceRange": "4 € – 7 € / $5 – $8 (pack 2)",
+      "keySpecs": [
+        "Formato compacto de 10.3 × 28.5 mm para pulsadores pequeños",
+        "Compatible con códigos A23, 23A, MN21, V23GA y E23A",
+        "Sello Duralock para evitar autodescarga en el cajón",
+        "Alta potencia de emisión para atravesar muros y puertas"
+      ],
+      "pros": [
+        "Alcance estable incluso si el receptor está en otra planta de la casa",
+        "Fácil de encontrar y económica en pack doble",
+        "Resistente a pulsaciones diarias bajo sol o lluvia dentro de la carcasa"
+      ],
+      "cons": [
+        "No sirve para timbres que piden A27 (más fina)",
+        "Su capacidad de 55 mAh es solo para pulsos cortos, no para uso continuo"
+      ],
+      "analysis": "La Duracell MN21 (código universal A23 o 23A) es la pila cilíndrica miniaturizada de 12V más utilizada en pulsadores exteriores de timbres inalámbricos y mandos de puertas automáticas. Al entregar 12 voltios en menos de tres centímetros de largo, permite al transmisor de radiofrecuencia (433 MHz) enviar la señal con fuerza suficiente para atravesar paredes gruesas hasta el receptor interior. Frente a marcas genéricas que pierden alcance a los pocos meses, la MN21 mantiene estable la emisión incluso en exteriores fríos.",
+      "queryES": "Duracell MN21 A23 12V",
+      "queryUS": "Duracell MN21 A23 12V battery"
+    },
+    {
+      "name": "Energizer Ultimate Lithium AA (Pack 4 / 8 unidades)",
+      "badge": "Ideal para Cerraduras Nuki y Yale",
+      "bestFor": "Cerraduras inteligentes motorizadas (Nuki, Yale, Tedee, SwitchBot) y timbres con cámara",
+      "chemistry": "Litio-Disulfuro de Hierro (Li/FeS2)",
+      "voltage": "1.5V",
+      "capacityOrLife": "~3,500 mAh / Máxima autonomía",
+      "priceRange": "9 € – 18 € / $10 – $19",
+      "keySpecs": [
+        "Soporta picos altos de corriente al girar el motor del bombín",
+        "100% libre de fugas alcalinas dentro del mecanismo de la puerta",
+        "Rendimiento intacto en portales fríos hasta -40 °C",
+        "Voltaje alto que evita falsos avisos de batería baja en la app"
+      ],
+      "pros": [
+        "Prolonga la autonomía de cerraduras Nuki y Yale frente a alcalinas",
+        "Protege la electrónica de la cerradura frente a corrosión",
+        "Peso ligero que reduce la inercia en el portapilas"
+      ],
+      "cons": [
+        "Más cara que un blíster alcalino convencional",
+        "Al tener curva de descarga plana, el aviso del 20% en la app puede bajar rápido"
+      ],
+      "analysis": "Una cerradura inteligente como la Nuki Smart Lock o la Yale Linus no es un simple mando: cada vez que abres o cierras la puerta, un motor eléctrico mueve varios giros de llave venciendo el roce del resbalón. Ese esfuerzo exige picos elevados de amperaje que agotan rápido las alcalinas baratas. Las Energizer Ultimate Lithium AA ofrecen una resistencia interna muy baja, entregan 1.5V con solvencia en cada giro y eliminan el riesgo de que una pila sulfatada estropee una cerradura de más de 200 euros.",
+      "queryES": "Energizer Ultimate Lithium AA L91",
+      "queryUS": "Energizer Ultimate Lithium AA batteries"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué pila llevan los pulsadores exteriores de timbres inalámbricos",
+      "level": 2,
+      "paragraphs": [
+        "Si el pulsador de tu calle o rellano funciona sin cables, casi con total seguridad utiliza una de estas dos opciones: una pila cilíndrica corta de 12V llamada A23 (también grabada como 23A, MN21 o V23GA), o bien una pila de botón plana de litio 3V CR2032 en los modelos más recientes y compactos.",
+        "Para abrir el pulsador sin romper las pestañas de plástico, busca una pequeña muesca en la parte inferior e introduce un destornillador plano fino haciendo palanca suave. Antes de cerrar la tapa tras cambiar la pila, comprueba que la junta de goma negra perimetral esté bien asentada para que la lluvia o la humedad no oxiden la placa."
+      ],
+      "bullets": [
+        "A23 / MN21: mide 28.5 mm de largo y da 12V (típica en timbres de 433 MHz).",
+        "A27 / MN27: mide también ~28 mm pero es más delgada (8 mm vs 10.3 mm de la A23).",
+        "CR2032: moneda de 20 mm y 3V, muy común en timbres sin tornillos modernos."
+      ]
+    },
+    {
+      "heading": "Qué pilas necesita una cerradura inteligente Nuki o Yale",
+      "level": 2,
+      "paragraphs": [
+        "Tanto la gama Nuki Smart Lock (versiones 2.0, 3.0, 4 y Go) como la Yale Linus utilizan un cartucho de 4 pilas AA en serie (6V en total) para mover el motor del cilindro, salvo que instales el Nuki Power Pack recargable por USB-C.",
+        "En la app de Nuki puedes elegir el tipo de pila instalada (Alcalina, Litio o NiMH) para que el algoritmo calcule bien el porcentaje restante. Las NiMH recargables de buena calidad como Panasonic Eneloop funcionan perfectamente y permiten rotar dos juegos sin gastar desechables, mientras que las de litio L91 ofrecen la mayor duración entre cambios."
+      ],
+      "callout": {
+        "label": "Configuración en la App",
+        "text": "Si pones pilas recargables NiMH o de Litio en tu cerradura Nuki, entra en Ajustes > Administración > Tipo de pila y cámbialo manualmente para evitar que te avise de batería agotada antes de tiempo."
+      }
+    },
+    {
+      "heading": "Por qué nunca debes mezclar pilas ni usar alcalinas baratas en cerraduras",
+      "level": 2,
+      "paragraphs": [
+        "En un aparato de 4 pilas AA con alto consumo puntual como una cerradura electrónica, mezclar dos pilas nuevas con dos viejas o combinar marcas distintas provoca que las celdas débiles se descarguen antes y sufran inversión de polaridad, disparando el riesgo de fuga corrosiva.",
+        "Cambia siempre las 4 pilas a la vez por un juego idéntico del mismo blíster o del mismo lote recargado. Si la puerta está en una entrada exterior expuesta al frío invernal, descarta las alcalinas estándar y pasa directamente a litio L91 o Eneloop."
+      ]
+    },
+    {
+      "heading": "Qué pasa con los timbres con cámara (Ring, Blink, Eufy)",
+      "level": 2,
+      "paragraphs": [
+        "Conviene no confundir un timbre inalámbrico acústico tradicional con un videoportero Wi-Fi con cámara. Modelos como el Blink Video Doorbell sí funcionan con 2 pilas AA Energizer Ultimate Lithium de 1.5V (el fabricante desaconseja alcalinas y NiMH por el consumo del Wi-Fi), mientras que los Ring y Eufy suelen integrar baterías recargables propias de ion-litio de 3.7V extraíbles mediante cable micro-USB o USB-C."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen práctico para comprar sin equivocarte",
+    "paragraphs": [
+      "Para un timbre inalámbrico exterior, abre primero el pulsador para confirmar si lleva una cilindrica corta A23 (12V) o una moneda CR2032 (3V). En ambos casos, una marca reconocida como Duracell MN21 o Panasonic CR2032 te asegurará buena potencia de transmisión y cero fugas bajo cambios de temperatura.",
+      "Para tu cerradura inteligente Nuki o Yale, invierte en un pack de 4 u 8 pilas Energizer Ultimate Lithium AA si quieres olvidarte de cambiarlas durante meses, o en dos juegos de 4 Panasonic Eneloop AA si prefieres recargarlas cada pocos meses en casa."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner una pila AAA normal en lugar de una A23 en mi timbre?",
+      "answer": "No. Aunque parezcan cilindros parecidos, una AAA mide 44.5 mm de largo y da 1.5V, mientras que una A23 (MN21) mide solo 28.5 mm y entrega 12V. Ni cabe en el hueco ni tiene voltaje para hacer funcionar el transmisor."
+    },
+    {
+      "question": "¿Qué ocurre si mi cerradura inteligente se queda sin pilas mientras estoy fuera?",
+      "answer": "Las cerraduras Nuki y Yale avisan en el móvil con semanas de antelación cuando bajan del 20%. Si llegaran a agotarse por completo, siempre puedes abrir desde fuera usando tu llave física tradicional (si tu bombín tiene doble embrague) o, en modelos con puerto externo, dando energía de emergencia con una power bank."
+    },
+    {
+      "question": "¿Sirven las pilas recargables para un timbre exterior con pila A23?",
+      "answer": "No existen pilas A23 recargables de 12V estándar fiables para uso doméstico. Al consumir tan poca energía y durar entre 1 y 2 años, lo más práctico y económico es usar una A23 alcalina primaria de buena marca como Duracell MN21 o Energizer A23."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pilas-llaves-coche-mandos-domotica",
+    "que-pila-lleva-llave-volkswagen-seat-skoda-audi",
+    "que-pila-lleva-mando-garaje-segun-marca",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

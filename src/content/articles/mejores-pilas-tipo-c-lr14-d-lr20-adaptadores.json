@@ -1,0 +1,255 @@
+{
+  "id": 124,
+  "slug": "mejores-pilas-tipo-c-lr14-d-lr20-adaptadores",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "pilas-alcalinas-litio",
+  "title": "Mejores Pilas Tipo C (LR14), Tipo D (LR20) y Adaptadores",
+  "metaDescription": "Comparativa de pilas medianas C y grandes D para calentadores de gas, linternas y juguetes: alcalinas Duracell/Varta vs adaptadores AA-a-D.",
+  "primaryKeyword": "mejores pilas tipo c lr14 d lr20",
+  "secondaryKeywords": [
+    "comparativa pilas tipo c lr14 d lr20",
+    "pilas alcalinas litio amazon",
+    "Duracell Plus D LR20",
+    "Varta Longlife Power C LR14"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) en español orientada a mejores pilas tipo c lr14 d lr20 con productos reales de Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Duracell Plus D LR20",
+    "Varta Longlife Power C LR14",
+    "Amazon Basics Pilas D",
+    "Panasonic Adaptadores AA a C y D"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Alcalina 1.5V (o Adaptador + NiMH AA 1.2V)",
+    "nominalVoltage": "1.5V",
+    "dimensionsMm": "26.2 × 50.0 mm (C / LR14) | 34.2 × 61.5 mm (D / LR20)",
+    "equivalentCodes": "Tipo C: LR14, MN1400, E93 | Tipo D: LR20, MN1300, E95",
+    "keyAlert": "En calentadores de gas (Junkers, Vaillant) las pilas D alcalinas duran 1–2 años; evita usar una sola AA en adaptador si el calentador pide alta corriente de chispa."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-17",
+  "publishedAt": "2027-02-17",
+  "updatedAt": "2027-02-17",
+  "readTime": "8 min de lectura",
+  "wordCount": 1640,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para calentadores de gas, linternas grandes y juguetes que requieren pilas medianas tipo C (LR14) o grandes tipo D (LR20), las mejores opciones desechables son Duracell Plus Power D y Varta Longlife Power C por su elevada capacidad (hasta 15,000 mAh en formato D) y sellado antifugas. Si buscas una alternativa recargable económica, los adaptadores Panasonic AA-a-C o AA-a-D permiten reutilizar pilas Eneloop AA.",
+  "comparisonTable": {
+    "caption": "Comparativa de pilas Tipo C (LR14), Tipo D (LR20) y adaptadores en Amazon",
+    "headers": [
+      "Modelo",
+      "Formato / Tipo",
+      "Capacidad Típica",
+      "Ventaja Principal",
+      "Uso Recomendado"
+    ],
+    "rows": [
+      [
+        "Duracell Plus D (LR20)",
+        "Tipo D / Alcalina 1.5V",
+        "~14,000–16,000 mAh",
+        "Hasta 10 años almacenamiento + antifugas",
+        "Calentadores de gas, linternas Maglite, bombas"
+      ],
+      [
+        "Varta Longlife Power C (LR14)",
+        "Tipo C / Alcalina 1.5V",
+        "~7,000–8,000 mAh",
+        "Alta entrega para motores y juguetes",
+        "Juguetes grandes, radios portátiles, dispensadores"
+      ],
+      [
+        "Amazon Basics Pilas D / C",
+        "Tipo D o C / Alcalina 1.5V",
+        "~12,000 mAh (D) / ~6,500 mAh (C)",
+        "Mejor precio por unidad en packs grandes",
+        "Equipos domésticos de rotación frecuente"
+      ],
+      [
+        "Panasonic Adaptadores AA a C / D",
+        "Carcasa adaptadora (sin pila)",
+        "Según pila AA (2000–2500 mAh)",
+        "Ahorro enorme usando AA recargables",
+        "Linternas LED, radios, juguetes de uso diario"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Duracell Plus Power Pilas Tipo D (LR20 / MN1300)",
+      "badge": "Mejor para Calentadores de Gas",
+      "bestFor": "Calentadores de agua a gas (Junkers, Vaillant, Cointra), linternas y camping",
+      "chemistry": "Alcalina 1.5V",
+      "voltage": "1.5V",
+      "capacityOrLife": "~15,000 mAh / 10 años de conservación",
+      "priceRange": "10 € – 16 € / $11 – $17 (pack de 4 o 6)",
+      "keySpecs": [
+        "Tamaño grande D estándar (34.2 × 61.5 mm)",
+        "Tecnología Duralock que conserva la carga hasta 10 años sin uso",
+        "Sellado reforzado contra fugas en ambientes húmedos de cocina o galería"
+      ],
+      "pros": [
+        "Autonomía enorme en calentadores de encendido automático",
+        "Mínimo riesgo de sulfatación comparado con pilas salinas baratas",
+        "Entrega de corriente constante para electroválvulas de gas"
+      ],
+      "cons": [
+        "Peso elevado (~140 gramos por pila)",
+        "Precio por unidad superior al de marcas blancas"
+      ],
+      "analysis": "El calentador de gas doméstico es el aparato que más pilas tipo D (LR20) sigue consumiendo en muchos hogares. Necesita picos de corriente firmes para generar la chispa del piezoeléctrico y abrir la válvula de gas incluso en invierno. Duracell Plus Power LR20 responde con una capacidad cercana a los 15,000 mAh y una carcasa muy resistente a la humedad típica de terrazas y lavaderos, aguantando habitualmente entre 12 y 24 meses sin dar fallos de encendido.",
+      "queryES": "Duracell Plus D LR20 pilas",
+      "queryUS": "Duracell D batteries LR20"
+    },
+    {
+      "name": "Varta Longlife Power Pilas Tipo C (LR14 / MN1400)",
+      "badge": "Mejor Tipo C (Mediana)",
+      "bestFor": "Juguetes infantiles grandes, columpios de bebé, radios y dispensadores",
+      "chemistry": "Alcalina 1.5V (alta potencia)",
+      "voltage": "1.5V",
+      "capacityOrLife": "~7,500 mAh / 10 años de conservación",
+      "priceRange": "8 € – 13 € / $9 – $14 (pack de 4 o 6)",
+      "keySpecs": [
+        "Formato mediano C estándar (26.2 × 50.0 mm)",
+        "Formulada para picos de consumo en motores y altavoces",
+        "Fabricación alemana con control de calidad estricto"
+      ],
+      "pros": [
+        "Excelente rendimiento en columpios de bebé y juguetes motorizados",
+        "Fácil de encontrar en packs frescos de 4 o 6 unidades",
+        "Buena resistencia a fugas tras agotarse"
+      ],
+      "cons": [
+        "Si el juguete se usa a diario durante horas, sale cara frente a recargables"
+      ],
+      "analysis": "Las pilas medianas tipo C (LR14) son habituales en juguetes de gran tamaño, radios portátiles, linternas medianas y dispensadores automáticos. La serie Varta Longlife Power está optimizada precisamente para dispositivos con motores o altavoces que exigen más corriente que un simple reloj, manteniendo un voltaje estable y evitando que el juguete se quede sin fuerza a mitad de uso.",
+      "queryES": "Varta Longlife Power C LR14",
+      "queryUS": "Varta C batteries LR14"
+    },
+    {
+      "name": "Amazon Basics Pilas Alcalinas Tipo D / Tipo C",
+      "badge": "Mejor Precio en Packs Grandes",
+      "bestFor": "Hogares con varios juguetes, linternas de emergencia y radios de obra",
+      "chemistry": "Alcalina 1.5V",
+      "voltage": "1.5V",
+      "capacityOrLife": "~12,000 mAh (D) / ~6,500 mAh (C) — 5 años de almacenamiento",
+      "priceRange": "11 € – 18 € / $12 – $19 (pack de 8 o 12)",
+      "keySpecs": [
+        "Disponibles tanto en formato D (LR20) como C (LR14)",
+        "Empaque de cartón fácil de abrir y almacenar",
+        "Coste por pila muy inferior al de grandes superficies"
+      ],
+      "pros": [
+        "Ahorro notable al comprar cajas de 8 o 12 unidades",
+        "Rendimiento muy correcto en radios y linternas LED modernas"
+      ],
+      "cons": [
+        "Menor vida útil en almacenamiento (5 años) que Duracell o Varta (10 años)",
+        "Conviene retirarlas si el aparato va a quedar guardado meses"
+      ],
+      "analysis": "Para equipar varios juguetes o linternas sin gastar demasiado, las pilas C y D de Amazon Basics ofrecen una capacidad alcalina honesta a casi la mitad de precio por unidad que las marcas tradicionales. No tienen la longevidad de estantería de 10 años de Duracell, pero para equipos que rotan pilas cada pocos meses cumplen perfectamente.",
+      "queryES": "Amazon Basics pilas D LR20",
+      "queryUS": "Amazon Basics D cell alkaline batteries"
+    },
+    {
+      "name": "Panasonic Eneloop Adaptadores de AA a C y AA a D",
+      "badge": "Opción Reutilizable Inteligente",
+      "bestFor": "Convertir pilas recargables AA NiMH en formato C o D para juguetes y linternas",
+      "chemistry": "Adaptador plástico pasivo (requiere pila AA)",
+      "voltage": "Según la pila AA instalada (1.2V NiMH o 1.5V)",
+      "capacityOrLife": "2000–2500 mAh por cada AA insertada",
+      "priceRange": "8 € – 12 € / $9 – $14 (set de adaptadores)",
+      "keySpecs": [
+        "Carcasa de plástico resistente con contacto inferior metálico integrado",
+        "Encaje preciso sin holguras para pilas AA estándar",
+        "Permite cargar las pilas en cualquier cargador AA convencional"
+      ],
+      "pros": [
+        "Evita comprar cargadores enormes especiales para pilas C y D",
+        "Ahorro económico y ecológico enorme en juguetes de uso diario",
+        "Reduce drásticamente el peso de linternas y radios"
+      ],
+      "cons": [
+        "Una pila AA tiene entre 3 y 6 veces menos capacidad que una pila D alcalina",
+        "No incluye las pilas AA en todos los packs"
+      ],
+      "analysis": "Comprar pilas recargables NiMH de tamaño C o D reales suele ser caro (además de obligar a comprar un cargador especial grande), y muchas marcas económicas simplemente esconden una pequeña celda AA dentro de una carcasa D. Los adaptadores oficiales de Panasonic resuelven esto de forma transparente: introduces tus propias Eneloop AA cargadas y las usas en cualquier aparato C o D, recargándolas luego en tu cargador AA habitual.",
+      "queryES": "Panasonic adaptador pilas AA a C y D",
+      "queryUS": "Panasonic Eneloop C D size battery spacer adapter"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo distinguir fácilmente una pila Tipo C (LR14) de una Tipo D (LR20)",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambas tienen un formato cilíndrico clásico de 1.5V con tetón positivo superior, es muy fácil diferenciarlas a simple vista y al tacto. La pila tipo C (código IEC LR14, también llamada mediana o MN1400) mide 26.2 mm de diámetro por 50.0 mm de largo: tiene exactamente la misma altura que una pila AA normal, pero casi el doble de grosor.",
+        "Por su parte, la pila tipo D (código IEC LR20, también llamada grande o MN1300) es un cilindro mucho más voluminoso de 34.2 mm de diámetro por 61.5 mm de largo, con un peso aproximado de 140 gramos en versión alcalina. Nunca son intercambiables directamente salvo mediante adaptadores específicos."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Evita las pilas tipo C o D de 'carbón-zinc' (etiquetadas como Super Heavy Duty o sin la palabra Alkaline); tienen menos de un tercio de capacidad y suelen sulfatarse rápido."
+      }
+    },
+    {
+      "heading": "Qué pila conviene en un calentador de gas (Junkers, Vaillant, Bosch)",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los usos más frecuentes de las pilas LR20 (tipo D) en España y Latinoamérica es el encendido electrónico de calentadores de agua a gas. Muchos usuarios se preguntan si vale la pena usar adaptadores AA en el calentador.",
+        "En este caso concreto, es mejor usar pilas alcalinas LR20 de buena marca (como Duracell Plus o Varta). El motivo es doble: por un lado, una pila D alcalina aporta unos 15,000 mAh frente a los 2,000 mAh de una AA recargable, lo que significa olvidarte del calentador durante año y medio en lugar de recargar cada dos meses; por otro, el 1.5V real garantiza una chispa vigorosa en días fríos."
+      ]
+    },
+    {
+      "heading": "Adaptadores AA-a-C y AA-a-D: cuándo ahorran dinero de verdad",
+      "level": 2,
+      "paragraphs": [
+        "Donde los adaptadores de AA a C o D brillan con luz propia es en juguetes infantiles (columpios, trenes eléctricos, pianos), linternas LED y radios portátiles que se usan todas las semanas. En lugar de gastar 12 euros cada mes en pilas C o D desechables, basta tener un juego de Eneloop AA o EBL AA dentro de los adaptadores.",
+        "Incluso existen adaptadores en Amazon que permiten introducir dos o tres pilas AA en paralelo dentro de un solo cilindro tamaño D para sumar su capacidad hasta unos 6,000 mAh, manteniendo los mismos 1.2V–1.5V y evitando que tengas que recargar tan a menudo."
+      ],
+      "bullets": [
+        "Calentadores de gas y linternas de emergencia: usa LR20 / LR14 alcalinas de marca.",
+        "Juguetes motorizados, columpios de bebé y radios diarias: usa adaptadores + pilas AA recargables."
+      ]
+    },
+    {
+      "heading": "Por qué evitar pilas recargables NiMH baratas de tamaño D",
+      "level": 2,
+      "paragraphs": [
+        "Si buscas 'pilas recargables D' en Amazon, verás muchas opciones económicas que prometen 8000 o 10,000 mAh. Lamentablemente, buena parte de las marcas desconocidas fabrican un cilindro hueco de tamaño D con una simple celda AA de 1500 mAh soldada por dentro, cobrándote el triple por el plástico exterior.",
+        "Las pilas NiMH tipo D reales de alta capacidad (como las Tenergy Centura o Panasonic profesionales de 8000–10,000 mAh) son pesadas, costosas y requieren un cargador grande compatible con el diámetro de 34 mm. Por eso, para la inmensa mayoría de hogares, los adaptadores AA resultan mucho más transparentes y versátiles."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar al comprar pilas Tipo C, Tipo D o adaptadores",
+    "paragraphs": [
+      "Antes de hacer el pedido, abre el compartimento de tu aparato y confirma si pide LR14 (tipo C, 5 cm de largo) o LR20 (tipo D, 6.1 cm de largo). Si es un equipo de bajo o medio consumo que quieres olvidar durante uno o dos años —como un calentador de gas o una linterna de emergencia en el coche—, compra un pack de 4 unidades de Duracell Plus Power o Varta Longlife Power.",
+      "Si en cambio se trata de un columpio de bebé o un juguete que agota las pilas cada dos semanas, invierte una sola vez en un juego de adaptadores Panasonic AA-a-C o AA-a-D junto con pilas recargables AA que ya tengas por casa. Recuperarás la inversión en apenas dos cambios de pilas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre pila LR14 y pila LR20?",
+      "answer": "Ambos códigos corresponden a pilas alcalinas de 1.5V, pero LR14 es el formato mediano tipo C (26.2 × 50 mm, ~7500 mAh) y LR20 es el formato grande tipo D (34.2 × 61.5 mm, ~15000 mAh)."
+    },
+    {
+      "question": "¿Funcionan bien los adaptadores de AA a D en un calentador de gas?",
+      "answer": "Pueden funcionar si usas una pila AA de buena calidad, pero se agotarán mucho antes (entre 4 y 8 semanas frente a 12–24 meses con una LR20 alcalina) y algunos calentadores sensibles a los 1.2V de las NiMH pueden tardar más en encender la chispa."
+    },
+    {
+      "question": "¿Caducan las pilas tipo C y D si compro un pack grande?",
+      "answer": "Las pilas alcalinas de primeras marcas como Duracell y Varta conservan su carga entre 7 y 10 años almacenadas a temperatura ambiente. Las marcas blancas económicas suelen ofrecer alrededor de 5 años de conservación."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pilas-alcalinas-calidad-precio-amazon",
+    "energizer-ultimate-lithium-aa-l91-analisis",
+    "duracell-optimum-aa-aaa-analisis-opiniones",
+    "mejores-pilas-recargables-aa-aaa"
+  ]
+}

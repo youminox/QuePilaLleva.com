@@ -1,0 +1,220 @@
+{
+  "id": 147,
+  "slug": "que-pila-llevan-termostatos-calefaccion-digital",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pilas-llaves-mandos-hogar",
+  "title": "Qué Pila Llevan los Termostatos Netatmo, Tado y Honeywell",
+  "metaDescription": "Por qué los termostatos inalámbricos y válvulas de radiador fallan con recargables de 1.2V y qué pilas AA/AAA de 1.5V garantizan todo el invierno.",
+  "primaryKeyword": "que pila lleva termostato calefaccion netatmo tado",
+  "secondaryKeywords": [
+    "equivalencia que pila lleva termostato calefaccion netatmo tado",
+    "pilas llaves mandos hogar guia",
+    "Duracell Plus AAA",
+    "XTAR 1.5V AA Li-ion"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a que pila lleva termostato calefaccion netatmo tado con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Duracell Plus AAA",
+    "XTAR 1.5V AA Li-ion"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Alcalina 1.5V (AA / AAA) o Li-ion 1.5V regulada (en Tado/Netatmo)",
+    "nominalVoltage": "1.5V por celda (3.0V en 2×AA/AAA o 4.5V en 3×AAA)",
+    "dimensionsMm": "14.5 × 50.5 mm (AA) | 10.5 × 44.5 mm (AAA)",
+    "equivalentCodes": "AA = LR6 / MN1500 | AAA = LR03 / MN2400",
+    "keyAlert": "Los termostatos Netatmo y Honeywell avisan de batería baja o no cierran el relé con pilas recargables NiMH de 1.2V; usa siempre alcalinas de 1.5V o litio 1.5V."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-04",
+  "publishedAt": "2027-03-04",
+  "updatedAt": "2027-03-04",
+  "readTime": "7 min de lectura",
+  "wordCount": 1371,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La inmensa mayoría de termostatos inalámbricos de calefacción utilizan 2 o 3 pilas AAA (LR03) o 2 pilas AA (LR6) de 1.5V: el termostato inteligente Netatmo lleva 3× AAA, el Tado V3+ inalámbrico lleva 3× AAA, las válvulas termostáticas Tado y Netatmo llevan 2× AA, y los Honeywell T3/T4/CM907 usan 2× AA. Evita recargables NiMH de 1.2V en termostatos que exigen 1.5V reales.",
+  "comparisonTable": {
+    "caption": "Pilas exactas en los termostatos y válvulas inteligentes más populares",
+    "headers": [
+      "Marca y Modelo",
+      "Pilas Necesarias",
+      "Voltaje Total",
+      "Admite NiMH 1.2V",
+      "Recomendación"
+    ],
+    "rows": [
+      [
+        "Netatmo Termostato Inteligente",
+        "3× AAA (LR03)",
+        "4.5 V",
+        "No (falla Wi-Fi / relé)",
+        "Alcalina 1.5V o Litio 1.5V"
+      ],
+      [
+        "Netatmo Válvula Inteligente",
+        "2× AA (LR6)",
+        "3.0 V",
+        "No recomendado (motor débil)",
+        "Alcalina AA 1.5V / XTAR 1.5V"
+      ],
+      [
+        "Tado° Termostato Inteligente V3+",
+        "3× AAA (LR03)",
+        "4.5 V",
+        "No (aviso constante)",
+        "Alcalina AAA 1.5V de marca"
+      ],
+      [
+        "Tado° Cabezal Termostático",
+        "2× AA (LR6)",
+        "3.0 V",
+        "Solo Panasonic Eneloop (según Tado)",
+        "Alcalina AA o XTAR 1.5V Li-ion"
+      ],
+      [
+        "Honeywell Home T3 / T4 / CM907",
+        "2× AA (LR6)",
+        "3.0 V",
+        "No (no activa el relé)",
+        "Alcalina AA 1.5V fiable"
+      ],
+      [
+        "Orkli / Garza / Delta Dore",
+        "2× AAA o 2× AA",
+        "3.0 V",
+        "No recomendado",
+        "Alcalina 1.5V estándar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Duracell Plus AAA (LR03) Pack 8/12 Unidades",
+      "badge": "Estándar 1.5V para Termostatos",
+      "bestFor": "Termostatos de pared Netatmo, Tado V3+, Garza y Delta Dore que requieren 3× AAA",
+      "chemistry": "Alcalina (Zn/MnO2)",
+      "voltage": "1.5V",
+      "capacityOrLife": "1200 mAh aprox. / 10 años en almacenamiento",
+      "priceRange": "8 € – 13 € / $9 – $15 (pack 8-12 uds)",
+      "keySpecs": [
+        "Voltaje inicial real de 1.5V–1.6V compatible con relés y Wi-Fi",
+        "Sellado Duralock antifugas para permanecer instalada todo el año",
+        "Autonomía típica de 12 a 18 meses en un termostato",
+        "Formato LR03 / MN2400 universal"
+      ],
+      "pros": [
+        "Garantiza la conexión Wi-Fi y la pantalla e-ink sin avisos falsos",
+        "Coste anual muy bajo (apenas 2-3 euros por invierno)",
+        "Cero problemas de compatibilidad con sensores de temperatura"
+      ],
+      "cons": [
+        "No es recargable",
+        "En válvulas motorizadas de uso intenso se agota antes que el litio"
+      ],
+      "analysis": "Para un termostato de pared como el Netatmo o el Tado V3+, donde el consumo anual es moderado pero la estabilidad de los 4.5V (3×1.5V) es crítica para encender la caldera, las pilas alcalinas Duracell Plus AAA son la opción más sencilla y fiable. Duran entre uno y dos inviernos completos sin activar falsas alertas en la aplicación móvil y evitan los dolores de cabeza habituales de las recargables de 1.2V.",
+      "queryES": "Duracell Plus AAA pack 12 pilas",
+      "queryUS": "Duracell Coppertop AAA 12 pack"
+    },
+    {
+      "name": "XTAR Pilas Recargables AA 1.5V Li-ion (4150 mWh)",
+      "badge": "Mejor Recargable para Válvulas",
+      "bestFor": "Válvulas termostáticas de radiador (Tado, Netatmo, Eve Thermo) con motores de alto consumo",
+      "chemistry": "Li-ion regulada a 1.5V constantes",
+      "voltage": "1.5V planos",
+      "capacityOrLife": "2500 mAh / 4150 mWh / +1000 ciclos",
+      "priceRange": "24 € – 32 € / $25 – $35 (pack 4 uds con cargador)",
+      "keySpecs": [
+        "Entrega 1.50V constantes desde el 100 % hasta casi el final",
+        "Mueve con fuerza el motor paso a paso de las válvulas de radiador",
+        "Sin efecto memoria ni sulfatación por calor cercano al radiador",
+        "Requiere cargador compatible con Li-ion 1.5V (incluido en kits)"
+      ],
+      "pros": [
+        "Resuelve el fallo típico de las NiMH 1.2V en válvulas inteligentes",
+        "Ahorra decenas de pilas desechables si tienes 6 o más radiadores en casa",
+        "Soporta mejor el calor junto al radiador que una alcalina barata"
+      ],
+      "cons": [
+        "Al mantener 1.5V planos hasta el final, la app no avisa progresivamente antes de apagarse",
+        "Inversión inicial mayor que un pack de alcalinas"
+      ],
+      "analysis": "Si tienes calefacción por zonas con cinco o diez válvulas termostáticas inteligentes en los radiadores, cambiar pilas alcalinas cada temporada se vuelve caro y poco sostenible. Las XTAR AA de 1.5V Li-ion solucionan la limitación de las pilas NiMH tradicionales: mantienen 1.5V reales y constantes para que el motor abra y cierre el vástago del radiador con fuerza todo el invierno, amortizándose rápidamente en hogares domotizados.",
+      "queryES": "XTAR pilas recargables AA 1.5V Li-ion",
+      "queryUS": "XTAR 1.5V AA rechargeable lithium battery"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué los termostatos fallan con pilas recargables de 1.2V",
+      "level": 2,
+      "paragraphs": [
+        "Es una de las consultas más repetidas al llegar el frío: el usuario instala pilas recargables NiMH recién cargadas en su termostato Netatmo, Tado o Honeywell y, a los pocos días, la pantalla muestra batería baja o la caldera deja de responder. El motivo es eléctrico. Una pila alcalina nueva entrega 1.55V (4.65V en un pack de 3 pilas), mientras que una pila NiMH reposa en 1.20V–1.25V (3.75V en total).",
+        "Para el circuito del termostato, 3.75V equivale prácticamente al voltaje de unas pilas alcalinas ya agotadas. Como resultado, el módulo Wi-Fi o RF pierde alcance para comunicarse con el relé de la caldera, o bien la bobina biestable del relé interno no recibe suficiente pulso de corriente para conmutar y encender la calefacción."
+      ],
+      "bullets": [
+        "Netatmo indica expresamente en su soporte técnico no usar recargables de 1.2V en el termostato.",
+        "Honeywell advierte que las NiMH pueden impedir la activación del relé de caldera.",
+        "En cabezales de radiador Tado, las NiMH suelen mover el motor más lento y activar avisos antes de tiempo."
+      ]
+    },
+    {
+      "heading": "Alcalinas de calidad frente a litio 1.5V en válvulas de radiador",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia del termostato de salón, las válvulas termostáticas instaladas directamente sobre el radiador tienen dos desafíos añadidos: un motor eléctrico interno que empuja un vástago metálico varias veces al día y la cercanía física a una fuente de calor de 50 °C a 70 °C.",
+        "El calor acelera la degradación química de las pilas alcalinas económicas, aumentando el riesgo de sulfatación si se dejan descargadas durante el verano. Por eso, si usas válvulas inteligentes, conviene montar alcalinas de marcas de primera línea (Duracell o Energizer) o dar el salto a pilas de litio 1.5V —ya sean primarias como Energizer Ultimate Lithium o recargables reguladas como XTAR 1.5V—."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Si usas pilas Li-ion de 1.5V reguladas como las XTAR en un termostato o válvula, recárgalas de forma preventiva una vez al inicio de cada invierno, ya que su curva plana hace que el porcentaje en la app pase del 100 % al aviso crítico en pocos días."
+      }
+    },
+    {
+      "heading": "Cómo cambiar las pilas sin perder la programación ni el emparejamiento",
+      "level": 2,
+      "paragraphs": [
+        "Tanto Netatmo como Tado° y la mayoría de modelos digitales de Honeywell y Garza guardan la programación horaria y los datos de vinculación Wi-Fi en memoria no volátil (flash). Esto significa que puedes retirar las pilas gastadas con tranquilidad sin tener que volver a configurar los horarios desde cero.",
+        "Eso sí, en modelos digitales sencillos sin memoria permanente (como algunos cronotermostatos clásicos de ruedecilla o pantalla antigua), suele haber un condensador que mantiene la hora durante apenas 30 a 60 segundos mientras cambias las pilas. Ten el juego nuevo preparado y desembalado antes de abrir la tapa para hacer el cambio en segundos."
+      ]
+    },
+    {
+      "heading": "Checklist rápido antes de que empiece el invierno",
+      "level": 2,
+      "paragraphs": [
+        "El mejor momento para revisar las pilas de tu calefacción es octubre, antes de encender la caldera por primera vez tras el verano. Durante los meses de calor, las válvulas suelen quedar abiertas o inactivas, y una pila que ya estaba al 20 % en abril puede haberse sulfatado o quedado sin fuerza para calibrar el recorrido del radiador en otoño.",
+        "Sustituye siempre todas las pilas del aparato a la vez —nunca mezcles una pila nueva con una usada— y limpia los contactos metálicos con un bastoncillo seco si notas cualquier rastro de polvo o humedad."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué pilas comprar según tu sistema de calefacción",
+    "paragraphs": [
+      "Si solo tienes un termostato de pared (Netatmo, Tado V3+, Honeywell T3/T4), la decisión más práctica y económica es comprar un pack de Duracell Plus AAA o AA de 1.5V según tu modelo. Por menos de 10 euros tendrás repuestos para varios inviernos con compatibilidad garantizada.",
+      "Si en cambio tienes una vivienda con múltiples válvulas termostáticas inteligentes en los radiadores, considera un kit de XTAR AA 1.5V Li-ion recargables. Te librarás de comprar blísters desechables cada año y tus válvulas trabajarán con 1.5V reales durante toda la temporada."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué mi termostato Netatmo sigue marcando batería baja con pilas recargables recién cargadas?",
+      "answer": "Porque las pilas recargables NiMH entregan 1.2V por celda (3.6V en tres pilas), mientras que el termostato Netatmo está calibrado para pilas de 1.5V (4.5V en total). Debes usar pilas alcalinas de 1.5V o litio de 1.5V."
+    },
+    {
+      "question": "¿Cuánto duran las pilas en un termostato Tado o Netatmo?",
+      "answer": "En el termostato principal de pared suelen durar entre 12 y 24 meses con alcalinas de buena calidad. En las válvulas termostáticas de radiador, debido al motor interno, la duración media es de 1 a 2 inviernos (8 a 14 meses)."
+    },
+    {
+      "question": "¿Se borra la programación del termostato al quitar las pilas?",
+      "answer": "En modelos inteligentes modernos como Netatmo, Tado o Honeywell T3/T4 no se borra nada porque guardan la configuración en memoria permanente o en la nube. Solo tendrás que revisar la hora en cronotermostatos muy antiguos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pilas-llaves-coche-mandos-domotica",
+    "que-pila-lleva-llave-volkswagen-seat-skoda-audi",
+    "que-pila-lleva-mando-garaje-segun-marca",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

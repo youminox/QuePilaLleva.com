@@ -1,0 +1,227 @@
+{
+  "id": 31,
+  "slug": "que-pila-lleva-calculadora-cientifica-casio",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pilas-llaves-mandos-hogar",
+  "title": "Qué Pila Lleva una Calculadora Casio (fx-82, fx-991EX/CW)",
+  "metaDescription": "Comprueba si tu calculadora científica Casio lleva 1×AAA (fx-82MS/ES) o pila de botón LR44/SR44 de apoyo solar (fx-991EX, fx-991CW, fx-570).",
+  "primaryKeyword": "que pila lleva calculadora casio fx-82 fx-991",
+  "secondaryKeywords": [
+    "equivalencia que pila lleva calculadora casio fx-82 fx-991",
+    "pilas llaves mandos hogar guia",
+    "Energizer 357 SR44",
+    "Duracell Plus AAA"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a que pila lleva calculadora casio fx-82 fx-991 con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Energizer 357 SR44",
+    "Duracell Plus AAA"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Alcalina 1.5V (AAA / LR44) o Óxido de Plata 1.55V (SR44)",
+    "nominalVoltage": "1.5V / 1.55V",
+    "dimensionsMm": "10.5 × 44.5 mm (AAA) / 11.6 × 5.4 mm (LR44/SR44)",
+    "equivalentCodes": "LR03 / MN2400 (AAA) | AG13 / A76 / 357 (LR44/SR44)",
+    "keyAlert": "No confundas LR44 alcalina con SR44 óxido de plata: ambas encajan igual, pero la SR44 evita sulfataciones y dura hasta el doble."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1426,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las calculadoras científicas Casio se dividen en dos grandes grupos según su alimentación: los modelos sin panel solar como la fx-82MS, fx-82ES Plus, fx-82SP X II y fx-570EX/CW funcionan con una pila AAA (LR03) estándar, aunque las primeras fx-82MS antiguas usaban 1×AA; en cambio, los modelos con panel solar superior como la fx-991EX, fx-991ES Plus, fx-991CW y fx-85ES llevan una pila de botón LR44 (o su equivalente superior SR44/357) como respaldo.",
+  "comparisonTable": {
+    "caption": "Guía de pilas por modelo de calculadora científica y gráfica Casio",
+    "headers": [
+      "Modelo Casio",
+      "Panel solar",
+      "Pila requerida",
+      "Código equivalente",
+      "Autonomía estimada"
+    ],
+    "rows": [
+      [
+        "Casio fx-82ES Plus / fx-82SP X / CW",
+        "No",
+        "1 × AAA (1.5V)",
+        "LR03 / MN2400 / R03",
+        "2 a 3 años"
+      ],
+      [
+        "Casio fx-82MS (2ª edición / actual)",
+        "No",
+        "1 × AAA (1.5V)",
+        "LR03 / MN2400",
+        "2 años aprox."
+      ],
+      [
+        "Casio fx-82MS (1ª edición antigua)",
+        "No",
+        "1 × AA (1.5V)",
+        "LR6 / MN1500",
+        "3 años aprox."
+      ],
+      [
+        "Casio fx-991EX / fx-991SP X / fx-991CW",
+        "Sí (Two-Way Power)",
+        "1 × LR44 (o SR44)",
+        "AG13 / A76 / 357",
+        "2 a 3 años (respaldo)"
+      ],
+      [
+        "Casio fx-85ES Plus / fx-85SP CW",
+        "Sí (Two-Way Power)",
+        "1 × LR44 (o SR44)",
+        "AG13 / A76 / 357",
+        "3 años aprox."
+      ],
+      [
+        "Casio fx-570EX / fx-570SP X / CW",
+        "No",
+        "1 × AAA (1.5V)",
+        "LR03 / MN2400",
+        "2 años aprox."
+      ],
+      [
+        "Casio fx-CG50 / fx-9860GIII (Gráficas)",
+        "No",
+        "4 × AAA (1.5V)",
+        "LR03 (admite NiMH)",
+        "140-200 horas de uso"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Energizer 357 SR44",
+      "badge": "Mejor Opción para fx-991 y fx-85",
+      "bestFor": "Calculadoras solares Casio fx-991EX, fx-991CW, fx-991ES y fx-85",
+      "chemistry": "Óxido de Plata (1.55V)",
+      "voltage": "1.55V",
+      "capacityOrLife": "150-175 mAh / hasta 4 años en respaldo solar",
+      "priceRange": "5 € – 8 € (pack 2-3 uds) / $6 – $9",
+      "keySpecs": [
+        "Medidas 11.6 × 5.4 mm idénticas a la LR44",
+        "Química de óxido de plata antifugas",
+        "Mayor capacidad real frente a LR44 alcalina",
+        "Voltaje estable de 1.55V para pantallas LCD de alta resolución"
+      ],
+      "pros": [
+        "Evita que el contraste de la pantalla flaquee en aulas con poca luz",
+        "Prácticamente inmune a sulfataciones tras varios cursos escolares",
+        "Dura el doble que una LR44 genérica de bazar"
+      ],
+      "cons": [
+        "Algo más cara por unidad que una LR44 alcalina estándar",
+        "Requiere destornillador pequeño para abrir la tapa trasera de la fx-991"
+      ],
+      "analysis": "Aunque Casio indica LR44 en la mayoría de sus manuales para las series fx-991EX, fx-991CW y fx-85, sustituir esa pila alcalina por una Energizer 357 (SR44) de óxido de plata es la mejor mejora que puedes hacerle a tu calculadora. Las dimensiones físicas (11.6 × 5.4 mm) son exactamente las mismas, pero la química SR44 entrega un voltaje plano de 1.55V y no sulfata el compartimento si guardas la calculadora en el cajón durante el verano.",
+      "queryES": "Energizer 357 SR44",
+      "queryUS": "Energizer 357 SR44"
+    },
+    {
+      "name": "Duracell Plus AAA",
+      "badge": "Estándar para fx-82 y fx-570",
+      "bestFor": "Calculadoras Casio fx-82ES, fx-82SP, fx-570EX y gráficas fx-CG50",
+      "chemistry": "Alcalina (Zn-MnO2)",
+      "voltage": "1.5V",
+      "capacityOrLife": "1100-1200 mAh / 2 a 3 cursos escolares",
+      "priceRange": "5 € – 9 € (pack 4-8 uds) / $6 – $10",
+      "keySpecs": [
+        "Formato estándar AAA (LR03)",
+        "Cierre superior Duralock hasta 10 años almacenada",
+        "Protección contra fugas en reposo",
+        "Entrega estable para pantallas ClassWiz"
+      ],
+      "pros": [
+        "Fácil de encontrar y económica por unidad",
+        "Mantiene el contraste de la pantalla nítido durante todo el curso",
+        "Sirve tanto para modelos sencillos como para las gráficas de 4 pilas"
+      ],
+      "cons": [
+        "No es recargable",
+        "En calculadoras gráficas a color (fx-CG50) se agota antes que las NiMH"
+      ],
+      "analysis": "Para las calculadoras científicas sin panel solar como la Casio fx-82SP CW o la fx-570EX, el consumo en reposo es tan reducido que una sola pila Duracell Plus AAA puede acompañarte durante dos o tres años de instituto o universidad sin pestañear. Su tecnología antifugas protege los muelles metálicos internos frente a la humedad de la mochila.",
+      "queryES": "Duracell Plus AAA",
+      "queryUS": "Duracell Coppertop AAA"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo distinguir si tu calculadora Casio lleva AAA o pila de botón LR44",
+      "level": 2,
+      "paragraphs": [
+        "El truco visual más rápido para saber qué pila necesita tu calculadora Casio sin siquiera darle la vuelta está justo encima de la pantalla LCD. Si ves una pequeña ventana rectangular de color marrón oscuro o azulado en la esquina superior derecha, se trata de un modelo 'Two-Way Power' (alimentación dual solar + pila), como las fx-991EX, fx-991CW o fx-85. Todos estos modelos utilizan una pila de botón LR44 (o SR44) como batería de respaldo.",
+        "Si por el contrario el frontal no tiene panel solar, como ocurre en toda la familia fx-82 (MS, ES Plus, SP X, CW) y en la serie fx-570, la calculadora depende al 100 % de una pila cilíndrica AAA de 1.5V (o 1×AA únicamente en las viejas fx-82MS de primera generación fabricadas hace más de una década)."
+      ],
+      "callout": {
+        "label": "Tip para Exámenes",
+        "text": "Si en la pantalla de una fx-991EX o CW aparece el icono de un pequeño sol en la esquina superior derecha, significa que el panel solar está activo, pero si al taparlo con el dedo la pantalla se apaga al instante, tu pila LR44 interna está completamente agotada."
+      }
+    },
+    {
+      "heading": "Cómo cambiar la pila en la Casio fx-991EX, fx-991CW y fx-82 paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "En la mayoría de calculadoras Casio modernas (tanto las de AAA como las de botón LR44), el compartimento de la pila está asegurado por un pequeño tornillo de seguridad para evitar que se abra por accidente en la mochila o que un niño trague la pila de botón. Necesitarás un destornillador de estrella fino (PH0 o PH00).",
+        "Apaga la calculadora con SHIFT + AC (OFF), retira la tapa deslizante protectora, desatornilla la puertecita trasera superior y extrae la pila gastada. En las fx-991EX/CW ten cuidado de colocar la nueva LR44 o SR44 con el polo positivo (+) mirando hacia arriba (hacia ti). Si tras cerrarla la pantalla se ve muy tenue, recuerda ajustar el contraste desde SHIFT + MENU (o Configuración en las CW)."
+      ],
+      "bullets": [
+        "Usa un destornillador adecuado para no pasar la cabeza del microtornillo trasero.",
+        "Nunca dejes una pila gastada dentro si vas a guardar la calculadora varios meses.",
+        "En calculadoras gráficas (fx-CG50) puedes usar 4 pilas recargables NiMH como Eneloop AAA, activando el modo 'Ni-MH' en los ajustes del sistema."
+      ]
+    },
+    {
+      "heading": "LR44 vs SR44 (357): cuál conviene más en una calculadora solar",
+      "level": 2,
+      "paragraphs": [
+        "Cuando vayas a comprar el recambio para tu Casio fx-991 o fx-85 verás que las siglas LR44, AG13, A76 y 357/SR44 comparten exactamente el mismo diámetro de 11.6 mm y altura de 5.4 mm. La diferencia está en la química interior: LR44, AG13 y A76 son pilas alcalinas de 1.5V, mientras que la 357 o SR44 es una pila de óxido de plata de 1.55V.",
+        "En una calculadora que usas para exámenes importantes de selectividad o ingeniería, la diferencia de precio de apenas un euro a favor de la SR44 (Energizer 357) merece totalmente la pena: evita fugas corrosivas y mantiene la pantalla visible incluso en aulas con iluminación pobre donde el panel solar apenas genera corriente."
+      ]
+    },
+    {
+      "heading": "Por qué se borra la memoria o parpadea la pantalla antes de agotarse",
+      "level": 2,
+      "paragraphs": [
+        "Las calculadoras científicas Casio actuales almacenan sus variables, matrices y configuraciones en memoria volátil alimentada por la pila. Cuando la celda cae por debajo de 1.15V, notarás que al realizar cálculos complejos (integrales definidas o resolución de ecuaciones en la fx-991) la pantalla parpadea brevemente o pierde el contraste.",
+        "Si ignoras ese síntoma, la calculadora acabará reseteándose a los valores de fábrica y perderás la configuración de grados/radianes o formato matemático. Cambiar la pila antes de un examen final te garantiza llegar con el contraste al máximo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué pila comprar según tu calculadora Casio",
+    "paragraphs": [
+      "Comprueba primero si tu modelo tiene célula solar encima de la pantalla. Si no la tiene (fx-82, fx-570, fx-350), compra un pack de pilas alcalinas AAA de marca fiable como Duracell Plus o Energizer Max; si es una calculadora gráfica a color como la fx-CG50, pasa directamente a 4 pilas recargables NiMH AAA de baja autodescarga.",
+      "Si tu calculadora tiene panel solar (fx-991EX, fx-991CW, fx-85ES/CW), busca una pila de botón SR44 (Energizer 357) en lugar de una LR44 básica. Encaja idénticamente en el hueco, te durará más años y protegerá los contactos de tu calculadora frente a fugas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Casio fx-991EX o fx-991CW funciona sin pila usando solo el panel solar?",
+      "answer": "Funciona únicamente bajo luz directa intensa (junto a una ventana o bajo un foco potente), pero en cuanto pasas la mano por encima o estás en un aula con luz normal se apaga al instante. La pila LR44 o SR44 es imprescindible para trabajar con comodidad y mantener el contraste."
+    },
+    {
+      "question": "¿Puedo usar una pila recargable AAA en una Casio fx-82?",
+      "answer": "Técnicamente funciona, pero no es lo más recomendable en modelos científicos sencillos porque una pila NiMH entrega 1.2V y puede activar el aviso de batería baja o reducir el contraste de la pantalla LCD antes de tiempo. Una alcalina AAA de 1.5V dura hasta 3 años sin complicaciones."
+    },
+    {
+      "question": "¿Qué pila lleva la Casio fx-82MS antigua frente a la nueva?",
+      "answer": "La primera versión de la Casio fx-82MS (cuerpo más grueso y esquinas cuadradas) llevaba 1 pila AA (LR6). Las versiones posteriores, incluyendo la fx-82MS 2nd Edition y las actuales ES Plus y CW, llevan 1 pila AAA (LR03)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pilas-llaves-coche-mandos-domotica",
+    "que-pila-lleva-llave-volkswagen-seat-skoda-audi",
+    "que-pila-lleva-mando-garaje-segun-marca",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

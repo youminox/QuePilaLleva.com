@@ -1,0 +1,229 @@
+{
+  "id": 123,
+  "slug": "paleblue-earth-aa-aaa-usb-c-li-ion-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "pilas-recargables",
+  "title": "Paleblue Earth AA y AAA USB-C 1.5V: Análisis Completo",
+  "metaDescription": "Review de las baterías recargables Paleblue Earth con puerto USB-C directo y cable cuádruple: carga rápida en 1 hora, 1.5V constantes y pros/contras.",
+  "primaryKeyword": "paleblue earth aa usb-c analisis",
+  "secondaryKeywords": [
+    "paleblue earth aa usb-c analisis",
+    "pilas recargables amazon",
+    "Paleblue Earth AA USB-C 1.5V",
+    "Paleblue Earth AAA USB-C"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) en español orientada a paleblue earth aa usb-c analisis con productos reales de Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Paleblue Earth AA USB-C 1.5V",
+    "Paleblue Earth AAA USB-C",
+    "Coast Zithion-X AA USB-C",
+    "XTAR 1.5V AA Li-ion"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Li-ion 3.7V interna regulada a 1.5V constantes",
+    "nominalVoltage": "1.50V regulados hasta el agotamiento",
+    "dimensionsMm": "14.5 × 50.5 mm (AA) / 10.5 × 44.5 mm (AAA)",
+    "equivalentCodes": "Reemplazo directo de alcalinas LR6 (AA) y LR03 (AAA)",
+    "keyAlert": "No las cargues en un cargador NiMH convencional; solo admiten carga por su puerto USB-C integrado de 5V."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-16",
+  "publishedAt": "2027-02-16",
+  "updatedAt": "2027-02-16",
+  "readTime": "8 min de lectura",
+  "wordCount": 1486,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las pilas recargables Paleblue Earth AA y AAA con puerto USB-C integrado destacan por su enorme comodidad al prescindir de cargadores dedicados: incluyen un cable cuádruple USB-C que carga cuatro pilas a la vez en unos 60–90 minutos. Entregan 1.5V completamente constantes ideales para cerraduras electrónicas, cámaras de caza y mandos exigentes, aunque tienen menor energía total que unas NiMH Eneloop y se apagan de golpe al agotarse.",
+  "comparisonTable": {
+    "caption": "Paleblue Earth AA USB-C frente a sus rivales de litio 1.5V en Amazon",
+    "headers": [
+      "Modelo",
+      "Método de Carga",
+      "Energía / Capacidad",
+      "Voltaje Salida",
+      "Tiempo de Carga"
+    ],
+    "rows": [
+      [
+        "Paleblue Earth AA USB-C",
+        "Puerto USB-C en cada pila (cable 4-en-1)",
+        "1560 mAh / ~2340 mWh",
+        "1.5V constantes",
+        "~60–90 minutos"
+      ],
+      [
+        "Paleblue Earth AAA USB-C",
+        "Puerto USB-C en cada pila (cable 4-en-1)",
+        "450 mAh / ~675 mWh",
+        "1.5V constantes",
+        "~45–60 minutos"
+      ],
+      [
+        "Coast Zithion-X AA USB-C",
+        "Puerto USB-C integrado",
+        "~1600 mAh / ~2400 mWh",
+        "1.5V constantes",
+        "~90–120 minutos"
+      ],
+      [
+        "XTAR AA 1.5V Li-ion 4150 mWh",
+        "Cargador específico Li-ion 1.5V (sin USB en pila)",
+        "2500 mAh / 4150 mWh",
+        "1.5V constantes (aviso 1.1V)",
+        "~1.5–2 horas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Paleblue Earth AA y AAA USB-C 1.5V (Pack de 4 con Cable y Estuche)",
+      "badge": "Más Cómoda para Viajes",
+      "bestFor": "Viajeros, cerraduras inteligentes, micrófonos, cámaras trail y mandos sensibles al voltaje",
+      "chemistry": "Polímero de Litio (Li-Po / Li-ion) con convertidor Buck 1.5V",
+      "voltage": "1.5V constantes",
+      "capacityOrLife": "1560 mAh (AA) / 450 mAh (AAA) — >1000 ciclos",
+      "priceRange": "28 € – 35 € / $29 – $35 (pack de 4)",
+      "keySpecs": [
+        "Puerto USB-C integrado en el lateral de cada pila",
+        "Incluye cable USB-A/C a 4 conectores USB-C y estuche rígido",
+        "Indicador LED de carga integrado bajo el polo positivo",
+        "Circuito BMS de protección contra sobrecarga y cortocircuito"
+      ],
+      "pros": [
+        "Cero cargadores voluminosos: cargas en cualquier enchufe, portátil o powerbank",
+        "Carga ultrarrápida en torno a 1 hora frente a las 4–8 horas de NiMH",
+        "1.5V estables que hacen funcionar equipos incompatibles con NiMH de 1.2V"
+      ],
+      "cons": [
+        "Capacidad energética real menor porque el puerto USB-C ocupa espacio interno",
+        "Corte brusco de 1.5V a 0V sin aviso previo en muchos dispositivos"
+      ],
+      "analysis": "Paleblue Earth ha popularizado las baterías recargables con USB-C directo gracias a un diseño cuidado, un estuche de transporte muy sólido y el práctico cable de cuatro cabezales que permite cargar el juego completo desde un único cargador de móvil. Al mantener exactamente 1.5V desde el 100% hasta el final de la descarga, resuelven los fallos típicos de las pilas NiMH de 1.2V en cerraduras electrónicas, tensiómetros o flashes LED sensibles. Su contrapartida física es clara: la electrónica reguladora y el conector USB-C roban volumen a la celda interna de litio, por lo que ofrecen alrededor de 2340 mWh en AA, menos autonomía bruta que una Eneloop Pro o una XTAR sin puerto USB.",
+      "queryES": "Paleblue Earth pilas recargables AA USB-C",
+      "queryUS": "Paleblue Earth AA USB-C rechargeable batteries"
+    },
+    {
+      "name": "XTAR Pilas Recargables AA 1.5V Li-ion 4150 mWh (con Cargador)",
+      "badge": "Mayor Capacidad en 1.5V",
+      "bestFor": "Usuarios intensivos que buscan máxima autonomía de 1.5V y aviso de batería baja",
+      "chemistry": "Li-ion 1.5V regulada (sin puerto USB en la pila)",
+      "voltage": "1.5V constantes (cae a 1.1V al final para avisar)",
+      "capacityOrLife": "2500 mAh reales / 4150 mWh nominales",
+      "priceRange": "26 € – 34 € / $27 – $35 (pack de 4 + cargador)",
+      "keySpecs": [
+        "Sin puerto USB en la celda: todo el volumen útil es batería",
+        "Función de caída controlada a 1.1V al 5% restante",
+        "Incluye cargador dedicado USB-C de 4 bahías"
+      ],
+      "pros": [
+        "Hasta un 40%–50% más de autonomía por carga que las pilas con USB integrado",
+        "Avisa al dispositivo cuando está a punto de agotarse"
+      ],
+      "cons": [
+        "Obliga a llevar siempre su cargador dedicado en la mochila",
+        "No se pueden recargar directamente con un cable USB-C suelto"
+      ],
+      "analysis": "Si comparamos Paleblue Earth frente a XTAR, la elección se resume en portabilidad frente a capacidad bruta. Al eliminar el conector USB-C de cada pila, XTAR aprovecha todo el cilindro AA para entregar unos 2500 mAh reales a 1.5V, además de bajar el voltaje a 1.1V en el tramo final para que el dispositivo muestre el icono de batería baja antes de apagarse.",
+      "queryES": "XTAR pilas recargables AA 1.5V 4150mWh",
+      "queryUS": "XTAR AA 1.5V lithium rechargeable batteries 4150mWh"
+    },
+    {
+      "name": "Coast Zithion-X AA USB-C 1.5V",
+      "badge": "Alternativa Robusta USB-C",
+      "bestFor": "Linternas de trabajo, frontales y uso en exteriores",
+      "chemistry": "Li-ion 1.5V con puerto USB-C lateral",
+      "voltage": "1.5V constantes",
+      "capacityOrLife": "~1600 mAh / ~2400 mWh",
+      "priceRange": "24 € – 32 € / $25 – $33 (pack de 4)",
+      "keySpecs": [
+        "Cuerpo sellado resistente a fugas y vibraciones",
+        "Indicador LED verde/rojo integrado en la cabeza",
+        "Carga directa mediante cable USB-C estándar"
+      ],
+      "pros": [
+        "Buena disponibilidad en Amazon USA y ferreterías especializadas",
+        "Construcción muy sólida pensada para herramientas y linternas"
+      ],
+      "cons": [
+        "No siempre incluye el cable múltiple de 4 salidas en todos los packs",
+        "Misma limitación de capacidad que cualquier AA con puerto USB integrado"
+      ],
+      "analysis": "Las Coast Zithion-X compiten hombro con hombro con Paleblue Earth en el segmento de pilas con USB-C integrado. Su rendimiento eléctrico es prácticamente gemelo, con una curva plana de 1.5V y un tiempo de recarga rápido, aunque el ecosistema de estuches y cables cuádruples de Paleblue sigue resultando más práctico para viajes.",
+      "queryES": "Coast Zithion-X AA USB-C",
+      "queryUS": "Coast Zithion-X AA USB-C rechargeable"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo funcionan por dentro las pilas Paleblue Earth de 1.5V",
+      "level": 2,
+      "paragraphs": [
+        "Una pila recargable convencional de litio cilíndrica (como la 14500) entrega entre 3.7V y 4.2V, lo que quemaría cualquier aparato doméstico diseñado para pilas AA o AAA de 1.5V. Lo que hace Paleblue Earth es integrar en la parte superior de cada pila una pequeña placa electrónica con tres funciones: un cargador USB-C de 5V, un circuito de protección (BMS) y un convertidor reductor (buck converter) que transforma los 3.7V de la celda interna en exactamente 1.50V.",
+        "Gracias a este diseño, el dispositivo conectado recibe exactamente el mismo voltaje que con una pila alcalina nueva, pero sin sufrir la caída progresiva hacia 1.1V que hace que los motores pierdan fuerza o las luces LED pierdan brillo."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Nunca metas las pilas Paleblue Earth en un cargador de pilas NiMH tradicional (como Eneloop o Maha); el puerto USB-C es la única vía de carga admitida."
+      }
+    },
+    {
+      "heading": "Carga rápida en 1 hora y cable cuádruple: la gran ventaja en viaje",
+      "level": 2,
+      "paragraphs": [
+        "El argumento más fuerte de Paleblue Earth frente a las NiMH clásicas es logístico. Si sales de viaje con un micrófono inalámbrico, un frontal LED y un ratón, no necesitas cargar en la maleta un bloque de cuatro bahías extra: basta el mismo cable USB-C de tu teléfono o el cable 4-en-1 incluido en la caja para recargar cuatro pilas en apenas 60 a 90 minutos.",
+        "Cada pila incorpora un diminuto LED indicador que parpadea en rojo o verde mientras carga y queda fijo al completarse. Además, incluyen un estuche de plástico resistente que mantiene ordenadas las pilas y el cable."
+      ]
+    },
+    {
+      "heading": "Limitaciones reales: capacidad reducida, corte brusco e interferencias RF",
+      "level": 2,
+      "paragraphs": [
+        "No todo son ventajas en las pilas de litio con USB-C integrado. En primer lugar, el conector USB-C y la placa reductora ocupan alrededor de un 25% del espacio interior. Por ello, una Paleblue AA almacena unos 1560 mAh (~2340 mWh), frente a los ~2400–3000 mWh de una buena NiMH de 2000–2500 mAh o los 4150 mWh de una XTAR 1.5V sin puerto USB.",
+        "En segundo lugar, al entregar 1.5V constantes hasta el último segundo, cuando la celda interna llega al límite de descarga el circuito BMS corta la salida de golpe a 0V. En una linterna o mando de consola esto significa que no verás atenuarse la luz ni aparecerá el aviso previo de batería baja. Por último, en receptores de radio AM/FM muy sensibles, el convertidor electrónico interno puede introducir un ligero zumbido de conmutación."
+      ],
+      "bullets": [
+        "Excelentes en cerraduras electrónicas, cámaras trail, flashes y juguetes de 1.5V.",
+        "Menos recomendables en radios analógicas AM/FM o mandos de TV que duran 2 años."
+      ]
+    },
+    {
+      "heading": "Versión AAA USB-C: ¿merece la pena en tamaño pequeño?",
+      "level": 2,
+      "paragraphs": [
+        "Paleblue también comercializa la versión AAA con puerto USB-C integrado y cable cuádruple. En un cilindro tan estrecho de apenas 10.5 mm de diámetro, el conector USB-C deja espacio para unos 450 mAh (~675 mWh). Es suficiente para frontales ligeros, punteros o básculas de cocina que se recargan en 45 minutos, pero en mandos a distancia de bajo consumo sigue siendo más práctico usar NiMH de baja autodescarga como Eneloop AAA."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "¿Para quién son ideales las Paleblue Earth USB-C y quién debe elegir NiMH?",
+    "paragraphs": [
+      "Elige Paleblue Earth AA o AAA USB-C si priorizas la comodidad absoluta de recargar con cualquier cable USB-C, necesitas tiempos de carga de una hora o tienes dispositivos exigentes que rechazan el 1.2V de las pilas NiMH (como ciertas cerraduras inteligentes, cámaras de fototrampeo o sensores con corte de voltaje alto). También son fantásticas para viajar ligero.",
+      "Por el contrario, si buscas la máxima autonomía por carga en flashes profesionales, mandos de consola usados a diario o dispositivos que requieren aviso gradual de batería baja, unas Panasonic Eneloop tradicionales o unas XTAR 1.5V sin puerto USB integrado te darán muchas más horas de uso entre recargas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se pueden cargar las pilas Paleblue Earth con cualquier cargador de móvil USB-C?",
+      "answer": "Sí. Cada pila acepta entrada estándar de 5V a través de su puerto USB-C integrado, por lo que puedes usar el cable cuádruple incluido conectado a un cargador de móvil, un puerto USB del ordenador o una batería externa (powerbank)."
+    },
+    {
+      "question": "¿Por qué no muestran el porcentaje de batería restante en el dispositivo?",
+      "answer": "Porque mantienen exactamente 1.5V fijos durante toda la descarga. Los dispositivos que calculan el porcentaje midiendo la caída de voltaje mostrarán siempre el 100% hasta que el circuito interno de la pila corte la energía por seguridad."
+    },
+    {
+      "question": "¿Cuánto duran almacenadas sin usarse si no las conecto?",
+      "answer": "Al estar basadas en química de litio, su autodescarga en reposo es muy baja, aunque el circuito regulador interno tiene un consumo residual mínimo. Guardadas cargadas al 80%–100% mantienen la mayor parte de su carga durante varios meses."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pilas-recargables-aa-aaa",
+    "panasonic-eneloop-pro-aa-bk-3hcde-analisis",
+    "xtar-pilas-recargables-aa-1-5v-li-ion-4150mwh",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

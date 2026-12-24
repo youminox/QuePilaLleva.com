@@ -1,0 +1,198 @@
+{
+  "id": 65,
+  "slug": "equivalencia-pila-lr41-ag3-192-sr41-392",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "equivalencias-tecnologia-pilas",
+  "title": "Equivalencia de la Pila LR41: AG3, 192, L736 y SR41 (392)",
+  "metaDescription": "Códigos equivalentes a la pila LR41 de 7.9×3.6 mm usada en termómetros digitales y punteros, y diferencias entre LR41 alcalina y SR41 plata.",
+  "primaryKeyword": "equivalencia pila lr41 ag3 392",
+  "secondaryKeywords": [
+    "equivalencia equivalencia pila lr41 ag3 392",
+    "equivalencias tecnologia pilas guia",
+    "Energizer 392 SR41",
+    "Varta V3GA LR41"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a equivalencia pila lr41 ag3 392 con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Energizer 392 SR41",
+    "Varta V3GA LR41"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Alcalina 1.5V (LR41) vs Óxido de Plata 1.55V (SR41 / 392)",
+    "nominalVoltage": "1.5V / 1.55V",
+    "dimensionsMm": "7.9 × 3.6 mm",
+    "equivalentCodes": "LR41 / AG3 / 192 / L736 / V3GA / LR736 / SR41 / 392 / 384",
+    "keyAlert": "Mismo tamaño exacto, pero usa SR41 (392/384) en relojes y miras ópticas; LR41 (AG3) sirve para termómetros y juguetes"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-07",
+  "publishedAt": "2027-01-07",
+  "updatedAt": "2027-01-07",
+  "readTime": "7 min de lectura",
+  "wordCount": 1433,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las equivalencias directas de la pila botón LR41 (7.9 × 3.6 mm) en química alcalina de 1.5V son AG3, 192, L736, LR736, V3GA y GP192. Si buscas la versión superior de óxido de plata de 1.55V con las mismas medidas exactas, sus códigos equivalentes son SR41, SR41SW (384), SR41W (392) y SR736. Todas encajan en el mismo compartimento, pero la SR41 dura el doble y evita fugas.",
+  "comparisonTable": {
+    "caption": "Tabla completa de equivalencias LR41 (7.9 × 3.6 mm) según química y fabricante",
+    "headers": [
+      "Código comercial",
+      "Química y voltaje",
+      "Capacidad típica",
+      "Fabricantes habituales",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "LR41 / AG3 / 192 / L736",
+        "Alcalina 1.5V",
+        "25 – 32 mAh",
+        "Varta (V3GA), GP, genéricas",
+        "Termómetros digitales, juguetes LED, velas"
+      ],
+      [
+        "SR41SW / 384 / V384",
+        "Óxido de Plata 1.55V (Low Drain)",
+        "40 – 45 mAh",
+        "Murata, Renata, Maxell, Energizer",
+        "Relojes analógicos sin luz ni alarma"
+      ],
+      [
+        "SR41W / 392 / V392",
+        "Óxido de Plata 1.55V (High Drain)",
+        "40 – 45 mAh",
+        "Energizer 392, Renata 392, Maxell",
+        "Miras punto rojo, termómetros clínicos, calibres digitales"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Energizer 392 / 384 SR41 Óxido de Plata (Pack de 2 / 5)",
+      "badge": "Máxima Fiabilidad (Plata)",
+      "bestFor": "Relojes, calibres pie de rey digitales, miras láser, punteros y termómetros de precisión",
+      "chemistry": "Óxido de Plata (0 % Mercurio)",
+      "voltage": "1.55V",
+      "capacityOrLife": "42 – 45 mAh / hasta 5 años de vida útil",
+      "priceRange": "5 € – 9 € / $6 – $10",
+      "keySpecs": [
+        "Formato 7.9 × 3.6 mm compatible con cualquier aparato que pida LR41 o AG3",
+        "Voltaje estable de 1.55V sin caídas bruscas en pantallas LCD",
+        "Cero mercurio y sellado antifugas superior a las pilas alcalinas",
+        "Doble de capacidad útil frente a una AG3 convencional"
+      ],
+      "pros": [
+        "Evita lecturas erróneas en termómetros digitales y pies de rey por caída de voltaje",
+        "Mucho menor riesgo de derrame ácido dentro de aparatos que pasan meses guardados",
+        "Compatible tanto con códigos 392 (High Drain) como 384 (Low Drain) en usos domésticos"
+      ],
+      "cons": [
+        "Más cara por unidad que una tira de AG3 alcalinas",
+        "No compensa el gasto si se usa en un juguete desechable de bazar"
+      ],
+      "analysis": "La Energizer 392 (SR41W) es la mejora directa más inteligente cuando un aparato te pide una pila LR41 o AG3 y quieres olvidarte de problemas. Gracias a su química de óxido de plata, entrega entre 42 y 45 mAh con una meseta de voltaje casi plana a 1.55V. En termómetros digitales clínicos, calibres digitales o pequeñas miras ópticas, eso significa mediciones consistentes hasta el último día y protección real contra la corrosión.",
+      "queryES": "Energizer 392 SR41",
+      "queryUS": "Energizer 392 SR41"
+    },
+    {
+      "name": "Varta V3GA / LR41 Alcalina (Blíster multipack)",
+      "badge": "Mejor Opción Alcalina",
+      "bestFor": "Termómetros domésticos de uso ocasional, linternas llavero, libros sonoros y juguetes",
+      "chemistry": "Alcalina (MnO2)",
+      "voltage": "1.5V",
+      "capacityOrLife": "28 mAh aprox.",
+      "priceRange": "3 € – 6 € / $4 – $7",
+      "keySpecs": [
+        "Medidas estándar 7.9 × 3.6 mm (IEC LR41)",
+        "Equivalente directo a AG3, 192 y L736",
+        "Control de calidad europeo de Varta frente a tiras sin marca",
+        "Envase seguro para niños"
+      ],
+      "pros": [
+        "Muy económica para tener recambios en el botiquín de casa",
+        "Voltaje inicial limpio de 1.5V para dispositivos sencillos",
+        "Fácil de localizar en Amazon España y Europa"
+      ],
+      "cons": [
+        "Menor autonomía y estabilidad térmica que la versión SR41 de óxido de plata"
+      ],
+      "analysis": "Si solo necesitas sustituir la pila de un termómetro digital básico, una pequeña báscula de bolsillo o un juguete infantil con luces LED, la Varta V3GA (LR41) cumple con solvencia por muy poco dinero. Frente a las tiras genéricas de AG3 de dudosa procedencia que suelen venir medio descargadas, Varta garantiza un sellado decente y capacidad real para el día a día.",
+      "queryES": "Varta V3GA LR41",
+      "queryUS": "Varta LR41 AG3"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué existen tantos nombres para la misma pila de 7.9 × 3.6 mm",
+      "level": 2,
+      "paragraphs": [
+        "Quien busca recambio para un termómetro clínico o un puntero láser suele encontrarse con una sopa de letras confusa: LR41, AG3, 192, L736, SR41, 384 o 392. En realidad, todos estos códigos comparten exactamente el mismo cilindro metálico de 7.9 milímetros de diámetro por 3.6 milímetros de altura. La multiplicidad de nombres responde a que cada organismo de estandarización y cada fabricante histórico creó su propia etiqueta.",
+        "La norma internacional IEC utiliza el prefijo LR para alcalinas (LR41) y SR para óxido de plata (SR41), seguido del código de tamaño 41. Por su parte, los fabricantes asiáticos popularizaron el código AG3 (Alkaline Button Cell 3) y L736 (donde 736 resume 7.9 mm × 3.6 mm), mientras que las marcas americanas y suizas emplearon números de tres cifras como 192 (alcalina), 384 y 392 (plata)."
+      ],
+      "callout": {
+        "label": "Regla Práctica",
+        "text": "En el estándar IEC, la primera letra lo decide todo: 'L' significa Alcalina (1.5V, más barata) y 'S' significa Óxido de Plata (1.55V, más duradera y segura)."
+      }
+    },
+    {
+      "heading": "Diferencias reales entre LR41 (AG3) y SR41 (392 / 384)",
+      "level": 2,
+      "paragraphs": [
+        "Aunque una LR41 y una SR41 encajan en el mismo alojamiento, su comportamiento eléctrico es muy distinto. Una pila alcalina LR41 (o AG3) tiene una capacidad típica de entre 25 y 32 mAh y su voltaje cae de manera continua desde 1.50V hasta cerca de 1.10V conforme se descarga. En un juguete con luces LED, simplemente verás que la luz brilla menos; pero en un reloj o un calibre digital, esa caída de tensión provoca fallos de lectura.",
+        "La SR41 de óxido de plata (392 o 384) ofrece entre 40 y 45 mAh y mantiene una curva de descarga prácticamente horizontal alrededor de 1.55V hasta agotar el 90 % de su energía. Además, resiste mucho mejor el paso del tiempo sin generar gas hidrógeno ni derramar electrolito corrosivo sobre los circuitos."
+      ],
+      "bullets": [
+        "Usa SR41 / 392 en miras punto rojo, calibres digitales y relojes",
+        "Usa LR41 / AG3 / V3GA en juguetes, velas LED y llaveros luminosos",
+        "En termómetros digitales sirven ambas, pero la SR41 evita el icono de error por frío"
+      ]
+    },
+    {
+      "heading": "Qué diferencia hay entre 384 (SR41SW) y 392 (SR41W)",
+      "level": 2,
+      "paragraphs": [
+        "Dentro de la familia de óxido de plata de 7.9 × 3.6 mm aparecen dos variantes: 384 (SR41SW) y 392 (SR41W). Ambas comparten medidas, capacidad y voltaje nominal de 1.55V. La diferencia radica en la formulación del electrolito interno: la 384 (SW) está diseñada para drenaje bajo continuo (relojes analógicos simples), mientras que la 392 (W) admite picos de corriente más altos (alarmas sonoras, retroiluminación, punteros láser o miras ópticas).",
+        "Hoy en día, fabricantes como Energizer comercializan incluso modelos combinados etiquetados como 392/384 que cubren ambos requisitos. Si dudas entre una y otra para un aparato electrónico que no sea un reloj clásico de dos agujas, elige siempre la 392 (SR41W)."
+      ]
+    },
+    {
+      "heading": "Cuidado con las pilas apiladas en punteros láser y juguetes",
+      "level": 2,
+      "paragraphs": [
+        "Muchos punteros láser rojos, linternas de bolsillo y calibres LED económicos utilizan tres pilas LR41/AG3 apiladas una encima de otra para sumar 4.5V dentro de un tubo delgado. Cuando una de las tres se agota antes que las demás, es muy tentador cambiar solo la que parece floja, pero es un error grave: las dos pilas nuevas fuerzan una descarga inversa sobre la vieja y provocan su fuga casi inmediata.",
+        "Sustituye siempre el juego completo de tres pilas a la vez utilizando exactamente la misma marca y lote. Y si el aparato lleva una funda transparente de plástico envolviendo las tres pilas en columna, no la tires: sirve para evitar que los cantos positivos toquen la pared metálica del tubo y cortocircuiten el conjunto."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre LR41 alcalina y SR41 de óxido de plata",
+    "paragraphs": [
+      "La regla de compra es sencilla: evalúa el valor del aparato y su sensibilidad al voltaje. Si vas a cambiar la pila de un termómetro digital clínico en el que confías cuando hay fiebre en casa, de un calibre digital de taller o de un reloj de pulsera, invierte un par de euros más en una Energizer 392 (SR41) o una Murata SR41. Tendrás el doble de duración y tranquilidad frente a sulfataciones.",
+      "Por el contrario, si necesitas rellenar varios libros infantiles con sonido, velas decorativas o linternas llavero que consumen tres pilas por unidad, un paquete múltiple de Varta V3GA (LR41) te dará un rendimiento sólido a un coste mínimo por celda. Verifica siempre la fecha de caducidad en el blíster y mantén las pilas botón fuera del alcance de niños pequeños y mascotas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner una pila 392 (SR41) donde el manual pide LR41 o AG3?",
+      "answer": "Sí, sin ningún problema. Tienen exactamente las mismas dimensiones (7.9 × 3.6 mm) y el voltaje de 1.55V de la SR41 es totalmente seguro para cualquier circuito diseñado para LR41 de 1.5V. De hecho, funcionará mejor y durará más."
+    },
+    {
+      "question": "¿Puedo usar una LR41 en un reloj que pide una 384 o 392?",
+      "answer": "Físicamente cabe, pero no es recomendable. Una LR41 alcalina pierde voltaje de forma progresiva, hará que el reloj se atrase o se pare antes de tiempo y corre mucho mayor riesgo de sulfatarse y dañar la maquinaria del reloj."
+    },
+    {
+      "question": "¿La pila LR41 es igual que la LR44?",
+      "answer": "No. Aunque sus nombres se parecen, la LR41 mide 7.9 × 3.6 mm, mientras que la LR44 (AG13) es mucho más grande: mide 11.6 × 5.4 mm. No son intercambiables bajo ningún concepto."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-organizadores-adaptadores-kits-pilas",
+    "tabla-equivalencias-pilas-boton-fabricantes",
+    "equivalencia-pila-lr44-ag13-a76-sr44-357",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

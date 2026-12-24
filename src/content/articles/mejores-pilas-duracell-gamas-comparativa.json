@@ -1,0 +1,297 @@
+{
+  "id": 60,
+  "slug": "mejores-pilas-duracell-gamas-comparativa",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "pilas-alcalinas-litio",
+  "title": "Pilas Duracell: Comparativa de Gamas y Cuál Comprar",
+  "metaDescription": "Guía completa del catálogo Duracell en Amazon: diferencias reales entre Simply, Plus, Optimum, Procell Industrial, Recharge Ultra y Specialty CR2032.",
+  "primaryKeyword": "mejores pilas duracell gamas comparativa",
+  "secondaryKeywords": [
+    "comparativa pilas duracell gamas comparativa",
+    "pilas alcalinas litio amazon",
+    "Duracell Optimum",
+    "Duracell Plus"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) en español orientada a mejores pilas duracell gamas comparativa con productos reales de Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Duracell Optimum",
+    "Duracell Plus",
+    "Duracell Procell Constant",
+    "Duracell Recharge Ultra",
+    "Duracell Specialty CR2032"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Alcalina (1.5V) / NiMH Recargable (1.2V) / Litio Botón (3.0V)",
+    "nominalVoltage": "1.5V / 1.2V / 3.0V según gama",
+    "dimensionsMm": "AA (14.5×50.5 mm), AAA (10.5×44.5 mm), CR2032 (20×3.2 mm)",
+    "equivalentCodes": "MN1500 / LR6 (AA), MN2400 / LR03 (AAA), DL2032 (CR2032)",
+    "keyAlert": "Duracell Simply es la gama básica sin Duralock; para rendimiento real en el hogar conviene elegir Plus, Optimum o Procell según el consumo del aparato."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-04",
+  "publishedAt": "2027-01-04",
+  "updatedAt": "2027-01-04",
+  "readTime": "9 min de lectura",
+  "wordCount": 1746,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El catálogo de Duracell se divide en seis líneas bien diferenciadas: Simply (básica económica), Plus (equilibrio doméstico con 10 años Duralock), Optimum (máxima potencia alcalina para alto drenaje), Procell Constant/Intense (gama profesional a granel), Recharge Ultra (NiMH recargables LSD) y Specialty (litio 3V para llaves y sensores). Elegir la gama correcta ahorra hasta un 40 % en Amazon.",
+  "comparisonTable": {
+    "caption": "Mapa completo de las gamas de pilas Duracell disponibles en Amazon",
+    "headers": [
+      "Gama Duracell",
+      "Química / Voltaje",
+      "Conservación / Ciclos",
+      "Nivel de consumo ideal",
+      "Relación calidad-precio"
+    ],
+    "rows": [
+      [
+        "Duracell Optimum",
+        "Alcalina Avanzada 1.5V",
+        "Hasta 10 años",
+        "Alto (flashes, motores, mandos gaming)",
+        "Media (orientada a rendimiento máximo)"
+      ],
+      [
+        "Duracell Plus",
+        "Alcalina 1.5V",
+        "10 años (Duralock)",
+        "Medio / Mixto (juguetes, ratones, linternas)",
+        "Muy Alta (referencia doméstica)"
+      ],
+      [
+        "Duracell Procell Constant / Intense",
+        "Alcalina Industrial 1.5V",
+        "10 años",
+        "Profesional / Flotas (cerraduras, micrófonos)",
+        "Excelente en cajas de 10-24 uds"
+      ],
+      [
+        "Duracell Recharge Ultra",
+        "NiMH LSD 1.2V",
+        "Hasta 400 ciclos (5 años)",
+        "Intensivo diario (Xbox, juguetes, flashes)",
+        "Alta a medio plazo"
+      ],
+      [
+        "Duracell Specialty (CR2032)",
+        "Litio 3.0V",
+        "10 años",
+        "Llaves de coche, básculas y AirTag",
+        "Alta (seguridad y estabilidad)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Duracell Optimum AA / AAA",
+      "badge": "Máxima Potencia Alcalina",
+      "bestFor": "Dispositivos de alto consumo que piden voltaje alto y respuesta rápida",
+      "chemistry": "Alcalina de Alta Densidad 1.5V",
+      "voltage": "1.5V",
+      "capacityOrLife": "~2.800 mAh (AA) · Hasta 10 años",
+      "priceRange": "12 € – 22 € (packs 8-12 uds) / $14 – $24",
+      "keySpecs": [
+        "Cátodo reformulado para mayor entrega de energía en alto drenaje",
+        "Envase tipo bandeja resellable para guardar pilas nuevas y usadas",
+        "Voltaje más estable bajo cargas de 500 mA – 1.000 mA",
+        "Disponible en AA (LR6) y AAA (LR03)"
+      ],
+      "pros": [
+        "Supera claramente a Duracell Plus en coches RC y flashes",
+        "El estuche deslizable evita tener pilas sueltas por el cajón",
+        "Mantiene el rendimiento cuando el aparato exige picos de corriente"
+      ],
+      "cons": [
+        "Precio por unidad elevado frente a Plus o Procell",
+        "En mandos de TV o relojes no aporta ventaja real sobre Plus"
+      ],
+      "analysis": "Duracell Optimum es el buque insignia alcalino de la marca, reconocible por su cuerpo negro y cobre y su bandeja tipo libro. Su fórmula interna reduce la caída de tensión cuando un juguete motorizado, un dispensador automático o una cámara pide picos de corriente elevados. En pruebas de bajo consumo (como un reloj de pared) apenas saca ventaja a la Duracell Plus, por lo que solo conviene pagar el extra cuando el aparato realmente exprime las pilas en pocas horas.",
+      "queryES": "Duracell Optimum AA AAA",
+      "queryUS": "Duracell Optimum AA AAA"
+    },
+    {
+      "name": "Duracell Plus AA / AAA (Power Preserve)",
+      "badge": "Mejor Equilibrio Hogar",
+      "bestFor": "Todo uso doméstico: mandos, básculas, teclados, linternas y juguetes",
+      "chemistry": "Alcalina 1.5V",
+      "voltage": "1.5V",
+      "capacityOrLife": "~2.600 mAh (AA) · 10 años con Duralock",
+      "priceRange": "9 € – 18 € (packs 12-24 uds) / $10 – $20",
+      "keySpecs": [
+        "Tecnología Duralock que preserva la carga hasta 10 años",
+        "Cierre superior de nailon antifugas",
+        "Compatible con todos los aparatos estándar de 1.5V",
+        "Amplia oferta en multipacks en Amazon"
+      ],
+      "pros": [
+        "Equilibrio perfecto entre duración y coste por pila",
+        "Muy fiable contra sulfatación durante años",
+        "Rendimiento predecible en consumos bajos y medios"
+      ],
+      "cons": [
+        "No tan rápida recuperando flashes como Optimum",
+        "Más cara por unidad que la gama Procell en cajas grandes"
+      ],
+      "analysis": "Duracell Plus (Coppertop en EE. UU.) es la gama más equilibrada y vendida de Duracell. Ofrece prácticamente la misma autonomía que gamas superiores en el 80 % de los aparatos cotidianos de casa —desde mandos de televisor y ratones inalámbricos hasta tensiómetros y termostatos— a un precio muy razonable si se compra en cajas de 12 o 24 unidades. Si no quieres complicarte eligiendo referencias, es la apuesta más segura.",
+      "queryES": "Duracell Plus AA",
+      "queryUS": "Duracell Coppertop AA"
+    },
+    {
+      "name": "Duracell Procell Constant / Intense AA",
+      "badge": "Mejor Precio por Pila",
+      "bestFor": "Empresas, sensores domésticos, cerraduras y packs de gran volumen",
+      "chemistry": "Alcalina Industrial 1.5V",
+      "voltage": "1.5V",
+      "capacityOrLife": "~2.600–2.750 mAh (AA) · 10 años",
+      "priceRange": "12 € – 20 € (caja 24 uds) / $13 – $22",
+      "keySpecs": [
+        "Dividida en Constant (bajo consumo) e Intense (alto consumo)",
+        "Cajas industriales sin blísters plásticos individuales",
+        "Misma calidad química que las gamas de consumo Duracell",
+        "Coste unitario muy bajo en lotes de 10 o 24 pilas"
+      ],
+      "pros": [
+        "El coste por pila más bajo dentro del catálogo fiable de Duracell",
+        "Embalaje compacto fácil de almacenar en casa u oficina",
+        "Optimizada según perfil de descarga (Constant vs Intense)"
+      ],
+      "cons": [
+        "Diseño sobrio sin indicadores de carga en la pila",
+        "Suele venderse en cajas mínimas de 10 o 24 unidades"
+      ],
+      "analysis": "Muchos compradores desconocen que Duracell vende su línea profesional Procell directamente en Amazon a precios muy competitivos. La variante Procell Constant está calibrada para dispositivos de drenaje lento y continuo (detectores, mandos, termómetros, relojes), mientras que Procell Intense apunta a equipos de alto consumo (dispensadores, cerraduras motorizadas, micrófonos). Comprar una caja de 24 unidades Procell suele ser bastante más barato que adquirir blísters de Duracell Plus.",
+      "queryES": "Duracell Procell AA",
+      "queryUS": "Duracell Procell AA"
+    },
+    {
+      "name": "Duracell Recharge Ultra AA / AAA (2500 mAh)",
+      "badge": "Opción Recargable",
+      "bestFor": "Mandos Xbox, juguetes diarios, ratones gaming y flashes",
+      "chemistry": "NiMH LSD 1.2V",
+      "voltage": "1.2V",
+      "capacityOrLife": "2.500 mAh (AA) / 900 mAh (AAA) · ~400 ciclos",
+      "priceRange": "12 € – 20 € (pack 4 uds) / $14 – $22",
+      "keySpecs": [
+        "Precargadas listas para usar con tecnología Duralock",
+        "Conservan carga hasta 12 meses sin uso",
+        "Núcleo de iones de larga duración",
+        "Compatibles con cualquier cargador NiMH estándar"
+      ],
+      "pros": [
+        "Gran capacidad de 2.500 mAh en formato AA",
+        "Ahorran decenas de pilas desechables al año",
+        "Vienen cargadas de fábrica para uso inmediato"
+      ],
+      "cons": [
+        "Menos ciclos totales (400) que Panasonic Eneloop blancas (2.100)",
+        "Voltaje nominal de 1.2V (no aptas para aparatos muy sensibles a 1.5V)"
+      ],
+      "analysis": "Para equipos que devoran pilas todas las semanas, Duracell Recharge Ultra ofrece una entrada cómoda al mundo recargable gracias a sus 2.500 mAh (AA) y su tecnología de baja autodescarga. Aunque en longevidad extrema a muchos años las Panasonic Eneloop siguen siendo la referencia absoluta, las Recharge Ultra rinden con mucha solvencia en mandos de consola, micrófonos y juguetes de uso intenso.",
+      "queryES": "Duracell Recharge Ultra AA",
+      "queryUS": "Duracell Rechargeable AA"
+    },
+    {
+      "name": "Duracell Specialty CR2032 (DL2032) 3V Litio",
+      "badge": "Llaves y Sensores",
+      "bestFor": "Llaves inteligentes de coche, Apple AirTag, básculas y placas base",
+      "chemistry": "Litio 3.0V (Li-MnO2)",
+      "voltage": "3.0V",
+      "capacityOrLife": "~230 mAh / 10 años de conservación",
+      "priceRange": "5 € – 10 € (pack 4 uds) / $6 – $11",
+      "keySpecs": [
+        "Recubrimiento de sabor amargo no tóxico contra ingestión infantil",
+        "Blíster doble seguro imposible de abrir sin tijeras",
+        "Voltaje estable de 3.0V para llaves y sensores",
+        "Equivalente exacto a CR2032 / ECR2032"
+      ],
+      "pros": [
+        "Máxima seguridad en hogares con niños pequeños",
+        "Excelente retención de carga en llaves de coche",
+        "Sin riesgo de fugas en mandos o básculas"
+      ],
+      "cons": [
+        "El recubrimiento amargo puede requerir limpieza en ciertos AirTag",
+        "Precio por unidad más alto que marcas industriales sin blíster"
+      ],
+      "analysis": "La línea Duracell Specialty abarca todas las pilas de botón de litio (CR2032, CR2025, CR2016, CR2450) y pilas especiales de alta tensión como la MN21/23A de mandos de garaje. La CR2032 (DL2032) incorpora además un recubrimiento amargo en la cara negativa pensado para disuadir a niños pequeños. Es muy fiable en llaves de automóvil y básculas digitales; únicamente ten en cuenta que en algunos rastreadores Apple AirTag conviene limpiar ligeramente la película amarga si notas que no hace contacto a la primera.",
+      "queryES": "Duracell CR2032",
+      "queryUS": "Duracell 2032 Lithium"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué Duracell Simply suele ser una mala compra frente a Plus o Procell",
+      "level": 2,
+      "paragraphs": [
+        "En supermercados y en ciertas ofertas de Amazon aparece a menudo la gama Duracell Simply (con envase más sencillo y menos cobre). Aunque es una pila alcalina auténtica de la marca, carece de la tecnología Duralock Power Preserve y ofrece una densidad energética sensiblemente inferior a la de Duracell Plus.",
+        "Cuando comparas el precio por miliamperio hora real, Duracell Simply apenas dura un poco más que una pila económica de bazar en dispositivos de consumo medio. Salvo que la encuentres a un precio de derribo para un reloj de pared sencillo, siempre compensa dar el salto a Duracell Plus o a una caja de Procell Constant."
+      ],
+      "bullets": [
+        "Duracell Simply: sin Duralock 10 años, menor capacidad bajo carga.",
+        "Duracell Plus: 10 años de conservación y sellado antifugas superior.",
+        "Duracell Procell: misma base fiable en formato caja profesional más barato."
+      ]
+    },
+    {
+      "heading": "Diferencias prácticas entre Duracell Plus, Optimum y Procell en el día a día",
+      "level": 2,
+      "paragraphs": [
+        "La confusión más frecuente al comprar pilas Duracell en Amazon es pensar que Optimum dura el doble que Plus en cualquier aparato. En realidad, la propia física de las pilas alcalinas hace que la ventaja de Optimum se note únicamente cuando la corriente demandada es alta (por encima de 300-500 mA), como en coches teledirigidos, cerraduras motorizadas o flashes.",
+        "En un mando a distancia de televisor, un ratón de oficina o una báscula de baño, tanto Duracell Plus como Procell Constant ofrecen prácticamente la misma duración total que Optimum, pero costando entre un 25 % y un 40 % menos por unidad."
+      ],
+      "callout": {
+        "label": "Consejo de Ahorro",
+        "text": "Usa Duracell Procell Constant o Plus para mandos, relojes y sensores; reserva Duracell Optimum (o recargables Recharge Ultra) solo para juguetes con motor y aparatos exigentes."
+      }
+    },
+    {
+      "heading": "Gama Duracell Specialty y pilas especiales para el hogar",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de los cilindros AA y AAA, la familia Duracell Specialty agrupa las celdas de botón de litio 3V (CR2032, CR2025, CR2016, CR2450), las pilas de óxido de plata para relojes de pulsera (377, 364), las pilas alcalinas de 12V para mandos de garaje (MN21 / 23A y MN27) y las pilas cilíndricas de litio CR123A y CR2.",
+        "En todas ellas Duracell utiliza códigos equivalentes propios (por ejemplo DL2032 para CR2032 o MN21 para A23), pero son 100 % intercambiables con la nomenclatura internacional IEC."
+      ]
+    },
+    {
+      "heading": "Cómo evitar falsificaciones y lotes caducados al comprar Duracell en Amazon",
+      "level": 2,
+      "paragraphs": [
+        "Al ser la marca de pilas más conocida del planeta, Duracell sufre más intentos de falsificación o venta de stock antiguo en marketplaces de terceros. Comprueba siempre que el producto figure como 'Vendido por Amazon' o por un distribuidor oficial verificado.",
+        "Al recibir el paquete, verifica la fecha de caducidad grabada en el cuerpo de la pila o en el reverso del cartón: una Duracell Plus, Optimum o Procell nueva debe ofrecer entre 8 y 10 años de margen futuro."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida de compra: qué gama Duracell elegir según tu presupuesto",
+    "paragraphs": [
+      "Si quieres una solución sencilla y versátil para toda la casa sin gastar de más, compra un pack de 12 o 24 pilas Duracell Plus AA/AAA (o Procell Constant si buscas el menor precio por unidad sin blísters individuales). Cubrirás mandos, básculas, ratones, teclados, termómetros y juguetes ligeros con total garantía antifugas.",
+      "Si en casa tenéis mandos de consola Xbox, coches teledirigidos de uso diario o linternas potentes, no sigas comprando pilas desechables: pasa directamente a Duracell Recharge Ultra (o Panasonic Eneloop) junto con un buen cargador inteligente. Y para llaves de coche y sensores domésticos, confía en Duracell Specialty CR2032 por su estabilidad y seguridad infantil."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es mejor: Duracell Plus o Duracell Optimum?",
+      "answer": "Optimum ofrece mayor potencia y duración en aparatos de alto consumo (juguetes con motor, flashes, cámaras), mientras que Plus ofrece mejor relación calidad-precio en aparatos cotidianos de consumo bajo o medio (mandos, relojes, ratones, básculas), donde ambas duran casi lo mismo."
+    },
+    {
+      "question": "¿Las pilas Duracell Procell son peores que las Duracell normales?",
+      "answer": "No. Procell es la división profesional e industrial de Duracell. Tienen la misma calidad de fabricación y hasta 10 años de conservación, pero se venden en cajas a granel sin embalaje plástico individual para reducir el coste por pila."
+    },
+    {
+      "question": "¿Qué significa el código MN1500 o DL2032 en los paquetes de Duracell?",
+      "answer": "Son los códigos comerciales propios de Duracell equivalentes a los estándares internacionales IEC: MN1500 equivale a AA (LR6), MN2400 equivale a AAA (LR03), MN1604 equivale a 9V (6LR61) y DL2032 equivale a CR2032."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pilas-alcalinas-calidad-precio-amazon",
+    "energizer-ultimate-lithium-aa-l91-analisis",
+    "duracell-optimum-aa-aaa-analisis-opiniones",
+    "mejores-pilas-recargables-aa-aaa"
+  ]
+}

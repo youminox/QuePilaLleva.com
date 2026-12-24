@@ -1,0 +1,213 @@
+{
+  "id": 153,
+  "slug": "diferencia-pilas-salinas-zinc-carbon-vs-alcalinas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pilas-alcalinas-litio",
+  "title": "Pilas Salinas (Zinc-Carbón) vs Alcalinas: Diferencias Clave",
+  "metaDescription": "Por qué las pilas salinas Heavy Duty duran una fracción y fugan antes, y en qué únicos relojes de pared o mandos simples aún se ven.",
+  "primaryKeyword": "diferencia pilas salinas zinc carbon y alcalinas",
+  "secondaryKeywords": [
+    "equivalencia diferencia pilas salinas zinc carbon y alcalinas",
+    "pilas alcalinas litio guia",
+    "Duracell Plus AA",
+    "Varta Longlife Power AA"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a diferencia pilas salinas zinc carbon y alcalinas con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Duracell Plus AA",
+    "Varta Longlife Power AA"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Zinc-Carbón / Cloruro de Zinc (R6) vs Alcalina MnO2 (LR6)",
+    "nominalVoltage": "1.5V en ambas (curva de descarga muy distinta)",
+    "dimensionsMm": "14.5 × 50.5 mm (AA) | 10.5 × 44.5 mm (AAA)",
+    "equivalentCodes": "Salina: R6 / R03 / UM-3 | Alcalina: LR6 / LR03 / MN1500",
+    "keyAlert": "Desconfía de etiquetas como 'Heavy Duty' o 'Super Heavy Duty': suelen ser pilas salinas de zinc-carbón disfrazadas que fugan con facilidad si se dejan puestas."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-08",
+  "publishedAt": "2027-03-08",
+  "updatedAt": "2027-03-08",
+  "readTime": "8 min de lectura",
+  "wordCount": 1542,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las pilas salinas (zinc-carbón o cloruro de zinc, códigos R6/R03) tienen entre 3 y 6 veces menos capacidad real que las alcalinas (LR6/LR03), sufren caídas bruscas de voltaje bajo carga y son mucho más propensas a sulfatarse y fugar líquido corrosivo al agotarse. Aunque ambas miden 1.5V, las salinas solo tienen sentido en mandos infrarrojos o relojes de pared muy básicos donde ya vienen incluidas de fábrica.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Pila Salina (Zinc-Carbón) frente a Pila Alcalina en formato AA",
+    "headers": [
+      "Parámetro técnico",
+      "Salina / Zinc-Carbón (R6)",
+      "Alcalina estándar (LR6)",
+      "Alcalina alta potencia",
+      "Impacto práctico"
+    ],
+    "rows": [
+      [
+        "Capacidad útil en AA",
+        "400 – 900 mAh",
+        "2.000 – 2.500 mAh",
+        "2.500 – 2.900 mAh",
+        "La alcalina dura 3× a 6× más"
+      ],
+      [
+        "Resistencia interna",
+        "Alta (sube rápido al descargar)",
+        "Baja y estable",
+        "Muy baja",
+        "Las salinas fallan en motores o luces"
+      ],
+      [
+        "Vida en estante (almacenada)",
+        "2 a 3 años",
+        "5 a 10 años",
+        "10 años",
+        "Las salinas caducan en el cajón"
+      ],
+      [
+        "Riesgo de fuga / sulfatación",
+        "Muy alto al agotarse",
+        "Bajo / Moderado",
+        "Muy bajo (anillo antifugas)",
+        "El zinc del envase se perfora al gastarse"
+      ],
+      [
+        "Comportamiento en frío (< 5 °C)",
+        "Colapsa rápidamente",
+        "Aceptable hasta -10 °C",
+        "Bueno hasta -15 °C",
+        "Inútil en sensores exteriores"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Duracell Plus AA (LR6 / MN1500)",
+      "badge": "Estándar Doméstico",
+      "bestFor": "Sustituir pilas salinas en mandos, juguetes, relojes y ratones inalámbricos",
+      "chemistry": "Alcalina (Dióxido de Manganeso)",
+      "voltage": "1.5V",
+      "capacityOrLife": "Hasta 10 años de almacenamiento / ~2.600 mAh",
+      "priceRange": "12 € – 18 € (pack 12–24 uds) / $14 – $20",
+      "keySpecs": [
+        "Cierre superior de nailon para minimizar el riesgo de fugas",
+        "Tecnología Duralock con hasta 10 años de conservación sin uso",
+        "Código IEC LR6 para evitar confusión con pilas salinas R6",
+        "Entrega estable tanto en consumo bajo como medio"
+      ],
+      "pros": [
+        "Multiplica por cuatro la autonomía de cualquier pila salina Heavy Duty",
+        "Sellado superior muy fiable si se retira al agotarse",
+        "Fácil de encontrar en packs ahorro en Amazon"
+      ],
+      "cons": [
+        "No está pensada para cámaras digitales antiguas de altísimo consumo (mejor NiMH o litio)",
+        "Precio por unidad superior al de marcas blancas básicas"
+      ],
+      "analysis": "La Duracell Plus AA representa el salto directo desde las viejas pilas salinas que suelen venir dentro de la caja de mandos a distancia o relojes económicos. Al incorporar un electrolito alcalino de hidróxido de potasio y un envase de acero niquelado que no participa como ánodo consumible en la reacción química, evita el problema estructural de las salinas: en una pila de zinc-carbón, el propio cilindro exterior de zinc se va devorando por dentro hasta perforarse y soltar pasta ácida. Duracell Plus mantiene su integridad mecánica durante años y ofrece una curva de descarga mucho más aprovechable.",
+      "queryES": "Duracell Plus AA pilas alcalinas pack",
+      "queryUS": "Duracell Coppertop AA alkaline batteries"
+    },
+    {
+      "name": "Varta Longlife Power AA (LR6)",
+      "badge": "Mejor Relación Calidad-Precio",
+      "bestFor": "Juguetes con motor, teclados inalámbricos, básculas y linternas LED",
+      "chemistry": "Alcalina de alta energía",
+      "voltage": "1.5V",
+      "capacityOrLife": "10 años de vida útil en almacén / ~2.750 mAh",
+      "priceRange": "10 € – 16 € (pack 16–24 uds) / $12 – $18",
+      "keySpecs": [
+        "Fabricación alemana con alto control dimensional y de sellado",
+        "Formulación enfocada a dispositivos con picos de corriente",
+        "Blíster tipo 'Single Press Out' para sacar pilas de una en una",
+        "Caducidad de hasta 10 años impresa en cada celda"
+      ],
+      "pros": [
+        "Excelente entrega de corriente en juguetes motorizados frente a salinas",
+        "Coste por unidad muy competitivo en packs familiares de Amazon",
+        "Muy baja tasa de fugas en almacenamiento prolongado"
+      ],
+      "cons": [
+        "Como toda alcalina, en dispositivos de muy alto consumo conviene pasar a NiMH",
+        "Algunas presentaciones en caja industrial traen menos protección plástica"
+      ],
+      "analysis": "Varta Longlife Power AA es una alternativa fantástica cuando necesitas reemplazar pilas salinas en toda la casa sin disparar el presupuesto. Frente a los ~600 mAh efectivos de una pila salina R6 en un juguete con luces y movimiento, una Varta Longlife Power entrega más de cuatro veces esa energía útil manteniendo el voltaje por encima del umbral mínimo de funcionamiento del motor. Además, su sistema de envasado permite extraer únicamente las pilas necesarias manteniendo las sobrantes protegidas de la humedad.",
+      "queryES": "Varta Longlife Power AA pilas alcalinas",
+      "queryUS": "Varta Longlife Power AA alkaline batteries"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué las pilas salinas se destruyen por dentro al descargarse",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia química entre una pila salina (zinc-carbón) y una alcalina explica de raíz por qué las primeras siguen siendo sinónimo de compartimentos arruinados. En una pila salina, el propio vaso exterior que contiene la pila está hecho de zinc metálico y actúa como ánodo activo. A medida que la pila entrega energía, ese zinc se oxida y se adelgaza progresivamente.",
+        "Cuando la pila salina se agota —o incluso si permanece meses sin usarse en un aparato olvidado—, la pared de zinc termina perforándose en puntos microscópicos y libera cloruro de amonio o cloruro de zinc húmedo, corroyendo los muelles del mando o del reloj. En cambio, en una pila alcalina el zinc está pulverizado en el interior y el cilindro exterior es de acero inerte, que no se consume durante la reacción."
+      ]
+    },
+    {
+      "heading": "Cómo identificar una pila salina aunque ponga Heavy Duty en grande",
+      "level": 2,
+      "paragraphs": [
+        "Muchos compradores adquieren pilas salinas sin saberlo porque los envases de tiendas multiprecio utilizan términos comerciales llamativos como 'Heavy Duty', 'Super Heavy Duty', 'Extra Power' o 'General Purpose'. Ninguna de esas frases significa que la pila sea alcalina; de hecho, en la industria de baterías la etiqueta Heavy Duty identifica tradicionalmente a las pilas de cloruro de zinc (una variante ligeramente mejorada de la salina clásica).",
+        "Para no equivocarte jamás al comprar o revisar el cajón, busca siempre el código IEC impreso en letra pequeña en el cuerpo de la pila o en el cartón del blíster:"
+      ],
+      "bullets": [
+        "Si ves el código R6 (AA), R03 (AAA), R14 (C), R20 (D) o 6F22 (9V) sin la letra 'L' delante, es una pila salina de zinc-carbón.",
+        "Si ves el código LR6 (AA), LR03 (AAA), LR14 (C), LR20 (D) o 6LR61 (9V), la 'L' inicial garantiza que es alcalina (o en inglés debe poner explícitamente 'Alkaline').",
+        "En pilas de botón, las equivalentes alcalinas empiezan por LR (LR44, LR41) frente a las SR de óxido de plata o CR de litio."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Si compras un despertador, un mando de TV o un juguete nuevo y trae pilas de regalo envueltas en plástico transparente con las letras R6 o 'Heavy Duty', úsalas solo si piensas vigilarlas y retíralas en cuanto empiecen a flaquear para evitar que sulfaten los contactos."
+      }
+    },
+    {
+      "heading": "En qué pocos dispositivos aún funcionan las pilas salinas",
+      "level": 2,
+      "paragraphs": [
+        "Las pilas salinas tienen una ventaja puntual de fabricación: su coste de producción es bajísimo, razón por la cual los fabricantes de electrónica barata las incluyen dentro de la caja para que puedas probar el producto al sacarlo de la tienda. En términos eléctricos, solo rinden de forma aceptable en cargas intermitentes de muy baja intensidad, como un mando a distancia infrarrojo o un reloj analógico de pared de bajo par.",
+        "Incluso en esos aparatos sencillos, la única razón para tolerar una pila salina es que ya la tengas en casa. Si metes pilas salinas en un ratón óptico, un tensiómetro digital, un juguete motorizado o una linterna LED potente, su alta resistencia interna hará que el voltaje se desplome a los pocos minutos, dejándote la sensación de que el aparato está averiado cuando en realidad la pila es incapaz de entregar la corriente necesaria."
+      ]
+    },
+    {
+      "heading": "Coste real por hora de uso: por qué lo barato sale caro",
+      "level": 2,
+      "paragraphs": [
+        "A primera vista, un paquete de ocho pilas salinas por un euro o un dólar parece un chollo frente a un blíster de Duracell o Varta. Sin embargo, si divides el precio por la energía útil entregada en miliamperios hora (mAh), la pila salina resulta entre dos y tres veces más cara por hora de funcionamiento real, además de generar el doble o triple de residuos tóxicos al tener que reemplazarla constantemente.",
+        "Y si el dispositivo consume mucha energía (como mandos de consola Xbox, flashes o juguetes diarios), ni siquiera la alcalina es la mejor opción económica: dar el salto a pilas recargables NiMH de baja autodescarga amortiza la inversión en apenas tres o cuatro recargas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué pila comprar hoy para olvidarte de las salinas",
+    "paragraphs": [
+      "Salvo que necesites un pack de usar y tirar para un proyecto escolar puntual, no existe ningún motivo técnico para comprar pilas salinas de zinc-carbón en la actualidad. Para mandos a distancia, relojes de pared, termostatos y básculas, una alcalina de marca reconocida como Duracell Plus o Varta Longlife Power ofrece hasta diez años de conservación, cero problemas de arranque y una protección muy superior frente a fugas.",
+      "Revisa siempre que el blíster muestre la palabra 'Alkaline' o el código LR6/LR03 antes de pasar por caja. Y si un dispositivo lleva meses parado en un trastero con pilas salinas dentro, sácalas cuanto antes para no tener que rascar sulfato verde de los muelles."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo mezclar una pila salina y una alcalina en el mismo aparato?",
+      "answer": "Nunca debes mezclar químicas distintas ni pilas nuevas con usadas en un mismo dispositivo. La pila salina se agotará mucho antes que la alcalina y sufrirá una descarga inversa forzada, lo que provoca sobrecalentamiento y fugas rápidas de electrolito."
+    },
+    {
+      "question": "¿Por qué algunos relojes de pared antiguos fallan con pilas recargables pero van bien con alcalinas o salinas?",
+      "answer": "Ciertos mecanismos de relojería antiguos están calibrados para arrancar a 1.5V–1.6V y no detectan bien el voltaje nominal de 1.2V de una pila recargable NiMH. En esos relojes la solución ideal es una pila alcalina estándar (LR6), nunca hace falta recurrir a una salina."
+    },
+    {
+      "question": "¿Las pilas alcalinas también pueden sulfatarse y fugar?",
+      "answer": "Sí, ninguna pila primaria es 100 % inmune a fugas si se deja descargada dentro de un aparato durante años o sometida a calor extremo. No obstante, las alcalinas de primeras marcas tardan mucho más en degradarse que las salinas y suelen incorporar juntas de seguridad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pilas-alcalinas-calidad-precio-amazon",
+    "energizer-ultimate-lithium-aa-l91-analisis",
+    "duracell-optimum-aa-aaa-analisis-opiniones",
+    "mejores-pilas-recargables-aa-aaa"
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "id": 78,
+  "slug": "que-pila-llevan-linternas-led-frontales-montana",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pilas-alcalinas-litio",
+  "title": "Qué Pila Llevan las Linternas LED y Frontales de Montaña",
+  "metaDescription": "Diferencias prácticas entre AAA/AA de litio para frío, CR123A tácticas y baterías recargables 18650/21700 en rutas nocturnas.",
+  "primaryKeyword": "que pila llevan linternas led frontales",
+  "secondaryKeywords": [
+    "equivalencia que pila llevan linternas led frontales",
+    "pilas alcalinas litio guia",
+    "Energizer Ultimate Lithium AAA L92",
+    "Panasonic Photo Power CR123A"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a que pila llevan linternas led frontales con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Energizer Ultimate Lithium AAA L92",
+    "Panasonic Photo Power CR123A"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Litio 1.5V (L91/L92) / Litio 3V (CR123A) / Li-ion 3.7V (18650)",
+    "nominalVoltage": "1.5V (AAA/AA) / 3.0V (CR123A) / 3.6-3.7V (18650/21700)",
+    "dimensionsMm": "10.5×44.5 mm (AAA) / 17×34.5 mm (CR123A) / 18×65 mm (18650)",
+    "equivalentCodes": "AAA (LR03/L92), AA (LR6/L91), CR123A (CR17345/DL123A)",
+    "keyAlert": "Evita pilas alcalinas en rutas invernales o frontales de emergencia: pierden hasta el 70 % de su capacidad bajo cero y pueden sulfatarse dentro del compartimento."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-16",
+  "publishedAt": "2027-01-16",
+  "updatedAt": "2027-01-16",
+  "readTime": "7 min de lectura",
+  "wordCount": 1438,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los frontales de montaña ligeros suelen llevar 3 pilas AAA (LR03 o litio L92 de 1.5V) o baterías recargables específicas, mientras que las linternas LED potentes y tácticas utilizan celdas de litio CR123A (3V) o baterías cilíndricas de ion-litio 18650 y 21700 (3.7V). En clima frío o para el botiquín de emergencia, las pilas de litio desechables superan ampliamente a las alcalinas.",
+  "comparisonTable": {
+    "caption": "Guía rápida de pilas para linternas LED y frontales de montaña según tipo de equipo",
+    "headers": [
+      "Tipo de Linterna / Frontal",
+      "Pila Más Habitual",
+      "Voltaje",
+      "Rango Térmico Fiable",
+      "Recomendación en Montaña"
+    ],
+    "rows": [
+      [
+        "Frontal trekking ligero (Petzl, Black Diamond)",
+        "3 × AAA (LR03 / L92)",
+        "1.5V c/u",
+        "-40 °C a 60 °C (Litio)",
+        "Energizer Ultimate Lithium AAA L92"
+      ],
+      [
+        "Linterna LED clásica compacta",
+        "1 o 2 × AA (LR6 / L91)",
+        "1.5V c/u",
+        "-20 °C a 50 °C (NiMH/Litio)",
+        "Litio L91 (frío) o Eneloop NiMH"
+      ],
+      [
+        "Linterna táctica o rescate compacta",
+        "CR123A (CR17345)",
+        "3.0V",
+        "-40 °C a 60 °C",
+        "Panasonic Photo Power CR123A"
+      ],
+      [
+        "Linterna LED alta potencia (+1000 lm)",
+        "18650 o 21700 Li-ion",
+        "3.6V – 3.7V",
+        "-10 °C a 50 °C",
+        "Celdas protegidas con circuito PCB"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Energizer Ultimate Lithium AAA (L92)",
+      "badge": "Estándar en Alta Montaña",
+      "bestFor": "Frontales de senderismo, esquí de travesía y kits de emergencia",
+      "chemistry": "Disulfuro de Hierro-Litio (Li-FeS2)",
+      "voltage": "1.5V",
+      "capacityOrLife": "1200 mAh / 20 años de caducidad",
+      "priceRange": "9 € – 14 € / $10 – $15",
+      "keySpecs": [
+        "Operativa extrema desde -40 °C hasta +60 °C",
+        "Peso un 33 % inferior al de una AAA alcalina",
+        "20 años de vida útil en almacenamiento",
+        "Construcción antifugas garantizada"
+      ],
+      "pros": [
+        "No se congela ni cae la intensidad de luz en vivacs invernales",
+        "Aligera notablemente el frontal en la cabeza",
+        "Puedes dejarlas meses en la mochila sin riesgo de sulfatación"
+      ],
+      "cons": [
+        "No es recargable (un solo uso)",
+        "Algunos frontales con indicador de batería básico marcan carga llena casi hasta el final"
+      ],
+      "analysis": "La Energizer Ultimate Lithium L92 en formato AAA es la recomendación unánime de guías de montaña y corredores de ultra-trail cuando usan frontales de tres pilas. Frente a una alcalina común que se desploma por debajo de 0 °C y pesa más, la química Li-FeS2 mantiene un voltaje estable incluso a -20 °C y ofrece hasta 20 años de almacenamiento sin pérdidas. Es el juego de repuesto ideal para llevar en el fondo de la mochila.",
+      "queryES": "Energizer Ultimate Lithium AAA L92",
+      "queryUS": "Energizer Ultimate Lithium AAA"
+    },
+    {
+      "name": "Panasonic Photo Power CR123A 3V",
+      "badge": "Mejor para Linternas Tácticas",
+      "bestFor": "Linternas tácticas LED, focos de casco y balizas de emergencia",
+      "chemistry": "Litio Dióxido de Manganeso (Li-MnO2)",
+      "voltage": "3.0V",
+      "capacityOrLife": "1400 mAh / 10 años de caducidad",
+      "priceRange": "8 € – 13 € / $9 – $14",
+      "keySpecs": [
+        "Voltaje nominal de 3.0V por celda",
+        "Baja resistencia interna para modos Turbo LED",
+        "Almacenamiento seguro de hasta 10 años",
+        "Dimensiones estándar 17 × 34.5 mm"
+      ],
+      "pros": [
+        "Gran densidad energética en un cuerpo muy compacto",
+        "Resiste temperaturas bajo cero sin pérdida severa de lúmenes",
+        "Fiabilidad contrastada en equipos profesionales de rescate"
+      ],
+      "cons": [
+        "No es intercambiable por baterías recargables RCR123A (3.7V) salvo indicación del fabricante",
+        "Coste por hora de uso alto si la empleas a diario en casa"
+      ],
+      "analysis": "Las linternas compactas de alta intensidad que no usan formato AA recurren frecuentemente a una o dos pilas CR123A de 3 voltios. La Panasonic Photo Power CR123A destaca por su baja resistencia interna, capaz de sostener ráfagas de alto amperaje en diodos LED modernos sin caer en picado. Además, su caducidad de una década la convierte en la opción predilecta para equipos de emergencia en vehículos o refugios.",
+      "queryES": "Panasonic CR123A 3V litio",
+      "queryUS": "Panasonic CR123A 3V Lithium"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Frontales AAA y AA: por qué el frío arruina las pilas alcalinas",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de frontales de montaña de marcas como Petzl, Black Diamond o Ledlenser funcionan con tres pilas AAA (o una batería híbrida recargable equivalente). Cuando compras el frontal, suele incluir tres pilas alcalinas básicas que sirven para probarlo en casa, pero presentan un problema crítico en exteriores: su electrolito acuoso se vuelve viscoso cuando la temperatura baja de 5 °C.",
+        "A -10 °C, una pila alcalina puede perder entre el 60 % y el 75 % de su capacidad útil, reduciendo el haz de luz a un tenue resplandor en pocos minutos. Además, si olvidas el frontal en la mochila durante el verano, las alcalinas tienden a sulfatarse y corroer los contactos metálicos. Sustituirlas por pilas de litio 1.5V (L92 en AAA o L91 en AA) o por NiMH de baja autodescarga para uso frecuente elimina ambos problemas."
+      ],
+      "bullets": [
+        "Usa pilas AAA/AA de litio 1.5V para rutas invernales, alta montaña y repuesto de emergencia.",
+        "Usa pilas NiMH recargables (como Eneloop) para salidas nocturnas semanales con temperaturas suaves.",
+        "Revisa si tu frontal acepta baterías híbridas tipo Petzl Core o Black Diamond BD 1500."
+      ]
+    },
+    {
+      "heading": "Linternas de alta potencia: CR123A frente a 18650 y 21700",
+      "level": 2,
+      "paragraphs": [
+        "Cuando superas los 500 o 1000 lúmenes en una linterna LED de mano o foco de ciclismo de montaña, las pilas AA y AAA dejan de ser eficientes porque no pueden entregar tanta corriente sin calentarse. Aquí entran en escena dos familias distintas: las pilas desechables CR123A de 3V y las celdas recargables de ion-litio 18650 (18 × 65 mm) o 21700 (21 × 70 mm) de 3.7V.",
+        "Muchas linternas tácticas compatibles con una batería 18650 también permiten usar dos pilas CR123A en serie como respaldo de emergencia (3V + 3V = 6V, dentro del rango del controlador). Sin embargo, nunca debes hacer la mezcla inversa ni introducir una batería recargable RCR123A de 3.7V-4.2V si la linterna solo admite 3V nominales, ya que podrías quemar el regulador LED."
+      ],
+      "callout": {
+        "label": "Precaución de Seguridad",
+        "text": "Nunca mezcles en un mismo frontal pilas de distinta química (por ejemplo, una alcalina con una de litio o una NiMH) ni pilas nuevas con usadas; la celda más débil puede sobrecalentarse o sufrir fugas."
+      }
+    },
+    {
+      "heading": "Baterías recargables integradas vs pilas intercambiables en travesías",
+      "level": 2,
+      "paragraphs": [
+        "Los frontales modernos con carga directa por USB-C ofrecen comodidad indiscutible para salidas cortas de un día, pero en travesías de varios días sin acceso a enchufes conviene valorar la versatilidad de las pilas intercambiables. Llevar una batería externa (power bank) añade peso y requiere esperar horas mientras se recarga el frontal.",
+        "La solución más equilibrada entre los montañeros experimentados es elegir un frontal de doble alimentación (dual-fuel): utilizas su batería recargable USB en el día a día para ahorrar dinero, y guardas tres pilas Energizer Ultimate Lithium AAA en el bolsillo interior como reserva infalible por si la noche se alarga más de lo previsto."
+      ]
+    },
+    {
+      "heading": "Cómo calcular la autonomía real de tu linterna LED",
+      "level": 2,
+      "paragraphs": [
+        "Para no quedarte a oscuras en mitad de una senda, recuerda que la autonomía anunciada en la caja suele medirse bajo la norma ANSI FL1 hasta que la luz cae al 10 % de su potencia inicial. En modo máximo (300-600 lúmenes), tres pilas AAA apenas duran entre 1.5 y 3 horas reales antes de bajar de intensidad.",
+        "Regular el frontal a un nivel medio (80-150 lúmenes) multiplica la duración por tres o cuatro veces y resulta suficiente para caminar por terreno técnico. Llevar siempre un juego completo de repuesto y comprobar los polos antes de salir evita imprevistos cuando cae el sol."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué pila llevar en la mochila según tu actividad nocturna",
+    "paragraphs": [
+      "Si practicas senderismo ocasional o acampada en primavera y verano, un juego de pilas recargables NiMH AAA o AA de buena calidad te permitirá salir decenas de veces sin gastar dinero en desechables. Solo recuerda cargarlas el día previo a la ruta para asegurarte de salir con el 100 % de la capacidad disponible.",
+      "Para alpinismo, trail running nocturno o como luz de emergencia en el coche y el hogar, la elección indiscutible son las pilas de litio primario: Energizer Ultimate Lithium L92 (AAA) o L91 (AA) si tu equipo usa formatos clásicos, o Panasonic Photo Power CR123A si llevas una linterna táctica de 3V. Su inmunidad al frío extremo y su caducidad de entre 10 y 20 años garantizan que encenderán a la primera cuando realmente las necesites."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar pilas recargables NiMH de 1.2V en un frontal que pide AAA de 1.5V?",
+      "answer": "Sí, en la gran mayoría de frontales LED modernos funcionan sin problema. Aunque su voltaje nominal sea 1.2V frente a 1.5V, los reguladores electrónicos actuales compensan esa diferencia. Eso sí, en algunos frontales sin regulación, el modo máximo puede dar algo menos de brillo o el indicador de batería mostrarse en ámbar antes de tiempo."
+    },
+    {
+      "question": "¿Cuál es la diferencia entre una pila CR123A y una RCR123A (16340)?",
+      "answer": "Comparten prácticamente el mismo tamaño físico (17 × 34.5 mm), pero tienen distinto voltaje y química. La CR123A es desechable de litio a 3.0V, mientras que la RCR123A o 16340 es recargable de ion-litio a 3.7V (4.2V recién cargada). Usar una RCR123A en una linterna no preparada para 4.2V puede dañar el circuito LED."
+    },
+    {
+      "question": "¿Por qué no se recomiendan pilas alcalinas en linternas caras?",
+      "answer": "Porque las pilas alcalinas tienen mayor probabilidad de sulfatarse y derramar hidróxido de potasio corrosivo cuando se descargan por completo o permanecen meses dentro de la linterna. Ese líquido destruye los muelles y la placa electrónica, inutilizando el equipo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pilas-alcalinas-calidad-precio-amazon",
+    "energizer-ultimate-lithium-aa-l91-analisis",
+    "duracell-optimum-aa-aaa-analisis-opiniones",
+    "mejores-pilas-recargables-aa-aaa"
+  ]
+}

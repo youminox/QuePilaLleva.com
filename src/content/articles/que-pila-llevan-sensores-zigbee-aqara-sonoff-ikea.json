@@ -1,0 +1,228 @@
+{
+  "id": 125,
+  "slug": "que-pila-llevan-sensores-zigbee-aqara-sonoff-ikea",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pilas-llaves-mandos-hogar",
+  "title": "Qué Pila Llevan los Sensores Zigbee Aqara, Sonoff e IKEA",
+  "metaDescription": "Tabla verificada por modelo de sensores de puerta, temperatura, fugas y movimiento Zigbee: CR1632, CR2032, CR2450 y AAA.",
+  "primaryKeyword": "que pila llevan sensores zigbee aqara sonoff",
+  "secondaryKeywords": [
+    "equivalencia que pila llevan sensores zigbee aqara sonoff",
+    "pilas llaves mandos hogar guia",
+    "Panasonic CR2450",
+    "Panasonic CR1632"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a que pila llevan sensores zigbee aqara sonoff con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Panasonic CR2450",
+    "Panasonic CR1632",
+    "Panasonic CR2032"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Litio 3V (CR) / NiMH 1.2V o Alcalina 1.5V (AAA)",
+    "nominalVoltage": "3.0V (botón) / 1.2V–1.5V (AAA)",
+    "dimensionsMm": "16.0 × 3.2 mm (CR1632), 20.0 × 3.2 mm (CR2032), 24.5 × 5.0 mm (CR2450)",
+    "equivalentCodes": "CR1632 / DL1632 | CR2032 / DL2032 | CR2450 / DL2450 | LR03 / HR03",
+    "keyAlert": "No uses pilas recubiertas con sabor amargo (Bitrex) en sensores Aqara o Sonoff: la película aislante impide el contacto y provoca desconexiones Zigbee."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-17",
+  "publishedAt": "2027-02-17",
+  "updatedAt": "2027-02-17",
+  "readTime": "8 min de lectura",
+  "wordCount": 1518,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La mayoría de los sensores Zigbee de Aqara llevan pilas de litio de 3V: CR1632 en los sensores de puerta y ventana (MCCGQ11LM), CR2032 en los de temperatura, humedad y fugas de agua, y CR2450 en el sensor de movimiento (RTCGQ11LM) o el de puerta P2. Por su parte, Sonoff suele alternar entre CR2032 y CR2450 en su gama SNZB, mientras que IKEA Tradfri/Vallhorn/Parasoll apuesta por pilas AAA recargables LADDA (NiMH) o CR2032 en modelos antiguos.",
+  "comparisonTable": {
+    "caption": "Guía verificada de pilas por marca y modelo de sensor Zigbee",
+    "headers": [
+      "Marca y Modelo",
+      "Tipo de Sensor",
+      "Pila Exacta",
+      "Voltaje y Química",
+      "Autonomía Real"
+    ],
+    "rows": [
+      [
+        "Aqara Door & Window (MCCGQ11LM)",
+        "Apertura puerta/ventana",
+        "1× CR1632",
+        "3.0V Litio",
+        "18 – 24 meses"
+      ],
+      [
+        "Aqara Temperature & Humidity (WSDCGQ11LM)",
+        "Temperatura y humedad",
+        "1× CR2032",
+        "3.0V Litio",
+        "16 – 22 meses"
+      ],
+      [
+        "Aqara Motion Sensor (RTCGQ11LM / P1)",
+        "Movimiento PIR",
+        "1× CR2450 (2× en P1)",
+        "3.0V Litio",
+        "24 – 60 meses"
+      ],
+      [
+        "Aqara Water Leak Sensor (SJCGQ11LM)",
+        "Fugas de agua",
+        "1× CR2032",
+        "3.0V Litio",
+        "24 meses"
+      ],
+      [
+        "Sonoff SNZB-02 / SNZB-03 / SNZB-04",
+        "Temp., movimiento y puerta",
+        "1× CR2450 / CR2032 (SNZB-04)",
+        "3.0V Litio",
+        "10 – 18 meses"
+      ],
+      [
+        "Sonoff SNZB-02D / SNZB-04P / SNZB-03P",
+        "Nuevas versiones con pantalla/Thread",
+        "1× CR2450 / CR2477",
+        "3.0V Litio",
+        "12 – 24 meses"
+      ],
+      [
+        "IKEA Parasoll / Vallhorn / Badring",
+        "Puerta, movimiento y fugas",
+        "1× o 2× AAA (HR03/LR03)",
+        "1.2V NiMH o 1.5V Alcalina",
+        "12 – 18 meses"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Panasonic CR2450 Litio 3V (Blíster 4 o 5 unidades)",
+      "badge": "Estándar Domótica",
+      "bestFor": "Sensores de movimiento Aqara RTCGQ11LM/P1, Sonoff SNZB-02/03 y botones Zigbee",
+      "chemistry": "Dióxido de manganeso-litio (Li-MnO2)",
+      "voltage": "3.0V",
+      "capacityOrLife": "620 mAh / hasta 10 años en almacenamiento",
+      "priceRange": "7 € – 12 € / $8 – $13",
+      "keySpecs": [
+        "Formato 24.5 × 5.0 mm de alta capacidad",
+        "Baja autodescarga (<1% anual)",
+        "Curva de descarga plana para radio Zigbee",
+        "Sin recubrimiento amargo aislante en blíster estándar"
+      ],
+      "pros": [
+        "Sostiene picos de transmisión RF de 15–25 mA sin caída brusca de voltaje",
+        "Excelente estanqueidad frente a humedad en baños y cocinas",
+        "Duración real superior a 18 meses en sensores PIR activos"
+      ],
+      "cons": [
+        "Más gruesa que la CR2032, no intercambiable físicamente",
+        "Conviene revisar la fecha de caducidad al comprar lotes grandes"
+      ],
+      "analysis": "La Panasonic CR2450 es la referencia más fiable para sensores Zigbee de alto consumo como los detectores de movimiento Aqara y Sonoff. Gracias a sus 620 mAh reales y su baja resistencia interna, evita los falsos reportes de batería al 0% en Home Assistant o Zigbee2MQTT cuando hace frío en la vivienda.",
+      "queryES": "Panasonic CR2450 pila boton litio 3V",
+      "queryUS": "Panasonic CR2450 3V lithium coin battery"
+    },
+    {
+      "name": "Panasonic CR1632 Litio 3V (Blíster 5 unidades)",
+      "badge": "Imprescindible Aqara Puerta",
+      "bestFor": "Sensores magnéticos de puerta y ventana Aqara MCCGQ11LM y mini interruptores",
+      "chemistry": "Dióxido de manganeso-litio (Li-MnO2)",
+      "voltage": "3.0V",
+      "capacityOrLife": "140 mAh / hasta 10 años en almacenamiento",
+      "priceRange": "6 € – 10 € / $7 – $11",
+      "keySpecs": [
+        "Formato compacto 16.0 × 3.2 mm",
+        "Voltaje nominal estable de 3.0V",
+        "Rango térmico operativo de -20 °C a +70 °C",
+        "Compatible con Aqara Door & Window Sensor"
+      ],
+      "pros": [
+        "Encaja con precisión milimétrica en el compartimento estrecho de Aqara",
+        "Mantiene el enlace Zigbee estable incluso en marcos de ventanas fríos",
+        "Larga vida útil en reposo antes de instalar"
+      ],
+      "cons": [
+        "Capacidad limitada (140 mAh) si la puerta se abre decenas de veces al día",
+        "Fácil de confundir visualmente con la CR1620 (más delgada)"
+      ],
+      "analysis": "El sensor de puerta más popular de Aqara utiliza exclusivamente la CR1632. Aunque su tamaño reducido limita la capacidad a unos 140 mAh, la electrónica de muy bajo consumo del chip Zigbee permite superar el año y medio de uso doméstico con celdas Panasonic frescas.",
+      "queryES": "Panasonic CR1632 pila boton litio 3V",
+      "queryUS": "Panasonic CR1632 3V lithium coin battery"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué los sensores Zigbee reportan batería errónea en Home Assistant",
+      "level": 2,
+      "paragraphs": [
+        "Quienes integran sensores Aqara o Sonoff en Home Assistant mediante Zigbee2MQTT o ZHA suelen notar un comportamiento desconcertante: una pila recién puesta marca 100%, baja al 87% en una semana y luego permanece meses estancada antes de desconectarse de golpe. Esto no es un defecto de la pila, sino una característica física de la química de litio y dióxido de manganeso (Li-MnO2).",
+        "Las pilas de botón CR1632, CR2032 y CR2450 mantienen una curva de descarga extremadamente plana entre 3.0V y 2.85V durante casi el 85% de su vida útil. Cuando el voltaje desciende por debajo de 2.75V en reposo, durante los picos de transmisión de radio Zigbee cae momentáneamente por debajo de 2.4V, provocando que el microcontrolador se reinicie o pierda paquetes de red antes de que el porcentaje indique cero."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "En Zigbee2MQTT conviene vigilar el parámetro 'voltage' (en mV) además del porcentaje. Si un sensor Aqara o Sonoff baja de 2800 mV de forma sostenida, prepara el recambio."
+      }
+    },
+    {
+      "heading": "El problema oculto del recubrimiento amargo (Bitrex) en pilas de botón",
+      "level": 2,
+      "paragraphs": [
+        "Para prevenir la ingestión accidental infantil, muchas marcas comerciales como Duracell o Energizer añaden una capa transparente de benzoato de denatonio en el perímetro o la cara negativa de sus pilas CR2032 y CR2450. Aunque la intención de seguridad es excelente, esa película plástica microscópica actúa como aislante eléctrico en los contactos laterales de presión que utilizan Aqara y Sonoff.",
+        "El resultado típico tras instalar una pila con recubrimiento amargo en un sensor de temperatura Aqara o en un SNZB-02 de Sonoff es que el LED azul parpadea débilmente o el dispositivo desaparece de la malla Zigbee a las pocas horas. Si compras pilas con esta protección, limpia suavemente la cara plana de contacto con un poco de alcohol isopropílico o elige modelos industriales sin recubrimiento como Panasonic, Murata o Renata."
+      ],
+      "bullets": [
+        "Aqara MCCGQ11LM (puerta): usa pestañas metálicas laterales muy sensibles a residuos.",
+        "Sonoff SNZB-02 y SNZB-03: su soporte circular de plástico exige contacto firme en el polo negativo inferior.",
+        "IKEA Parasoll y Vallhorn: al emplear pilas AAA estándar, evitan este problema por completo."
+      ]
+    },
+    {
+      "heading": "Diferencias clave entre Aqara, Sonoff e IKEA en alimentación",
+      "level": 2,
+      "paragraphs": [
+        "Cada fabricante ha tomado decisiones de diseño distintas entre miniaturización y autonomía. Aqara prioriza el tamaño diminuto: su sensor de puerta usa CR1632 (16 mm) para pasar desapercibido en el marco, mientras que el nuevo Aqara P2 (Thread/Matter) salta a la CR2450 por el mayor consumo del protocolo. En sensores de movimiento, el Aqara P1 monta dos pilas CR2450 en paralelo para alcanzar hasta cinco años teóricos.",
+        "Sonoff, con la serie SNZB, ha estandarizado casi todo su catálogo en CR2450 (y CR2477 en modelos recientes como el SNZB-02P o SNZB-03P) para abaratar costes y mejorar la reserva energética frente a la CR2032. IKEA, en cambio, dio un giro total en su nueva generación (Parasoll, Vallhorn, Badring): abandonó las pilas de botón CR2032 de la antigua gama Tradfri para usar pilas AAA recargables NiMH (1.2V) como sus propias LADDA o Panasonic Eneloop, facilitando el mantenimiento sin generar tantos residuos."
+      ]
+    },
+    {
+      "heading": "Cómo cambiar la pila sin perder el emparejamiento Zigbee",
+      "level": 2,
+      "paragraphs": [
+        "Al sustituir la pila de un sensor Zigbee ya vinculado a tu coordinador o hub, no es necesario volver a emparejarlo desde cero si realizas el cambio con orden. Abre la tapa trasera con una púa de plástico o destornillador plano fino para no marcar la carcasa, especialmente en los sensores de fugas de agua de Aqara cuya base se desenrosca girando en sentido antihorario.",
+        "Antes de insertar la celda nueva, espera unos diez segundos para que los condensadores internos se descarguen por completo. Coloca la pila nueva respetando la polaridad (+ hacia arriba en la mayoría de soportes Aqara y Sonoff) y pulsa brevemente una sola vez el botón de enlace (sin mantenerlo presionado 5 segundos, ya que eso borraría el emparejamiento) para forzar el envío inmediato del nuevo estado de batería al coordinador."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios para elegir pilas de repuesto para tu red domótica",
+    "paragraphs": [
+      "Cuando mantienes entre diez y treinta sensores repartidos por casa, comprar pilas genéricas de bazar termina saliendo caro en tiempo y estabilidad de red. Las celdas alcalinas baratas etiquetadas erróneamente o las de litio sin marca suelen entregar menos de la mitad de miliamperios hora nominales y sufren caídas de tensión en invierno, generando falsos avisos de puerta abierta o sensores offline en tu automatización.",
+      "La estrategia más equilibrada es tener un pequeño blíster de Panasonic o Murata en formatos CR2450, CR2032 y CR1632 guardados en un lugar fresco y seco. Para sensores IKEA modernos de formato AAA, utiliza pilas NiMH de baja autodescarga (como Eneloop Lite o IKEA LADDA 750 mAh), ya que la electrónica de estos dispositivos está calibrada específicamente para el rango de 1.2V sin dar alertas falsas de batería baja."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner una pila CR2032 en un sensor Aqara que lleva CR2450?",
+      "answer": "No es recomendable ni encaja de forma segura. Aunque ambas entregan 3.0V, la CR2032 mide 20 mm de diámetro y 3.2 mm de grosor, mientras que la CR2450 mide 24.5 mm de diámetro y 5.0 mm de grosor. Al quedar suelta en el zócalo, perderá contacto ante cualquier vibración de la puerta o pared."
+    },
+    {
+      "question": "¿Funcionan las pilas recargables LIR2032 o LIR2450 de 3.6V en sensores Zigbee?",
+      "answer": "No debes usarlas salvo que el fabricante lo indique expresamente. Una celda recargable LIR2032 alcanza 4.2V recién cargada, superando el voltaje máximo absoluto (normalmente 3.6V) de muchos transceptores Zigbee de bajo consumo, lo que puede dañar el chip o disparar el consumo en reposo."
+    },
+    {
+      "question": "¿Qué pila lleva el sensor de puerta Aqara frente al nuevo Aqara P2?",
+      "answer": "El sensor Zigbee clásico Aqara Door and Window (MCCGQ11LM) utiliza una pila CR1632 de 3V. En cambio, el nuevo modelo Aqara P2 con conectividad Matter sobre Thread utiliza una pila CR123A o CR2450 según la revisión comercial (CR123A de 3V en la versión P2 Door & Window estándar) debido al mayor consumo de radio."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pilas-llaves-coche-mandos-domotica",
+    "que-pila-lleva-llave-volkswagen-seat-skoda-audi",
+    "que-pila-lleva-mando-garaje-segun-marca",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

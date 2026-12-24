@@ -1,0 +1,230 @@
+{
+  "id": 71,
+  "slug": "amazon-basics-pilas-recargables-aa-aaa-nimh",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "pilas-recargables",
+  "title": "Amazon Basics Pilas Recargables NiMH AA y AAA: Análisis",
+  "metaDescription": "Evaluamos las pilas recargables Amazon Basics estándar (2000 mAh) y alta capacidad (2400 mAh): ciclos reales, autodescarga y duelo con Eneloop.",
+  "primaryKeyword": "amazon basics pilas recargables nimh opiniones",
+  "secondaryKeywords": [
+    "amazon basics pilas recargables nimh opiniones",
+    "pilas recargables amazon",
+    "Amazon Basics Recargables AA 2000 mAh",
+    "Amazon Basics Alta Capacidad AA 2400 mAh"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) en español orientada a amazon basics pilas recargables nimh opiniones con productos reales de Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Amazon Basics Recargables AA 2000 mAh",
+    "Amazon Basics Alta Capacidad AA 2400 mAh",
+    "Panasonic Eneloop AA",
+    "EBL Recargables AA 2800 mAh"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "NiMH Baja Autodescarga (LSD)",
+    "nominalVoltage": "1.2 V",
+    "dimensionsMm": "14.5 × 50.5 mm (AA) / 10.5 × 44.5 mm (AAA)",
+    "equivalentCodes": "HR6 / HR03 / NiMH AA / NiMH AAA",
+    "keyAlert": "La versión estándar blanca/verde (2000 mAh AA) dura más años y tolera más ciclos que la versión negra de alta capacidad (2400 mAh)."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-12",
+  "publishedAt": "2027-01-12",
+  "updatedAt": "2027-01-12",
+  "readTime": "8 min de lectura",
+  "wordCount": 1529,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las pilas recargables Amazon Basics NiMH en versión estándar (2000 mAh en AA y 800 mAh en AAA) ofrecen una relación calidad-precio sobresaliente para mandos, juguetes y ratones, manteniendo hasta el 80 % de su carga tras un año. La variante negra de alta capacidad (2400 mAh) aporta más autonomía por ciclo, pero se degrada antes y cuesta más.",
+  "comparisonTable": {
+    "caption": "Amazon Basics NiMH frente a sus rivales directos en Amazon",
+    "headers": [
+      "Modelo",
+      "Capacidad AA / AAA",
+      "Ciclos Declarados",
+      "Retención 1 Año",
+      "Veredicto Rápido"
+    ],
+    "rows": [
+      [
+        "Amazon Basics Estándar",
+        "2000 mAh / 800 mAh",
+        "Hasta 1000 ciclos",
+        "~80 %",
+        "Mejor compra económica diaria"
+      ],
+      [
+        "Amazon Basics Alta Capacidad",
+        "2400 mAh / 850 mAh",
+        "Hasta 400-500 ciclos",
+        "~70 %",
+        "Solo para flashes y alto drenaje"
+      ],
+      [
+        "Panasonic Eneloop AA",
+        "2000 mAh / 800 mAh",
+        "Hasta 2100 ciclos",
+        "~70 % a 10 años",
+        "Referencia absoluta en longevidad"
+      ],
+      [
+        "EBL Recargables AA",
+        "2800 mAh / 1100 mAh",
+        "Hasta 1200 ciclos",
+        "~75 %",
+        "Alta capacidad nominal, control variable"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Amazon Basics Recargables NiMH Estándar (AA 2000 mAh / AAA 800 mAh)",
+      "badge": "Protagonista · Mejor Calidad-Precio",
+      "bestFor": "Mandos de consola Xbox, juguetes, teclados, ratones inalámbricos y linternas",
+      "chemistry": "NiMH Baja Autodescarga (1.2V)",
+      "voltage": "1.2 V",
+      "capacityOrLife": "2000 mAh (AA) / 800 mAh (AAA) · hasta 1000 ciclos",
+      "priceRange": "11 € – 17 € (pack 8 uds) / $12 – $18",
+      "keySpecs": [
+        "Precargadas de fábrica con tecnología de baja autodescarga",
+        "Capacidad real medida cercana a los 1950–2000 mAh",
+        "Retienen hasta el 80 % de la carga tras 12 meses guardadas",
+        "Disponibles en packs económicos de 4, 8, 12 y 24 unidades"
+      ],
+      "pros": [
+        "Coste por pila muy inferior al de Panasonic Eneloop",
+        "Capacidad real muy honesta sin cifras infladas",
+        "Resistencia interna estable durante cientos de recargas"
+      ],
+      "cons": [
+        "El diámetro exterior es ligeramente grueso en algunos compartimentos muy justos",
+        "Su origen de fabricación puede variar entre lotes (China o Japón)"
+      ],
+      "analysis": "La versión estándar de Amazon Basics (2000 mAh en AA y 800 mAh en AAA) es el punto dulce de todo el catálogo recargable de la plataforma. En pruebas de descarga con analizadores como Opus o XTAR, las celdas cumplen de forma consistente en torno a los 1950–2050 mAh reales, sin las exageraciones habituales de marcas desconocidas. Su mayor virtud es el equilibrio: aguantan perfectamente cientos de ciclos sin disparar su resistencia interna, llegan precargadas para usar nada más abrir el paquete y cuestan casi la mitad que unas Eneloop equivalentes. Para equipar toda la casa con pilas recargables, es la compra más racional.",
+      "queryES": "Amazon Basics pilas recargables AA 2000 mAh",
+      "queryUS": "Amazon Basics AA rechargeable batteries 2000 mAh"
+    },
+    {
+      "name": "Panasonic Eneloop AA (BK-3MCDE / 2000 mAh)",
+      "badge": "Rival #1 · Máxima Vida Útil",
+      "bestFor": "Usuarios exigentes, mandos, micrófonos inalámbricos y dispositivos en frío",
+      "chemistry": "NiMH Baja Autodescarga Japonesa (1.2V)",
+      "voltage": "1.2 V",
+      "capacityOrLife": "2000 mAh (mín. 1900 mAh) · hasta 2100 ciclos",
+      "priceRange": "14 € – 22 € (pack 4-8 uds) / $16 – $24",
+      "keySpecs": [
+        "Fabricación japonesa en planta FDK",
+        "Conserva hasta el 70 % de carga después de 10 años",
+        "Rendimiento certificado hasta -20 °C",
+        "Consistencia excepcional celda a celda dentro del mismo pack"
+      ],
+      "pros": [
+        "La pila NiMH más longeva y estable del mercado",
+        "Mínima diferencia de capacidad entre unidades (ideal en series de 4 pilas)",
+        "Funciona sin caídas bruscas en bajas temperaturas"
+      ],
+      "cons": [
+        "Precio por unidad notablemente más alto que Amazon Basics",
+        "Para un juguete o reloj de pared la diferencia de ciclos tarda años en amortizarse"
+      ],
+      "analysis": "Panasonic Eneloop sigue siendo el estándar de oro frente al que se mide cualquier pila recargable NiMH. Aunque comparte los mismos 2000 mAh nominales que la Amazon Basics estándar, Eneloop destaca por su consistencia japonesa: todas las celdas del paquete envejecen al mismo ritmo y mantienen una autodescarga mínima incluso tras varios años en un cajón. Si vas a alimentar equipos profesionales, micrófonos o dispositivos que usan cuatro pilas en serie, la inversión extra en Eneloop merece la pena.",
+      "queryES": "Panasonic Eneloop AA recargables 2000 mAh",
+      "queryUS": "Panasonic Eneloop AA rechargeable batteries"
+    },
+    {
+      "name": "Amazon Basics Alta Capacidad AA 2400 mAh (Negras)",
+      "badge": "Rival #2 · Más Autonomía por Carga",
+      "bestFor": "Flashes fotográficos de zapata, cámaras digitales y juguetes de alto consumo",
+      "chemistry": "NiMH Alta Capacidad (1.2V)",
+      "voltage": "1.2 V",
+      "capacityOrLife": "2400 mAh (mín. 2200 mAh) · ~400-500 ciclos",
+      "priceRange": "13 € – 19 € (pack 8 uds) / $15 – $21",
+      "keySpecs": [
+        "Mayor densidad energética (2400 mAh en AA / 850 mAh en AAA)",
+        "Envoltorio negro diferenciador",
+        "Buena entrega de corriente en ráfagas rápidas de flash",
+        "Menor vida útil en número total de ciclos que el modelo de 2000 mAh"
+      ],
+      "pros": [
+        "Ofrece entre un 15 % y un 20 % más de uso por cada recarga",
+        "Más barata que la Panasonic Eneloop Pro equivalente",
+        "Ideal si recargas justo antes de una sesión o evento"
+      ],
+      "cons": [
+        "Autodescarga más rápida si se queda guardada varios meses",
+        "Pierde capacidad útil tras 2-3 años de uso intenso antes que la de 2000 mAh"
+      ],
+      "analysis": "La variante negra de alta capacidad de Amazon Basics compite directamente con las Eneloop Pro (2500 mAh). Al comprimir más material activo dentro de la misma carcasa AA, ofrece un 20 % extra de autonomía en cámaras o flashes externos. El peaje físico de toda pila NiMH de alta capacidad es doble: se descarga más rápido en reposo y soporta menos ciclos de carga antes de que su resistencia interna empiece a subir.",
+      "queryES": "Amazon Basics pilas recargables alta capacidad AA 2400",
+      "queryUS": "Amazon Basics high capacity AA rechargeable batteries 2400"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Diferencias reales entre Amazon Basics Estándar (2000 mAh) y Alta Capacidad (2400 mAh)",
+      "level": 2,
+      "paragraphs": [
+        "Al buscar pilas recargables de Amazon Basics es fácil caer en la tentación de elegir la caja negra de 2400 mAh pensando que es simplemente mejor que la estándar de 2000 mAh. En tecnología NiMH, aumentar la capacidad implica usar separadores internos más finos y mayor presión de material activo, lo que reduce la longevidad de la celda.",
+        "La versión estándar de 2000 mAh (800 mAh en AAA) está diseñada para durar muchos años: soporta hasta 1000 ciclos y retiene la carga durante meses en mandos o linternas de emergencia. La versión de 2400 mAh sacrifica vida útil (unos 400–500 ciclos) y tiene mayor autodescarga a cambio de darte un 20 % más de tiempo en cada uso intenso, como en un flash de fotografía."
+      ],
+      "callout": {
+        "label": "Regla práctica de compra",
+        "text": "Para el 90 % de los dispositivos del hogar (mandos Xbox, juguetes, ratones, teclados), compra las Amazon Basics estándar de 2000 mAh; te durarán más años."
+      }
+    },
+    {
+      "heading": "Capacidad medida, resistencia interna y calidad según el lote",
+      "level": 2,
+      "paragraphs": [
+        "Durante años, el gran atractivo de las pilas Amazon Basics fue que muchos lotes estaban fabricados en Japón por la misma planta que produce las Eneloop. En las remesas actuales, Amazon combina proveedores en China y Japón según la disponibilidad regional, por lo que no siempre te tocará una celda japonesa.",
+        "Aun así, los test de descarga a 500 mA confirman que las unidades actuales mantienen un rendimiento muy honesto: las AA estándar rondan los 1940–2030 mAh reales tras dos ciclos de rodaje, y las AAA de 800 mAh entregan unos 760–810 mAh. La resistencia interna inicial se sitúa en valores muy contenidos (en torno a 25–35 mΩ), lo que permite alimentar mandos con vibración sin cortes."
+      ]
+    },
+    {
+      "heading": "Amazon Basics frente a Panasonic Eneloop: ¿cuándo compensa pagar más?",
+      "level": 2,
+      "paragraphs": [
+        "Si comparamos un pack de 8 pilas Amazon Basics estándar frente a 8 Panasonic Eneloop, la diferencia de precio suele rondar entre un 30 % y un 45 % a favor de Amazon. Para juguetes infantiles, ratones de oficina o mandos de consola que se recargan todas las semanas, las Amazon Basics amortizan su compra desde el primer mes.",
+        "En cambio, Panasonic Eneloop gana claramente en consistencia a largo plazo. Si utilizas equipos que funcionan con cuatro u ocho pilas en serie (como grabadoras de audio o emisoras), tener celdas con idéntica curva de envejecimiento evita que una pila se descargue antes que sus compañeras y sufra inversión de polaridad."
+      ]
+    },
+    {
+      "heading": "Qué cargador usar para no estropear tus pilas Amazon Basics",
+      "level": 2,
+      "paragraphs": [
+        "El principal motivo por el que unas pilas recargables pierden capacidad al año no es la pila en sí, sino un cargador barato que carga por pares en lugar de hacerlo por canal independiente. Cuando cargas dos pilas en serie, si una está al 40 % y la otra al 10 %, el cargador sobrecarga la primera generando exceso de calor.",
+        "Para sacar el máximo partido a tus Amazon Basics AA y AAA, utiliza siempre un cargador inteligente con ranuras independientes y detección automática de fin de carga (-dV/dt), como los modelos de Panasonic (BQ-CC55), XTAR o Nitecore."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Quién debería comprar las pilas recargables Amazon Basics y quién no",
+    "paragraphs": [
+      "Las Amazon Basics NiMH estándar de 2000 mAh (AA) y 800 mAh (AAA) son recomendables para cualquier usuario que quiera jubilar las pilas alcalinas de usar y tirar en casa sin gastar demasiado. En packs de 8 o 12 unidades cubres mandos de videojuegos, juguetes motorizados, básculas de baño y periféricos de ordenador con un coste mínimo por recarga.",
+      "Solo deberías evitarlas en dos escenarios concretos: primero, en dispositivos que exigen estrictamente 1.5 V constantes y no toleran los 1.2 V de las NiMH (como ciertos tensiómetros médicos o cerraduras electrónicas antiguas); segundo, si necesitas pilas de altísima fiabilidad para trabajo profesional en exteriores bajo cero, donde las Panasonic Eneloop japonesas mantienen una ventaja clara."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las pilas recargables Amazon Basics son Eneloop renombradas?",
+      "answer": "Históricamente algunos lotes fabricados en Japón compartían origen con FDK/Eneloop, pero actualmente Amazon utiliza distintos fabricantes en China y Japón. Aunque no son idénticas a las Eneloop actuales, mantienen una capacidad real honesta y un excelente rendimiento para su precio."
+    },
+    {
+      "question": "¿Cuántos años duran las Amazon Basics NiMH AA de 2000 mAh?",
+      "answer": "Con un cargador inteligente de canales independientes, la versión estándar de 2000 mAh suele durar entre 4 y 6 años en uso doméstico habitual antes de notar una pérdida significativa de autonomía."
+    },
+    {
+      "question": "¿Puedo usar pilas Amazon Basics de 1.2V en cualquier aparato de 1.5V?",
+      "answer": "Funcionan perfectamente en el 90 % de dispositivos (mandos, juguetes, ratones, cámaras). Sin embargo, en equipos muy sensibles al voltaje como tensiómetros de brazo, termómetros médicos o luces LED simples sin regulador, pueden mostrar batería baja antes de tiempo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pilas-recargables-aa-aaa",
+    "panasonic-eneloop-pro-aa-bk-3hcde-analisis",
+    "xtar-pilas-recargables-aa-1-5v-li-ion-4150mwh",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

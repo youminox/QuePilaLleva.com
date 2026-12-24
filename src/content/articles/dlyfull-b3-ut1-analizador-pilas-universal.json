@@ -1,0 +1,270 @@
+{
+  "id": 149,
+  "slug": "dlyfull-b3-ut1-analizador-pilas-universal",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "comprobadores-organizadores",
+  "title": "Dlyfull B3 Universal Battery Tester: Análisis y Mejoras",
+  "metaDescription": "Review del comprobador digital avanzado Dlyfull B3 frente al Dlyfull B2: soporte para litio CR123A, 18650, pilas botón y lectura de voltaje exacto.",
+  "primaryKeyword": "dlyfull b3 comprobador pilas analisis",
+  "secondaryKeywords": [
+    "dlyfull b3 comprobador pilas analisis",
+    "comprobadores organizadores amazon",
+    "Dlyfull B3 Universal Tester",
+    "Dlyfull B2 Tester"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) en español orientada a dlyfull b3 comprobador pilas analisis con productos reales de Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Dlyfull B3 Universal Tester",
+    "Dlyfull B2 Tester",
+    "BT-168D Comprobador",
+    "ZTS Mini-MBT"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Multi-química (Alcalina, NiMH, Litio 3V/3.7V, Óxido de Plata)",
+    "nominalVoltage": "1.2V / 1.5V / 3.0V / 3.6V–3.7V / 9V",
+    "dimensionsMm": "148 × 92 × 31 mm (cuerpo del analizador)",
+    "equivalentCodes": "AA, AAA, C, D, 9V, CR123A, 18650, 21700, CR2032, LR44",
+    "keyAlert": "No intentes medir baterías de 12V tipo A23 ni paquetes multi-celda en serie; el Dlyfull B3 está calibrado para celdas individuales hasta 9V."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-06",
+  "publishedAt": "2027-03-06",
+  "updatedAt": "2027-03-06",
+  "readTime": "10 min de lectura",
+  "wordCount": 2058,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Dlyfull B3 Universal Battery Tester representa un salto funcional frente al Dlyfull B2 al incorporar una mordaza lateral regulable y contactos dedicados para celdas de litio cilíndricas (CR123A, 18650, 14500, 21700) y pilas botón de 3V sin necesidad de adaptadores externos. Mide voltaje real con precisión de dos decimales bajo una ligera carga resistiva y clasifica el estado en Bueno, Bajo o Reemplazar.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Dlyfull B3 frente a sus rivales directos en Amazon",
+    "headers": [
+      "Modelo",
+      "Formatos compatibles",
+      "Químicas soportadas",
+      "Lectura en pantalla",
+      "Alimentación del tester"
+    ],
+    "rows": [
+      [
+        "Dlyfull B3 Universal Tester",
+        "AA, AAA, C, D, 9V, botón 1.5V/3V, CR123A, 18650, 21700",
+        "Alcalina, NiMH, Litio 3V, Li-ion 3.7V",
+        "LCD retroiluminado (voltaje + 18 barras)",
+        "1 × pila AAA (incluida)"
+      ],
+      [
+        "Dlyfull B2 Tester",
+        "AA, AAA, C, D, 9V, botón 1.5V/3V (CR2032, LR44)",
+        "Alcalina, NiMH, Litio 3V",
+        "LCD monocromo (voltaje + barras)",
+        "1 × pila AAA (incluida)"
+      ],
+      [
+        "BT-168D Digital",
+        "AA, AAA, C, D, 9V, botón 1.5V",
+        "Alcalina y NiMH básica",
+        "LCD 3 dígitos (solo voltaje)",
+        "Sin pila (consume de la celda medida)"
+      ],
+      [
+        "ZTS Mini-MBT",
+        "AA, AAA, C, D, 9V, botón 1.5V/3V, CR123A",
+        "Alcalina, NiMH, Litio 3V, Óxido Plata",
+        "Escala LED por porcentaje de carga",
+        "4 × pilas AA internas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Dlyfull B3 Universal Battery Tester",
+      "badge": "Modelo Analizado",
+      "bestFor": "Hogares y técnicos con mezcla de pilas domésticas, CR2032 y litio 18650/CR123A",
+      "chemistry": "Multi-química (1.2V – 9.0V)",
+      "voltage": "1.2V / 1.5V / 3.0V / 3.7V / 9V",
+      "capacityOrLife": "Lectura instantánea bajo carga ligera",
+      "priceRange": "18 € – 24 € / $19 – $26",
+      "keySpecs": [
+        "Pantalla LCD de alto contraste con lectura de 0.01V",
+        "Carril deslizante compatible con celdas 18650 y 21700",
+        "Ranura independiente para pilas botón de 1.5V y 3V",
+        "Alimentación propia mediante 1 pila AAA para no drenar celdas débiles"
+      ],
+      "pros": [
+        "Unifica pilas domésticas convencionales y celdas de litio cilíndricas en un solo chasis",
+        "No consume energía de la pila medida, evitando lecturas falsas en pilas botón CR2032",
+        "Muestra voltaje exacto y barras de estado adaptadas al voltaje nominal detectado"
+      ],
+      "cons": [
+        "No realiza pruebas de alta carga pulsada ni mide resistencia interna en miliohmios",
+        "El tamaño del cuerpo es ligeramente más voluminoso que el del Dlyfull B2"
+      ],
+      "analysis": "El Dlyfull B3 resuelve la principal carencia que arrastraban los comprobadores domésticos de gama media: la incapacidad de sujetar celdas de litio cilíndricas como las CR123A de cámaras de seguridad o las 18650 y 21700 de linternas LED. Su diseño mantiene la estética sobria en plástico ABS antideslizante de la serie B2, pero reorganiza el compartimento deslizante para extender su apertura hasta los 75 mm. Al insertar una pila, el microcontrolador detecta automáticamente el rango de tensión nominal (1.2V, 1.5V, 3.0V, 3.7V o 9V) y aplica una resistencia de carga calibrada durante la lectura. Esto impide que una pila alcalina agotada marque 1.48V en vacío y engañe al usuario. La pantalla LCD indica tanto la cifra exacta en voltios como una barra segmentada en tres zonas (Poor, Weak, Good) que se adapta a cada química.",
+      "queryES": "Dlyfull B3 comprobador pilas universal",
+      "queryUS": "Dlyfull B3 universal battery tester"
+    },
+    {
+      "name": "Dlyfull B2 Digital Battery Tester",
+      "badge": "Alternativa Compacta",
+      "bestFor": "Uso doméstico estándar sin baterías 18650 ni linternas de litio",
+      "chemistry": "Alcalina, NiMH, Litio botón 3V",
+      "voltage": "1.2V / 1.5V / 3.0V / 9V",
+      "capacityOrLife": "Lectura en menos de 2 segundos",
+      "priceRange": "13 € – 17 € / $14 – $18",
+      "keySpecs": [
+        "Compatible con AA, AAA, C, D, 9V y pilas botón CR2032/LR44",
+        "Mordaza lateral con resorte suave para pilas cilíndricas",
+        "Display LCD compacto con indicador de barras de estado",
+        "Funciona con 1 pila AAA incluida en la caja"
+      ],
+      "pros": [
+        "Más ligero y fácil de guardar dentro de un cajón u organizador de pilas",
+        "Precio más contenido si solo utilizas pilas domésticas y mandos a distancia",
+        "Contactos laterales para 9V muy firmes y cómodos"
+      ],
+      "cons": [
+        "No admite celdas 18650, 21700 ni CR123A con precisión de ajuste",
+        "Sin retroiluminación en la pantalla LCD"
+      ],
+      "analysis": "El Dlyfull B2 sigue siendo uno de los comprobadores más vendidos en Amazon porque cubre el 90 % de las necesidades de una vivienda habitual a un precio muy ajustado. Comparte con el B3 la ventaja fundamental de llevar su propia pila AAA de alimentación, lo que marca una diferencia enorme frente a los modelos pasivos baratos cuando se comprueban pilas de botón CR2032 de llaves de coche o básculas digitales. Su brazo deslizante se adapta con fluidez desde una pila AAA hasta una pila D de linterna grande, pero su recorrido y electrónica no están pensados para baterías Li-ion de 3.7V ni para las populares CR123A de 3V. Si en tu casa no hay linternas tácticas, vaporizadores ni sensores fotográficos de litio, el B2 ofrece prácticamente la misma fiabilidad de lectura en formato más pequeño.",
+      "queryES": "Dlyfull B2 comprobador de pilas digital",
+      "queryUS": "Dlyfull B2 digital battery tester"
+    },
+    {
+      "name": "ZTS Mini-MBT Multi-Battery Tester",
+      "badge": "Grado Profesional",
+      "bestFor": "Técnicos, fotógrafos e instaladores que exigen prueba por pulsos de carga real",
+      "chemistry": "Alcalina, NiMH, Litio 3V, Óxido de Plata, Zinc-Aire",
+      "voltage": "1.2V / 1.5V / 3.0V / 3.6V / 9V",
+      "capacityOrLife": "Test por pulso de carga controlado por microprocesador",
+      "priceRange": "48 € – 65 € / $45 – $59",
+      "keySpecs": [
+        "Prueba de carga pulsada de alta precisión sin dañar la celda",
+        "Contactos chapados independientes con sonda negativa retráctil",
+        "Lectura en escala LED por porcentaje real de capacidad restante",
+        "Fabricación robusta orientada a caja de herramientas"
+      ],
+      "pros": [
+        "Detecta pilas aparentemente sanas que colapsan en cuanto sufren demanda de corriente",
+        "Compatible con pilas de óxido de plata de relojería y pilas CR123A",
+        "No requiere interpretar tablas de voltaje por química"
+      ],
+      "cons": [
+        "Cuesta más del doble que el Dlyfull B3",
+        "No muestra el voltaje numérico exacto en pantalla"
+      ],
+      "analysis": "El ZTS Mini-MBT juega en una liga distinta a la de los comprobadores LCD domésticos. En lugar de aplicar una resistencia fija suave y mostrar un número en voltios, somete cada celda a un breve pulso de descarga calibrado específicamente para su química y tamaño, midiendo la caída de tensión resultante para estimar el porcentaje de energía útil restante. Este método evita falsos positivos en pilas alcalinas almacenadas durante años que mantienen 1.52V en reposo pero caen por debajo de 1.0V al activar un motor o un flash. Su desventaja frente al Dlyfull B3 es la ausencia de pantalla numérica, el precio elevado y la necesidad de usar 4 pilas AA para alimentarse, además de no incluir un carril específico para celdas 18650 o 21700 protegidas.",
+      "queryES": "ZTS Mini MBT comprobador pilas",
+      "queryUS": "ZTS Mini MBT battery tester"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué cambia exactamente del Dlyfull B2 al nuevo Dlyfull B3",
+      "level": 2,
+      "paragraphs": [
+        "A primera vista ambos comprobadores comparten el esquema de mordaza lateral deslizante con ranura inferior para pilas botón y bornes laterales para baterías rectangulares de 9V. Sin embargo, el Dlyfull B3 amplía el rango mecánico y electrónico del comprobador para dar cabida a las baterías recargables de iones de litio de 3.7V (como las 18650, 18500, 16340 y 21700) y a las celdas primarias de litio de 3V como la CR123A o la CR2.",
+        "En la práctica, esto significa que el microcontrolador del Dlyfull B3 integra curvas de referencia distintas para voltajes nominales de 1.2V (NiMH), 1.5V (alcalina), 3.0V (litio botón y CR123A), 3.7V (Li-ion) y 9V. Cuando insertas una celda 18650 cargada a 4.18V, el B3 reconoce el umbral Li-ion y marca la barra en la zona óptima, algo imposible en el B2 o en comprobadores pasivos como el BT-168D."
+      ],
+      "bullets": [
+        "Recorrido del brazo ampliado hasta 75 mm para admitir celdas 21700 con circuito de protección.",
+        "Ranura lateral mejorada con guía metálica para pilas botón CR2032, CR2025, CR2016, CR2450 y LR44.",
+        "Pantalla LCD con mejor ángulo de visión y dígitos más nítidos para leer en garajes o trasteros."
+      ]
+    },
+    {
+      "heading": "Cómo mide el voltaje y por qué importa la carga resistiva",
+      "level": 2,
+      "paragraphs": [
+        "Un error muy frecuente al comprobar pilas en casa consiste en usar un multímetro estándar en modo voltímetro. El multímetro tiene una impedancia de entrada de varios megaohmios, lo que significa que mide la tensión en circuito abierto sin exigir corriente a la pila. Una pila alcalina AA casi agotada puede marcar 1.42V en un multímetro y apagarse a los tres segundos dentro de un mando a distancia o un ratón inalámbrico.",
+        "El Dlyfull B3 aplica una ligera carga resistiva interna en el instante de la medición. Esta pequeña demanda fuerza a la pila a entregar corriente; si su resistencia interna ha subido por desgaste o sulfatación, el voltaje cae inmediatamente en la pantalla LCD y la barra de estado desciende a Weak o Poor. Gracias a su alimentación independiente mediante una pila AAA, esta carga es estable y no altera las mediciones de pilas botón con poca capacidad nominal."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Si vas a comprobar pilas recargables NiMH de 1.2V en el Dlyfull B3, recuerda que su voltaje recién cargadas ronda los 1.38V–1.42V y durante la mayor parte de su descarga útil se mantiene estable entre 1.22V y 1.28V. No las deseches solo porque no alcancen los 1.50V de una alcalina nueva."
+      }
+    },
+    {
+      "heading": "Compatibilidad real con pilas botón, CR123A y celdas 18650",
+      "level": 2,
+      "paragraphs": [
+        "El alojamiento dedicado para pilas botón situado en la parte frontal-inferior del Dlyfull B3 permite apoyar la cara positiva plana sobre la base metálica y presionar el contacto superior móvil. Esto agiliza mucho la revisión de packs de CR2032 para AirTags, llaves de coche, placas base o básculas de baño, ya que no hace falta hacer equilibrio con dos puntas de prueba como ocurre con un téster convencional.",
+        "En el apartado de litio cilíndrico, el B3 responde con solvencia tanto con baterías CR123A de 3.0V utilizadas en sensores de alarma y cámaras como con celdas 18650 y 21700 de 3.7V nominales (4.20V a plena carga). Conviene revisar que la funda termorretráctil de tus 18650 no esté dañada en el polo positivo antes de deslizar la mordaza metálica, evitando así cualquier cortocircuito accidental contra el aro negativo."
+      ],
+      "table": {
+        "caption": "Guía rápida de interpretación de voltaje en el Dlyfull B3",
+        "headers": [
+          "Tipo de pila",
+          "Voltaje lleno / nuevo",
+          "Voltaje límite útil",
+          "Acción recomendada"
+        ],
+        "rows": [
+          [
+            "Alcalina 1.5V (AA / AAA / C / D)",
+            "1.55V – 1.62V",
+            "Por debajo de 1.15V",
+            "Usar en relojes de pared si marca 1.25V; reciclar si baja de 1.10V"
+          ],
+          [
+            "Recargable NiMH 1.2V (Eneloop)",
+            "1.38V – 1.44V",
+            "1.10V – 1.15V",
+            "Recargar de inmediato para evitar descarga profunda"
+          ],
+          [
+            "Botón Litio 3V (CR2032 / CR2025)",
+            "3.15V – 3.30V",
+            "Por debajo de 2.80V",
+            "Sustituir en llaves de coche o AirTag por debajo de 2.85V"
+          ],
+          [
+            "Li-ion 3.7V (18650 / 21700)",
+            "4.15V – 4.20V",
+            "3.20V – 3.40V",
+            "Poner a cargar al bajar de 3.50V para alargar su vida útil"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Limitaciones del Dlyfull B3 que conviene conocer antes de comprar",
+      "level": 2,
+      "paragraphs": [
+        "Aunque se comercializa como analizador universal, el Dlyfull B3 es estrictamente un comprobador de voltaje bajo carga ligera, no un analizador de capacidad en miliamperios hora (mAh) ni un medidor de resistencia interna en miliohmios. Si necesitas emparejar celdas NiMH envejecidas para un flash fotográfico o verificar si una 18650 de portátil reciclada conserva su capacidad real, necesitarás un cargador analizador como el XTAR VC4SL o el Opus BT-C3100.",
+        "Asimismo, el Dlyfull B3 no mide pilas alcalinas de 12V tipo A23 o A27 muy habituales en ciertos mandos de garaje antiguos, ni distingue automáticamente si una pila botón de 1.5V es alcalina (LR44) o de óxido de plata (SR44), por lo que en ese formato concreto conviene fijarse en la cifra numérica exacta de voltios."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Para quién merece la pena el Dlyfull B3 frente al B2 o un BT-168D",
+    "paragraphs": [
+      "La elección entre el Dlyfull B3 y sus alternativas depende directamente de las pilas que tengas repartidas por casa. Si únicamente usas pilas AA, AAA, alguna de 9V en detectores de humo y pilas de botón CR2032 para el mando del coche o la báscula, el Dlyfull B2 cumple exactamente la misma función ahorrándote unos euros y ocupando menos espacio en el cajón.",
+      "El Dlyfull B3 pasa a ser la compra más inteligente en cuanto tienes linternas con baterías 18650 o 21700, cámaras o sensores domésticos con CR123A, o si prefieres un comprobador con pantalla más amplia y soporte completo para prácticamente cualquier celda cilíndrica del mercado. Por el contrario, huye de los comprobadores pasivos ultrabaratos sin pila interna (tipo BT-168D) si vas a revisar pilas botón de litio, porque roban energía de la propia celda que intentan medir y arrojan lecturas inestables."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Dlyfull B3 sirve para comprobar baterías recargables 18650 y 21700?",
+      "answer": "Sí. Su mordaza deslizante alcanza hasta 75 mm de apertura, suficiente para sujetar celdas 18650 y 21700 tanto con tetón superior como planas o con circuito de protección. Detecta automáticamente el rango de 3.7V nominales (hasta 4.20V a plena carga) y muestra el voltaje exacto."
+    },
+    {
+      "question": "¿Necesita pilas para funcionar el Dlyfull B3 o consume de la pila medida?",
+      "answer": "Funciona con una pila AAA propia alojada en la parte trasera, normalmente incluida en el paquete. Al alimentarse de forma independiente, no drena las pilas botón CR2032 o LR44 durante la medición y permite comprobar incluso pilas completamente descargadas."
+    },
+    {
+      "question": "¿Por qué una pila recargable NiMH llena marca menos barras que una alcalina nueva?",
+      "answer": "Las pilas recargables NiMH tienen un voltaje nominal de 1.2V frente a los 1.5V de las alcalinas. Al medir una NiMH recién sacada del cargador marcará alrededor de 1.40V; en el Dlyfull B3 conviene guiarse más por la lectura numérica de voltios que por el último segmento de la barra gráfica."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-comprobadores-pilas-digitales",
+    "dlyfull-b2-comprobador-pilas-digital-analisis",
+    "ontel-battery-daddy-organizador-180-pilas-analisis",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

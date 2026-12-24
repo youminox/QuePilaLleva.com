@@ -1,0 +1,215 @@
+{
+  "id": 87,
+  "slug": "que-pila-lleva-reloj-casio-g-shock-baby-g",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pilas-relojes-audifonos",
+  "title": "Qué Pila Lleva un Casio G-Shock (DW-5600, GA-2100, GA-100)",
+  "metaDescription": "Consulta el código trasero de 4 dígitos de tu G-Shock: CR2016, doble SR726W en GA-2100 CasiOak, CR1220 en GA-100 y acumuladores CTL1616.",
+  "primaryKeyword": "que pila lleva reloj casio g-shock",
+  "secondaryKeywords": [
+    "equivalencia que pila lleva reloj casio g-shock",
+    "pilas relojes audifonos guia",
+    "Maxell SR726W",
+    "Panasonic CR2016"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a que pila lleva reloj casio g-shock con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Maxell SR726W",
+    "Panasonic CR2016",
+    "Panasonic CR1220"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Litio 3.0V (CR2016 / CR1220) y Óxido de Plata 1.55V (SR726W)",
+    "nominalVoltage": "3.0V o 1.55V (×2 en GA-2100) | 2.3V en solares CTL1616",
+    "dimensionsMm": "20.0×1.6 mm (CR2016) / 7.9×2.6 mm (SR726W) / 12.5×2.0 mm (CR1220)",
+    "equivalentCodes": "SR726W = 396 = V396 | CR2016 = DL2016 | CTL1616 (Solar)",
+    "keyAlert": "El GA-2100 lleva DOS pilas SR726W de óxido de plata; tras cambiar la pila de un G-Shock digital es obligatorio hacer un reset AC"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-22",
+  "publishedAt": "2027-01-22",
+  "updatedAt": "2027-01-22",
+  "readTime": "7 min de lectura",
+  "wordCount": 1445,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La pila de un Casio G-Shock o Baby-G depende del número de módulo de 4 dígitos grabado en el recuadro de la tapa trasera: los clásicos DW-5600 y DW-6900 usan una CR2016 (3V), el popular GA-2100 'CasiOak' emplea dos pilas SR726W (1.55V), el GA-100 lleva una CR1220 (3V) y los modelos Tough Solar utilizan un acumulador recargable CTL1616.",
+  "comparisonTable": {
+    "caption": "Tabla de pilas por modelo y módulo Casio G-Shock / Baby-G",
+    "headers": [
+      "Modelo G-Shock / Baby-G",
+      "Módulo Típico",
+      "Pila Exacta",
+      "Cantidad",
+      "Voltaje y Química"
+    ],
+    "rows": [
+      [
+        "DW-5600E / DW-6900",
+        "3229 / 1545 / 3230",
+        "CR2016",
+        "1 unidad",
+        "3.0V Litio"
+      ],
+      [
+        "GA-2100 / GMA-S2100 (CasiOak)",
+        "5611 / 5641",
+        "SR726W (396)",
+        "2 unidades",
+        "1.55V Óxido de Plata"
+      ],
+      [
+        "GA-100 / GA-110 / GA-700",
+        "5081 / 5146 / 5522",
+        "CR1220",
+        "1 unidad",
+        "3.0V Litio"
+      ],
+      [
+        "GW-M5610 / G-5600 (Tough Solar)",
+        "3159 / 3495",
+        "CTL1616",
+        "1 acumulador",
+        "2.3V Litio Recargable"
+      ],
+      [
+        "Baby-G BGD-560 / BA-110",
+        "3290 / 5338",
+        "CR1616 / SR726W",
+        "1 o 2 unidades",
+        "3.0V Litio / 1.55V Plata"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Maxell SR726W (396)",
+      "badge": "Para GA-2100 CasiOak",
+      "bestFor": "Casio G-Shock GA-2100, GA-2110, Baby-G BA-110 y relojes ana-digi de doble pila",
+      "chemistry": "Óxido de Plata (High Drain)",
+      "voltage": "1.55V",
+      "capacityOrLife": "32 mAh / 2 a 3 años en uso doble",
+      "priceRange": "4 € – 7 € (pack 2–5 uds) / $5 – $8",
+      "keySpecs": [
+        "Formato 7.9 × 2.6 mm equivalente a 396 y V396",
+        "Versión W (High Drain) preparada para el motor de agujas y luz LED",
+        "Sin mercurio (0 % Hg) y sellado antifugas",
+        "Voltaje estable de 1.55V hasta el final de su ciclo"
+      ],
+      "pros": [
+        "Suministro exacto que exige Casio para los módulos 5611 y 5641",
+        "Previene apagones de la pantalla LCD al activar el iluminador LED",
+        "Pack múltiple ideal ya que el GA-2100 consume dos pilas a la vez"
+      ],
+      "cons": [
+        "Tamaño muy pequeño que exige pinzas plásticas para manipular sin cortocircuitar",
+        "No debe sustituirse por equivalentes alcalinos LR726 (AG2)"
+      ],
+      "analysis": "El Casio G-Shock GA-2100 y su versión compacta GMA-S2100 necesitan obligatoriamente dos pilas de óxido de plata SR726W (nunca alcalinas AG2/LR726). La letra 'W' final indica química de alto drenaje (High Drain), indispensable para mover simultáneamente los motores paso a paso de las manecillas y alimentar el doble LED de iluminación sin que caiga el voltaje de la pantalla digital. Sustituir siempre ambas celdas a la vez con un juego nuevo de Maxell o Renata garantiza otros tres años de funcionamiento preciso.",
+      "queryES": "Maxell SR726W 396 pila reloj",
+      "queryUS": "Maxell SR726W 396 silver oxide battery"
+    },
+    {
+      "name": "Panasonic CR2016",
+      "badge": "Estándar Clásico G-Shock",
+      "bestFor": "Casio G-Shock DW-5600E, DW-6900, DW-9052 y modelos digitales clásicos",
+      "chemistry": "Litio-Dióxido de Manganeso (Li-MnO2)",
+      "voltage": "3.0V",
+      "capacityOrLife": "90 mAh / 2 a 5 años según uso de alarma y luz",
+      "priceRange": "4 € – 7 € (pack 2–5 uds) / $5 – $8",
+      "keySpecs": [
+        "Dimensiones exactas 20.0 × 1.6 mm",
+        "Tensión nominal de 3.0V para retroiluminación electroluminiscente (EL)",
+        "Excelente resistencia en frío y estanqueidad",
+        "Equivalente directo a DL2016 y ECR2016"
+      ],
+      "pros": [
+        "Aguanta perfectamente los picos de consumo de la luz EL azul-verdosa",
+        "Muy económica y fácil de encontrar en blisters originales",
+        "Cero riesgo de sulfatación dentro del módulo digital"
+      ],
+      "cons": [
+        "Confundirse e intentar meter una CR2025 o CR2032 impedirá cerrar la tapa",
+        "Requiere reiniciar el módulo mediante contacto AC tras instalarla"
+      ],
+      "analysis": "La Panasonic CR2016 es la pila de batalla de los G-Shock digitales más icónicos, como el DW-5600E o el DW-6900. Su grosor ultradelgado de 1.6 mm libera espacio interno para la junta de goma antichoque del módulo. Aunque las especificaciones de Casio prometen unos 2 años con un uso diario de alarma y luz electroluminiscente, en la práctica con un uso moderado suele superar los 4 años sin pérdida de contraste en los dígitos.",
+      "queryES": "Panasonic CR2016 pila reloj",
+      "queryUS": "Panasonic CR2016 lithium battery"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo identificar la pila exacta con el número de módulo trasero",
+      "level": 2,
+      "paragraphs": [
+        "Casio ha lanzado cientos de variantes de G-Shock y Baby-G a lo largo de cuatro décadas, y dos relojes visualmente idénticos por fuera pueden montar calibres distintos por dentro. La forma infalible de acertar antes de abrir la tapa de acero es dar la vuelta al reloj y localizar un pequeño rectángulo grabado en el metal que contiene un número de cuatro dígitos (por ejemplo, [3229], [5611] o [5081]).",
+        "Ese código identifica el módulo electrónico exacto. Con él, puedes verificar en la tabla superior o en la hoja técnica oficial de Casio si tu unidad lleva una pila de litio de 3V (CR2016 o CR1220), dos pequeñas pilas de óxido de plata de 1.55V (SR726W) o un acumulador solar recargable (CTL1616). Comprar la pila guiándote únicamente por el nombre comercial aproximado puede hacerte adquirir una CR2016 cuando tu versión actualizada monta una CR1220 o una CR2025."
+      ],
+      "bullets": [
+        "Módulos 1545 / 3229 / 3230 (DW-5600E, DW-6900): 1 × CR2016.",
+        "Módulos 5611 / 5641 (GA-2100, GMA-S2100): 2 × SR726W (396).",
+        "Módulos 5081 / 5146 (GA-100, GA-110): 1 × CR1220.",
+        "Módulos 3159 / 3495 (GW-M5610, Tough Solar): 1 × CTL1616."
+      ]
+    },
+    {
+      "heading": "Diferencia crítica entre pilas desechables y acumuladores Tough Solar",
+      "level": 2,
+      "paragraphs": [
+        "Si la esfera de tu reloj incluye la inscripción 'Tough Solar', NO lleva una pila convencional CR1616 ni CR2016, sino un acumulador recargable Panasonic CTL1616 (o CTL920F en algunos modelos analógicos). Aunque mide exactamente 16.0 × 1.6 mm igual que una CR1616 estándar, su química es de litio-titanio recargable a 2.3V nominales.",
+        "Insertar una pila CR1616 desechable de 3.0V en un G-Shock solar provoca un fallo grave: cuando el panel fotovoltaico reciba luz del sol intentará inyectar corriente de carga sobre una batería primaria no recargable, pudiendo hincharla o dañar el circuito regulador. Antes de dar por muerto un Tough Solar que marca 'CHG' o 'LOW', déjalo al sol indirecto tras una ventana durante 2 o 3 días para comprobar si el acumulador CTL1616 recupera su nivel H (High)."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "Nunca instales una pila CR1616 desechable en un G-Shock Tough Solar. Si el indicador pasa de H a M o L rápidamente incluso tras cargarlo al sol, sustitúyelo exclusivamente por un acumulador Panasonic CTL1616 original."
+      }
+    },
+    {
+      "heading": "El paso obligatorio tras cambiar la pila: contacto AC Reset y junta tórica",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios cambian la pila de su G-Shock con éxito, cierran los cuatro tornillos y se sorprenden al ver la pantalla en blanco, con caracteres erráticos o sin sonido de botones. Esto ocurre porque los módulos Casio requieren un reinicio eléctrico físico llamado AC (All Clear) cada vez que se corta la alimentación.",
+        "Para hacerlo, antes de volver a cerrar la tapa, localiza el punto metálico dorado marcado con las letras 'AC' junto al portapilas. Con unas pinzas metálicas de punta fina, toca simultáneamente el contacto AC y la cara superior positiva (+) de la pila nueva (o la jaula metálica superior) durante dos segundos. Al instante aparecerán los dígitos en la pantalla. Aprovecha también para revisar que la junta tórica negra de goma encaje sin pellizcos en su ranura y aplícale una capa mínima de grasa de silicona si deseas conservar la resistencia al agua de 200 metros."
+      ]
+    },
+    {
+      "heading": "Por qué evitar pilas alcalinas AG2 en modelos GA-2100 y Baby-G",
+      "level": 2,
+      "paragraphs": [
+        "En los populares GA-2100 'CasiOak' o los Baby-G BA-110 que utilizan dos pilas SR726W, es frecuente encontrar en tiendas genéricas equivalencias baratas marcadas como AG2 o LR726. Aunque comparten el diámetro de 7.9 mm y el grosor de 2.6 mm, las AG2 son pilas alcalinas de 1.5V con una curva de descarga descendente muy rápida y alto riesgo de derramar líquido alcalino corrosivo.",
+        "En un reloj analógico-digital con iluminación LED, una pila alcalina pierde tensión en pocos meses, haciendo que las agujas se retrasen o que la pantalla se apague al pulsar el botón de luz. Utilizar siempre óxido de plata SR726W de marcas como Maxell, Renata o Seiko garantiza un voltaje firme de 1.55V durante años."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Recomendación práctica antes de abrir tu G-Shock",
+    "paragraphs": [
+      "Verifica primero el número de cuatro dígitos en la tapa trasera y compra la pila exacta (CR2016, CR1220 o un par de SR726W de óxido de plata) de fabricantes contrastados como Panasonic, Maxell o Renata. Un destornillador de precisión Phillips #00 y unas pinzas plásticas evitarán rayar la resina del bisel o provocar cortocircuitos al sujetar la pila nueva.",
+      "Si utilizas tu G-Shock para buceo, natación frecuente o deportes acuáticos intensos, ten en cuenta que abrir la tapa en casa puede comprometer el sellado de 20 BAR si la junta tórica está reseca o mal asentada. En esos casos, llevar la pila comprada o acudir a un servicio técnico con prueba de estanqueidad es la opción más segura."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué no enciende mi G-Shock después de ponerle una pila nueva?",
+      "answer": "En el 90 % de los casos se debe a que falta realizar el reinicio AC (All Clear). Toca con unas pinzas metálicas el punto marcado 'AC' en la placa y el polo positivo (+) de la pila durante 2 segundos antes de cerrar la tapa trasera."
+    },
+    {
+      "question": "¿Cuántas pilas lleva el Casio G-Shock GA-2100 CasiOak?",
+      "answer": "Lleva dos pilas pequeñas de óxido de plata modelo SR726W (equivalente a 396) de 1.55V. Debes cambiar ambas unidades al mismo tiempo y evitar sustituciones alcalinas AG2/LR726."
+    },
+    {
+      "question": "¿Cuánto dura la pila de un G-Shock DW-5600?",
+      "answer": "Casio estima unos 2 años con un uso diario de 1,5 segundos de luz y 20 segundos de alarma. Con un uso más ocasional de la iluminación, una Panasonic CR2016 suele durar entre 3,5 y 5 años."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-marcas-pilas-relojes-audifonos",
+    "renata-377-sr626sw-oxido-plata-relojes",
+    "que-pila-lleva-reloj-casio-digital-f91w-a168",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

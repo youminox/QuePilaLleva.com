@@ -1,0 +1,207 @@
+{
+  "id": 166,
+  "slug": "que-pasa-si-recargas-pila-alcalina-normal",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cargadores-de-pilas",
+  "title": "Qué Pasa si Intentas Recargar una Pila Alcalina Normal",
+  "metaDescription": "Reacción interna de presión, ruptura de la válvula de seguridad y fuga cáustica: cómo distinguir a simple vista pilas desechables de NiMH.",
+  "primaryKeyword": "que pasa si recargas una pila alcalina",
+  "secondaryKeywords": [
+    "equivalencia que pasa si recargas una pila alcalina",
+    "cargadores de pilas guia",
+    "Panasonic Eneloop AA",
+    "Panasonic Eneloop BQ-CC55"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a que pasa si recargas una pila alcalina con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Panasonic Eneloop AA",
+    "Panasonic Eneloop BQ-CC55"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Alcalina primaria (Zn/MnO2) NO recargable vs NiMH recargable",
+    "nominalVoltage": "1.5V (desechable) vs 1.2V (recargable NiMH)",
+    "dimensionsMm": "Idénticas (ej. AA: 14.5 × 50.5 mm / AAA: 10.5 × 44.5 mm)",
+    "equivalentCodes": "LR6 / LR03 (alcalina) vs HR6 / HR03 (NiMH)",
+    "keyAlert": "Nunca pongas pilas marcadas como 'Do Not Recharge', 'Alkaline' o 'LR6' en un cargador convencional: generan gas hidrógeno, se calientan y revientan liberando hidróxido de potasio cáustico."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-17",
+  "publishedAt": "2027-03-17",
+  "updatedAt": "2027-03-17",
+  "readTime": "7 min de lectura",
+  "wordCount": 1383,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si intentas recargar una pila alcalina normal en un cargador estándar de NiMH, la corriente eléctrica provoca electrólisis interna del agua del electrolito, generando gas hidrógeno a presión dentro de un cilindro sellado. Como la reacción química es irreversible, la pila se calienta, abre su válvula de seguridad o revienta expulsando hidróxido de potasio corrosivo capaz de arruinar el cargador.",
+  "comparisonTable": {
+    "caption": "Diferencias críticas entre intentar cargar una alcalina y usar una pila NiMH real",
+    "headers": [
+      "Parámetro",
+      "Pila Alcalina Normal (LR6 / LR03)",
+      "Pila Recargable NiMH (HR6 / HR03)",
+      "Riesgo en cargador estándar"
+    ],
+    "rows": [
+      [
+        "Química interna",
+        "Zinc / Dióxido de manganeso + KOH",
+        "Níquel-Metal Hidruro reversible",
+        "Generación de gas H₂ en alcalina"
+      ],
+      [
+        "Voltaje nominal",
+        "1.5V (hasta 1.6V nueva)",
+        "1.2V (1.42V recién cargada)",
+        "El cargador no detecta corte -ΔV"
+      ],
+      [
+        "Comportamiento térmico",
+        "Calentamiento rápido y presión interna",
+        "Templada al finalizar la carga",
+        "Ruptura de sello y fuga cáustica"
+      ],
+      [
+        "Ciclos útiles",
+        "1 único uso (desechable)",
+        "500 a 2,100 ciclos de recarga",
+        "Degradación irreversible inmediata"
+      ],
+      [
+        "Código IEC en etiqueta",
+        "LR6 (AA) / LR03 (AAA)",
+        "HR6 (AA) / HR03 (AAA)",
+        "Revisar siempre antes de cargar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Panasonic Eneloop AA (Pack 4 unidades BK-3MCDE)",
+      "badge": "Alternativa Segura Definitiva",
+      "bestFor": "Sustituir de forma definitiva pilas alcalinas AA en mandos, ratones, juguetes y linternas",
+      "chemistry": "NiMH baja autodescarga (LSD)",
+      "voltage": "1.2V",
+      "capacityOrLife": "2,000 mAh / Hasta 2,100 ciclos",
+      "priceRange": "12 € – 17 € / $14 – $19",
+      "keySpecs": [
+        "Retienen el 70% de su carga tras 10 años guardadas",
+        "Precargadas de fábrica con energía solar",
+        "Sin efecto memoria ni riesgo de fugas alcalinas",
+        "Rendimiento estable hasta -20 °C"
+      ],
+      "pros": [
+        "Eliminan por completo las fugas corrosivas en aparatos caros",
+        "Vida útil de muchos años amortizando el coste tras pocas cargas",
+        "Seguras en cualquier cargador inteligente NiMH"
+      ],
+      "cons": [
+        "Inversión inicial mayor que un blíster alcalino básico",
+        "Requieren cargador compatible con NiMH"
+      ],
+      "analysis": "Si alguna vez te planteaste recargar alcalinas para ahorrar, dar el salto a las Panasonic Eneloop AA estándar es la solución técnica más rentable y segura. A diferencia de las celdas desechables, su química de níquel-metal hidruro de baja autodescarga está diseñada para soportar hasta 2,100 ciclos completos sin sulfatarse ni reventar el sellado. Además, mantienen un voltaje estable bajo carga intensa en cámaras, mandos de consola o juguetes, superando ampliamente la autonomía efectiva de una alcalina común.",
+      "queryES": "Panasonic Eneloop AA 2000mAh",
+      "queryUS": "Panasonic Eneloop AA rechargeable batteries"
+    },
+    {
+      "name": "Panasonic Eneloop BQ-CC55 Cargador Inteligente",
+      "badge": "Cargador con Protección",
+      "bestFor": "Cargar pilas AA y AAA NiMH con detección automática de pilas alcalinas por error",
+      "chemistry": "Cargador inteligente por microprocesador (canales independientes)",
+      "voltage": "1.2V NiMH (1 a 4 pilas AA/AAA)",
+      "capacityOrLife": "Carga completa en ~1.5 a 3 horas",
+      "priceRange": "22 € – 30 € / $24 – $34",
+      "keySpecs": [
+        "4 canales independientes con indicador LED tricolor",
+        "Detección de pilas no recargables / defectuosas",
+        "Corte automático por Delta-V y temporizador de seguridad",
+        "Enchufe directo sin cables sueltos"
+      ],
+      "pros": [
+        "Si colocas una pila alcalina por error, el LED parpadea en rojo y corta la corriente",
+        "Permite cargar 1, 2, 3 o 4 pilas mezclando AA y AAA",
+        "Muy compacto para casa o viaje"
+      ],
+      "cons": [
+        "No admite formatos C, D ni baterías de 9V",
+        "No incluye pantalla LCD con cifra exacta de mAh"
+      ],
+      "analysis": "El Panasonic Eneloop BQ-CC55 es uno de los cargadores más seguros del mercado doméstico precisamente porque incorpora una rutina de diagnóstico al inicio de la carga. Si alguien en casa mete por descuido una pila alcalina normal en una de sus cuatro ranuras, el microprocesador detecta la subida anómala de tensión y resistencia interna, bloquea el canal y avisa mediante un parpadeo rojo en el LED superior antes de que la celda se caliente o sufra una fuga.",
+      "queryES": "Panasonic Eneloop BQ-CC55 cargador",
+      "queryUS": "Panasonic Eneloop BQ-CC55 charger"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué ocurre químicamente dentro de una pila alcalina al recibir corriente",
+      "level": 2,
+      "paragraphs": [
+        "En una pila alcalina convencional, la energía nace de la oxidación del polvo de zinc frente al dióxido de manganeso en presencia de un electrolito alcalino de hidróxido de potasio (KOH). Cuando la pila se descarga, los cristales internos cambian de estructura de forma desordenada y no reversible; al aplicarle corriente inversa desde un cargador de pared, esa energía eléctrica no reconstruye los electrodos originales, sino que se desvía a descomponer el agua del electrolito.",
+        "Esa electrólisis libera hidrógeno y oxígeno gaseosos dentro de un tubo metálico hermético. En cuestión de minutos u horas, la presión interna supera el límite del anillo de sellado inferior: primero notas la pila muy caliente al tacto y, acto seguido, cede la válvula de seguridad expulsando líquido o polvo blanco cáustico por el polo negativo."
+      ],
+      "callout": {
+        "label": "Alerta de Seguridad",
+        "text": "El líquido que sale de una pila alcalina reventada es hidróxido de potasio muy corrosivo. Si toca la piel o los ojos, lava con abundante agua durante 15 minutos y nunca toques el residuo sin guantes."
+      }
+    },
+    {
+      "heading": "Por qué los cargadores inteligentes modernos bloquean las pilas alcalinas",
+      "level": 2,
+      "paragraphs": [
+        "Los cargadores antiguos baratos funcionaban por simple temporizador o corriente constante sin medir nada: si ponías una alcalina, seguían inyectando amperios hasta hacerla estallar. En cambio, los cargadores inteligentes modernos como el Panasonic BQ-CC55, Xtar o Nitecore miden el voltaje y la impedancia en los primeros segundos.",
+        "Como una alcalina tiene una resistencia interna mucho más alta y un voltaje en reposo distinto al de una celda NiMH, el cargador interpreta el pico inicial de tensión como celda dañada o primaria y detiene la carga mostrando un código de error."
+      ]
+    },
+    {
+      "heading": "Cómo distinguir a simple vista una pila desechable de una recargable",
+      "level": 2,
+      "paragraphs": [
+        "Muchos accidentes ocurren porque el envoltorio de algunas pilas NiMH y alcalinas comparte colores parecidos (azul, dorado o negro). Antes de meter cualquier cilindro en el cargador, revisa tres datos impresos en el cuerpo de la pila.",
+        "Primero, busca la cifra de voltaje: las alcalinas ponen 1.5V y las NiMH recargables ponen 1.2V. Segundo, comprueba la capacidad en miliamperios-hora (mAh): las recargables siempre indican cifras como 1900 mAh, 2000 mAh o 2500 mAh, mientras que las alcalinas nunca muestran mAh. Tercero, lee el código IEC grabado en letra pequeña: LR6/LR03 significa alcalina desechable y HR6/HR03 significa NiMH recargable."
+      ],
+      "bullets": [
+        "Busca siempre la palabra 'Rechargeable' y la capacidad en mAh (ej. 2000 mAh).",
+        "Desconfía si ves 'Alkaline', '1.5V', 'LR6', 'LR03' o el aviso 'Do not recharge'.",
+        "En caso de duda por etiqueta borrada, no la introduzcas en el cargador."
+      ]
+    },
+    {
+      "heading": "Qué pasa con los supuestos 'cargadores de pilas alcalinas'",
+      "level": 2,
+      "paragraphs": [
+        "En internet circulan dispositivos antiguos o genéricos que prometen regenerar pilas alcalinas mediante pulsos suaves antes de que bajen de 1.25V. Aunque técnicamente pueden devolver una fracción pequeña de tensión superficial si la celda apenas se ha usado, cada intento degrada la estanqueidad de la pila, multiplica el riesgo de fuga dentro del aparato donde la vuelvas a poner y rara vez recupera más de un 15% o 25% de la capacidad original.",
+        "Teniendo en cuenta que un pack de cuatro pilas NiMH modernas cuesta lo mismo que dos blísters de alcalinas de marca y aguanta cientos de usos, intentar regenerar desechables no compensa ni económica ni técnicamente."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué hacer si ya pusiste una pila alcalina en el cargador por error",
+    "paragraphs": [
+      "Si descubres una pila alcalina dentro del cargador conectado a la corriente, desenchufa el cargador de la pared antes de tocar las pilas. Si notas que la pila está caliente, abombada en la base o ha soltado humedad o polvo blanco alrededor del polo negativo, ponte unos guantes de nitrilo o látex, retírala con cuidado y déjala enfriar en un lugar ventilado lejos de materiales inflamables.",
+      "Una vez fría, limpia los contactos metálicos del cargador con un bastoncillo humedecido ligeramente en vinagre blanco o zumo de limón para neutralizar los restos alcalinos, seca bien con alcohol isopropílico y aísla los polos de la pila dañada con cinta aislante antes de depositarla en un contenedor de reciclaje de pilas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Explota siempre una pila alcalina si la pongo a cargar?",
+      "answer": "No siempre explota de forma violenta como un petardo, pero casi siempre acaba calentándose, abombándose y reventando su válvula inferior de alivio de presión. Eso provoca un chasquido y la expulsión de pasta cáustica que oxida los muelles del cargador y puede manchar muebles o provocar quemaduras químicas leves."
+    },
+    {
+      "question": "¿Se puede recargar una pila de litio desechable como la Energizer Ultimate Lithium 1.5V?",
+      "answer": "Rotundamente no, y es aún más peligroso que con una alcalina. Las pilas de litio metálico primarias (código FR6 / L91 o CR2032) pueden sufrir embalaje térmico, inflamarse o estallar con llama viva si se les aplica corriente de carga inversa."
+    },
+    {
+      "question": "¿Por qué mis pilas recargables dicen 1.2V y las alcalinas 1.5V?",
+      "answer": "Es una propiedad natural de su química. Las NiMH tienen un voltaje nominal de 1.2V que se mantiene muy plano durante casi toda la descarga, mientras que las alcalinas arrancan en 1.5V–1.6V pero caen rápidamente por debajo de 1.2V bajo demanda exigente. En la gran mayoría de mandos, juguetes y linternas son 100% intercambiables."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cargadores-pilas-recargables-inteligentes",
+    "panasonic-eneloop-bq-cc55-cargador-analisis",
+    "xtar-vc4sl-cargador-analizador-usb-c-analisis",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

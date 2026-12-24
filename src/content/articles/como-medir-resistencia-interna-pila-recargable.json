@@ -1,0 +1,206 @@
+{
+  "id": 150,
+  "slug": "como-medir-resistencia-interna-pila-recargable",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cargadores-de-pilas",
+  "title": "Cómo Medir la Resistencia Interna (mΩ) de una Pila",
+  "metaDescription": "Aprende a interpretar los miliohmios en cargadores XTAR VC4SL, Nitecore UMS4 u Opus BT-C3100 para saber cuándo jubilar una celda vieja.",
+  "primaryKeyword": "como medir resistencia interna pila recargable",
+  "secondaryKeywords": [
+    "equivalencia como medir resistencia interna pila recargable",
+    "cargadores de pilas guia",
+    "XTAR VC4SL USB-C",
+    "Opus BT-C3100 V2.2"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a como medir resistencia interna pila recargable con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "XTAR VC4SL USB-C",
+    "Opus BT-C3100 V2.2"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "NiMH (1.2V) y Li-ion (3.6V–3.7V)",
+    "nominalVoltage": "1.2V (NiMH) / 3.7V (18650, 21700)",
+    "dimensionsMm": "AA (14.5 × 50.5 mm), AAA (10.5 × 44.5 mm), 18650 (18.6 × 65.2 mm)",
+    "equivalentCodes": "IR (Internal Resistance) medida en miliohmios (mΩ)",
+    "keyAlert": "Una lectura superior a 250 mΩ en una pila NiMH AA indica envejecimiento severo aunque todavía marque 1.35V tras salir del cargador."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-06",
+  "publishedAt": "2027-03-06",
+  "updatedAt": "2027-03-06",
+  "readTime": "8 min de lectura",
+  "wordCount": 1555,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La resistencia interna (IR) mide en miliohmios (mΩ) la oposición que presenta una pila al paso de la corriente. Para medirla en casa sin un medidor de cuatro hilos, basta insertar la celda en un cargador analizador como el XTAR VC4SL o el Opus BT-C3100, limpiar bien los contactos metálicos y observar el valor en pantalla: por debajo de 80 mΩ en NiMH AA o 50 mΩ en Li-ion 18650 indica buena salud.",
+  "comparisonTable": {
+    "caption": "Tabla de referencia de resistencia interna (mΩ) según química y estado real de la celda",
+    "headers": [
+      "Tipo de pila",
+      "Celda nueva / óptima",
+      "Uso ligero / aceptable",
+      "Envejecida (alta caída)",
+      "Jubilar / reciclar"
+    ],
+    "rows": [
+      [
+        "NiMH AA (Eneloop / Ladda)",
+        "20 – 60 mΩ",
+        "61 – 140 mΩ",
+        "141 – 250 mΩ",
+        "Más de 250 mΩ"
+      ],
+      [
+        "NiMH AAA",
+        "35 – 90 mΩ",
+        "91 – 180 mΩ",
+        "181 – 300 mΩ",
+        "Más de 300 mΩ"
+      ],
+      [
+        "Li-ion 18650 (alta descarga)",
+        "15 – 35 mΩ",
+        "36 – 70 mΩ",
+        "71 – 120 mΩ",
+        "Más de 130 mΩ"
+      ],
+      [
+        "Li-ion 18650 (protegida / PCB)",
+        "45 – 85 mΩ",
+        "86 – 130 mΩ",
+        "131 – 180 mΩ",
+        "Más de 200 mΩ"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "XTAR VC4SL Cargador Analizador USB-C",
+      "badge": "Mejor Relación Calidad-Precio",
+      "bestFor": "Medir resistencia interna, capacidad real (Grade) y almacenar celdas Li-ion",
+      "chemistry": "NiMH, NiCd, Li-ion 3.6V/3.7V",
+      "voltage": "1.2V / 3.7V",
+      "capacityOrLife": "Hasta 3A en 1 bahía / QC3.0 USB-C",
+      "priceRange": "28 € – 38 € / $29 – $39",
+      "keySpecs": [
+        "Medición automática de resistencia interna en mΩ al insertar la celda",
+        "Modo Grade (carga-descarga-carga) para conocer los mAh reales",
+        "Modo Store para llevar baterías 18650/21700 a voltaje de almacenamiento",
+        "Compatible con pilas AAA hasta 21700 protegidas"
+      ],
+      "pros": [
+        "Interfaz muy clara con entrada USB-C moderna",
+        "Mide resistencia interna en las cuatro bahías de forma rápida",
+        "Silencioso al no depender de ventilador mecánico"
+      ],
+      "cons": [
+        "La lectura de mΩ en cargadores de dos contactos varía ligeramente según la presión del muelle",
+        "Requiere adaptador de pared QC3.0 para aprovechar la máxima corriente"
+      ],
+      "analysis": "El XTAR VC4SL es uno de los cargadores analizadores más equilibrados para usuarios que desean controlar el estado de sus pilas recargables sin complicarse con menús complejos. Nada más colocar una pila AA NiMH o una 18650, realiza una breve prueba de caída de tensión y muestra los miliohmios en su pantalla LCD VA a color. Aunque no sustituye a un medidor profesional de cuatro terminales (como un YR1035+), resulta totalmente fiable para detectar diferencias entre celdas de un mismo lote y descartar la pila defectuosa que arruina un juego de cuatro unidades en un flash o un mando de consola.",
+      "queryES": "XTAR VC4SL cargador analizador USB C",
+      "queryUS": "XTAR VC4SL battery charger analyzer"
+    },
+    {
+      "name": "Opus BT-C3100 V2.2 Analizador",
+      "badge": "Más Configurable",
+      "bestFor": "Usuarios avanzados que buscan refresco cíclico y descarga regulable",
+      "chemistry": "NiMH, NiCd, Li-ion",
+      "voltage": "1.2V / 3.7V",
+      "capacityOrLife": "4 bahías independientes con prueba Quick Test",
+      "priceRange": "42 € – 55 € / $44 – $58",
+      "keySpecs": [
+        "Función Quick Test dedicada exclusivamente a medir resistencia interna",
+        "Modo Discharge Refresh para recuperar pilas NiMH con efecto pereza",
+        "Corriente de carga y descarga seleccionable por bahía (200 mA a 2000 mA)",
+        "Fuente de alimentación de 12V dedicada incluida"
+      ],
+      "pros": [
+        "Permite repetir el Quick Test varias veces seguidas para promediar la lectura",
+        "Excelente herramienta para emparejar pilas AA por capacidad y resistencia",
+        "Soporta descargas de hasta 1000 mA en todas las bahías"
+      ],
+      "cons": [
+        "El ventilador interno genera ruido perceptible bajo cargas altas",
+        "Diseño de carcasa más voluminoso con transformador externo"
+      ],
+      "analysis": "El Opus BT-C3100 V2.2 es un clásico entre aficionados a las linternas y la electrónica porque incorpora una función específica llamada Quick Test pensada únicamente para evaluar la impedancia interna en segundos. Basta seleccionar el modo, esperar unos diez segundos y anotar el valor en miliohmios. Es especialmente útil cuando recuperas pilas recargables olvidadas en un cajón: tras ejecutar un ciclo de refresco, puedes comprobar si la resistencia interna ha bajado a valores utilizables o si los electrodos están degradados de forma irreversible.",
+      "queryES": "Opus BT C3100 V2.2 cargador analizador",
+      "queryUS": "Opus BT-C3100 V2.2 battery charger"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué es la resistencia interna y por qué arruina pilas que parecen llenas",
+      "level": 2,
+      "paragraphs": [
+        "Toda pila recargable se comporta eléctricamente como una fuente de voltaje ideal conectada en serie con una pequeña resistencia interna, medida en miliohmios (mΩ). Cuando la celda es nueva, esa resistencia es mínima y la corriente fluye sin apenas pérdidas. Con el paso de los ciclos de carga, el calor o las descargas profundas, el electrolito se seca parcialmente y los electrodos acumulan pasivación, haciendo que esa resistencia interna se dispare.",
+        "Cuando una pila vieja con 350 mΩ intenta alimentar un dispositivo exigente —como un flash fotográfico, un coche teledirigido o una cerradura motorizada—, se produce una caída de tensión instantánea según la ley de Ohm (V = I × R). Aunque el comprobador en reposo marque 1.35V, al pedirle 1 amperio la pila pierde 0.35V de golpe por su propia resistencia interna y el aparato se apaga marcando batería baja."
+      ]
+    },
+    {
+      "heading": "Cómo medir los miliohmios paso a paso en un cargador analizador",
+      "level": 2,
+      "paragraphs": [
+        "Los cargadores inteligentes como el XTAR VC4SL, el Nitecore UMS4 o el Opus BT-C3100 calculan la resistencia interna mediante corriente continua (DC IR): aplican dos pulsos de distinta intensidad y miden la diferencia de voltaje resultante. Como el cargador utiliza los mismos dos carriles metálicos para cargar y medir, la resistencia de contacto entre la pila y los muelles influye directamente en el resultado.",
+        "Para obtener lecturas repetibles y útiles, conviene seguir siempre el mismo protocolo antes de sacar conclusiones sobre la salud de tus baterías:"
+      ],
+      "bullets": [
+        "Limpia ambos polos de la pila y las pletinas del cargador con un bastoncillo y un poco de alcohol isopropílico para eliminar óxido o grasa.",
+        "Mide la resistencia interna con la pila a temperatura ambiente (20–25 °C) y con un nivel de carga similar, preferiblemente por encima del 50 %.",
+        "Gira ligeramente la pila dentro de la bahía y repite la medición dos veces; quédate con el valor más bajo obtenido, ya que corresponde al mejor contacto mecánico."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Nunca compares directamente los miliohmios medidos en un cargador de bahías (DC IR) con los datos de la ficha técnica del fabricante (que suelen medirse en laboratorio con señal alterna de 1 kHz AC IR). Usa tu cargador para comparar pilas entre sí dentro del mismo aparato."
+      }
+    },
+    {
+      "heading": "Cuándo jubilar una pila recargable y cómo emparejar las supervivientes",
+      "level": 2,
+      "paragraphs": [
+        "En dispositivos que utilizan dos o cuatro pilas en serie, la cadena es tan fuerte como su eslabón más débil. Si mezclas tres Eneloop sanas de 35 mΩ con una unidad envejecida de 280 mΩ dentro de un flash o un teclado, la celda fatigada se descargará mucho antes que las demás y llegará incluso a sufrir inversión de polaridad, calentándose y dañándose de forma permanente.",
+        "Al medir todo tu inventario de pilas AA y AAA, agrupa las celdas que presenten valores de resistencia interna parecidos (por ejemplo, todas entre 30 y 60 mΩ para equipos de alto consumo). Las unidades que superen los 150–200 mΩ pero todavía conserven capacidad pueden relegarse sin problema a relojes de pared, mandos de televisor o termómetros digitales, donde el consumo es de apenas unos pocos miliamperios. Si superan los 250–300 mΩ en AA o se calientan en exceso al cargar, ha llegado el momento de llevarlas al punto limpio de reciclaje."
+      ]
+    },
+    {
+      "heading": "Diferencias entre medir con un cargador vs un medidor de cuatro hilos",
+      "level": 2,
+      "paragraphs": [
+        "Si trabajas ensamblando paquetes de baterías 18650 o 21700 para bicicletas eléctricas o herramientas, notarás que un cargador doméstico puede darte 42 mΩ en una lectura y 58 mΩ en la siguiente al mover el muelle deslizante. Esto ocurre porque el método de dos hilos suma la resistencia propia de los muelles y pistas del cargador.",
+        "Los medidores dedicados de cuatro hilos (como el Yaorea YR1035+) inyectan una señal alterna de 1 kHz por dos puntas y miden el voltaje por otras dos independientes, eliminando por completo la resistencia de los cables. Para uso doméstico y mantenimiento de pilas AA/AAA o linternas, esa precisión de laboratorio no es necesaria: la medición comparativa de un XTAR VC4SL o un Opus BT-C3100 es más que suficiente para identificar celdas agotadas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué cargador elegir si quieres controlar la salud real de tus pilas",
+    "paragraphs": [
+      "No todos los cargadores digitales muestran la resistencia interna, así que conviene fijarse bien en las especificaciones antes de comprar. Modelos básicos de gran calidad como el Panasonic BQ-CC55 solo indican el estado de carga mediante LEDs, pero no ofrecen datos numéricos de mΩ ni de capacidad real descargada.",
+      "Si buscas una herramienta práctica y moderna con puerto USB-C para gestionar tanto pilas NiMH domésticas como baterías de litio 18650 o 21700, el XTAR VC4SL ofrece la mejor combinación de precisión, silencio y facilidad de uso. Si prefieres ajustar manualmente la corriente de cada ranura y ejecutar ciclos profundos de descarga para intentar reanimar pilas NiMH olvidadas, el Opus BT-C3100 V2.2 sigue siendo una apuesta segura."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué cambia la resistencia interna de una misma pila si la mido dos veces?",
+      "answer": "En los cargadores de bahías deslizantes, la presión del muelle y la limpieza del contacto negativo afectan a la lectura en varios miliohmios. Gira ligeramente la pila al colocarla y toma siempre la lectura más baja repetible como la más cercana a la realidad."
+    },
+    {
+      "question": "¿Una pila con alta resistencia interna puede recalentarse al cargarla?",
+      "answer": "Sí. Al tener mayor oposición al paso de corriente, una parte importante de la energía de carga se disipa en forma de calor (P = I² × R). Conviene cargar las celdas envejecidas a corrientes bajas (300–500 mA) o retirarlas si superan los 250 mΩ en formato AA."
+    },
+    {
+      "question": "¿Las baterías 18650 con circuito de protección (PCB) tienen más resistencia interna?",
+      "answer": "Sí. El circuito electrónico de protección integrado en el polo negativo añade entre 25 y 50 mΩ adicionales respecto a una celda desnuda idéntica, algo completamente normal y previsto por el fabricante."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cargadores-pilas-recargables-inteligentes",
+    "panasonic-eneloop-bq-cc55-cargador-analisis",
+    "xtar-vc4sl-cargador-analizador-usb-c-analisis",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

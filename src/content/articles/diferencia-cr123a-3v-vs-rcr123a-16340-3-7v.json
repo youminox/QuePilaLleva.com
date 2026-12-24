@@ -1,0 +1,191 @@
+{
+  "id": 91,
+  "slug": "diferencia-cr123a-3v-vs-rcr123a-16340-3-7v",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "equivalencias-tecnologia-pilas",
+  "title": "CR123A (3.0V) vs RCR123A / 16340 (3.7V): Aviso de Voltaje",
+  "metaDescription": "Por qué sustituir una CR123A desechable de 3V por una 16340 recargable de 4.2V puede quemar sensores, alarmas o cámaras fotográficas.",
+  "primaryKeyword": "diferencia cr123a 3v vs rcr123a 16340",
+  "secondaryKeywords": [
+    "equivalencia diferencia cr123a 3v vs rcr123a 16340",
+    "equivalencias tecnologia pilas guia",
+    "Panasonic Photo Power CR123A",
+    "Duracell High Power CR123A"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a diferencia cr123a 3v vs rcr123a 16340 con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Panasonic Photo Power CR123A",
+    "Duracell High Power CR123A"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Litio primario Li-MnO2 (CR123A) vs Li-ion (RCR123A / 16340)",
+    "nominalVoltage": "3.0V (CR123A) vs 3.7V nominal / 4.20V cargada (16340)",
+    "dimensionsMm": "17.0 × 34.5 mm (CR123A) / 16.0 × 34.0–36.0 mm (16340)",
+    "equivalentCodes": "CR123A = CR123 = DL123A = EL123AP = SF123A | 16340 = RCR123A",
+    "keyAlert": "Una 16340 recién cargada entrega 4.2V (40 % más voltaje que una CR123A de 3V); si pones dos en serie son 8.4V frente a 6.0V y quemarás el equipo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-25",
+  "publishedAt": "2027-01-25",
+  "updatedAt": "2027-01-25",
+  "readTime": "6 min de lectura",
+  "wordCount": 1198,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Aunque comparten prácticamente el mismo tamaño físico (unos 17 × 34.5 mm), una pila CR123A desechable entrega 3.0V nominales (3.2V nueva) en química Li-MnO2, mientras que una RCR123A o 16340 recargable de Li-ion entrega 3.7V nominales y alcanza 4.20V al salir del cargador. Sustituir una CR123A por una 16340 sin verificar que el dispositivo admite hasta 4.2V puede quemar sensores de alarma, cámaras analógicas o mirillas digitales.",
+  "comparisonTable": {
+    "caption": "Comparativa eléctrica y dimensional: CR123A vs RCR123A / 16340 vs LiFePO4 3.2V",
+    "headers": [
+      "Tipo de Pila",
+      "Química",
+      "Voltaje Nominal / Máximo",
+      "Capacidad Típica",
+      "Segura como sustituto CR123A"
+    ],
+    "rows": [
+      [
+        "CR123A (Desechable)",
+        "Litio Li-MnO2",
+        "3.0V / 3.25V",
+        "1400 – 1550 mAh",
+        "Estándar original (10 años almacén)"
+      ],
+      [
+        "RCR123A / 16340 (Li-ion)",
+        "Ion de Litio",
+        "3.7V / 4.20V",
+        "650 – 850 mAh",
+        "Solo si el manual admite 3.7V–4.2V"
+      ],
+      [
+        "RCR123A LiFePO4 (3.2V)",
+        "Litio-Ferrofosfato",
+        "3.2V / 3.60V",
+        "450 – 600 mAh",
+        "Mucho más segura, pero dura un 60 % menos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Panasonic Photo Power CR123A",
+      "badge": "Estándar Seguro 3.0V",
+      "bestFor": "Cámaras fotográficas, sensores de alarma Ajax/Securitas, cerraduras y detectores Zigbee",
+      "chemistry": "Litio-Dióxido de Manganeso (Li-MnO2)",
+      "voltage": "3.0V nominal",
+      "capacityOrLife": "1400 – 1550 mAh / 10 años de conservación",
+      "priceRange": "12 € – 18 € (pack 4–6 uds) / $12 – $18",
+      "keySpecs": [
+        "Voltaje estricto de 3.0V compatible con toda electrónica diseñada para CR123A",
+        "Baja resistencia interna para picos de flash y sirenas de alarma",
+        "Funciona de -40 °C a +70 °C sin caída brusca",
+        "Válvula de seguridad térmica PTC contra cortocircuitos"
+      ],
+      "pros": [
+        "Cero riesgo de sobrevoltaje en sensores de domótica o cámaras",
+        "Duplica en capacidad (1550 mAh) a cualquier batería 16340 recargable",
+        "Ideal para sensores que deben durar 2 a 4 años sin mantenimiento"
+      ],
+      "cons": [
+        "No es recargable; requiere reciclaje al agotarse",
+        "En linternas tácticas de uso diario continuo resulta más cara que usar 16340"
+      ],
+      "analysis": "La Panasonic Photo Power CR123A es el referente seguro para cualquier sensor de alarma, detector de humo inteligente, cámara réflex clásica o mirilla digital que pida CR123A. Además de mantener la tensión en el entorno seguro de los 3.0V, ofrece alrededor de 1550 mAh reales, más del doble de energía que una celda recargable 16340. En dispositivos de seguridad o domótica donde un fallo de voltaje puede dejar la casa sin protección, las CR123A primarias siguen siendo insustituibles.",
+      "queryES": "Panasonic CR123A pack pilas",
+      "queryUS": "Panasonic CR123A lithium battery"
+    },
+    {
+      "name": "Duracell High Power CR123A (Ultra)",
+      "badge": "Alta Corriente 3.0V",
+      "bestFor": "Linternas tácticas compatibles solo con 3V, miras ópticas y cámaras de seguridad",
+      "chemistry": "Litio-Dióxido de Manganeso (Li-MnO2)",
+      "voltage": "3.0V nominal",
+      "capacityOrLife": "~1450–1500 mAh / 10 años de almacén",
+      "priceRange": "13 € – 20 € (pack 4–6 uds) / $13 – $20",
+      "keySpecs": [
+        "Equivalente a DL123A / EL123AP / CR17345",
+        "Diseñada para descargas rápidas en flashes y linternas LED",
+        "10 años de retención de carga en almacenamiento",
+        "Carcasa robusta resistente a vibraciones"
+      ],
+      "pros": [
+        "Excelente disponibilidad en Amazon y tiendas especializadas",
+        "Entrega estable en cámaras de fototrampeo y miras de caza",
+        "Protección contra descarga inversa en configuraciones de 2 pilas en serie"
+      ],
+      "cons": [
+        "Precio por unidad más elevado si se usa en linternas de consumo diario",
+        "No debe mezclarse nunca con una celda 16340 recargable en el mismo tubo"
+      ],
+      "analysis": "La Duracell High Power CR123A compite directamente con Panasonic en aplicaciones exigentes de 3.0V. Su baja impedancia le permite responder al instante ante los pulsos de transmisión Wi-Fi de cámaras de vigilancia inalámbricas o los disparos de un flash antiguo sin sobrecalentarse. Es especialmente importante utilizar pilas idénticas del mismo lote cuando el aparato monta dos CR123A en serie (6.0V).",
+      "queryES": "Duracell CR123A pack pilas",
+      "queryUS": "Duracell CR123A lithium battery"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "La trampa del tamaño: por qué 16340 y CR123A parecen iguales pero no lo son",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente en linternas, cámaras y domótica ocurre al buscar 'CR123A recargable' en Amazon. Los resultados muestran baterías cilíndricas llamadas RCR123A o 16340 con idéntica apariencia y dimensiones casi calcadas (16 mm de diámetro por 34 mm de largo, frente a los 17 × 34.5 mm de una CR123A). Sin embargo, bajo el envoltorio esconden químicas completamente distintas.",
+        "Una CR123A desechable emplea litio primario (Li-MnO2) con un voltaje nominal de 3.0V y un máximo en vacío de unos 3.25V. Por el contrario, una 16340 o RCR123A recargable estándar utiliza química Li-ion (iones de litio) de 3.7V nominales que, al salir del cargador al 100 %, alcanza los 4.20V. Esa diferencia de 1.2 voltios extra por celda equivale a un 40 % de sobretensión directa sobre unos circuitos integrados que muchas veces tienen su límite absoluto en 3.6V."
+      ],
+      "bullets": [
+        "1 × CR123A = 3.0V nominal (3.2V máx) | 1 × 16340 Li-ion = 3.7V nominal (4.2V máx).",
+        "2 × CR123A en serie = 6.0V nominal | 2 × 16340 en serie = 8.4V al salir del cargador.",
+        "Además, muchas 16340 con circuito de protección PCB miden hasta 36 mm y no cierran la tapa."
+      ],
+      "callout": {
+        "label": "Alerta de Daño Permanente",
+        "text": "Si tu cámara fotográfica, sensor de alarma o cerradura usa dos pilas CR123A en serie (6.0V) y metes dos 16340 recargables (8.4V), quemarás los reguladores internos en cuestión de segundos."
+      }
+    },
+    {
+      "heading": "Cuándo SÍ puedes usar una 16340 recargable y cuándo está prohibido",
+      "level": 2,
+      "paragraphs": [
+        "Las baterías 16340 de 3.7V están pensadas principalmente para linternas LED tácticas modernas (como modelos de Fenix, Olight o Nitecore) cuyo controlador interno especifica explícitamente un rango amplio de entrada, por ejemplo '3.0V – 4.2V' o 'compatible con 1 × CR123A o 1 × 16340'. En esas linternas reguladas, usar una 16340 permite recargar cientos de veces e incluso obtener más lúmenes máximos.",
+        "Por el contrario, está terminantemente desaconsejado utilizar 16340 de 3.7V en sensores de alarma inalámbricos (Ajax, Verisure, Ring), sensores de puerta Z-Wave/Zigbee, miras holográficas antiguas o cámaras analógicas de carrete de los años 90, salvo que el manual técnico autorice expresamente baterías Li-ion RCR123A."
+      ]
+    },
+    {
+      "heading": "La tercera vía: baterías recargables LiFePO4 de 3.2V",
+      "level": 2,
+      "paragraphs": [
+        "Existe una alternativa menos conocida llamada RCR123A LiFePO4 (Litio-Ferrofosfato), cuyo voltaje nominal es de 3.2V y máximo en carga de 3.6V, cayendo rápidamente a una meseta muy plana de 3.2V. Este voltaje sí resulta seguro para la mayoría de los equipos diseñados para CR123A de 3.0V.",
+        "No obstante, las LiFePO4 tienen un inconveniente práctico importante: su capacidad real ronda apenas los 450 a 600 mAh (un tercio de una CR123A desechable de 1500 mAh) y necesitan obligatoriamente un cargador compatible con modo LiFePO4 de 3.6V. Si las cargas en un cargador Li-ion normal a 4.2V, las dañarás."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida para elegir sin quemar tus dispositivos",
+    "paragraphs": [
+      "Si vas a alimentar un sensor de alarma, detector de humo, termostato o cámara de fotos clásica, compra siempre pilas desechables CR123A de 3.0V (como Panasonic Photo Power o Duracell High Power). Su capacidad de 1500 mAh y su baja autodescarga harán que funcionen durante años sin riesgos eléctricos.",
+      "Reserva las recargables RCR123A / 16340 de 3.7V exclusivamente para linternas LED o equipos cuyo manual indique compatibilidad expresa con 3.7V/4.2V, y asegúrate de medir el largo del compartimento si usas versiones protegidas con PCB."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar una pila recargable 16340 en un sensor de alarma que pide CR123A?",
+      "answer": "No es seguro salvo que el fabricante del sensor lo indique en el manual. Una 16340 cargada entrega 4.2V frente a los 3.0V de una CR123A, lo que puede dañar la electrónica del sensor o falsear el porcentaje de batería restante."
+    },
+    {
+      "question": "¿Cuánto dura una CR123A frente a una RCR123A 16340?",
+      "answer": "Una CR123A desechable de marca (Panasonic o Duracell) almacena entre 1400 y 1550 mAh, mientras que una 16340 recargable real almacena entre 650 y 850 mAh. Por tanto, la desechable dura aproximadamente el doble por ciclo."
+    },
+    {
+      "question": "¿Qué códigos son exactamente equivalentes a la pila CR123A?",
+      "answer": "Puedes comprar con total tranquilidad cualquier pila de 3.0V marcada como CR123A, CR123, DL123A, EL123AP, K123LA, SF123A o CR17345: todas corresponden al mismo estándar primario de litio de 3.0V."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-organizadores-adaptadores-kits-pilas",
+    "tabla-equivalencias-pilas-boton-fabricantes",
+    "equivalencia-pila-lr44-ag13-a76-sr44-357",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

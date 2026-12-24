@@ -1,0 +1,228 @@
+{
+  "id": 114,
+  "slug": "xtar-vx4-bc8-cargador-mixto-1-5v-nimh",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "cargadores-de-pilas",
+  "title": "XTAR VX4 Visible Mixer y BC8: Cargadores Mixtos 1.5V",
+  "metaDescription": "Análisis de los cargadores XTAR VX4 y BC8 capaces de cargar y medir tanto pilas Li-ion 1.5V constantes como NiMH 1.2V sin errores.",
+  "primaryKeyword": "xtar vx4 bc8 cargador 1.5v li-ion nimh",
+  "secondaryKeywords": [
+    "xtar vx4 bc8 cargador 1.5v li-ion nimh",
+    "cargadores de pilas amazon",
+    "XTAR VX4 Visible Mixer",
+    "XTAR BC8 8 Ranuras"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) en español orientada a xtar vx4 bc8 cargador 1.5v li-ion nimh con productos reales de Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "XTAR VX4 Visible Mixer",
+    "XTAR BC8 8 Ranuras",
+    "XTAR VC4SL",
+    "XTAR 1.5V AA 4150 mWh"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Multi-química: Li-ion 1.5V regulado + Li-ion 3.6V/3.7V + LiFePO4 3.2V + NiMH 1.2V",
+    "nominalVoltage": "1.5V / 1.2V / 3.2V / 3.6V – 3.7V según modelo",
+    "dimensionsMm": "Ranuras universales (AA/AAA hasta 21700 en VX4; AA/AAA en BC8)",
+    "equivalentCodes": "Compatible con AA/AAA NiMH (HR6/HR03), AA/AAA Li-ion 1.5V y Li-ion cilíndricas",
+    "keyAlert": "El XTAR VX4 Visible Mixer es de los pocos cargadores del mercado capaces de medir la capacidad real (mAh/mWh) de las pilas Li-ion de 1.5V constantes."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-10",
+  "publishedAt": "2027-02-10",
+  "updatedAt": "2027-02-10",
+  "readTime": "9 min de lectura",
+  "wordCount": 1719,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El XTAR VX4 Visible Mixer y el XTAR BC8 son cargadores inteligentes diseñados específicamente para resolver el gran problema de la nueva generación de pilas recargables: cargar indistintamente pilas Li-ion de 1.5V constantes y pilas NiMH de 1.2V en las mismas ranuras. El VX4 destaca con pantalla LCD, soporte hasta baterías 21700/LiFePO4 y test real de capacidad para pilas de 1.5V, mientras que el BC8 apuesta por 8 bahías compactas USB-C ideales para AA y AAA.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: XTAR VX4 Visible Mixer vs XTAR BC8 vs XTAR VC4SL",
+    "headers": [
+      "Modelo",
+      "Ranuras y Formatos",
+      "Soporte Li-ion 1.5V",
+      "Test de Capacidad (Grade)",
+      "Entrada / Potencia"
+    ],
+    "rows": [
+      [
+        "XTAR VX4 Visible Mixer",
+        "4 ranuras (AAA, AA, 18650, 21700)",
+        "Sí (detecta y mide mWh/mAh)",
+        "Sí (también en Li-ion 1.5V)",
+        "USB-C PD 20W"
+      ],
+      [
+        "XTAR BC8 (8 Ranuras)",
+        "8 ranuras (AA y AAA)",
+        "Sí (AA y AAA 1.5V)",
+        "No (solo indicador LED)",
+        "USB-C QC3.0 18W"
+      ],
+      [
+        "XTAR VC4SL",
+        "4 ranuras (AAA, AA, 18650, 21700)",
+        "No (solo 3.6V/3.7V y NiMH)",
+        "Sí (Li-ion 3.7V y NiMH)",
+        "USB-C QC3.0 18W"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "XTAR VX4 Visible Mixer Cargador Analizador 4 Ranuras",
+      "badge": "Protagonista / Más Completo",
+      "bestFor": "Usuarios avanzados, fotógrafos y entusiastas que mezclan pilas AA/AAA 1.5V, NiMH 1.2V, LiFePO4 y 18650/21700",
+      "chemistry": "Li-ion 1.5V + Li-ion 3.6V/3.7V + LiFePO4 3.2V + NiMH/NiCd 1.2V",
+      "voltage": "Multivoltaje automático + selección manual LiFePO4",
+      "capacityOrLife": "Hasta 3A en 1 ranura / 2A × 2 / 1A × 4 (USB-C PD 20W)",
+      "priceRange": "38 € – 49 € / $40 – $52",
+      "keySpecs": [
+        "Primer cargador en medir capacidad real de pilas Li-ion 1.5V",
+        "Detección automática simultánea de Li-ion 1.5V, 3.7V y NiMH 1.2V",
+        "Admite celdas largas hasta 21700 protegidas",
+        "Pantalla LCD retroiluminada con voltaje, corriente, mAh y mWh"
+      ],
+      "pros": [
+        "Un solo cargador sustituye a todos tus cargadores anteriores",
+        "El modo Grade revela si una pila 1.5V o NiMH ha perdido capacidad real",
+        "Alimentación USB-C Power Delivery de 20W muy rápida"
+      ],
+      "cons": [
+        "Tamaño de sobremesa algo voluminoso para llevar en mochila pequeña",
+        "Requiere pulsación manual para activar el modo LiFePO4 de 3.2V"
+      ],
+      "analysis": "El XTAR VX4 Visible Mixer marca un antes y un después en los cargadores domésticos y semiprofesionales. Hasta su lanzamiento, prácticamente ningún analizador podía medir los mAh o mWh reales de una pila recargable Li-ion de 1.5V, porque su circuito interno mantiene el voltaje plano hasta el corte final. XTAR ha resuelto este reto con un algoritmo de descarga dedicado que mide la energía entregada en tiempo real y la muestra en pantalla. Además, puedes mezclar en sus cuatro bahías independientes una pila XTAR 1.5V AA, una Eneloop Pro NiMH, una 18650 de linterna y una AAA sin riesgo de confusión ni sobrecarga.",
+      "queryES": "XTAR VX4 Visible Mixer cargador",
+      "queryUS": "XTAR VX4 Visible Mixer charger"
+    },
+    {
+      "name": "XTAR BC8 Cargador Rápido 8 Ranuras Mixto (AA/AAA)",
+      "badge": "Mejor para Muchas Pilas AA/AAA",
+      "bestFor": "Hogares con mucha domótica, estudios de audio, mandos de consola y juguetes con pilas AA/AAA",
+      "chemistry": "Li-ion 1.5V constante (AA/AAA) + NiMH/NiCd 1.2V (AA/AAA)",
+      "voltage": "1.5V Li-ion y 1.2V NiMH",
+      "capacityOrLife": "500 mA por ranura simultáneos en las 8 bahías (QC3.0 18W)",
+      "priceRange": "26 € – 35 € / $28 – $38",
+      "keySpecs": [
+        "8 ranuras independientes con detección automática 1.5V vs 1.2V",
+        "Tapa magnética / cuerpo compacto para guardar pilas en viaje",
+        "Indicadores LED individuales por bahía (rojo/verde/parpadeo)",
+        "Entrada USB-C compatible con cargadores QC3.0 de móvil"
+      ],
+      "pros": [
+        "Carga 8 pilas AA o AAA a la vez a buena velocidad (0.5A reales cada una)",
+        "Permite mezclar pilas 1.5V Li-ion y NiMH 1.2V sin mirar qué ranura usas",
+        "Muy compacto y ligero comparado con cargadores de 8 bahías clásicos"
+      ],
+      "cons": [
+        "No admite baterías cilíndricas grandes como 18650 o 21700",
+        "Sin pantalla LCD ni función de test de capacidad"
+      ],
+      "analysis": "Si no necesitas analizar baterías 18650 ni ver cifras en una pantalla, sino cargar de golpe ocho pilas AA o AAA para mandos, micrófonos, flashes o cerraduras, el XTAR BC8 es la solución más práctica del catálogo de XTAR. Cada una de sus ocho bahías cuenta con su propio canal de control capaz de identificar en segundos si has insertado una NiMH de 1.2V o una Li-ion regulada de 1.5V (como las XTAR AA 4150 mWh). Con un adaptador USB-C QC3.0 de 18W, mantiene 500 mA constantes en las ocho ranuras a la vez sin sobrecalentarse.",
+      "queryES": "XTAR BC8 cargador 8 ranuras",
+      "queryUS": "XTAR BC8 8 bay charger"
+    },
+    {
+      "name": "XTAR VC4SL Cargador Analizador USB-C (Alternativa Clásica)",
+      "badge": "Alternativa sin 1.5V Li-ion",
+      "bestFor": "Quienes solo usan pilas NiMH 1.2V (Eneloop) y baterías Li-ion 3.7V (18650/21700)",
+      "chemistry": "Li-ion 3.6V/3.7V y NiMH/NiCd 1.2V",
+      "voltage": "4.2V máx Li-ion / 1.45V NiMH",
+      "capacityOrLife": "Hasta 3A en 1 ranura / 0.5A × 4",
+      "priceRange": "28 € – 38 € / $30 – $40",
+      "keySpecs": [
+        "Modo Grade de medición de capacidad para NiMH y Li-ion 3.7V",
+        "Modo Store para llevar celdas 18650/21700 a 3.7V",
+        "Medición de resistencia interna en miliohmios",
+        "Entrada USB-C QC3.0"
+      ],
+      "pros": [
+        "Excelente relación prestaciones-precio si no usas pilas de 1.5V",
+        "Modo Store muy útil para linternas y herramientas",
+        "Amplia compatibilidad con celdas largas"
+      ],
+      "cons": [
+        "NO es compatible con pilas recargables Li-ion de 1.5V",
+        "Si necesitas cargar 1.5V, el VX4 lo supera por completo"
+      ],
+      "analysis": "Incluimos el XTAR VC4SL como referencia directa para evitar confusiones habituales al comprar en Amazon. Aunque su estética y pantalla se parecen a la gama VX, el VC4SL es un modelo anterior que no soporta pilas recargables Li-ion de 1.5V constantes. Si ya sabes que vas a dar el salto a pilas AA/AAA de 1.5V para cerraduras o tensiómetros, descarta el VC4SL y elige directamente el XTAR VX4 Visible Mixer o el BC8.",
+      "queryES": "XTAR VC4SL cargador",
+      "queryUS": "XTAR VC4SL charger"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué las pilas Li-ion de 1.5V necesitan un cargador como el VX4 o el BC8",
+      "level": 2,
+      "paragraphs": [
+        "Las pilas recargables AA y AAA de 1.5V constantes (como las XTAR 4150 mWh, Paleblue o Hixon) esconden en su interior una celda de litio de 3.7V conectada a un chip regulador de salida. Cuando metes una de estas pilas en un cargador NiMH tradicional (como un Panasonic BQ-CC55), el cargador lee 1.5V en los bornes, cree que es una pila alcalina desechable o una NiMH ya cargada y da error parpadeando en rojo.",
+        "Por otro lado, si intentas meterlas en un cargador Li-ion convencional de 3.7V que no esté preparado para ellas, el circuito interno de la pila bloqueará la entrada o podría estropearse. Tanto el XTAR VX4 Visible Mixer como el XTAR BC8 aplican un protocolo de carga específico de 5V pulsados con detección de voltaje en los terminales para cargar el chip interno de 1.5V con total seguridad y sin dañar las NiMH convencionales que pongas al lado."
+      ],
+      "callout": {
+        "label": "Compatibilidad Mixta",
+        "text": "Tanto el VX4 como el BC8 permiten mezclar en el mismo momento pilas NiMH de 1.2V (por ejemplo Eneloop) y pilas Li-ion de 1.5V (por ejemplo XTAR 4150 mWh) sin tener que pulsar interruptores de selección."
+      }
+    },
+    {
+      "heading": "Análisis a fondo del XTAR VX4 Visible Mixer: pantalla, test Grade y 21700",
+      "level": 2,
+      "paragraphs": [
+        "El nombre 'Visible Mixer' resume la filosofía del VX4: hacer visible lo que ocurre dentro de cualquier pila mixta. Su pantalla LCD muestra de forma simultánea el canal activo, la química detectada (1.5V Li-ion, 3.7V Li-ion, 1.2V NiMH o 3.2V LiFePO4), el voltaje en tiempo real, la corriente de carga en miliamperios y la capacidad acumulada.",
+        "Su función estrella es el modo 'Grade' (Descarga-Carga-Descarga/Carga). Con él puedes comprobar exactamente cuántos mWh o mAh reales entrega una pila AA de 1.5V tras un año de uso en una cerradura, o verificar si unas Eneloop antiguas siguen rindiendo al 90%. Además, sus carriles largos con muelle suave aceptan baterías cilíndricas 18650 protegidas y 21700 protegidas de linternas tácticas, convirtiéndolo en un laboratorio compacto alimentado por USB-C Power Delivery (PD) de 20W."
+      ],
+      "bullets": [
+        "Corriente máxima en 1 ranura: hasta 3000 mA para celdas 21700/18650 de alta capacidad.",
+        "Modo LiFePO4 manual: pulsación larga para cargar celdas de 3.2V usadas en focos solares.",
+        "Activación de 0V: recupera baterías protegidas cuyo circuito PCB haya cortado por descarga profunda."
+      ]
+    },
+    {
+      "heading": "Cuándo elegir el XTAR BC8 frente al XTAR VX4",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el XTAR VX4 es técnicamente superior en versatilidad y diagnóstico, el XTAR BC8 gana por goleada en productividad pura cuando solo trabajas con tamaños AA y AAA. En un estudio de grabación, en casa con cuatro mandos de consola y sensores, o en un evento con micrófonos, cuatro ranuras se quedan cortas enseguida.",
+        "El BC8 duplica la capacidad a 8 bahías independientes en un chasis sorprendentemente compacto, con canales de goma que sujetan bien las pilas durante el transporte. Su fuente USB-C QC3.0 entrega 500 mA por ranura incluso con las 8 pilas puestas a la vez, lo que permite recargar un juego completo de AA de 2500 mAh en unas 5 horas mientras duermes, con la tranquilidad de que se detendrá automáticamente al completar cada celda."
+      ]
+    },
+    {
+      "heading": "Qué adaptador de corriente necesitas para aprovecharlos al máximo",
+      "level": 2,
+      "paragraphs": [
+        "Un detalle importante en ambos modelos es que en la caja suele venir únicamente el cable USB-C, sin el enchufe de pared. Si conectas el VX4 o el BC8 a un puerto USB antiguo de ordenador (5V / 0.5A) o a un cargador de móvil básico de 5V/1A, el cargador reducirá automáticamente la velocidad para no sobrecargar la fuente, tardando el triple en cargar.",
+        "Para desbloquear toda la potencia del XTAR VX4 Visible Mixer utiliza un cargador de pared USB-C con protocolo PD (Power Delivery) de al menos 20W (9V/2.22A o 12V/1.67A). Para el XTAR BC8 basta con un cargador rápido QC3.0 de 18W (9V/2A). Cualquier cargador moderno de smartphone o tablet de marca reconocida suele cumplir estos requisitos sin problema."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto: XTAR VX4 Visible Mixer o XTAR BC8, ¿cuál comprar?",
+    "paragraphs": [
+      "Elige el XTAR VX4 Visible Mixer si además de pilas AA y AAA (tanto NiMH como 1.5V Li-ion) utilizas linternas con baterías 18650 o 21700, o si te gusta tener control total sobre la salud de tus pilas mediante pantalla LCD y test real de capacidad. Es la herramienta definitiva para quien busca un único cargador para todo.",
+      "Elige el XTAR BC8 si tu inventario se limita a pilas AA y AAA y priorizas volumen y sencillez. Poder dejar 8 pilas cargando a la vez por USB-C sin preocuparte de si son Eneloop de 1.2V o XTAR de 1.5V ahorra muchísimo tiempo en hogares grandes y entornos profesionales."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El XTAR VX4 carga pilas Li-ion de 1.5V de otras marcas además de XTAR?",
+      "answer": "Sí. Siempre que sean pilas recargables Li-ion de 1.5V regulados que se carguen a través de los polos estándar (+ y -) con entrada de 5V, el XTAR VX4 y el BC8 las detectan y cargan sin problema, independientemente de la marca (como Hixon, Tenavolts, EBL 1.5V o Deleepow). Solo debes evitar meter en el cargador pilas que tengan puerto USB-C integrado si el fabricante prohíbe cargarlas por los bornes."
+    },
+    {
+      "question": "¿Puedo usar el XTAR VX4 para descargar y medir unas pilas NiMH viejas?",
+      "answer": "Sí. El modo Grade del VX4 realiza un ciclo completo de carga, descarga medida y recarga final en pilas NiMH de 1.2V, Li-ion de 3.7V y Li-ion de 1.5V, mostrándote en la pantalla la capacidad real exacta que conserva cada pila."
+    },
+    {
+      "question": "¿El XTAR BC8 sirve para cargar baterías 18650 de linterna?",
+      "answer": "No. El XTAR BC8 tiene bahías de longitud fija diseñadas exclusivamente para pilas AA y AAA (tanto NiMH 1.2V como Li-ion 1.5V). Para baterías 18650, 14500 o 21700 necesitas el XTAR VX4 Visible Mixer o el XTAR VC4SL."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cargadores-pilas-recargables-inteligentes",
+    "panasonic-eneloop-bq-cc55-cargador-analisis",
+    "xtar-vc4sl-cargador-analizador-usb-c-analisis",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

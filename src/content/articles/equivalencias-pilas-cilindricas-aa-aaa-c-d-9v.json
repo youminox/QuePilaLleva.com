@@ -1,0 +1,214 @@
+{
+  "id": 75,
+  "slug": "equivalencias-pilas-cilindricas-aa-aaa-c-d-9v",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "equivalencias-tecnologia-pilas",
+  "title": "Equivalencias Pilas Cilíndricas: AA (LR6), AAA (LR03), C, D y 9V",
+  "metaDescription": "Diccionario completo de códigos IEC, ANSI, Mignon, Micro, MN1500, MN2400 y PP3 para no dudar nunca al comprar repuestos en Amazon.",
+  "primaryKeyword": "equivalencias pilas aa lr6 aaa lr03 c d 9v",
+  "secondaryKeywords": [
+    "equivalencia equivalencias pilas aa lr6 aaa lr03 c d 9v",
+    "equivalencias tecnologia pilas guia",
+    "Duracell Plus AA",
+    "Varta Longlife Power AAA"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a equivalencias pilas aa lr6 aaa lr03 c d 9v con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Duracell Plus AA",
+    "Varta Longlife Power AAA"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Alcalina (LR), Zinc-Carbón (R), NiMH (HR) y Litio (FR)",
+    "nominalVoltage": "1.5V (AA, AAA, C, D) / 1.2V (NiMH) / 9V (6LR61)",
+    "dimensionsMm": "AAA: 10.5×44.5 | AA: 14.5×50.5 | C: 26.2×50 | D: 34.2×61.5 | 9V: 48.5×26.5×17.5",
+    "equivalentCodes": "AA=LR6/MN1500/Mignon | AAA=LR03/MN2400/Micro | C=LR14 | D=LR20 | 9V=6LR61/PP3",
+    "keyAlert": "La letra inicial del código IEC indica la química: LR es alcalina 1.5V, R es zinc-carbón antigua, HR es recargable NiMH 1.2V y FR es litio 1.5V."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-14",
+  "publishedAt": "2027-01-14",
+  "updatedAt": "2027-01-14",
+  "readTime": "6 min de lectura",
+  "wordCount": 1243,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las equivalencias estándar de pilas cilíndricas domésticas son: AA equivale a LR6, MN1500, E91 y Mignon; AAA equivale a LR03, MN2400, E92 y Micro; la pila C equivale a LR14 y MN1400; la pila D equivale a LR20 y MN1300; y la pila rectangular de 9V equivale a 6LR61, 6LF22, MN1604 y PP3.",
+  "comparisonTable": {
+    "caption": "Tabla maestra de equivalencias IEC, ANSI, Duracell y nombres comerciales",
+    "headers": [
+      "Nombre Común",
+      "Código IEC (Alcalina / NiMH)",
+      "Código ANSI / Duracell",
+      "Nombre Tradicional",
+      "Medidas (mm)"
+    ],
+    "rows": [
+      [
+        "AAA (Pequeña)",
+        "LR03 / HR03",
+        "24A / MN2400",
+        "Micro / Mini-AA",
+        "10.5 × 44.5 mm"
+      ],
+      [
+        "AA (Normal)",
+        "LR6 / HR6",
+        "15A / MN1500",
+        "Mignon / Doble A",
+        "14.5 × 50.5 mm"
+      ],
+      [
+        "C (Mediana)",
+        "LR14 / HR14",
+        "14A / MN1400",
+        "Baby / Media",
+        "26.2 × 50.0 mm"
+      ],
+      [
+        "D (Grande)",
+        "LR20 / HR20",
+        "13A / MN1300",
+        "Mono / Linterna",
+        "34.2 × 61.5 mm"
+      ],
+      [
+        "9V (Petaca / Cuadrada)",
+        "6LR61 / 6HR61",
+        "1604A / MN1604",
+        "PP3 / Transistores",
+        "48.5 × 26.5 × 17.5 mm"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Duracell Plus AA (LR6 / MN1500)",
+      "badge": "Referencia Alcalina AA",
+      "bestFor": "Mandos, relojes de pared, básculas, juguetes y linternas domésticas",
+      "chemistry": "Alcalina (MnO2)",
+      "voltage": "1.5 V",
+      "capacityOrLife": "~2700 – 2900 mAh / hasta 10 años Duralock",
+      "priceRange": "8 € – 14 € (pack 8-12 uds) / $9 – $16",
+      "keySpecs": [
+        "Cumple estándares LR6, MN1500, E91 y AA",
+        "Tecnología Duralock que conserva la carga hasta 10 años",
+        "Cierre superior de nailon para minimizar fugas",
+        "Disponible en packs familiares económicos"
+      ],
+      "pros": [
+        "Rendimiento muy consistente en consumos bajos y medios",
+        "Excelente retención de energía en cajones de repuesto",
+        "Compatible con cualquier dispositivo marcado como LR6 o Mignon"
+      ],
+      "cons": [
+        "No es recargable; para mandos Xbox conviene usar NiMH",
+        "Precio por unidad superior al de marcas blancas de supermercado"
+      ],
+      "analysis": "La Duracell Plus AA es el ejemplo clásico de pila alcalina LR6 fiable para el hogar. Frente a pilas salinas (R6) que todavía aparecen en embalajes de juguetes económicos, ofrece entre tres y cinco veces más capacidad útil y un sellado muy superior contra sulfatación. Si tu aparato pide MN1500, LR6 o Mignon, este es el reemplazo directo más seguro.",
+      "queryES": "Duracell Plus AA LR6 pack",
+      "queryUS": "Duracell Coppertop AA batteries"
+    },
+    {
+      "name": "Varta Longlife Power AAA (LR03 / Micro)",
+      "badge": "Referencia Alcalina AAA",
+      "bestFor": "Mandos a distancia de TV, termómetros infrarrojos, teclados y linternas frontales",
+      "chemistry": "Alcalina (MnO2)",
+      "voltage": "1.5 V",
+      "capacityOrLife": "~1150 – 1250 mAh / hasta 10 años",
+      "priceRange": "7 € – 12 € (pack 10-16 uds) / $8 – $14",
+      "keySpecs": [
+        "Equivalente exacto a AAA, LR03, MN2400 y Micro",
+        "Formulada para picos de corriente en mandos y linternas LED",
+        "Envase práctico con extracción individual",
+        "Fabricación alemana con alto control de tolerancias"
+      ],
+      "pros": [
+        "Excelente entrega de corriente en termómetros y frontales",
+        "Relación calidad-precio muy competitiva en Amazon",
+        "Muy baja tasa de fugas en mandos a distancia"
+      ],
+      "cons": [
+        "Menor capacidad total que una recargable AAA en usos diarios intensos",
+        "Debe desecharse en punto limpio tras agotarse"
+      ],
+      "analysis": "En formato AAA (LR03 o Micro), la gama Varta Longlife Power destaca por ofrecer un equilibrio excelente entre precio por unidad y capacidad de respuesta en dispositivos que demandan pequeños picos de corriente, como termómetros sin contacto, ratones inalámbricos o linternas frontales. Es un recambio directo para cualquier etiqueta que indique LR03, E92 o MN2400.",
+      "queryES": "Varta Longlife Power AAA LR03",
+      "queryUS": "Varta Longlife Power AAA batteries"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo descifrar los códigos IEC (LR6, HR6, FR6, R6) de un vistazo",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios se sorprenden al abrir la tapa de un mando a distancia fabricado en Alemania o Japón y leer 'LR03' o 'Micro' en lugar de 'AAA'. Todos esos códigos responden a la norma internacional IEC 60086, diseñada precisamente para indicar tanto la química interna como el tamaño exacto de la celda mediante un par de letras y un número.",
+        "La primera letra (o ausencia de ella) revela la química: 'R' sola significa pila salina o de zinc-carbón (tecnología antigua, poca duración y alto riesgo de fugas); 'LR' indica alcalina de 1.5 V; 'HR' señala recargable de níquel-metal hidruro (NiMH) de 1.2 V; y 'FR' corresponde a litio-hierro disulfuro de 1.5 V (como las Energizer Ultimate Lithium)."
+      ],
+      "bullets": [
+        "R6 / R03 = Zinc-carbón (salina, evitar salvo mandos muy simples).",
+        "LR6 / LR03 = Alcalina estándar de 1.5 V (el estándar doméstico).",
+        "HR6 / HR03 = Recargable NiMH de 1.2 V (Eneloop, Amazon Basics).",
+        "FR6 / FR03 = Litio primario de 1.5 V (máxima duración y resistencia al frío)."
+      ],
+      "callout": {
+        "label": "Regla de oro IEC",
+        "text": "El número siempre manda sobre el tamaño: 03 es AAA, 6 es AA, 14 es C, 20 es D y 6LR61 es 9V. La letra delantera solo te dice de qué material está hecha por dentro."
+      }
+    },
+    {
+      "heading": "Por qué Duracell y Energizer usan códigos como MN1500, MN2400 o E91",
+      "level": 2,
+      "paragraphs": [
+        "Además del estándar europeo IEC, en Estados Unidos y Latinoamérica conviven las denominaciones ANSI y los códigos propios de cada fabricante histórico. Así, cuando en el manual de un juguete o un detector de humo estadounidense lees 'Requires 15A or MN1500', simplemente te están pidiendo una pila AA alcalina común.",
+        "Duracell popularizó el prefijo MN (Mallory-Nomenclature): MN2400 para AAA, MN1500 para AA, MN1400 para C, MN1300 para D y MN1604 para 9V. Por su parte, Energizer emplea la serie E9x (E92 para AAA, E91 para AA, E93 para C, E95 para D y 522 para 9V). Todos son 100 % intercambiables en tamaño y voltaje."
+      ]
+    },
+    {
+      "heading": "Nombres europeos tradicionales: Mignon, Micro, Baby y Mono",
+      "level": 2,
+      "paragraphs": [
+        "Si compras electrodomésticos, básculas o termostatos de marcas alemanas, suizas o centroeuropeas (como Braun, Beurer, Bosch o Miele), es habitual encontrar nombres clásicos impresos en el plástico del portapilas en lugar de AA o AAA.",
+        "La equivalencia exacta es muy fácil de recordar: 'Micro' corresponde siempre a la pila AAA (LR03); 'Mignon' designa a la pila AA (LR6); 'Baby' equivale a la pila mediana C (LR14); y 'Mono' identifica a la pila cilíndrica grande D (LR20). En cuanto a la pila rectangular de 9V, en Reino Unido y Europa también se conoce como PP3 o pila de transistor."
+      ]
+    },
+    {
+      "heading": "Cuidado con confundir pilas AA (14500) con baterías de litio de 3.7V",
+      "level": 2,
+      "paragraphs": [
+        "Un error peligroso al comprar por internet es confundir una pila AA estándar (14.5 × 50.5 mm, 1.5 V) con una batería recargable de litio-ion formato 14500, que tiene exactamente las mismas medidas físicas pero entrega 3.7 V (4.2 V cargada al máximo).",
+        "Insertar una celda 14500 de 3.7 V en una linterna, ratón o mando diseñado para pilas AA de 1.5 V puede quemar la placa electrónica al instante por sobretensión. Verifica siempre en la etiqueta que el voltaje sea 1.5 V (alcalina/litio primario) o 1.2 V (NiMH recargable)."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo usar esta tabla de equivalencias al comprar en Amazon",
+    "paragraphs": [
+      "Cuando necesites reponer las pilas de cualquier aparato, busca primero el código grabado dentro del compartimento (por ejemplo LR6, MN2400 o 6LF22) y compáralo con nuestra tabla maestra para traducirlo al nombre comercial universal (AA, AAA, C, D o 9V). Una vez identificado el tamaño, elige la química adecuada según el uso.",
+      "Para mandos a distancia, relojes de pared y detectores de humo, las alcalinas de marca (Duracell Plus, Varta Longlife Power, Energizer Max) son económicas y duran años. Para juguetes motorizados, mandos de consola o linternas de uso diario, pasa directamente a recargables NiMH (HR6/HR03) para ahorrar dinero y residuos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es lo mismo una pila LR6 que una pila AA?",
+      "answer": "Sí. LR6 es el código internacional IEC para una pila alcalina de tamaño AA (14.5 × 50.5 mm y 1.5 V). También la encontrarás etiquetada como MN1500, E91, 15A o Mignon."
+    },
+    {
+      "question": "¿Qué diferencia hay entre una pila LR03 y una R03?",
+      "answer": "Ambas tienen el mismo tamaño AAA (10.5 × 44.5 mm) y 1.5 V, pero la LR03 es alcalina y ofrece entre 3 y 5 veces más duración con mucha mejor protección antifugas que la antigua pila salina R03 de zinc-carbón."
+    },
+    {
+      "question": "¿Qué pila equivale a la 6LR61 o PP3?",
+      "answer": "Tanto 6LR61 como 6LF22, MN1604 y PP3 son códigos equivalentes de la pila rectangular estándar de 9 voltios que llevan los detectores de humo, multímetros y pedales de guitarra."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-organizadores-adaptadores-kits-pilas",
+    "tabla-equivalencias-pilas-boton-fabricantes",
+    "equivalencia-pila-lr44-ag13-a76-sr44-357",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

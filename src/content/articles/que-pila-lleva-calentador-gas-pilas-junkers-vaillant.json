@@ -1,0 +1,213 @@
+{
+  "id": 131,
+  "slug": "que-pila-lleva-calentador-gas-pilas-junkers-vaillant",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pilas-alcalinas-litio",
+  "title": "Qué Pila Lleva un Calentador de Gas (Junkers, Vaillant)",
+  "metaDescription": "Por qué tu calentador de gas deja de hacer chispa: pilas tipo D (LR20) vs AA, instalación correcta y por qué nunca usar salinas baratas.",
+  "primaryKeyword": "que pila lleva calentador de gas junkers vaillant",
+  "secondaryKeywords": [
+    "equivalencia que pila lleva calentador de gas junkers vaillant",
+    "pilas alcalinas litio guia",
+    "Duracell Plus D LR20",
+    "Varta Longlife Power D LR20"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a que pila lleva calentador de gas junkers vaillant con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Duracell Plus D LR20",
+    "Varta Longlife Power D LR20"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Alcalina 1.5V de alto drenaje (LR20 / LR6)",
+    "nominalVoltage": "1.5V por pila (1.5V o 3.0V según lleve 1 o 2 pilas)",
+    "dimensionsMm": "34.2 × 61.5 mm (Tipo D / LR20) | 14.5 × 50.5 mm (Tipo AA / LR6)",
+    "equivalentCodes": "Tipo D = LR20 / AM1 / MN1300 / R20 | Tipo AA = LR6 / MN1500",
+    "keyAlert": "Nunca uses pilas salinas (Zinc-Carbón) ni recargables NiMH de 1.2V en un calentador de gas: no tienen fuerza para abrir la electroválvula de gas y provocarán fallo de encendido."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-21",
+  "publishedAt": "2027-02-21",
+  "updatedAt": "2027-02-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1389,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La mayoría de calentadores de gas atmosféricos o estancos con encendido automático —como los Junkers HydroPower / MiniMaxx, Vaillant atmoMAG, Cointra y Chaffoteaux— utilizan 2 pilas grandes tipo D (código LR20) de 1.5V alcalinas, aunque algunos modelos compactos recientes de Junkers/Bosch o Vaillant llevan 2 pilas AA (LR6) o incluso una sola pila D. Debes instalar siempre pilas alcalinas de marca de 1.5V, nunca salinas ni recargables de 1.2V.",
+  "comparisonTable": {
+    "caption": "Pilas más habituales en calentadores de gas por marca y serie",
+    "headers": [
+      "Marca y Serie",
+      "Tipo de Pila",
+      "Cantidad",
+      "Voltaje Total",
+      "Duración Media"
+    ],
+    "rows": [
+      [
+        "Junkers / Bosch MiniMaxx WR11 / WR14 (a pilas)",
+        "Tipo D (LR20)",
+        "2 unidades",
+        "3.0V",
+        "12 – 18 meses"
+      ],
+      [
+        "Junkers Hydro 4200 / Therm 4200 (modelos recientes)",
+        "Tipo AA (LR6) o D según versión",
+        "2 unidades",
+        "3.0V",
+        "8 – 12 meses"
+      ],
+      [
+        "Vaillant atmoMAG (encendido electrónico)",
+        "Tipo D (LR20)",
+        "2 unidades (o 1× LR20 en mini)",
+        "3.0V (o 1.5V)",
+        "12 – 18 meses"
+      ],
+      [
+        "Cointra Optima / Supreme",
+        "Tipo D (LR20)",
+        "2 unidades",
+        "3.0V",
+        "10 – 15 meses"
+      ],
+      [
+        "Fagor / Neckar / Ariston (modelos sin enchufe)",
+        "Tipo D (LR20)",
+        "2 unidades",
+        "3.0V",
+        "12 – 16 meses"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Duracell Plus Power Tipo D / LR20 Alcalina 1.5V (Pack 2 o 4 uds)",
+      "badge": "Más Fiable Calentadores",
+      "bestFor": "Calentadores de gas Junkers, Vaillant, Cointra y Ariston con cajetín para 2 pilas grandes",
+      "chemistry": "Alcalina (Zn-MnO2)",
+      "voltage": "1.5V",
+      "capacityOrLife": "~15,000 mAh / hasta 10 años en almacenamiento",
+      "priceRange": "6 € – 11 € / $7 – $12",
+      "keySpecs": [
+        "Formato grande Tipo D / LR20 / MN1300",
+        "Alta entrega de corriente pico para tren de chispas",
+        "Tecnología Duralock de conservación",
+        "Sellado superior contra la humedad de cocinas y lavaderos"
+      ],
+      "pros": [
+        "Abre la electroválvula de gas con contundencia incluso al abrir el grifo poco a poco",
+        "Resiste bien la condensación habitual en terrazas o galerías",
+        "Supera fácilmente el año de uso doméstico diario"
+      ],
+      "cons": [
+        "Precio superior frente a pilas blancas de supermercado",
+        "Peso elevado en envíos"
+      ],
+      "analysis": "La Duracell Plus D (LR20) es la recomendación directa de muchos instaladores de calderas y calentadores Junkers o Vaillant. Un calentador necesita un pico de corriente instantáneo para generar la chispa piezoeléctrica y accionar el solenoide de gas a la vez; esta celda mantiene la tensión sin venir abajo el encendido.",
+      "queryES": "Duracell Plus D LR20 pila grande",
+      "queryUS": "Duracell D LR20 alkaline battery"
+    },
+    {
+      "name": "Varta Longlife Power Tipo D / LR20 Alcalina 1.5V",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Calentadores de uso intenso en familias numerosas y viviendas con agua fría",
+      "chemistry": "Alcalina de alto rendimiento",
+      "voltage": "1.5V",
+      "capacityOrLife": "~16,000 mAh / 10 años de conservación",
+      "priceRange": "5 € – 9 € / $6 – $10",
+      "keySpecs": [
+        "Código IEC LR20 / Tipo D",
+        "Formulada específicamente para cargas de pico alto",
+        "Fabricación alemana",
+        "Blíster abre-fácil individual"
+      ],
+      "pros": [
+        "Excelente relación entre capacidad real y precio por par",
+        "Mantiene la chispa rápida sin retrasos de encendido (explosión suave)",
+        "Muy resistente a fugas si se cambia al año"
+      ],
+      "cons": [
+        "Algo menos conocida en América Latina que Duracell o Energizer",
+        "No apta para recarga"
+      ],
+      "analysis": "La serie Longlife Power de Varta está calibrada para dispositivos con picos de consumo como electroválvulas y motores. En calentadores Junkers y Cointra ofrece una vida útil prácticamente idéntica a Duracell con un coste por pareja ligeramente más bajo.",
+      "queryES": "Varta Longlife Power D LR20 pila",
+      "queryUS": "Varta Longlife Power D LR20 battery"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué un calentador de gas falla si pones pilas salinas o recargables",
+      "level": 2,
+      "paragraphs": [
+        "Cuando abres el grifo del agua caliente, el calentador no solo necesita hacer saltar una chispa en el quemador: primero debe alimentar el módulo electrónico y abrir una electroválvula solenoide que deja pasar el gas. Ese doble esfuerzo exige un pico instantáneo de corriente bastante elevado durante dos o tres segundos.",
+        "Las pilas salinas baratas (zinc-carbón, etiquetadas como R20 o 'Heavy Duty') tienen una resistencia interna muy alta; aunque marquen 1.5V en vacío, su voltaje se desploma en cuanto el calentador pide corriente, provocando que suene el 'tac-tac-tac' lento de la chispa pero no llegue a abrir el gas (o lo haga con retraso y dé un pequeño susto de explosión). Por su parte, las pilas recargables NiMH arrancan en 1.2V (2.4V en pareja frente a 3.0V), voltaje insuficiente para la mayoría de módulos Junkers y Vaillant."
+      ],
+      "callout": {
+        "label": "Seguridad ante todo",
+        "text": "Si notas que la chispa suena lenta ('tac... tac...' en vez de rápido) o tarda varios segundos en encender la llama, cambia ambas pilas por alcalinas nuevas de inmediato para evitar acumulación de gas en la cámara."
+      }
+    },
+    {
+      "heading": "Cómo identificar si tu calentador lleva pilas D (LR20) o AA (LR6)",
+      "level": 2,
+      "paragraphs": [
+        "El cajetín portapilas suele estar situado en la parte inferior derecha o izquierda del calentador, accesible sin desmontar la carcasa metálica. Algunos modelos antiguos de Junkers tienen una pequeña trampilla con pestaña gris; otros de Vaillant y Cointra llevan un cajón extraíble hacia abajo o una tapa con un cuarto de vuelta.",
+        "Si ves dos cilindros gruesos de unos 3.4 cm de diámetro y 6 cm de largo, son pilas Tipo D (LR20). En cambio, algunos modelos compactos recientes de gama baja o versiones modernas Bosch/Junkers utilizan dos pilas AA (LR6) estándar de 1.45 cm de diámetro. Por cierto, si tu calentador lleva el sistema 'HydroPower' (generador con turbina de agua), no lleva pilas en absoluto: genera su propia corriente con el caudal del grifo."
+      ],
+      "bullets": [
+        "Cambia siempre las dos pilas a la vez (nunca mezcles una vieja con una nueva).",
+        "Verifica la polaridad grabada dentro del cajetín antes de cerrar: en muchos calentadores van colocadas en sentidos opuestos y en otros en el mismo sentido.",
+        "Si los muelles tienen óxido verde o polvo blanco, límpialos con un cepillo seco y algo de limpiacontactos."
+      ]
+    },
+    {
+      "heading": "Qué ocurre si tu calentador tiene pantalla digital y marca error de pila",
+      "level": 2,
+      "paragraphs": [
+        "Los calentadores modernos con display LCD que muestran la temperatura del agua y códigos de error consumen algo más en reposo que los modelos antiguos de ruleta analógica. Cuando las pilas bajan de aproximadamente 1.25V por celda bajo carga, la pantalla suele parpadear, mostrar un icono de batería o arrojar códigos de fallo de encendido (como EA o F1 según fabricante).",
+        "No esperes a que el calentador se apague por completo en mitad de una ducha invernal. Conviene tener siempre un paquete de dos pilas alcalinas LR20 frescas en un cajón de la cocina; tienen hasta 10 años de caducidad sin perder carga."
+      ]
+    },
+    {
+      "heading": "Errores comunes al colocar las pilas en el cajetín inferior",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más habitual tras cambiar las pilas es que el calentador siga sin hacer chispa por un simple mal contacto en la tapa inferior. En calentadores Junkers y Vaillant, los contactos del fondo del cajetín suelen ser láminas metálicas flexibles que ceden con los años o acumulan grasa si el aparato está instalado encima de los fogones de la cocina.",
+        "Antes de llamar al técnico, asegúrate de que la trampilla hace 'clic' firme al cerrarse y presiona suavemente hacia arriba las pestañas metálicas inferiores si notas que las pilas bailan. Si tras poner pilas alcalinas nuevas de marca sigue sin haber chispa al abrir el agua caliente con buen caudal, el problema suele estar en el microinterruptor de membrana o en el caudalímetro, no en las pilas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué pilas comprar para no quedarte sin agua caliente",
+    "paragraphs": [
+      "En un calentador de gas, el ahorro de comprar pilas tipo D de bazar de dos euros es un falso ahorro: duran tres meses, pierden fuerza con el frío del lavadero y pueden sulfatarse arruinando los muelles del portapilas, cuya reparación cuesta mucho más que diez pares de pilas buenas.",
+      "Compra siempre pilas alcalinas de 1.5V de primera marca (Duracell Plus, Varta Longlife Power o Energizer Max) en formato LR20 (Tipo D) o LR6 (AA) según tu modelo. Si el calentador está en una galería exterior muy fría en invierno, las pilas de calidad mantendrán mejor la entrega de corriente bajo temperaturas cercanas a los cero grados."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar pilas recargables AA o D de 1.2V en mi calentador Junkers o Vaillant?",
+      "answer": "No es recomendable. Las pilas NiMH recargables entregan 1.2V en lugar de 1.5V. Con dos pilas en serie sumarían 2.4V frente a los 3.0V nominales que espera la placa electrónica, lo que suele impedir la apertura de la válvula de gas o provocar errores constantes de batería baja."
+    },
+    {
+      "question": "¿Cuánto duran normalmente las pilas de un calentador de gas?",
+      "answer": "Un par de pilas alcalinas LR20 de buena marca suele durar entre 12 y 18 meses en una vivienda de 2 a 4 personas. En modelos que usan pilas AA más pequeñas, la duración baja a unos 6 a 10 meses."
+    },
+    {
+      "question": "¿Puedo poner pilas AA con adaptador a tamaño D en un calentador?",
+      "answer": "Solo como solución de emergencia para salir del paso un fin de semana. Un adaptador con pila AA alcalina da 1.5V y encajará físicamente, pero tiene cinco veces menos capacidad que una pila LR20 real y se agotará en pocas semanas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pilas-alcalinas-calidad-precio-amazon",
+    "energizer-ultimate-lithium-aa-l91-analisis",
+    "duracell-optimum-aa-aaa-analisis-opiniones",
+    "mejores-pilas-recargables-aa-aaa"
+  ]
+}

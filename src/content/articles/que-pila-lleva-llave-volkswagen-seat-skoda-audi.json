@@ -1,0 +1,215 @@
+{
+  "id": 25,
+  "slug": "que-pila-lleva-llave-volkswagen-seat-skoda-audi",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pilas-llaves-mandos-hogar",
+  "title": "Qué Pila Lleva la Llave Volkswagen, Seat, Skoda y Audi",
+  "metaDescription": "Guía por generación del grupo VAG: qué modelos llevan CR2025 o CR2032, cómo abrir la tapa sin rayarla y cómo resincronizar el mando.",
+  "primaryKeyword": "que pila lleva llave volkswagen seat skoda audi",
+  "secondaryKeywords": [
+    "equivalencia que pila lleva llave volkswagen seat skoda audi",
+    "pilas llaves mandos hogar guia",
+    "Panasonic CR2025 Litio",
+    "Panasonic CR2032 Litio"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a que pila lleva llave volkswagen seat skoda audi con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Panasonic CR2025 Litio",
+    "Panasonic CR2032 Litio"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Litio-Dióxido de Manganeso (3.0V)",
+    "nominalVoltage": "3.0V",
+    "dimensionsMm": "20.0 × 2.5 mm (CR2025) / 20.0 × 3.2 mm (CR2032)",
+    "equivalentCodes": "CR2025 = DL2025 / ECR2025 | CR2032 = DL2032 / ECR2032",
+    "keyAlert": "No fuerces una CR2032 en un mando VAG diseñado para CR2025: puede doblar los contactos o impedir cerrar la tapa."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "6 min de lectura",
+  "wordCount": 1259,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las llaves plegables clásicas del grupo VAG (Volkswagen Golf V/VI/VII, Seat León II/III, Skoda Octavia II/III y Audi A3/A4 sin acceso sin llave) llevan mayoritariamente una pila de botón CR2025 de 3V. En cambio, las llaves inteligentes con sistema Kessy/Keyless de modelos más recientes (Golf VIII, Tiguan, Seat Tarraco, Cupra Formentor y Audi modernos) utilizan una CR2032 de 3V.",
+  "comparisonTable": {
+    "caption": "Tabla de referencia rápida: qué pila lleva cada generación de llave VAG",
+    "headers": [
+      "Marca y Modelo / Generación",
+      "Tipo de llave",
+      "Pila exacta",
+      "Acceso a la pila",
+      "Observaciones"
+    ],
+    "rows": [
+      [
+        "VW Golf VII, Polo 6R/6C, Passat B7/B8 (sin Kessy)",
+        "Espadín plegable clásico (3 botones)",
+        "CR2025 (3V)",
+        "Tapa trasera a presión",
+        "Abrir con el espadín desplegado"
+      ],
+      [
+        "VW Golf VIII, ID.3/ID.4, Tiguan II, T-Roc (Kessy)",
+        "Llave inteligente / Keyless",
+        "CR2032 (3V)",
+        "Tapa trasera completa",
+        "Mayor consumo por señal continua"
+      ],
+      [
+        "Seat Ibiza 6J/6F, León III (5F), Ateca (sin Kessy)",
+        "Espadín plegable",
+        "CR2025 (3V)",
+        "Tapa lateral/trasera",
+        "Comprobar grabado en la tapa interior"
+      ],
+      [
+        "Seat León IV (KL), Cupra Formentor, Tarraco",
+        "Llave moderna / Kessy",
+        "CR2032 (3V)",
+        "Tapa trasera tras quitar espadín",
+        "Avisos en cuadro antes de agotarse"
+      ],
+      [
+        "Skoda Octavia III, Fabia III, Kamiq",
+        "Espadín plegable / Kessy",
+        "CR2025 o CR2032",
+        "Tapa trasera",
+        "Versiones Kessy suelen montar CR2032"
+      ],
+      [
+        "Audi A3 8P/8V, A4 B8/B9, Q3/Q5",
+        "Mando con llave extraíble",
+        "CR2032 (3V)",
+        "Cajón lateral extraíble",
+        "Algunos A1/A3 antiguos usan CR2025"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Panasonic CR2025 3V Litio (Blíster multipack)",
+      "badge": "Para Llaves Plegables VAG",
+      "bestFor": "Llaves de espadín plegable de Volkswagen Golf V-VII, Seat León/Ibiza y Skoda Octavia",
+      "chemistry": "Litio 3V (Li-MnO2)",
+      "voltage": "3.0V",
+      "capacityOrLife": "165 mAh / hasta 10 años en almacén",
+      "priceRange": "5 € – 9 € / $6 – $10",
+      "keySpecs": [
+        "Grosor exacto de 2.5 mm compatible con la bandeja VAG",
+        "Excelente rendimiento en temperaturas bajo cero (-30 °C)",
+        "Superficie limpia sin recubrimientos aislantes",
+        "Misma marca montada de fábrica por el grupo Volkswagen"
+      ],
+      "pros": [
+        "Ajuste perfecto sin forzar las pestañas de plástico de la llave",
+        "Fiabilidad probada frente a falsos avisos en el cuadro de instrumentos"
+      ],
+      "cons": [
+        "Menor capacidad que una CR2032 si el mando tiene sistema Keyless"
+      ],
+      "analysis": "La Panasonic CR2025 es el repuesto idéntico al que montan de origen miles de llaves plegables de Volkswagen, Seat y Skoda. Su espesor exacto de 2.5 mm permite que la tapa trasera encaje con un clic limpio sin deformar la carcasa.",
+      "queryES": "Panasonic CR2025 3V litio",
+      "queryUS": "Panasonic CR2025 3V lithium battery"
+    },
+    {
+      "name": "Panasonic CR2032 3V Litio (Blíster multipack)",
+      "badge": "Para Llaves Keyless y Audi",
+      "bestFor": "Llaves modernas Kessy/Keyless de VW, Cupra, Skoda y mandos de Audi A3/A4/Q5",
+      "chemistry": "Litio 3V (Li-MnO2)",
+      "voltage": "3.0V",
+      "capacityOrLife": "225 mAh / hasta 10 años en almacén",
+      "priceRange": "5 € – 10 € / $6 – $11",
+      "keySpecs": [
+        "Grosor de 3.2 mm con mayor reserva energética (225 mAh)",
+        "Soporta picos constantes de transmisión Keyless Go",
+        "Operativa entre -30 °C y +60 °C",
+        "Baja autodescarga anual"
+      ],
+      "pros": [
+        "Autonomía sólida incluso en mandos con apertura por proximidad",
+        "Estabilidad de voltaje en mañanas frías"
+      ],
+      "cons": [
+        "Demasiado gruesa para mandos diseñados específicamente para CR2025"
+      ],
+      "analysis": "En llaves con arranque por botón y apertura sin llave (Kessy / Advanced Key), el mando transmite señal continuamente cuando está cerca del coche. La Panasonic CR2032 aporta la capacidad extra necesaria para durar entre 1.5 y 2.5 años sin alertas tempranas.",
+      "queryES": "Panasonic CR2032 3V litio",
+      "queryUS": "Panasonic CR2032 3V lithium battery"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "CR2025 vs CR2032 en el grupo VAG: cómo saber cuál lleva la tuya",
+      "level": 2,
+      "paragraphs": [
+        "Dentro del grupo Volkswagen (VW, Seat, Cupra, Skoda y Audi) conviven dos referencias muy parecidas pero con diferente grosor: la CR2025 (20 × 2.5 mm) y la CR2032 (20 × 3.2 mm). Como regla general, las llaves tradicionales con espadín metálico desplegable diseñadas entre 2005 y 2019 suelen llevar CR2025, mientras que las llaves sin contacto (Kessy) y la mayoría de mandos Audi llevan CR2032.",
+        "Antes de comprar el recambio, abre la tapa trasera de tu llave en diez segundos y mira el grabado de la pila vieja o el número en relieve impreso en el propio plástico del alojamiento. Ese código te dará la certeza absoluta en tu año de fabricación concreto."
+      ],
+      "bullets": [
+        "CR2025 = 2.5 mm de grosor (~165 mAh), típica en llaves plegables estándar.",
+        "CR2032 = 3.2 mm de grosor (~225 mAh), típica en llaves Keyless y Audi."
+      ]
+    },
+    {
+      "heading": "Cómo abrir la llave Volkswagen, Seat o Skoda sin rayar el plástico",
+      "level": 2,
+      "paragraphs": [
+        "En las llaves plegables de VW, Seat y Skoda, despliega primero el espadín metálico. Verás una pequeña ranura o escalón junto al hueco donde se aloja la llave; introduce ahí la punta de un destornillador plano envuelto en un paño fino o usa una púa de plástico de apertura de móviles y haz palanca suave hacia arriba.",
+        "En los mandos modernos de Audi (A3, A4, Q3, Q5) y en los nuevos Volkswagen Golf VIII o Cupra Formentor, primero debes pulsar el botón lateral metálico para extraer la llave de emergencia física. Una vez fuera, presiona las pestañas laterales del cajón portapilas o desliza la cubierta trasera siguiendo la flecha grabada."
+      ],
+      "callout": {
+        "label": "Precaución al Montar",
+        "text": "Fíjate siempre en la polaridad antes de sacar la pila antigua. En la mayoría de mandos VAG, el lado positivo (+) plano con las letras queda mirando hacia arriba (hacia ti al abrir la tapa)."
+      }
+    },
+    {
+      "heading": "Cómo resincronizar el mando si deja de abrir tras cambiar la pila",
+      "level": 2,
+      "paragraphs": [
+        "En la inmensa mayoría de modelos posteriores a 2010, el cambio de pila es inmediato y no pierde la codificación del inmovilizador ni del cierre centralizado. Sin embargo, si el coche no responde tras colocar la pila nueva (algo habitual en generaciones anteriores como Golf V/VI, León II o Ibiza 6L), puedes resincronizar el mando en menos de un minuto.",
+        "Pulsa una vez el botón de desbloqueo del mando y, antes de que pasen 30 segundos, introduce el espadín en la cerradura de la puerta del conductor y gira para abrir manualmente el coche. En modelos con arranque por botón sin cerradura visible, acerca la llave a la columna de dirección (donde aparece el icono de llave/antena) mientras pulsas el botón de arranque."
+      ]
+    },
+    {
+      "heading": "Por qué evitar pilas económicas en llaves Keyless",
+      "level": 2,
+      "paragraphs": [
+        "Una llave de coche está sometida a cambios bruscos de temperatura, humedad y vibraciones constantes en el bolsillo. Las pilas de botón genéricas de bazar suelen caer por debajo de 2.8V en pocos meses y disparan el mensaje 'Cambiar la pila de la llave' en el cuadro digital.",
+        "Elegir una marca contrastada como Panasonic, Energizer o Duracell (limpiando el recubrimiento amargo si lo llevara) asegura entre 18 y 36 meses de funcionamiento estable sin quedarte tirado en un aparcamiento."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué pila comprar según tu coche del grupo VAG",
+    "paragraphs": [
+      "Si tienes un Volkswagen, Seat o Skoda con llave plegable clásica de espadín, compra Panasonic CR2025 3V. Si conduces un Audi o un modelo reciente con apertura y arranque sin llave (Kessy), compra Panasonic CR2032 3V.",
+      "Un truco práctico es adquirir un blíster de 4 o 5 unidades en Amazon: cuesta casi lo mismo que una sola pila en una gasolinera o ferretería, te sirve para renovar también la segunda llave de repuesto que guardas en casa y te deja recambios listos para los próximos años."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner una CR2032 en una llave Volkswagen que lleva CR2025?",
+      "answer": "No es recomendable. Aunque ambas son de 3V y 20 mm de diámetro, la CR2032 es 0.7 mm más gruesa. En muchas llaves plegables VAG ese grosor extra impide que la tapa trasera cierre bien o presiona en exceso los contactos metálicos internos."
+    },
+    {
+      "question": "¿Se desprograma la llave del coche si tardo mucho en cambiar la pila?",
+      "answer": "El chip inmovilizador que permite arrancar el coche no necesita pila para funcionar, así que nunca perderá la programación de arranque. En modelos antiguos puede desincronizarse el cierre a distancia, pero se vuelve a enlazar en 15 segundos abriendo manualmente la puerta tras pulsar el botón."
+    },
+    {
+      "question": "¿Cuánto dura la pila de una llave de Volkswagen, Seat, Skoda o Audi?",
+      "answer": "En llaves convencionales donde solo pulsas el botón al abrir o cerrar, una buena pila CR2025/CR2032 dura entre 2 y 4 años. En llaves inteligentes Keyless que transmiten señal por proximidad, la duración habitual es de 12 a 24 meses."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pilas-llaves-coche-mandos-domotica",
+    "que-pila-lleva-mando-garaje-segun-marca",
+    "que-pila-lleva-calculadora-cientifica-casio",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

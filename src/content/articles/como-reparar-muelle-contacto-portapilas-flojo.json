@@ -1,0 +1,201 @@
+{
+  "id": 204,
+  "slug": "como-reparar-muelle-contacto-portapilas-flojo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "equivalencias-tecnologia-pilas",
+  "title": "Cómo Reparar el Muelle o Pestaña de un Portapilas Flojo",
+  "metaDescription": "Soluciones limpias y seguras cuando un mando, llave o reloj no enciende tras poner pila nueva porque el muelle está aplastado u oxidado.",
+  "primaryKeyword": "como reparar muelle contacto portapilas flojo",
+  "secondaryKeywords": [
+    "equivalencia como reparar muelle contacto portapilas flojo",
+    "equivalencias tecnologia pilas guia",
+    "Dlyfull B2 Comprobador",
+    "Varta Longlife Power AA"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a como reparar muelle contacto portapilas flojo con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Dlyfull B2 Comprobador",
+    "Varta Longlife Power AA"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Diagnóstico de contactos (Alcalina, NiMH, Litio)",
+    "nominalVoltage": "1.2V / 1.5V / 3.0V / 9V",
+    "dimensionsMm": "Contactos AA, AAA, C, D y botón CR2032",
+    "equivalentCodes": "Muelles espirales (-) y pestañas planas (+)",
+    "keyAlert": "Nunca pongas papel de aluminio suelto de forma permanente: puede soltarse y provocar un cortocircuito dentro del mando o juguete."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-12",
+  "publishedAt": "2027-04-12",
+  "updatedAt": "2027-04-12",
+  "readTime": "7 min de lectura",
+  "wordCount": 1432,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando un mando, llave o juguete no enciende con una pila nueva, suele deberse a un muelle negativo aplastado, una pestaña de botón hundida o una capa invisible de óxido. Para repararlo de forma segura, primero verifica el voltaje de la pila con un comprobador, limpia el óxido con vinagre blanco o zumo de limón y alcohol isopropílico, y estira suavemente el muelle o levanta la pestaña metálica con un destornillador fino de precisión.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido según el síntoma del portapilas y solución recomendada",
+    "headers": [
+      "Síntoma observado",
+      "Causa más frecuente",
+      "Herramienta / producto",
+      "Solución segura"
+    ],
+    "rows": [
+      [
+        "La pila baila o se apaga al mover el mando",
+        "Muelle espiral aplastado o cedido",
+        "Pinzas de punta fina",
+        "Estirar suavemente el muelle desde la base 2–3 mm"
+      ],
+      [
+        "Llave de coche o reloj no detecta CR2032 nueva",
+        "Pestaña lateral o inferior hundida",
+        "Destornillador plano fino",
+        "Hacer palanca suave hacia arriba para recuperar tensión"
+      ],
+      [
+        "Polvo blanco o costra verdosa en el polo",
+        "Fuga alcalina (hidróxido de potasio)",
+        "Bastoncillo + vinagre blanco + alcohol",
+        "Neutralizar con vinagre, secar y limpiar con alcohol"
+      ],
+      [
+        "Metal opaco o grisáceo sin óxido visible",
+        "Sulfatación leve o grasa de dedos",
+        "Borrador de lápiz o alcohol isopropílico",
+        "Frotar el contacto hasta devolver brillo metálico"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Dlyfull B2 Comprobador Digital de Pilas",
+      "badge": "Diagnóstico Previo",
+      "bestFor": "Descartar si el fallo está en la pila nueva o en los contactos del portapilas",
+      "chemistry": "Multi-química (1.2V, 1.5V, 3V, 9V)",
+      "voltage": "1.2V / 1.5V / 3.0V / 9V",
+      "capacityOrLife": "Lectura instantánea bajo carga",
+      "priceRange": "12 € – 17 € / $13 – $18",
+      "keySpecs": [
+        "Mide pilas AA, AAA, C, D, 9V y botón CR2032 de 3V",
+        "Pantalla LCD con voltaje numérico exacto",
+        "Permite comprobar si una pila recién comprada viene descargada",
+        "Incluye pila AAA interna"
+      ],
+      "pros": [
+        "Evita desmontar un mando o llave si el problema era simplemente una pila defectuosa",
+        "Detecta pilas alcalinas agotadas que engañan a simple vista",
+        "Muy rápido y fácil de guardar en el cajón"
+      ],
+      "cons": [
+        "Requiere una pila AAA para funcionar",
+        "No limpia contactos; es herramienta de diagnóstico"
+      ],
+      "analysis": "Antes de forzar un muelle o abrir la carcasa de una llave de coche, el paso más sensato es confirmar que la pila recién instalada realmente entrega su voltaje bajo carga. El Dlyfull B2 permite comprobar tanto pilas AA y AAA como monedas CR2032 en dos segundos, ahorrándote tiempo y evitando manipulaciones innecesarias sobre pestañas delicadas.",
+      "queryES": "Dlyfull B2 comprobador pilas",
+      "queryUS": "Dlyfull B2 battery tester"
+    },
+    {
+      "name": "Varta Longlife Power AA (LR6)",
+      "badge": "Repuesto Fiable",
+      "bestFor": "Reemplazar pilas viejas o ligeramente más cortas en portapilas con tolerancias justas",
+      "chemistry": "Alcalina 1.5V",
+      "voltage": "1.5V",
+      "capacityOrLife": "Alta energía para mandos, juguetes y ratones / 10 años",
+      "priceRange": "8 € – 14 € / $9 – $15 (pack 12 o 16 pilas)",
+      "keySpecs": [
+        "Dimensiones normalizadas IEC estrictas (50,5 mm de largo)",
+        "Polo positivo sobresaliente bien definido para hacer contacto firme",
+        "Fabricadas en Alemania con sellado resistente",
+        "Excelente relación potencia-precio en Amazon"
+      ],
+      "pros": [
+        "Su tetón positivo pronunciado encaja mejor en portapilas con topes plásticos profundos",
+        "Baja incidencia de fugas corrosivas en uso doméstico",
+        "Muy buena entrega de energía en juguetes y mandos"
+      ],
+      "cons": [
+        "No es recargable",
+        "En dispositivos de muy bajo consumo la serie Longlife estándar dura casi igual"
+      ],
+      "analysis": "A veces un portapilas parece flojo no por culpa del muelle, sino porque una pila recargable o genérica tiene el polo positivo demasiado plano o es medio milímetro más corta. Las Varta Longlife Power AA respetan al milímetro las cotas IEC y presentan un tetón positivo muy bien definido que atraviesa sin problemas las guías plásticas de protección contra polaridad invertida.",
+      "queryES": "Varta Longlife Power AA",
+      "queryUS": "Varta Longlife Power AA batteries"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Paso 1: confirma que la pila está bien y tiene el tamaño exacto",
+      "level": 2,
+      "paragraphs": [
+        "Antes de tocar nada dentro del portapilas, descarta dos causas muy comunes. La primera es que la pila nueva esté caducada o descargada de fábrica: compruébala con un medidor digital como el Dlyfull B2. La segunda es una confusión de tamaño o grosor, especialmente en pilas de botón (por ejemplo, poner una CR2025 de 2,5 mm de grosor donde iba una CR2032 de 3,2 mm).",
+        "En pilas cilíndricas AA o AAA también ocurre que ciertos juguetes o linternas llevan unos topes de plástico alrededor del polo positivo para impedir que la pila funcione si la pones al revés. Algunas pilas recargables tienen el tetón positivo más corto o plano y no llegan a tocar la chapa metálica del fondo."
+      ],
+      "callout": {
+        "label": "Truco Rápido",
+        "text": "Si el mando funciona cuando presionas la tapa de las pilas con el dedo o cuando giras la pila sobre sí misma, el problema es 100% falta de presión o suciedad en el contacto."
+      }
+    },
+    {
+      "heading": "Cómo limpiar óxido y sulfatación antes de ajustar el muelle",
+      "level": 2,
+      "paragraphs": [
+        "Si ves restos blancos, verdosos o una película mate sobre el muelle, estirar el metal no servirá de nada porque la capa de óxido actúa como aislante eléctrico. Ponte unos guantes finos y humedece un bastoncillo de algodón con unas gotas de vinagre blanco o zumo de limón: al ser ácidos suaves, neutralizan rápidamente el polvo alcalino básico.",
+        "Cuando desaparezca la costra, pasa otro bastoncillo humedecido con alcohol isopropílico para eliminar cualquier resto de ácido y humedad, y deja secar diez minutos. Si el contacto solo estaba ennegrecido sin fuga, frotarlo suavemente con la goma de borrar de un lápiz o un cepillo interdental seco suele devolver el brillo metálico al instante."
+      ]
+    },
+    {
+      "heading": "Cómo estirar un muelle espiral o levantar una pestaña de botón",
+      "level": 2,
+      "paragraphs": [
+        "En portapilas de pilas AA o AAA, el muelle cónico del polo negativo (-) pierde elasticidad cuando alguien deja una pila puesta a presión durante años o tras una caída. Con unas pinzas de punta fina, sujeta la base del muelle con una mano para no arrancarlo de la placa y tira suavemente de las dos últimas espiras hacia fuera unos 2 o 3 milímetros.",
+        "En llaves de coche, relojes y mandos planos con pila CR2032, no hay muelle espiral sino una pequeña lengüeta metálica inferior y otra lateral. Usa un destornillador plano de relojero para levantar esa pestaña apenas un milímetro hacia arriba con mucha delicadeza. Si doblas demasiado fuerte una pestaña soldada a una placa de circuito impreso, podrías partir la soldadura."
+      ],
+      "bullets": [
+        "Nunca tires del muelle sin sujetar su base si está soldado directamente a una placa electrónica.",
+        "No uses papel de lija grueso: arranca el baño de níquel y hace que el metal se oxide mucho más rápido en el futuro.",
+        "Evita las bolas de papel de aluminio sueltas: si se mueven pueden puentear el circuito y recalentar la pila."
+      ]
+    },
+    {
+      "heading": "Qué hacer si el muelle está roto o comido por el óxido",
+      "level": 2,
+      "paragraphs": [
+        "Cuando una fuga alcalina lleva años actuando, el ácido y la humedad pueden literalmente partir el muelle o dejarlo tan quebradizo que se deshace al tocarlo. En ese caso, limpiar o estirar ya no es suficiente. La reparación definitiva y económica consiste en comprar un muelle de repuesto o una pletina doble para portapilas (se venden en bolsas de 10 o 20 unidades por pocos euros) y soldarlo o encajarlo en la ranura plástica original.",
+        "Si no tienes soldador de estaño y se trata de una tapa plástica suelta cuyo tope se rompió, una solución temporal limpia mientras consigues el recambio es colocar un pequeño trozo de goma eva o espuma densa pegado en la cara interior de la tapa para que ejerza presión uniforme sobre el cuerpo de la pila sin tocar los contactos metálicos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo prevenir que los muelles vuelvan a fallar",
+    "paragraphs": [
+      "La inmensa mayoría de portapilas dañados tienen el mismo origen: pilas alcalinas agotadas olvidadas durante meses dentro de mandos secundarios, guirnaldas estacionales o juguetes guardados. Acostúmbrate a retirar las pilas de cualquier aparato que no vayas a usar en más de dos meses, y revisa los mandos principales con un comprobador digital una vez al año.",
+      "En dispositivos de uso frecuente, optar por pilas recargables NiMH de baja autodescarga (como Eneloop) o alcalinas de marcas con buen sellado como Varta Longlife Power o Energizer Max reduce drásticamente el riesgo de sulfatación y mantiene los muelles brillantes durante toda la vida útil del aparato."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es peligroso poner un trocito de papel de aluminio para que haga contacto la pila?",
+      "answer": "Como emergencia de unos minutos puede sacar de un apuro, pero no debes dejarlo fijo. Con las vibraciones o al cambiar la pila, el aluminio puede desplazarse y provocar un cortocircuito directo entre polos o contra componentes internos, calentando la pila y dañando el aparato."
+    },
+    {
+      "question": "¿Sirve el WD-40 normal para limpiar los contactos de las pilas?",
+      "answer": "No es lo más adecuado. El WD-40 multiusos clásico deja una película aceitosa que atrapa polvo y puede afectar a plásticos finos. Si quieres usar un spray, emplea un limpiador de contactos electrónicos de residuo cero (seco) o simplemente alcohol isopropílico."
+    },
+    {
+      "question": "¿Por qué una pila recargable AA no hace contacto en un aparato donde sí funciona una alcalina?",
+      "answer": "Algunas pilas recargables NiMH tienen el tetón del polo positivo ligeramente más corto o ancho que una alcalina estándar, o su funda plástica sobresale un poco. Si el portapilas tiene topes de plástico profundos contra polaridad invertida, el polo no llega a tocar la chapa metálica."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-organizadores-adaptadores-kits-pilas",
+    "tabla-equivalencias-pilas-boton-fabricantes",
+    "equivalencia-pila-lr44-ag13-a76-sr44-357",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

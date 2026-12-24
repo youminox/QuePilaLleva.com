@@ -1,0 +1,269 @@
+{
+  "id": 105,
+  "slug": "tabla-pilas-serie-ag-ag0-ag13-equivalencia-lr-sr",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "equivalencias-tecnologia-pilas",
+  "title": "Tabla Completa Serie AG (AG0 a AG13) a Códigos LR y SR",
+  "metaDescription": "Traductor instantáneo de los códigos asiáticos AG0, AG1, AG3, AG4, AG10 y AG13 a sus equivalentes europeos IEC (LR) y de óxido de plata (SR).",
+  "primaryKeyword": "tabla pilas serie ag ag0 ag13 equivalencia",
+  "secondaryKeywords": [
+    "equivalencia tabla pilas serie ag ag0 ag13 equivalencia",
+    "equivalencias tecnologia pilas guia",
+    "Energizer 357 SR44",
+    "Energizer 392 SR41"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a tabla pilas serie ag ag0 ag13 equivalencia con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Energizer 357 SR44",
+    "Energizer 392 SR41"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Alcalina 1.5V (AG / LR) vs. Óxido de Plata 1.55V (SR / 3xx)",
+    "nominalVoltage": "1.5V (AG/LR) / 1.55V (SR)",
+    "dimensionsMm": "Desde 5.8 × 2.15 mm (AG0) hasta 11.6 × 5.4 mm (AG13)",
+    "equivalentCodes": "AG13 = LR44 / SR44 (357) | AG10 = LR1130 / SR1130 | AG3 = LR41 / SR41 (392)",
+    "keyAlert": "La serie AG siempre designa pilas alcalinas de 1.5V; si vas a ponerla en un reloj de pulsera o fotómetro, sustitúyela por su equivalente SR de óxido de plata."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-04",
+  "publishedAt": "2027-02-04",
+  "updatedAt": "2027-02-04",
+  "readTime": "8 min de lectura",
+  "wordCount": 1522,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los códigos de la serie AG (AG0 hasta AG13) son la nomenclatura comercial asiática para pilas de botón alcalinas de 1.5V. Cada número AG tiene una correspondencia dimensional exacta con la norma europea IEC (LR) para alcalinas y con los códigos SR / 3xx de óxido de plata (1.55V). Por ejemplo, AG13 equivale a LR44 y SR44 (357); AG10 a LR1130 y SR1130 (389); AG4 a LR626 y SR626SW (377); y AG3 a LR41 y SR41 (392).",
+  "comparisonTable": {
+    "caption": "Tabla completa de equivalencias de la serie AG0 a AG13 con códigos IEC (LR), Óxido de Plata (SR / Energizer-Renata) y dimensiones en milímetros",
+    "headers": [
+      "Código AG (Alcalina)",
+      "Equivalente IEC (Alcalina 1.5V)",
+      "Equivalente Óxido de Plata (1.55V)",
+      "Código Relojería (3xx)",
+      "Medidas (Diámetro × Alto)"
+    ],
+    "rows": [
+      [
+        "AG0",
+        "LR521 / LR63",
+        "SR521SW",
+        "379",
+        "5.8 × 2.15 mm"
+      ],
+      [
+        "AG1",
+        "LR621 / LR60",
+        "SR621SW",
+        "364",
+        "6.8 × 2.15 mm"
+      ],
+      [
+        "AG2",
+        "LR726 / LR59",
+        "SR726SW",
+        "396 / 397",
+        "7.9 × 2.6 mm"
+      ],
+      [
+        "AG3",
+        "LR41 / LR736",
+        "SR41W / SR41SW",
+        "392 / 384",
+        "7.9 × 3.6 mm"
+      ],
+      [
+        "AG4",
+        "LR626 / LR66",
+        "SR626SW",
+        "377",
+        "6.8 × 2.6 mm"
+      ],
+      [
+        "AG5",
+        "LR754 / LR48",
+        "SR754W / SR754SW",
+        "393 / 309",
+        "7.9 × 5.4 mm"
+      ],
+      [
+        "AG6",
+        "LR920 / LR69",
+        "SR920SW",
+        "371",
+        "9.5 × 2.1 mm"
+      ],
+      [
+        "AG7",
+        "LR927 / LR57",
+        "SR927W / SR927SW",
+        "399 / 395",
+        "9.5 × 2.7 mm"
+      ],
+      [
+        "AG8",
+        "LR1120 / LR55",
+        "SR1120W / SR1120SW",
+        "391 / 381",
+        "11.6 × 2.1 mm"
+      ],
+      [
+        "AG9",
+        "LR936 / LR45",
+        "SR936SW",
+        "394",
+        "9.5 × 3.6 mm"
+      ],
+      [
+        "AG10",
+        "LR1130 / LR54",
+        "SR1130W / SR1130SW",
+        "389 / 390",
+        "11.6 × 3.1 mm"
+      ],
+      [
+        "AG11",
+        "LR721 / LR58",
+        "SR721SW",
+        "362",
+        "7.9 × 2.1 mm"
+      ],
+      [
+        "AG12",
+        "LR43 / LR1142",
+        "SR43W / SR43SW",
+        "386 / 301",
+        "11.6 × 4.2 mm"
+      ],
+      [
+        "AG13",
+        "LR44 / LR1154",
+        "SR44W / SR44SW",
+        "357 / 303",
+        "11.6 × 5.4 mm"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Energizer 357 / 303 SR44 Óxido de Plata (Pack 3 o 5)",
+      "badge": "Equivalente Premium AG13",
+      "bestFor": "Calibres digitales, fotómetros de cámaras clásicas, miras láser y relojes exigentes que originalmente traían AG13/LR44",
+      "chemistry": "Óxido de Plata (Ag2O)",
+      "voltage": "1.55V",
+      "capacityOrLife": "175–200 mAh / 2 a 4 años",
+      "priceRange": "6 € – 10 € / $7 – $11",
+      "keySpecs": [
+        "Medidas exactas 11.6 × 5.4 mm (compatible AG13 / LR44 / A76)",
+        "Curva de voltaje plana de 1.55V sin caída progresiva",
+        "Sin mercurio (0% Hg) y sellado antifugas",
+        "Capacidad superior en un 30–40% frente a una AG13 alcalina"
+      ],
+      "pros": [
+        "No sulfata ni daña circuitos electrónicos delicados con el paso del tiempo",
+        "Mantiene mediciones exactas en calibres digitales y cámaras analógicas",
+        "Dura bastante más que cualquier AG13 genérica de bazar"
+      ],
+      "cons": [
+        "Precio unitario mayor frente a las tarjetas de 10 pilas AG13 alcalinas",
+        "En juguetes con luces LED baratos supone un gasto innecesario"
+      ],
+      "analysis": "Cuando abres un aparato y te encuentras una pila marcada como AG13 o LR44, su sustituta de mayor calidad técnica es la Energizer 357 (SR44). Comparte exactamente los 11.6 mm de diámetro y 5.4 mm de grosor, pero sustituye el zinc-manganeso alcalino por química de óxido de plata de 1.55V. En la práctica, esto significa que un calibre digital Mitutoyo o un reloj despertador con luz dejará de parpadear o dar lecturas erráticas a mitad de vida útil, y además evitarás el clásico ácido blanco corrosivo que arruina los contactos cuando la pila se olvida dentro.",
+      "queryES": "Energizer 357 SR44 oxido plata",
+      "queryUS": "Energizer 357 silver oxide battery"
+    },
+    {
+      "name": "Energizer 392 / 384 SR41 Óxido de Plata (Pack 3 o 5)",
+      "badge": "Equivalente Premium AG3",
+      "bestFor": "Termómetros clínicos digitales, relojes de pulsera finos y punteros láser que usan AG3 / LR41",
+      "chemistry": "Óxido de Plata (Ag2O)",
+      "voltage": "1.55V",
+      "capacityOrLife": "42–45 mAh / 1.5 a 3 años",
+      "priceRange": "5 € – 9 € / $6 – $10",
+      "keySpecs": [
+        "Medidas exactas 7.9 × 3.6 mm (compatible AG3 / LR41 / 192)",
+        "Voltaje constante de 1.55V ideal para sensores de temperatura",
+        "Baja autodescarga en almacenamiento",
+        "Doble compatibilidad 392 (alto consumo) y 384 (bajo consumo)"
+      ],
+      "pros": [
+        "Evita errores de lectura en termómetros digitales por voltaje bajo",
+        "Excelente estanqueidad frente a humedad corporal en relojes",
+        "Fácil localización en Amazon y ferreterías"
+      ],
+      "cons": [
+        "Coste excesivo si solo se necesita para velas LED de un solo uso",
+        "Requiere cuidado al manipular por su pequeño tamaño (7.9 mm)"
+      ],
+      "analysis": "La pila AG3 (o LR41) es omnipresente en termómetros digitales médicos y pequeños juguetes luminosos. Si la necesitas para un termómetro fiable en casa o un reloj de pulsera, la Energizer 392 (SR41) de óxido de plata marca una diferencia clara: su tensión estable de 1.55V garantiza que la pantalla LCD contraste con nitidez y el sensor térmico no arroje errores por caída de tensión tras pocos meses en el botiquín.",
+      "queryES": "Energizer 392 SR41 oxido plata",
+      "queryUS": "Energizer 392 silver oxide battery"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué Significan las Siglas AG, LR y SR en las Pilas de Botón",
+      "level": 2,
+      "paragraphs": [
+        "El prefijo AG proviene de la denominación tradicional de fabricantes asiáticos (originalmente abreviatura de 'Alkaline Button', con la letra G heredada de antiguas tablas de clasificación). Todas las pilas de la serie AG0 a AG13 son pilas alcalinas de 1.5V. Su ventaja es el bajo coste de fabricación, razón por la que vienen instaladas de serie en juguetes, calculadoras económicas, linternas llavero y velas LED.",
+        "Por su parte, la norma internacional IEC (Comisión Electrotécnica Internacional) identifica estas mismas dimensiones físicas anteponiendo la química y la forma: la primera letra 'L' indica química alcalina de 1.5V (LR44, LR41, LR626), mientras que la letra 'S' indica química de óxido de plata de 1.55V (SR44, SR41, SR626SW). La 'R' simplemente significa forma redonda (Round)."
+      ],
+      "callout": {
+        "label": "Regla de Oro de Equivalencia",
+        "text": "Una pila SR (óxido de plata) siempre puede reemplazar a una AG o LR del mismo tamaño físico, mejorando la duración y evitando fugas. Al revés (poner una AG en lugar de una SR en un reloj), funcionará, pero durará menos y puede sulfatar."
+      }
+    },
+    {
+      "heading": "Cómo Medir una Pila Desconocida Si Se Ha Borrado el Código AG",
+      "level": 2,
+      "paragraphs": [
+        "A veces el grabado trasero de una pila de botón está oxidado o es tan diminuto que resulta ilegible. Afortunadamente, el propio código IEC estándar (como LR1130 o SR626) es en realidad una fórmula matemática con las medidas exactas de la celda en milímetros. Los primeros dígitos representan el diámetro redondeado y los dos últimos el grosor en décimas de milímetro.",
+        "Por ejemplo, si mides con una regla o calibre una pila desconocida y obtienes 11.6 mm de diámetro y 3.1 mm de altura, buscas '1130' en la tabla IEC: se trata de una LR1130 / SR1130, es decir, una AG10. Del mismo modo, 6.8 mm de diámetro por 2.6 mm de grosor corresponde a 626 (LR626 / SR626SW / AG4)."
+      ],
+      "bullets": [
+        "Diámetro 11.6 mm: puede ser AG8 (2.1 mm), AG10 (3.1 mm), AG12 (4.2 mm) o AG13 (5.4 mm).",
+        "Diámetro 9.5 mm: puede ser AG6 (2.1 mm), AG7 (2.7 mm) o AG9 (3.6 mm).",
+        "Diámetro 7.9 mm: puede ser AG11 (2.1 mm), AG2 (2.6 mm), AG3 (3.6 mm) o AG5 (5.4 mm).",
+        "Diámetro 6.8 mm: puede ser AG1 (2.15 mm) o AG4 (2.6 mm)."
+      ]
+    },
+    {
+      "heading": "Cuándo Usar AG Alcalina Barata y Cuándo Invertir en SR de Óxido de Plata",
+      "level": 2,
+      "paragraphs": [
+        "No tiene sentido gastar 3 euros por unidad en una pila de óxido de plata para un libro infantil musical que se usa veinte minutos al mes o para unas luces decorativas de Navidad. En ese tipo de dispositivos sencillos, una tarjeta de pilas AG13 o AG10 alcalinas de marca fiable (como Maxell, Varta o Camelion) cumple perfectamente por apenas unos céntimos la unidad.",
+        "En cambio, reserva siempre las equivalentes SR (357, 377, 392, 364) para relojes de pulsera analógicos o digitales, glucómetros, termómetros médicos, calibres digitales de taller, punteros láser de precisión y cámaras de fotos antiguas. En esos aparatos la tensión plana de 1.55V evita atrasos horarios o mediciones falsas, y su estanqueidad protege la placa electrónica contra la corrosión."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo Evitar Errores al Comprar Pilas de la Serie AG por Internet",
+    "paragraphs": [
+      "El error más habitual al comprar pilas AG en Amazon es adquirir los típicos blísters múltiples surtidos de marcas desconocidas que incluyen 50 pilas mezcladas de AG1, AG3, AG10 y AG13 por muy pocos euros. Aunque parecen una ganga, suelen tener una autodescarga altísima, capacidades reales inferiores a la mitad de lo normal y riesgo elevado de fugas alcalinas a los pocos meses.",
+      "Si solo necesitas un formato concreto, busca directamente el código IEC o de relojería equivalente (por ejemplo, escribe 'LR44' o 'SR44 357' en lugar de 'AG13') y elige fabricantes reconocidos como Energizer, Maxell, Renata, Murata (antigua Sony) o Varta. Recibirás lotes frescos con fecha de caducidad de varios años y medidas exactas al milímetro."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La pila AG13 es exactamente igual que la LR44 y la SR44?",
+      "answer": "Sí en tamaño y forma (todas miden 11.6 × 5.4 mm) y son intercambiables en la mayoría de aparatos. La diferencia es química: AG13 y LR44 son alcalinas de 1.5V, mientras que la SR44 (357) es de óxido de plata de 1.55V, dura más y es mucho más recomendable para relojes y electrónica de precisión."
+    },
+    {
+      "question": "¿Cuál es la diferencia entre AG10 y AG13?",
+      "answer": "Ambas comparten el mismo diámetro de 11.6 mm, pero la AG10 (LR1130) es mucho más delgada (3.1 mm de grosor) que la AG13 (LR44, de 5.4 mm de grosor). Por ello no son intercambiables salvo que el portapilas esté diseñado con un muelle muy largo, algo desaconsejable por seguridad."
+    },
+    {
+      "question": "¿Qué pila equivale a la AG4 en relojes de pulsera?",
+      "answer": "La pila AG4 corresponde a la LR626 alcalina y a la SR626SW (código 377) de óxido de plata, todas con medidas de 6.8 × 2.6 mm. Para un reloj de pulsera debes comprar siempre la versión 377 / SR626SW de marcas como Renata, Murata o Energizer para evitar que sulfate."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-organizadores-adaptadores-kits-pilas",
+    "tabla-equivalencias-pilas-boton-fabricantes",
+    "equivalencia-pila-lr44-ag13-a76-sr44-357",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

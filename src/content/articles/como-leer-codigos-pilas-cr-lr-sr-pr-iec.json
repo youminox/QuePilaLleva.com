@@ -1,0 +1,227 @@
+{
+  "id": 37,
+  "slug": "como-leer-codigos-pilas-cr-lr-sr-pr-iec",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "equivalencias-tecnologia-pilas",
+  "title": "Cómo Leer Códigos de Pilas (CR, LR, SR, PR, FR, HR)",
+  "metaDescription": "Aprende a descifrar en 10 segundos cualquier código IEC 60086: qué química indica cada letra y cómo los números revelan el tamaño en milímetros.",
+  "primaryKeyword": "como leer codigos pilas cr lr sr iec",
+  "secondaryKeywords": [
+    "equivalencia como leer codigos pilas cr lr sr iec",
+    "equivalencias tecnologia pilas guia",
+    "Panasonic CR2032",
+    "Energizer Ultimate Lithium AA"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a como leer codigos pilas cr lr sr iec con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Panasonic CR2032",
+    "Energizer Ultimate Lithium AA"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Norma Internacional IEC 60086",
+    "nominalVoltage": "1.2V – 3.0V según prefijo",
+    "dimensionsMm": "Codificadas en mm (ej. 2032 = 20 × 3.2 mm)",
+    "equivalentCodes": "CR / LR / SR / PR / FR / HR",
+    "keyAlert": "Nunca sustituyas una pila CR (3.0V) por una LR o SR (1.5V) aunque encaje físicamente: el voltaje doble puede quemar el circuito."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1341,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En la norma IEC 60086, la primera letra indica la química y el voltaje (C = litio 3V, L = alcalina 1.5V, S = óxido de plata 1.55V, P = zinc-aire 1.4V, F = disulfuro de hierro-litio 1.5V, H = NiMH recargable 1.2V) y la segunda letra marca la forma (R = redonda/cilíndrica). En pilas de botón, los dígitos finales revelan diámetro y grosor en milímetros (CR2032 = 20 mm × 3.2 mm).",
+  "comparisonTable": {
+    "caption": "Guía rápida de prefijos químicos según la norma IEC 60086",
+    "headers": [
+      "Prefijo IEC",
+      "Química Interna",
+      "Voltaje Nominal",
+      "Recargable",
+      "Ejemplo Real"
+    ],
+    "rows": [
+      [
+        "CR",
+        "Litio-dióxido de manganeso (Li-MnO2)",
+        "3.0V",
+        "No",
+        "CR2032, CR2025, CR123A"
+      ],
+      [
+        "LR",
+        "Alcalina (Zn-MnO2 con KOH)",
+        "1.5V",
+        "No",
+        "LR6 (AA), LR03 (AAA), LR44"
+      ],
+      [
+        "SR",
+        "Óxido de plata (Zn-Ag2O)",
+        "1.55V",
+        "No",
+        "SR626SW (377), SR44 (357)"
+      ],
+      [
+        "PR",
+        "Zinc-Aire (activada por oxígeno)",
+        "1.4V – 1.45V",
+        "No",
+        "PR48 (13), PR41 (312) audífonos"
+      ],
+      [
+        "FR",
+        "Litio-disulfuro de hierro (Li-FeS2)",
+        "1.5V",
+        "No",
+        "FR6 (AA), FR03 (AAA)"
+      ],
+      [
+        "HR",
+        "Níquel-hidruro metálico (NiMH)",
+        "1.2V",
+        "Sí",
+        "HR6 (AA recargable), HR03 (AAA)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Panasonic CR2032 Litio 3V (Blíster 4 o 6 uds)",
+      "badge": "Referencia Botón Litio 3V",
+      "bestFor": "Llaves de coche, placas base de PC, AirTag, básculas y sensores domóticos",
+      "chemistry": "Litio-dióxido de manganeso (CR)",
+      "voltage": "3.0V",
+      "capacityOrLife": "225 mAh / 10 años de conservación",
+      "priceRange": "4 € – 8 € / $5 – $9",
+      "keySpecs": [
+        "Código IEC: C (Litio) + R (Redonda) + 20 mm + 3.2 mm",
+        "Rango térmico operativo de -30 °C a +60 °C",
+        "Baja autodescarga inferior al 1 % anual",
+        "Embalaje con seguridad infantil"
+      ],
+      "pros": [
+        "Estándar industrial más fiable para mandos de automóvil",
+        "Excelente rendimiento en climas fríos",
+        "Voltaje estable durante años en espera"
+      ],
+      "cons": [
+        "El blíster doble plástico requiere tijeras para abrirse",
+        "No es recargable (no confundir con LIR2032)"
+      ],
+      "analysis": "La Panasonic CR2032 ilustra a la perfección la lectura del código IEC: C confirma química de litio de 3 voltios, R indica geometría circular, 20 son 20 milímetros de diámetro y 32 equivale a 3.2 milímetros de espesor. Su estabilidad térmica y mínima autodescarga la convierten en el repuesto estándar de llaves de vehículo y sensores inalámbricos.",
+      "queryES": "Panasonic CR2032 pila boton litio",
+      "queryUS": "Panasonic CR2032 lithium coin battery"
+    },
+    {
+      "name": "Energizer Ultimate Lithium AA (FR6)",
+      "badge": "Máxima Densidad 1.5V",
+      "bestFor": "Cámaras de fototrampeo, GPS de montaña, detectores de humo y flashes",
+      "chemistry": "Litio-disulfuro de hierro (FR)",
+      "voltage": "1.5V",
+      "capacityOrLife": "3.000 mAh / hasta 20 años almacenada",
+      "priceRange": "10 € – 16 € / $11 – $18",
+      "keySpecs": [
+        "Código IEC FR6 (F = Li-FeS2, R = cilíndrica, 6 = formato AA)",
+        "Un 33 % más ligera que una LR6 alcalina",
+        "Funciona desde -40 °C hasta +60 °C",
+        "Construcción antifugas garantizada"
+      ],
+      "pros": [
+        "No sufre sulfatación ni fugas en aparatos guardados",
+        "Mantiene 1.5V estables bajo cargas exigentes",
+        "Soporta temperaturas extremas bajo cero"
+      ],
+      "cons": [
+        "Coste por unidad superior a una alcalina LR6",
+        "No es recargable"
+      ],
+      "analysis": "El código FR6 impreso en la Energizer Ultimate Lithium suele confundir a quien asocia la palabra litio solo a 3V o 3.7V. La letra F designa específicamente el sistema de disulfuro de hierro-litio de 1.5 voltios, totalmente compatible con cualquier aparato que pida pilas AA alcalinas (LR6), pero con un peso muy inferior y una vida útil incomparable en frío extremo.",
+      "queryES": "Energizer Ultimate Lithium AA FR6",
+      "queryUS": "Energizer Ultimate Lithium AA batteries"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "La primera letra: el secreto de la química y el voltaje",
+      "level": 2,
+      "paragraphs": [
+        "Cuando miras una pila sin marca comercial clara, la primera letra del código IEC es el dato más crítico de seguridad. Determina los materiales de los electrodos y, por tanto, el voltaje que recibirá tu dispositivo. Una C siempre significa litio de 3.0 V; una L indica alcalina de 1.5 V; una S señala óxido de plata de 1.55 V.",
+        "Existen otras tres letras habituales en el hogar. La P identifica las pilas de zinc-aire de 1.4 V exclusivas de audífonos médicos (se activan al retirar la pegatina trasera que deja entrar oxígeno). La F corresponde a pilas cilíndricas de litio-disulfuro de hierro de 1.5 V, y la H designa celdas recargables de NiMH de 1.2 V."
+      ],
+      "bullets": [
+        "C = Litio 3.0 V (CR2032, CR1632, CR2450).",
+        "L = Alcalina 1.5 V (LR6, LR03, LR44).",
+        "S = Óxido de plata 1.55 V (SR626SW, SR44).",
+        "H = NiMH recargable 1.2 V (HR6, HR03)."
+      ]
+    },
+    {
+      "heading": "La segunda letra y los formatos cilíndricos (R6, R03, R14, R20)",
+      "level": 2,
+      "paragraphs": [
+        "La segunda letra describe la forma física de la celda. En prácticamente todas las pilas domésticas individuales verás una R (Round), que significa formato redondo o cilíndrico, tanto si es una pila de botón plana como una pila clásica de tubo. Cuando hay varias celdas empaquetadas dentro de una misma carcasa, como la pila rectangular de 9 V (6LR61), aparece un número delante indicando cuántas celdas internas van conectadas en serie.",
+        "Para las pilas cilíndricas comunes, la norma IEC asignó números históricos fijos después de la R en lugar de sus medidas exactas en milímetros. Así, R03 equivale a AAA, R6 corresponde a AA, R14 es el formato C mediano y R20 identifica las pilas gruesas tipo D de linterna clásica."
+      ],
+      "callout": {
+        "label": "Dato Clave",
+        "text": "Una pila LR6, FR6 y HR6 tienen exactamente el mismo tamaño AA (14.5 × 50.5 mm): solo cambia su química interna entre alcalina (L), litio 1.5V (F) y recargable NiMH (H)."
+      }
+    },
+    {
+      "heading": "Cómo leer los 4 números de cualquier pila de botón en milímetros",
+      "level": 2,
+      "paragraphs": [
+        "En las pilas de botón de litio (CR) y algunas alcalinas u óxido de plata de formato plano, los cuatro dígitos posteriores a las letras son una regla métrica directa. Los dos primeros dígitos expresan el diámetro en milímetros enteros y los dos últimos indican el grosor en décimas de milímetro.",
+        "Por ejemplo, una CR2032 mide 20 mm de diámetro y 3.2 mm de altura. Una CR2016 tiene los mismos 20 mm de diámetro, pero solo 1.6 mm de grosor (la mitad de espesa). En formatos más pequeños de relojería, como SR626SW, el primer dígito (6) indica ~6.8 mm de diámetro y los dos siguientes (26) indican 2.6 mm de espesor."
+      ],
+      "bullets": [
+        "CR2032 → 20.0 mm diámetro × 3.2 mm grosor.",
+        "CR2025 → 20.0 mm diámetro × 2.5 mm grosor.",
+        "CR1632 → 16.0 mm diámetro × 3.2 mm grosor.",
+        "CR2450 → 24.5 mm diámetro × 5.0 mm grosor."
+      ]
+    },
+    {
+      "heading": "Códigos especiales fuera de IEC: AG, 377, ANSI y recargables Li-ion",
+      "level": 2,
+      "paragraphs": [
+        "Además del estándar IEC, en los blísteres conviven códigos comerciales antiguos o de fabricantes concretos. La serie AG (AG1 a AG13) proviene de nomenclatura asiática para pilas de botón alcalinas: por ejemplo, AG13 es equivalente a LR44 y AG4 equivale a LR626. En relojería, los números de tres cifras como 377 o 357 proceden del estándar estadounidense ANSI/NEDA.",
+        "Si buscas pilas recargables de ion-litio de 3.6 V o 3.7 V (como las de linternas tácticas o vapeadores), verás códigos de cinco cifras como 18650 o 21700. Siguen la misma lógica métrica: 18 mm de diámetro por 65 mm de largo (el 0 final indica forma cilíndrica), o 21 mm por 70 mm en las 21700."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Pasos rápidos para no equivocarte al sustituir cualquier pila",
+    "paragraphs": [
+      "Siempre que necesites un repuesto, lee primero las dos letras iniciales de la pila original o del compartimento del aparato. Si el aparato pide LR6, puedes usar indistintamente LR6 (alcalina), FR6 (litio 1.5V) o HR6 (NiMH 1.2V recargable en la mayoría de equipos), pero jamás debes introducir una celda de ion-litio de 3.7V (como una 14500) aunque tenga el mismo tamaño físico AA.",
+      "En pilas de botón, respeta tanto el diámetro como el grosor exacto. Apilar dos CR2016 para intentar sustituir una CR2032 suma 6.0 V en lugar de 3.0 V y destruirá la electrónica del mando o placa base. Revisa siempre el código IEC completo antes de añadir el paquete al carrito."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner una CR2025 en lugar de una CR2032?",
+      "answer": "En una emergencia suelen funcionar porque ambas tienen 20 mm de diámetro y 3.0 V. Sin embargo, la CR2025 es 0.7 mm más delgada (2.5 mm frente a 3.2 mm), por lo que puede quedar floja y perder contacto, además de ofrecer menos capacidad."
+    },
+    {
+      "question": "¿Qué diferencia hay entre LR6 y R6?",
+      "answer": "Ambas son pilas AA no recargables de 1.5 V y idéntico tamaño. La L indica química alcalina de larga duración, mientras que R6 sin la L delante designa pilas salinas de zinc-carbón mucho más antiguas, con menor capacidad y propensas a sulfatarse."
+    },
+    {
+      "question": "¿Una pila LIR2032 sustituye a una CR2032?",
+      "answer": "No de forma universal. Aunque miden igual (20 × 3.2 mm), la LIR2032 es recargable de ion-litio y entrega entre 3.6 V y 4.2 V cargada, frente a los 3.0 V fijos de la CR2032. Algunos dispositivos sensibles no toleran ese voltaje extra."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-organizadores-adaptadores-kits-pilas",
+    "tabla-equivalencias-pilas-boton-fabricantes",
+    "equivalencia-pila-lr44-ag13-a76-sr44-357",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

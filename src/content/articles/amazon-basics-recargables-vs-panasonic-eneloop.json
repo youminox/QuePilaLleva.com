@@ -1,0 +1,206 @@
+{
+  "id": 200,
+  "slug": "amazon-basics-recargables-vs-panasonic-eneloop",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "pilas-recargables",
+  "title": "Amazon Basics Recargables vs Panasonic Eneloop: Duelo",
+  "metaDescription": "¿Siguen siendo equivalentes las Amazon Basics NiMH a las Panasonic Eneloop? Comparamos origen de fabricación, ciclos reales y retención de carga.",
+  "primaryKeyword": "amazon basics recargables vs panasonic eneloop",
+  "secondaryKeywords": [
+    "amazon basics recargables vs panasonic eneloop",
+    "pilas recargables amazon",
+    "Amazon Basics Recargables AA 2000 mAh",
+    "Panasonic Eneloop AA BK-3MCCE"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) en español orientada a amazon basics recargables vs panasonic eneloop con productos reales de Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Amazon Basics Recargables AA 2000 mAh",
+    "Panasonic Eneloop AA BK-3MCCE"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "NiMH Baja Autodescarga (LSD)",
+    "nominalVoltage": "1.2V",
+    "dimensionsMm": "14.5 × 50.5 mm (AA / HR6)",
+    "equivalentCodes": "HR6 / Mignon / LR6 recargable",
+    "keyAlert": "Fíjate en el país de fabricación impreso en el cuerpo de la pila: las Eneloop originales son Made in Japan; las Amazon Basics actuales suelen fabricarse en China."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-10",
+  "publishedAt": "2027-04-10",
+  "updatedAt": "2027-04-10",
+  "readTime": "7 min de lectura",
+  "wordCount": 1367,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Hoy las pilas Amazon Basics NiMH ya no son idénticas a las Panasonic Eneloop. Aunque hace años compartían origen japonés en algunos lotes, las Amazon Basics actuales se fabrican en China con buena capacidad inicial (2.000 mAh), mientras que las Panasonic Eneloop BK-3MCCE mantienen fabricación en Japón, menor resistencia interna, hasta 2.100 ciclos de carga y mejor retención de energía tras varios años guardadas.",
+  "comparisonTable": {
+    "caption": "Cara a cara técnico: Amazon Basics AA 2000 mAh vs Panasonic Eneloop BK-3MCCE",
+    "headers": [
+      "Característica",
+      "Amazon Basics AA 2000 mAh",
+      "Panasonic Eneloop AA (BK-3MCCE / BK-3MCDE)"
+    ],
+    "rows": [
+      [
+        "Capacidad típica / mínima",
+        "2.000 mAh (mín. ~1.900 mAh)",
+        "2.000 mAh (mín. 1.900 mAh)"
+      ],
+      [
+        "País de fabricación habitual",
+        "China (lotes actuales)",
+        "Japón (fábrica Takasaki)"
+      ],
+      [
+        "Ciclos de recarga declarados",
+        "Hasta 1.000 ciclos",
+        "Hasta 2.100 ciclos"
+      ],
+      [
+        "Retención de carga tras almacenar",
+        "~80% tras 1 año",
+        "70% incluso tras 10 años"
+      ],
+      [
+        "Rendimiento en frío (-20 °C)",
+        "Estándar (baja más rápido)",
+        "Excelente (operativa hasta -20 °C)"
+      ],
+      [
+        "Precio por pila aprox.",
+        "1,50 € – 2,10 € / $1.60 – $2.20",
+        "2,60 € – 3,50 € / $2.80 – $3.80"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Panasonic Eneloop AA 2000 mAh (BK-3MCCE / BK-3MCDE)",
+      "badge": "Ganadora en Longevidad",
+      "bestFor": "Dispositivos críticos, flashes, mandos de consola, teclados y uso a largo plazo",
+      "chemistry": "NiMH LSD (Baja Autodescarga)",
+      "voltage": "1.2V",
+      "capacityOrLife": "2.000 mAh / hasta 2.100 ciclos / 70% tras 10 años",
+      "priceRange": "12 € – 17 € / $13 – $19 (pack 4 unidades)",
+      "keySpecs": [
+        "Fabricadas en Japón con control de calidad estricto",
+        "Resistencia interna muy baja y estable durante años",
+        "Precargadas de fábrica con energía solar",
+        "Funcionamiento garantizado hasta -20 °C"
+      ],
+      "pros": [
+        "Mayor vida útil real del mercado (superan fácilmente 5–8 años de uso)",
+        "Mantienen la carga durante meses en mandos o linternas de emergencia",
+        "Mínima dispersión de capacidad entre pilas del mismo paquete"
+      ],
+      "cons": [
+        "Precio por unidad entre un 35% y un 60% más alto que Amazon Basics",
+        "Suelen venderse en packs de 4 u 8 unidades, menos económicas en packs gigantes"
+      ],
+      "analysis": "Las Panasonic Eneloop blancas siguen siendo la referencia mundial en pilas recargables AA de 1,2V por su consistencia interna. Al analizarlas con un cargador analizador tras varios años de uso, su resistencia interna apenas sube y la diferencia entre las cuatro pilas de un mismo blíster suele ser mínima. Eso evita que una celda flojee antes que las demás en aparatos en serie como mandos Xbox o flashes. Su retención de carga a largo plazo (hasta el 70% después de diez años en reposo) las hace imbatibles incluso en aparatos que usas de forma esporádica.",
+      "queryES": "Panasonic Eneloop AA BK-3MCCE pack 4",
+      "queryUS": "Panasonic Eneloop AA BK-3MCCE 4 pack"
+    },
+    {
+      "name": "Amazon Basics Pilas Recargables AA 2000 mAh",
+      "badge": "Mejor Precio por Volumen",
+      "bestFor": "Juguetes infantiles, luces LED decorativas y hogares que necesitan muchas pilas baratas",
+      "chemistry": "NiMH Baja Autodescarga",
+      "voltage": "1.2V",
+      "capacityOrLife": "2.000 mAh / hasta 1.000 ciclos",
+      "priceRange": "12 € – 18 € / $13 – $19 (pack 8 o 12 unidades)",
+      "keySpecs": [
+        "Disponibles en packs ahorro de 8, 12 y 24 unidades",
+        "Precargadas listas para usar nada más abrir el paquete",
+        "Capacidad real cercana a los 1.900–2.000 mAh en los primeros ciclos",
+        "Compatibles con cualquier cargador NiMH estándar"
+      ],
+      "pros": [
+        "Excelente precio por pila en paquetes de 8 o más unidades",
+        "Cumplen con nota en juguetes, ratones, teclados y mandos cotidianos",
+        "Disponibilidad inmediata y envío rápido en Amazon"
+      ],
+      "cons": [
+        "Mayor variación de calidad entre lotes fabricados en China",
+        "La resistencia interna crece más rápido tras 2–3 años de uso intensivo"
+      ],
+      "analysis": "Durante años circuló en foros de electrónica la idea de que las Amazon Basics NiMH eran exactamente pilas Eneloop reetiquetadas porque ciertos lotes antiguos procedían de Japón. En la actualidad, la inmensa mayoría de paquetes Amazon Basics AA de 2.000 mAh se fabrican en China con celdas NiMH de buena calidad general, pero con especificaciones distintas a las japonesas de Panasonic. En pruebas reales recién salidas de la caja entregan alrededor de 1.950 mAh sin problemas, lo que las convierte en una opción fantástica para llenar juguetes o guirnaldas LED gastando muy poco por unidad.",
+      "queryES": "Amazon Basics pilas recargables AA 2000 mAh",
+      "queryUS": "Amazon Basics AA rechargeable batteries 2000 mAh"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "El mito del reetiquetado: qué cambió entre Amazon Basics y Eneloop",
+      "level": 2,
+      "paragraphs": [
+        "Hace casi una década, los primeros lotes de pilas recargables Amazon Basics de color negro o plateado llevaban grabado 'Made in Japan', señal inequívoca de que salían de la histórica planta de FDK en Takasaki, la misma que fabrica las Panasonic Eneloop. Por aquel entonces comprar Amazon Basics era, en la práctica, conseguir una Eneloop de generación anterior a menor precio.",
+        "Sin embargo, los contratos de suministro cambian con el tiempo y hoy las Amazon Basics estándar de 2.000 mAh llevan la inscripción 'Made in China'. Aunque siguen empleando química NiMH de baja autodescarga y ofrecen una capacidad inicial muy competitiva, ya no comparten el separador ni el control de tolerancias de las Eneloop japonesas."
+      ],
+      "callout": {
+        "label": "Cómo Comprobarlo",
+        "text": "Si quieres asegurarte de tener auténticas celdas japonesas, busca siempre 'Made in Japan' en el cuerpo de las Panasonic Eneloop (o las Fujitsu blancas, fabricadas por la misma planta FDK)."
+      }
+    },
+    {
+      "heading": "Capacidad real, voltaje bajo carga y resistencia interna",
+      "level": 2,
+      "paragraphs": [
+        "Sobre el papel ambos modelos anuncian 2.000 mAh nominales (1.900 mAh mínimos). En un ciclo de descarga moderado a 500 mA con un analizador de capacidad, una Amazon Basics nueva y una Eneloop nueva arrojan cifras casi calcadas, entre 1.920 y 2.020 mAh.",
+        "La diferencia aparece cuando aumenta la exigencia de corriente o pasan los meses. Las Panasonic Eneloop mantienen una meseta de voltaje ligeramente superior bajo cargas de 1A a 2A —como en coches radiocontrol, flashes o mandos con vibración— porque su resistencia interna parte más baja y se degrada mucho más lento ciclo tras ciclo."
+      ]
+    },
+    {
+      "heading": "Autodescarga y comportamiento tras meses en el cajón",
+      "level": 2,
+      "paragraphs": [
+        "Las pilas de baja autodescarga (LSD) nacieron para resolver el gran defecto de las NiMH antiguas, que perdían su energía en pocas semanas sin usarse. Panasonic garantiza que sus Eneloop conservan hasta el 70% de su carga incluso después de diez años almacenadas, mientras que las Amazon Basics declaran en torno al 80% al cabo de un año.",
+        "En el uso cotidiano esto significa que puedes dejar unas Eneloop en una linterna de emergencia, un tensiómetro o una báscula que apenas tocas y seguirán funcionando años después. Con las Amazon Basics conviene darles una recarga preventiva cada seis u ocho meses si están en equipos de reserva."
+      ],
+      "bullets": [
+        "Eneloop destaca en: longevidad (2.100 ciclos), bajas temperaturas (-20 °C) y baja dispersión entre celdas.",
+        "Amazon Basics destaca en: coste por unidad en packs de 8, 12 o 24 pilas y buena capacidad inicial.",
+        "Ambas funcionan con cualquier cargador NiMH inteligente como Panasonic BQ-CC55 o XTAR VC4SL."
+      ]
+    },
+    {
+      "heading": "Versión Pro (2.500 mAh) vs versión estándar (2.000 mAh)",
+      "level": 2,
+      "paragraphs": [
+        "Tanto Amazon Basics como Panasonic ofrecen variantes de alta capacidad de unos 2.400–2.500 mAh (Eneloop Pro negras y Amazon Basics High Capacity). Conviene recordar que ganar un 25% extra de capacidad tiene un peaje físico: las versiones Pro soportan muchos menos ciclos (alrededor de 500 frente a 2.100) y se autodescargan bastante más rápido.",
+        "Por ello, salvo para flashes profesionales o dispositivos que devoran energía en una sola sesión, tanto en Eneloop como en Amazon Basics suele ser mucho más rentable elegir las versiones estándar de 2.000 mAh."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto: cuándo comprar Amazon Basics y cuándo invertir en Eneloop",
+    "paragraphs": [
+      "Elige Panasonic Eneloop BK-3MCCE si buscas pilas recargables para muchos años en dispositivos importantes: mandos de consola, ratones y teclados inalámbricos, flashes, micrófonos, linternas de emergencia o aparatos que funcionan en exteriores fríos. Aunque cuesten algo más al principio, su enorme número de ciclos y su baja tasa de fallos las hacen más baratas a largo plazo.",
+      "Elige Amazon Basics AA 2000 mAh si necesitas equipar de golpe media docena de juguetes infantiles, relojes, luces decorativas o mandos secundarios con un presupuesto contenido. En packs de 8 o 12 unidades ofrecen una relación capacidad-precio difícil de batir y rinden perfectamente si las rotas y recargas con un cargador inteligente de canales independientes."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo cargar las pilas Amazon Basics en un cargador Panasonic Eneloop?",
+      "answer": "Sí, sin ningún problema. Ambas utilizan química NiMH estándar de 1,2V, por lo que son 100% compatibles con cargadores Panasonic como el BQ-CC55 o BQ-CC65 y con cargadores universales inteligentes."
+    },
+    {
+      "question": "¿Por qué algunas Eneloop dicen BK-3MCCE y otras BK-3MCDE?",
+      "answer": "Son revisiones generacionales del mismo modelo Eneloop blanco de 2.000 mAh (cuarta y quinta generación). Las BK-3MCDE mejoran ligeramente la retención de carga a diez años y la capacidad mínima garantizada, manteniendo las mismas dimensiones y rendimiento."
+    },
+    {
+      "question": "¿Se pueden mezclar una pila Amazon Basics y una Eneloop en el mismo aparato?",
+      "answer": "No es recomendable. Aunque ambas son NiMH de 1,2V y 2.000 mAh, sus resistencias internas y curvas de descarga al final del ciclo son distintas. Mezclarlas en serie puede provocar que la más débil se descargue en exceso y sufra daños."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pilas-recargables-aa-aaa",
+    "panasonic-eneloop-pro-aa-bk-3hcde-analisis",
+    "xtar-pilas-recargables-aa-1-5v-li-ion-4150mwh",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

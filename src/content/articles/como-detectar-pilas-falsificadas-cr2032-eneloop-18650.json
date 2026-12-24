@@ -1,0 +1,201 @@
+{
+  "id": 180,
+  "slug": "como-detectar-pilas-falsificadas-cr2032-eneloop-18650",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "equivalencias-tecnologia-pilas",
+  "title": "Cómo Detectar Pilas Falsas (CR2032, Eneloop, Murata, 18650)",
+  "metaDescription": "Señales infalibles de falsificación: pesos imposibles, 18650 anunciadas con 9900 mAh, códigos de fecha borrosos y prueba rápida de mAh.",
+  "primaryKeyword": "como detectar pilas falsificadas cr2032 eneloop",
+  "secondaryKeywords": [
+    "equivalencia como detectar pilas falsificadas cr2032 eneloop",
+    "equivalencias tecnologia pilas guia",
+    "Panasonic Eneloop AA",
+    "XTAR VC4SL USB-C"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a como detectar pilas falsificadas cr2032 eneloop con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Panasonic Eneloop AA",
+    "XTAR VC4SL USB-C"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Litio 3V (CR2032), NiMH 1.2V (Eneloop), Li-ion 3.7V (18650)",
+    "nominalVoltage": "3.0V / 1.2V / 3.6V–3.7V",
+    "dimensionsMm": "18650: 18 × 65 mm | AA: 14.5 × 50.5 mm | CR2032: 20 × 3.2 mm",
+    "equivalentCodes": "Verificación física por peso (g), capacidad máxima física y grabado láser",
+    "keyAlert": "No existe ninguna batería 18650 real de más de 3600–4000 mAh; cualquier anuncio de 5000 o 9900 mAh es físicamente falso."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-27",
+  "publishedAt": "2027-03-27",
+  "updatedAt": "2027-03-27",
+  "readTime": "7 min de lectura",
+  "wordCount": 1457,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para detectar pilas falsificadas debes verificar tres datos objetivos: el límite físico de capacidad (una 18650 real nunca supera ~3600–4000 mAh y una AA NiMH rara vez pasa de 2700 mAh), el peso exacto en báscula (una Eneloop AA pesa ~27 g y una 18650 auténtica ~45–48 g frente a los 25–30 g de las falsas rellenas de arena) y el grabado láser del código de fecha en la propia pila.",
+  "comparisonTable": {
+    "caption": "Valores reales de referencia (peso y capacidad máxima física) para identificar pilas falsas",
+    "headers": [
+      "Modelo / Formato",
+      "Peso real auténtico",
+      "Capacidad máxima real",
+      "Señal clara de falsificación"
+    ],
+    "rows": [
+      [
+        "Batería Li-ion 18650 (3.7V)",
+        "44 g a 49 g",
+        "2500 a 3600 mAh (hasta ~4000 mAh topes recientes)",
+        "Anuncios de 5000, 6800 o 9900 mAh; peso <36 g"
+      ],
+      [
+        "Panasonic Eneloop AA (Blanca)",
+        "26.5 g a 27.5 g",
+        "1900–2000 mAh (mín. 1900 mAh)",
+        "Peso <23 g; sin fecha grabada en relieve en la funda"
+      ],
+      [
+        "Panasonic Eneloop Pro AA (Negra)",
+        "29.5 g a 30.5 g",
+        "2500–2550 mAh (mín. 2450 mAh)",
+        "Funda mal alineada o capacidad real <2000 mAh"
+      ],
+      [
+        "CR2032 (Panasonic / Murata / Duracell)",
+        "2.9 g a 3.2 g",
+        "210 a 240 mAh",
+        "Tipografía borrosa, blíster sin lote o peso <2.5 g"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Panasonic Eneloop AA 2000 mAh (Vendido por Amazon oficial)",
+      "badge": "Referencia Auténtica",
+      "bestFor": "Evitar falsificaciones comprando pilas NiMH originales japonesas con fecha de lote grabada",
+      "chemistry": "NiMH baja autodescarga (1.2V)",
+      "voltage": "1.2V",
+      "capacityOrLife": "2000 mAh típicos / 2100 ciclos",
+      "priceRange": "14 € – 22 € / $16 – $25",
+      "keySpecs": [
+        "Fabricación en Japón con código de fecha impreso/grabado en el lateral",
+        "Peso constante en báscula alrededor de 27 gramos",
+        "Embalaje de cartón reciclado oficial (en versiones recientes de Europa)",
+        "Tolerancia estricta de capacidad mínima de 1900 mAh"
+      ],
+      "pros": [
+        "Fácilmente verificable por peso y test de descarga",
+        "Calidad idéntica celda tras celda cuando se compra a distribuidor oficial",
+        "Duración de hasta 10 años sin perder la capacidad de recarga"
+      ],
+      "cons": [
+        "Es una de las marcas más imitadas en marketplaces de terceros",
+        "Conviene comprobar siempre que el vendedor sea Amazon o distribuidor autorizado"
+      ],
+      "analysis": "Las Panasonic Eneloop son tan populares que los falsificadores las imitan constantemente vendiendo pilas NiCd o NiMH baratas de 600 mAh reetiquetadas con el diseño blanco y azul clásico. Al recibir un pack, comprueba en la parte inferior de la funda termoencogible el código de fabricación en relieve o tinta nítida y pésalas en una báscula de cocina de precisión: una Eneloop AA blanca auténtica pesa unos 27 gramos, mientras que las copias baratas suelen quedarse en 19 o 22 gramos.",
+      "queryES": "Panasonic Eneloop AA originales",
+      "queryUS": "Panasonic Eneloop AA rechargeable batteries"
+    },
+    {
+      "name": "XTAR VC4SL USB-C (Cargador Analizador de Capacidad)",
+      "badge": "Herramienta Anti-Falsificaciones",
+      "bestFor": "Medir los mAh reales de cualquier pila AA, AAA o 18650 recién comprada y detectar estafas al instante",
+      "chemistry": "Analizador para NiMH 1.2V y Li-ion 3.6V/3.7V",
+      "voltage": "1.2V / 3.6V–3.7V",
+      "capacityOrLife": "Modo Grade (carga + descarga + recarga) con lectura en mAh y mΩ",
+      "priceRange": "28 € – 38 € / $29 – $39",
+      "keySpecs": [
+        "Mide la capacidad real descargada (modo Grad)",
+        "Calcula la resistencia interna en miliohmios (mΩ)",
+        "Detecta celdas recicladas o degradadas al instante",
+        "Compatible con AA, AAA, 18650, 21700 y más"
+      ],
+      "pros": [
+        "Prueba definitiva e irrefutable para reclamar devoluciones si te venden pilas falsas",
+        "Sirve además como cargador principal rápido USB-C para toda la casa",
+        "Permite emparejar pilas con la misma capacidad real"
+      ],
+      "cons": [
+        "El ciclo completo de análisis (Grad) tarda varias horas",
+        "No mide pilas desechables de botón como la CR2032"
+      ],
+      "analysis": "La forma más definitiva de cazar una batería 18650 o una pila recargable AA falsificada es someterla a un ciclo completo de descarga controlada. El modo 'Grade' del XTAR VC4SL carga la batería al 100 %, la descarga midiendo exactamente cuántos miliamperios-hora entrega hasta el voltaje de corte y vuelve a cargarla. Si una supuesta 18650 de 3500 mAh o una Eneloop de 2000 mAh arroja 750 mAh en la pantalla del VC4SL y una resistencia interna altísima, tienes la prueba objetiva en pantalla para solicitar el reembolso.",
+      "queryES": "XTAR VC4SL cargador analizador",
+      "queryUS": "XTAR VC4SL battery charger analyzer"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "El engaño imposible de las baterías 18650 de 6000, 8800 o 9900 mAh",
+      "level": 2,
+      "paragraphs": [
+        "Si buscas baterías 18650 para una linterna o un proyecto electrónico en marketplaces, verás cientos de ofertas con envoltorios llamativos que prometen 6000 mAh, 8800 mAh o incluso 9900 mAh por un precio irrisorio. Es una imposibilidad física y química con la tecnología actual de ion-litio en un cilindro de 18 × 65 milímetros.",
+        "Los fabricantes reales de celdas de primer nivel (Samsung, LG, Molicel, Murata/Sony y Panasonic) alcanzan como techo técnico entre 3500 mAh y ~4000 mAh en formato 18650. En las pruebas de laboratorio, esas baterías falsificadas de '9900 mAh' suelen entregar entre 400 y 900 mAh reales, contienen celdas diminutas recicladas dentro de un tubo relleno de arena o harina para dar peso, y carecen de válvulas de seguridad fiables."
+      ],
+      "callout": {
+        "label": "Regla Física Inquebrantable",
+        "text": "Si una batería 18650 anuncia más de 4000 mAh en la etiqueta, es 100 % falsa o fraudulenta. No la compres ni la metas en un cargador sin vigilancia."
+      }
+    },
+    {
+      "heading": "Cómo identificar pilas de botón CR2032 falsas (Panasonic y Murata)",
+      "level": 2,
+      "paragraphs": [
+        "Las pilas de botón CR2032 de Panasonic y Murata (antigua división de baterías de Sony) son el objetivo favorito de los falsificadores porque se venden por millones para llaves de coche, AirTags y placas base. Las imitaciones suelen venir en tiras de 5 o 10 unidades sin marca de seguridad o en blísters con cartón de colores ligeramente apagados o tipografía borrosa.",
+        "Fíjate en la cara positiva de la propia pila: en una Panasonic o Murata auténtica, el grabado metálico es nítido, uniforme y centrado, con un acabado pulido limpio y un borde aislante fino. Las copias falsas suelen mostrar grabados desiguales, un ligero abombamiento, un peso inferior a 2.8 gramos y una caída brusca de voltaje por debajo de 2.7V tras apenas dos semanas en una llave de coche."
+      ]
+    },
+    {
+      "heading": "La prueba rápida de la báscula de cocina y el vendedor en Amazon",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas un laboratorio para hacer un primer cribado fiable nada más abrir un paquete. Una simple báscula digital de cocina con precisión de 0.1 o 1 gramo delata la mayoría de falsificaciones en diez segundos. Una 18650 auténtica pesa entre 44 y 49 gramos debido a la densidad real de sus electrodos enrollados; muchas copias chinas baratas pesan entre 24 y 34 gramos porque llevan media celda vacía.",
+        "El segundo filtro es dónde y a quién compras. En Amazon o plataformas similares, comprueba siempre la línea 'Vendido por' y 'Enviado por'. Evita vendedores externos recién creados con precios sospechosamente bajos respecto al mercado, ya que el inventario mezclado o los lotes de imitación suelen colarse a través de terceros no autorizados."
+      ],
+      "bullets": [
+        "Pesa la pila nada más abrirla: Eneloop AA (~27 g), Eneloop Pro (~30 g), 18650 (~46 g).",
+        "Verifica el código de fecha grabado en la funda o metal, no una pegatina pegada encima.",
+        "Comprueba la resistencia interna y capacidad real si tienes un cargador analizador."
+      ]
+    },
+    {
+      "heading": "Riesgos reales de usar pilas falsificadas en casa",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de perder dinero y sufrir apagones continuos en mandos o llaves de coche, utilizar pilas falsificadas conlleva riesgos tangibles. En el caso de las CR2032 o alcalinas imitadas, el sellado deficiente provoca fugas tempranas de electrolito que corroen circuitos impresos caros como el mando de un vehículo o un glucómetro.",
+        "En el caso de las baterías recargables de litio 18650 sin marca o reetiquetadas, el peligro es mucho mayor: suelen carecer de válvula de alivio de presión (CID) y separadores térmicos de calidad, lo que aumenta el riesgo de sobrecalentamiento o fuga térmica durante la carga."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Dónde y cómo comprar pilas originales sin llevarte sorpresas",
+    "paragraphs": [
+      "La regla más efectiva para evitar falsificaciones es desconfiar de las gangas extremas y comprar únicamente en distribuidores oficiales o directamente a Amazon como vendedor. Si necesitas pilas recargables AA/AAA, las Panasonic Eneloop vendidas directamente por Amazon o las IKEA LADDA en tienda oficial ofrecen garantía total de autenticidad.",
+      "Para baterías 18650 o 21700 de alta descarga (linternas potentes, electrónica), evita los marketplaces genéricos y acude a tiendas especializadas en linternas o baterías industriales que trabajen directamente con celdas originales Samsung, Molicel, LG o Murata, verificando siempre su capacidad real con un analizador como el XTAR VC4SL."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué algunas pilas Eneloop originales vienen en caja de cartón y otras en blíster?",
+      "answer": "Panasonic ha sustituido progresivamente en Europa y otros mercados los blísters de plástico por cajas de cartón reciclado sin plástico para reducir residuos. Ambas presentaciones son auténticas si provienen de un distribuidor oficial y mantienen el grabado de fecha en la propia pila."
+    },
+    {
+      "question": "¿Es normal que una pila CR2032 nueva marque 3.2V o 3.3V en el multímetro?",
+      "answer": "Sí, completamente normal. Una pila de botón de litio de 3V recién fabricada suele medir entre 3.15V y 3.30V en circuito abierto. Si una pila supuestamente nueva marca por debajo de 2.95V nada más sacarla del blíster, lleva años almacenada o es defectuosa."
+    },
+    {
+      "question": "¿Puedo saber si una 18650 es falsa solo mirándola por fuera?",
+      "answer": "A simple vista es fácil detectar las más burdas por cifras imposibles (más de 4000 mAh) o errores tipográficos en el plástico termoencogible. Sin embargo, las falsificaciones mejor impresas solo se descubren pesándolas en báscula y midiendo sus mAh reales en un cargador analizador."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-organizadores-adaptadores-kits-pilas",
+    "tabla-equivalencias-pilas-boton-fabricantes",
+    "equivalencia-pila-lr44-ag13-a76-sr44-357",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

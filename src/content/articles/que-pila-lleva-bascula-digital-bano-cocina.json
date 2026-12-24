@@ -1,0 +1,213 @@
+{
+  "id": 163,
+  "slug": "que-pila-lleva-bascula-digital-bano-cocina",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pilas-llaves-mandos-hogar",
+  "title": "Qué Pila Lleva una Báscula Digital (Xiaomi, Beurer, Tanita)",
+  "metaDescription": "Básculas de baño y balanzas de cocina digitales: cuándo llevan 3–4×AAA o 1–2×CR2032 y cómo evitar sulfatación por humedad en el baño.",
+  "primaryKeyword": "que pila lleva bascula digital bano cocina",
+  "secondaryKeywords": [
+    "equivalencia que pila lleva bascula digital bano cocina",
+    "pilas llaves mandos hogar guia",
+    "Varta Longlife Power AAA",
+    "Panasonic CR2032"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a que pila lleva bascula digital bano cocina con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Varta Longlife Power AAA",
+    "Panasonic CR2032"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Alcalina 1.5V (AAA / AA) o Litio 3V (CR2032)",
+    "nominalVoltage": "3.0V (1×CR2032) / 4.5V (3×AAA) / 6.0V (4×AAA o 2×CR2032)",
+    "dimensionsMm": "AAA: 10.5 × 44.5 mm | CR2032: 20.0 × 3.2 mm",
+    "equivalentCodes": "AAA = LR03, MN2400 | CR2032 = DL2032, ECR2032",
+    "keyAlert": "En básculas de baño expuestas al vapor de la ducha, las pilas AAA alcalinas baratas se sulfatan con facilidad; usa litio 3V o NiMH selladas si hay mucha humedad."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-15",
+  "publishedAt": "2027-03-15",
+  "updatedAt": "2027-03-15",
+  "readTime": "7 min de lectura",
+  "wordCount": 1345,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las básculas digitales de baño con Bluetooth o bioimpedancia (Xiaomi Mi Body Composition Scale 2, Renpho, Tanita o Beurer modernas) suelen llevar 3 o 4 pilas AAA de 1.5V (LR03). En cambio, las básculas simples de cristal sin Bluetooth y la mayoría de balanzas de cocina planas utilizan 1 o 2 pilas de botón CR2032 de litio 3V.",
+  "comparisonTable": {
+    "caption": "Guía rápida de pilas según marca y tipo de báscula o balanza digital",
+    "headers": [
+      "Marca / Tipo de Báscula",
+      "Pila Habitual",
+      "Cantidad",
+      "Voltaje Total",
+      "Autonomía Típica"
+    ],
+    "rows": [
+      [
+        "Xiaomi Mi Scale 2 / Mi Body Composition 2",
+        "AAA (LR03)",
+        "4 unidades (S400 lleva 3×AAA)",
+        "6.0V / 4.5V",
+        "6 – 12 meses"
+      ],
+      [
+        "Beurer (baño básica cristal / BF)",
+        "CR2032 o AAA",
+        "1–2×CR2032 o 3×AAA",
+        "3.0V – 4.5V",
+        "12 – 24 meses"
+      ],
+      [
+        "Tanita (bioimpedancia doméstica)",
+        "AA (LR6) o AAA (LR03)",
+        "4 unidades",
+        "6.0V",
+        "12 – 18 meses"
+      ],
+      [
+        "Renpho / Cecotec Surface (Bluetooth)",
+        "AAA (LR03)",
+        "3 o 4 unidades",
+        "4.5V – 6.0V",
+        "6 – 10 meses"
+      ],
+      [
+        "Balanza de cocina digital plana",
+        "CR2032 o AAA",
+        "1×CR2032 o 2×AAA",
+        "3.0V",
+        "12 – 24 meses"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Varta Longlife Power AAA (Pack de 8 o 12)",
+      "badge": "Mejor en AAA Alcalinas",
+      "bestFor": "Básculas inteligentes Xiaomi, Tanita, Renpho y balanzas de cocina con pantalla retroiluminada",
+      "chemistry": "Alcalina de alta potencia (LR03)",
+      "voltage": "1.5V nominales",
+      "capacityOrLife": "~1.200 mAh / hasta 10 años almacenadas",
+      "priceRange": "7 € – 12 € / $8 – $14",
+      "keySpecs": [
+        "Formato estándar AAA (10.5 × 44.5 mm)",
+        "Entrega estable para pantallas LED brillantes y Bluetooth",
+        "Fabricación alemana con buen sellado antifugas",
+        "Envase con apertura individual por unidad"
+      ],
+      "pros": [
+        "Evita el error de batería falsa (Lo) en básculas sensibles al voltaje",
+        "Mucho mejor sellado que pilas de bazar ante la humedad del baño",
+        "Precio ajustado por unidad en packs familiares"
+      ],
+      "cons": [
+        "Al ser alcalina, sigue siendo recomendable cambiarlas en cuanto salga aviso de batería baja",
+        "No recargable"
+      ],
+      "analysis": "Las básculas inteligentes con pantalla LED de matriz de puntos (como la Xiaomi Mi Body Composition Scale 2) y radio Bluetooth sufren caídas de brillo o desconexiones con pilas AAA genéricas débiles. Las Varta Longlife Power AAA entregan una corriente sólida cuando las cuatro galgas de presión y el módulo Bluetooth se activan a la vez, evitando lecturas erróneas o el clásico mensaje «Lo» a los pocos meses.",
+      "queryES": "Varta Longlife Power AAA pack",
+      "queryUS": "Varta Longlife Power AAA batteries"
+    },
+    {
+      "name": "Panasonic CR2032 Litio 3V (Pack de 4 o 6)",
+      "badge": "Estándar en Botón 3V",
+      "bestFor": "Básculas de baño ultrafinas Beurer/Taurus y balanzas de cocina digitales",
+      "chemistry": "Litio-Dióxido de Manganeso (3V)",
+      "voltage": "3.0V nominales",
+      "capacityOrLife": "~225 mAh / hasta 10 años de retención",
+      "priceRange": "5 € – 9 € / $6 – $10",
+      "keySpecs": [
+        "Medidas exactas 20.0 × 3.2 mm",
+        "Equivalente a DL2032, ECR2032 y KCR2032",
+        "Cero fugas corrosivas en ambientes húmedos",
+        "Blíster con seguridad infantil"
+      ],
+      "pros": [
+        "No sulfata aunque pase dos años en el cuarto de baño",
+        "Mantiene el voltaje estable durante toda su vida útil",
+        "Compatible con el 90 % de balanzas de cocina planas"
+      ],
+      "cons": [
+        "Hay que asegurarse de no confundirla con la CR2025 más fina",
+        "No sirve para básculas con Bluetooth que exigen 3×AAA"
+      ],
+      "analysis": "En las básculas de cristal clásicas y balanzas de cocina ultrafinas donde el compartimento apenas tiene 4 milímetros de grosor, la pila reina es la CR2032. La Panasonic CR2032 ofrece una ventaja enorme frente a las pilas cilíndricas alcalinas: su química de litio sellada es inmune a la sulfatación provocada por la condensación del cuarto de baño. Si tu báscula usa dos CR2032 en serie, sustituye siempre ambas a la vez por celdas del mismo blíster.",
+      "queryES": "Panasonic CR2032 litio 3V",
+      "queryUS": "Panasonic CR2032 3V lithium battery"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué las básculas inteligentes usan AAA y las básicas CR2032",
+      "level": 2,
+      "paragraphs": [
+        "La elección de la pila depende directamente del consumo eléctrico del aparato. Una báscula de baño tradicional o una balanza de cocina digital solo alimenta cuatro sensores de peso (células de carga) y una pantalla LCD monocroma sin luz. Ese conjunto consume poquísimo, por lo que una pila de botón CR2032 de 3V y 225 mAh basta para uno o dos años.",
+        "En cambio, las básculas inteligentes actuales (Xiaomi, Tanita, Renpho, Withings) integran pantallas LED retroiluminadas, transmisor Bluetooth o WiFi y medición de bioimpedancia corporal. Todo ello exige picos de corriente mucho mayores, razón por la que necesitan 3 o 4 pilas AAA (o AA en modelos grandes de Tanita)."
+      ]
+    },
+    {
+      "heading": "Qué pila llevan las básculas Xiaomi, Beurer y Tanita más populares",
+      "level": 2,
+      "paragraphs": [
+        "En el catálogo de Xiaomi, tanto la Mi Smart Scale 2 como la Mi Body Composition Scale 2 funcionan con 4 pilas AAA colocadas en la parte trasera, mientras que la más reciente Xiaomi Body Composition Scale S400 reduce el requisito a 3 pilas AAA gracias a su electrónica más eficiente.",
+        "En Beurer existe variedad según gama: sus modelos económicos de cristal (como la GS 10 o GS 203) suelen llevar 1 o 2 pilas CR2032, mientras que las básculas diagnósticas (serie BF) montan 2 o 3 pilas AAA. Por su parte, Tanita suele apostar por 4 pilas AA o 4 pilas AAA en sus modelos domésticos de precisión."
+      ],
+      "bullets": [
+        "Si ves una tapa redonda o cuadrada pequeña con pestaña: casi seguro lleva CR2032.",
+        "Si ves una tapa rectangular alargada: lleva 2, 3 o 4 pilas AAA (o AA en Tanita).",
+        "Algunas básculas ecológicas recientes llevan batería interna recargable por USB-C."
+      ]
+    },
+    {
+      "heading": "Cómo evitar la sulfatación por humedad en el baño",
+      "level": 2,
+      "paragraphs": [
+        "El cuarto de baño es uno de los entornos más hostiles para las pilas alcalinas. El vapor caliente de la ducha se condensa bajo la báscula, oxida los muelles metálicos del portapilas y acelera la fuga de electrolito en pilas alcalinas agotadas.",
+        "Para evitar que una báscula nueva acabe inservible con los contactos llenos de polvo blanco o verdoso, sustituye las pilas en cuanto aparezca el aviso «Lo» en pantalla y no la apoyes directamente sobre suelos encharcados. Si usas pilas AAA, marcas selladas como Varta o Duracell resisten mucho mejor que las genéricas."
+      ],
+      "callout": {
+        "label": "Consejo Práctico",
+        "text": "Si tu báscula de 4×AAA muestra el error «Lo» a pesar de haber puesto pilas nuevas, revisa que no haya óxido en el muelle o que una de las 4 pilas no esté puesta al revés."
+      }
+    },
+    {
+      "heading": "¿Funcionan las pilas AAA recargables (NiMH 1.2V) en una báscula?",
+      "level": 2,
+      "paragraphs": [
+        "En la mayoría de básculas modernas de 3 o 4 pilas AAA, unas buenas pilas NiMH recargables de baja autodescarga (como Eneloop AAA) funcionan perfectamente. Sin embargo, algunos modelos económicos calibran el aviso de batería baja («Lo») midiendo si la suma supera los 3.8V o 5.0V.",
+        "Como 4 pilas NiMH al 80 % de carga marcan unos 4.9V frente a los 6.0V de cuatro alcalinas nuevas, ciertas básculas muy sensibles muestran el icono de batería baja antes de tiempo aunque sigan pesando bien. Si tu modelo da ese fallo, usa alcalinas de calidad o pilas recargables de litio 1.5V constantes."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Recomendación final para básculas de baño y balanzas de cocina",
+    "paragraphs": [
+      "Antes de comprar pilas de repuesto, da la vuelta a la báscula y abre la tapa trasera para confirmar si necesita 1 o 2 pilas CR2032 o un juego de 3 o 4 pilas AAA. En el caso de balanzas de cocina, comprueba además si el compartimento está bien sellado frente a salpicaduras de agua o harina.",
+      "Para básculas inteligentes de uso diario como Xiaomi o Renpho, ten siempre a mano un pack de Varta Longlife Power AAA o Energizer Max AAA y cambia las 3 o 4 pilas a la vez. Para balanzas planas o básculas de cristal simples, un blíster de Panasonic CR2032 te garantizará años de funcionamiento limpio sin fugas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué pilas lleva la báscula Xiaomi Mi Body Composition Scale 2?",
+      "answer": "La Xiaomi Mi Body Composition Scale 2 (y la Mi Smart Scale 2) lleva 4 pilas AAA (LR03) de 1.5V. El modelo más reciente Xiaomi S400 funciona con 3 pilas AAA. Suelen durar entre 6 y 12 meses según el número de pesajes diarios y la sincronización Bluetooth."
+    },
+    {
+      "question": "¿Puedo poner una pila CR2025 en una báscula que lleva CR2032?",
+      "answer": "Solo como solución temporal de emergencia si aprietas la pestaña metálica, pero no es recomendable. Ambas tienen 20 mm de diámetro y 3V, pero la CR2025 es más fina (2.5 mm frente a 3.2 mm), por lo que puede perder contacto al pisar la báscula y dura alrededor de un 30 % menos."
+    },
+    {
+      "question": "¿Por qué mi báscula marca «Lo» con pilas recién puestas?",
+      "answer": "Puede deberse a tres motivos: una de las pilas nuevas venía defectuosa o caducada, los contactos metálicos del compartimento tienen óxido o sulfato por la humedad del baño, o has colocado pilas recargables de 1.2V en una báscula que exige 1.5V por celda."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pilas-llaves-coche-mandos-domotica",
+    "que-pila-lleva-llave-volkswagen-seat-skoda-audi",
+    "que-pila-lleva-mando-garaje-segun-marca",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

@@ -1,0 +1,276 @@
+{
+  "id": 165,
+  "slug": "bt-168d-bt-168-pro-comprobador-pilas-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "comprobadores-organizadores",
+  "title": "BT-168D y BT-168 PRO: Análisis del Tester sin Pilas",
+  "metaDescription": "Análisis del comprobador de pilas más vendido y barato de Amazon (BT-168D y BT-168 PRO): cómo leer su voltaje, qué formatos mide y limitaciones.",
+  "primaryKeyword": "bt-168d bt-168 pro comprobador pilas",
+  "secondaryKeywords": [
+    "bt-168d bt-168 pro comprobador pilas",
+    "comprobadores organizadores amazon",
+    "BT-168D Comprobador Digital",
+    "BT-168 PRO"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) en español orientada a bt-168d bt-168 pro comprobador pilas con productos reales de Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "BT-168D Comprobador Digital",
+    "BT-168 PRO",
+    "Dlyfull B2 Comprobador",
+    "AstroAI DM130B"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Tester pasivo sin batería interna (alimentado por la pila medida)",
+    "nominalVoltage": "1.2V – 1.5V (cilíndricas y botón) / 3.7V (solo BT-168 PRO) / 9V",
+    "dimensionsMm": "110 × 60 × 25 mm (chasis ABS compacto)",
+    "equivalentCodes": "BT-168 (analógico) / BT-168D (LCD) / BT-168 PRO (LCD + litio 3.7V)",
+    "keyAlert": "No lo uses con pilas casi muertas por debajo de 0.8V: al alimentarse de la propia celda, la pantalla LCD se apaga y no muestra lectura."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-17",
+  "publishedAt": "2027-03-17",
+  "updatedAt": "2027-03-17",
+  "readTime": "10 min de lectura",
+  "wordCount": 1920,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El BT-168D y su evolución BT-168 PRO son los comprobadores de pilas pasivos más vendidos de Amazon porque no necesitan batería interna para funcionar. El BT-168D mide pilas de 1.5V (AA, AAA, C, D y botón) y 9V en pantalla LCD, mientras que el BT-168 PRO añade soporte para celdas recargables de litio de 3.7V (18650, 14500, CR123A) con lectura digital directa en voltios.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica entre BT-168D, BT-168 PRO y sus rivales directos en Amazon",
+    "headers": [
+      "Modelo",
+      "Alimentación",
+      "Formatos compatibles",
+      "Voltajes soportados",
+      "Lectura y precisión"
+    ],
+    "rows": [
+      [
+        "BT-168D Comprobador Digital",
+        "Pasiva (sin pila interna)",
+        "AA, AAA, C, D, 9V, botón 1.5V",
+        "1.2V – 1.5V y 9V",
+        "LCD numérico + tabla trasera (±0.05V)"
+      ],
+      [
+        "BT-168 PRO Digital",
+        "Pasiva (sin pila interna)",
+        "AA, AAA, C, D, 9V, botón, 18650, 14500",
+        "1.2V, 1.5V, 3.0V, 3.7V y 9V",
+        "LCD numérico ampliado (±0.03V)"
+      ],
+      [
+        "Dlyfull B2 Comprobador",
+        "1 × AAA interna incluida",
+        "AA, AAA, C, D, 9V, CR2032, CR123A, 18650",
+        "1.2V, 1.5V, 3.0V, 3.7V y 9V",
+        "LCD con barras de estado + voltios"
+      ],
+      [
+        "AstroAI DM130B (Multímetro)",
+        "2 × AAA internas",
+        "Universal mediante puntas de prueba",
+        "Hasta 600V DC/AC",
+        "Profesional (±0.5% lectura)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "BT-168 PRO Comprobador Digital Universal",
+      "badge": "Protagonista Recomendado",
+      "bestFor": "Quienes buscan un tester de cajón barato sin pilas que también lea 18650 y litio 3.7V",
+      "chemistry": "Circuito voltímetro pasivo con resistencia de carga fija",
+      "voltage": "1.2V / 1.5V / 3.0V / 3.7V / 9V",
+      "capacityOrLife": "Sin límite de uso (no depende de batería interna)",
+      "priceRange": "7 € – 12 € / $8 – $14",
+      "keySpecs": [
+        "Brazo deslizante con resorte para celdas de hasta 65 mm",
+        "Contactos laterales dedicados para pilas de 9V (6LR61)",
+        "Pantalla LCD monocroma alimentada por la celda medida",
+        "Compatible con 18650, 14500, 10440 y botón 1.5V/3V"
+      ],
+      "pros": [
+        "Nunca te encuentras con el comprobador sin pilas cuando vas a usarlo",
+        "Amplía compatibilidad real a baterías de litio 3.7V y botón 3V",
+        "Precio muy económico para tenerlo siempre en el cajón de herramientas"
+      ],
+      "cons": [
+        "Si la pila está por debajo de 0.8V, la pantalla no enciende",
+        "El muelle deslizante es algo duro con pilas botón pequeñas"
+      ],
+      "analysis": "El BT-168 PRO corrige la gran carencia del BT-168D clásico: la imposibilidad de medir celdas de litio de 3.0V y 3.7V. Su chasis mantiene el mismo formato compacto con brazo deslizante superior y dos bornes laterales para baterías de 9V, pero incorpora un divisor de tensión recalibrado para soportar hasta 4.2V en el carril principal. Al conectar una pila AA alcalina nueva, la pantalla LCD marca alrededor de 1.58V bajo una ligera carga resistiva interna, lo que evita lecturas infladas en circuito abierto. Si pruebas una NiMH recargable como una Eneloop, verás cifras entre 1.25V y 1.38V recién salida del cargador. Su principal limitación sigue siendo física: al extraer energía de la propia pila bajo prueba, cualquier celda descargada por debajo de 0.8V dejará la pantalla en blanco, algo que debes interpretar directamente como pila agotada.",
+      "queryES": "BT-168 PRO comprobador pilas digital",
+      "queryUS": "BT-168 PRO battery tester digital"
+    },
+    {
+      "name": "BT-168D Comprobador Digital Clásico",
+      "badge": "Más Económico",
+      "bestFor": "Uso doméstico básico exclusivo con pilas alcalinas AA, AAA, C, D y 9V",
+      "chemistry": "Voltímetro pasivo con carga interna estándar",
+      "voltage": "1.2V – 1.5V / 9V",
+      "capacityOrLife": "Funcionamiento pasivo ilimitado",
+      "priceRange": "5 € – 9 € / $6 – $10",
+      "keySpecs": [
+        "Pantalla LCD de 3 dígitos de alto contraste",
+        "Tabla de referencia Good / Weak / Replace impresa detrás",
+        "Peso ligero de apenas 45 gramos",
+        "Ranura lateral para bloques de 9V"
+      ],
+      "pros": [
+        "Cuesta menos de la mitad que un comprobador inteligente con pantalla a color",
+        "Extremadamente sencillo: colocar la pila y leer el número",
+        "No requiere mantenimiento ni cambio de pilas internas"
+      ],
+      "cons": [
+        "No mide correctamente litio 3.7V ni muchas pilas botón CR2032 de 3V",
+        "Sin barras gráficas ni luz de fondo para lugares oscuros"
+      ],
+      "analysis": "El BT-168D es el hermano directo del legendario modelo analógico de aguja BT-168, sustituyendo el galvanómetro mecánico por un panel LCD numérico. Resulta ideal para hogares donde solo se manejan pilas cilíndricas de 1.5V para mandos a distancia, juguetes, básculas de baño o detectores de humo de 9V. Sin embargo, su circuito está diseñado para rangos de 1.5V y 9V; si intentas medir una batería 18650 de linterna o una pila de botón CR2032 en el brazo principal, puede mostrar lecturas erráticas o superar el umbral del chip. Su tabla trasera es muy útil para orientar a cualquier usuario sin conocimientos de electrónica: indica cuándo una pila de 1.5V pasa de estado óptimo (1.5V–1.28V) a zona débil (1.27V–1.15V) o para sustituir.",
+      "queryES": "BT-168D comprobador pilas digital",
+      "queryUS": "BT-168D digital battery tester"
+    },
+    {
+      "name": "Dlyfull B2 Comprobador de Pilas Universal",
+      "badge": "Rival con Pila Interna",
+      "bestFor": "Usuarios que también quieren medir pilas casi muertas y celdas CR2032 con barras de carga",
+      "chemistry": "Comprobador activo alimentado por 1 pila AAA",
+      "voltage": "1.2V / 1.5V / 3.0V / 3.7V / 9V",
+      "capacityOrLife": "Más de 1 año por pila AAA interna",
+      "priceRange": "13 € – 18 € / $14 – $19",
+      "keySpecs": [
+        "Pantalla LCD con gráfico de barras (Good / Low / Poor)",
+        "Cuna dedicada para pilas de botón de 3V sin forzar muelles",
+        "Mide voltajes residuales desde 0.1V gracias a su pila AAA",
+        "Incluye detección automática de polaridad y voltaje nominal"
+      ],
+      "pros": [
+        "Lee incluso pilas completamente descargadas por debajo de 0.5V",
+        "Sujeción mucho más cómoda para pilas botón CR2032 y LR44",
+        "Interpretación visual inmediata sin memorizar tablas de voltaje"
+      ],
+      "cons": [
+        "Requiere una pila AAA interna para encender",
+        "Cuesta casi el doble que el BT-168 PRO"
+      ],
+      "analysis": "El Dlyfull B2 representa el salto lógico frente a la serie BT-168 cuando necesitas precisión incluso con pilas muy castigadas o botones de relojería y llaves de coche. Al llevar su propia pila AAA en la parte trasera, el microprocesador del Dlyfull B2 enciende siempre la pantalla, aunque conectes una AA drenada a 0.3V, permitiéndote distinguir al instante si una pila está muerta o si simplemente hace mal contacto. Además, su soporte específico evita que las pilas botón salten disparadas por la tensión del brazo deslizante, un problema habitual en los BT-168D y PRO cuando se prueban celdas pequeñas como las LR44 o CR1632.",
+      "queryES": "Dlyfull B2 comprobador pilas",
+      "queryUS": "Dlyfull B2 battery tester"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Diferencias reales entre BT-168, BT-168D y BT-168 PRO",
+      "level": 2,
+      "paragraphs": [
+        "Aunque comparten el mismo molde exterior de plástico negro con brazo rojo o gris, la familia BT-168 engloba tres generaciones distintas con electrónica muy diferente en su interior. El BT-168 original utiliza una aguja analógica clásica dividida en tres franjas de color (rojo, amarillo y verde), lo que impide conocer el voltaje exacto y dificulta distinguir una pila NiMH recargable de 1.2V de una alcalina gastada.",
+        "El BT-168D sustituyó la aguja por una pantalla LCD de tres dígitos, permitiendo ver voltajes reales como 1.48V o 1.19V, pero mantuvo la limitación a celdas de 1.5V y 9V. Finalmente, el BT-168 PRO conserva el diseño sin pilas pero actualiza el circuito integrado para aceptar celdas de litio de 3.0V (como las CR123A o CR2032) y baterías recargables de ion-litio de 3.7V (como las 18650 o 14500), convirtiéndose en la versión más versátil de las tres."
+      ],
+      "bullets": [
+        "BT-168 (analógico): solo orientativo por colores, sin cifras exactas.",
+        "BT-168D (digital estándar): lectura numérica para 1.5V y 9V.",
+        "BT-168 PRO (digital avanzado): lectura numérica desde 1.2V hasta 9V incluyendo 3.7V Li-ion."
+      ]
+    },
+    {
+      "heading": "Cómo interpretar el voltaje en pantalla según la química de la pila",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente al usar el BT-168D o el BT-168 PRO es juzgar todas las pilas con la misma tabla trasera, que está pensada exclusivamente para pilas alcalinas desechables de 1.5V. Una alcalina AA o AAA nueva marca entre 1.55V y 1.62V; cuando cae por debajo de 1.20V bajo la carga del tester, suele fallar en juguetes motorizados o tensiómetros, aunque todavía sirva un par de semanas en un reloj de pared.",
+        "En cambio, si colocas una pila recargable NiMH de 1.2V nominales, verás que recién cargada marca entre 1.35V y 1.42V y pasa el 80% de su vida útil estable alrededor de 1.22V–1.26V. No la tires creyendo que está en zona amarilla: una NiMH a 1.22V puede conservar todavía más de la mitad de su carga real."
+      ],
+      "callout": {
+        "label": "Regla de Oro para NiMH",
+        "text": "Una pila recargable NiMH de 1.2V solo está realmente vacía cuando el BT-168D/PRO marca 1.05V o menos, o directamente no logra encender la pantalla LCD."
+      }
+    },
+    {
+      "heading": "Por qué el BT-168D mide bajo carga y no es un simple multímetro",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios compran un multímetro barato y se sorprenden al ver que una pila vieja marca 1.45V en vacío pero el mando a distancia sigue sin responder. Esto ocurre porque un multímetro digital tiene una impedancia altísima (10 MΩ) y prácticamente no extrae corriente de la pila, mostrando un voltaje fantasma que se desploma en cuanto el aparato intenta trabajar.",
+        "Tanto el BT-168D como el BT-168 PRO aplican una pequeña resistencia de carga interna durante la medición (alrededor de 4 a 10 mA según el voltaje) para alimentar su pantalla LCD y forzar ligeramente la celda. Gracias a esa microcarga, una pila alcalina sulfatada o con resistencia interna disparada caerá en picado a 1.0V o apagará la pantalla del tester, delatando su mal estado real al instante."
+      ]
+    },
+    {
+      "heading": "Formatos que mide bien y limitaciones con pilas botón y 18650 largas",
+      "level": 2,
+      "paragraphs": [
+        "El brazo deslizante del BT-168D y del BT-168 PRO abre hasta unos 65–67 milímetros, suficiente para pilas D (LR20), C (LR14), AA, AAA y baterías 18650 sin circuito de protección (65 mm exactos). Si utilizas baterías 18650 protegidas con tetón superior (que alcanzan los 69–70 mm), entrarán muy justas o no cabrán en el carril.",
+        "Con las pilas de botón como las CR2032, LR44 o 377 funciona, pero requiere sujetar la moneda con los dedos por el borde lateral mientras el muelle presiona las caras plana y positiva, cuidando de no cortocircuitar ambos polos con la piel húmeda ni con el borde metálico del contacto."
+      ],
+      "table": {
+        "caption": "Umbrales prácticos de lectura en BT-168D y BT-168 PRO",
+        "headers": [
+          "Tipo de pila",
+          "Voltaje llena",
+          "Voltaje media carga",
+          "Sustituir / Recargar"
+        ],
+        "rows": [
+          [
+            "Alcalina 1.5V (AA/AAA/C/D)",
+            "1.50V – 1.62V",
+            "1.28V – 1.45V",
+            "< 1.15V"
+          ],
+          [
+            "Recargable NiMH 1.2V",
+            "1.35V – 1.42V",
+            "1.20V – 1.30V",
+            "< 1.05V"
+          ],
+          [
+            "Botón Litio 3.0V (solo PRO)",
+            "3.05V – 3.28V",
+            "2.85V – 3.00V",
+            "< 2.75V"
+          ],
+          [
+            "Li-ion 3.7V 18650 (solo PRO)",
+            "4.15V – 4.20V",
+            "3.65V – 3.85V",
+            "< 3.30V"
+          ],
+          [
+            "Bloque 9V alcalino",
+            "9.0V – 9.6V",
+            "7.8V – 8.8V",
+            "< 7.2V"
+          ]
+        ]
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuál comprar: BT-168D, BT-168 PRO o un tester activo con batería",
+    "paragraphs": [
+      "Si solo quieres revisar rápidamente las pilas AA y AAA de los mandos, ratones y juguetes de casa gastando lo mínimo, el BT-168D cumple perfectamente por menos de lo que cuesta un blíster de alcalinas de marca. No obstante, por apenas dos o tres euros de diferencia, el BT-168 PRO es una compra más inteligente a medio plazo porque desbloquea la medición de pilas de botón de 3V (CR2032, CR2025) y celdas de litio de 3.7V cada vez más comunes en linternas y timbres.",
+      "Por otro lado, si trabajas habitualmente con pilas de botón diminutas de relojería, necesitas saber si una pila está a 0.2V o completamente muerta, o prefieres una cuna sin muelles fuertes que rayen el recubrimiento de las monedas, te compensa invertir un poco más en un modelo activo como el Dlyfull B2 o un multímetro de bolsillo como el AstroAI DM130B."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué no enciende la pantalla del BT-168D cuando pongo una pila vieja?",
+      "answer": "Porque el BT-168D y el BT-168 PRO son comprobadores pasivos sin batería interna: usan la propia energía de la pila que estás probando para alimentar el display LCD. Cuando una celda cae por debajo de aproximadamente 0.8V, no tiene fuerza suficiente para encender los dígitos. Si la pantalla permanece apagada tras comprobar que hace buen contacto, la pila está completamente agotada."
+    },
+    {
+      "question": "¿El BT-168 PRO sirve para comprobar pilas de botón CR2032 de llaves de coche?",
+      "answer": "Sí, el BT-168 PRO admite rangos de 3.0V y muestra el voltaje exacto de una CR2032, CR2025 o CR2016. Una CR2032 nueva debe marcar entre 3.10V y 3.28V; cuando baja de 2.80V suele empezar a dar fallos de alcance en mandos de coche o en Apple AirTag. En el BT-168D estándar, en cambio, no está calibrado para 3V."
+    },
+    {
+      "question": "¿Puedo dañar una pila recargable si la dejo puesta mucho tiempo en el tester?",
+      "answer": "No se daña de inmediato porque el consumo del LCD es muy bajo (unos pocos miliamperios), pero no conviene dejar la pila pinzada durante horas. Basta con mantenerla conectada 2 o 3 segundos hasta que la cifra se estabilice en pantalla y retirarla para evitar descargas innecesarias o cortocircuitos accidentales."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-comprobadores-pilas-digitales",
+    "dlyfull-b2-comprobador-pilas-digital-analisis",
+    "ontel-battery-daddy-organizador-180-pilas-analisis",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

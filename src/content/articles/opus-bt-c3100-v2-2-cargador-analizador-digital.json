@@ -1,0 +1,231 @@
+{
+  "id": 127,
+  "slug": "opus-bt-c3100-v2-2-cargador-analizador-digital",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "cargadores-de-pilas",
+  "title": "Opus BT-C3100 V2.2 Cargador Analizador: Análisis Real",
+  "metaDescription": "Evaluamos el cargador analizador Opus BT-C3100 V2.2: prueba de descarga de capacidad, test rápido de resistencia interna, ventilador y rivales.",
+  "primaryKeyword": "opus bt-c3100 v2.2 analisis",
+  "secondaryKeywords": [
+    "opus bt-c3100 v2.2 analisis",
+    "cargadores de pilas amazon",
+    "Opus BT-C3100 V2.2",
+    "XTAR VC4SL"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) en español orientada a opus bt-c3100 v2.2 analisis con productos reales de Amazon España y USA/Latam.",
+  "amazonBrandsModels": [
+    "Opus BT-C3100 V2.2",
+    "XTAR VC4SL",
+    "Nitecore UMS4",
+    "Maha Powerex MH-C9000PRO"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "NiMH / NiCd (1.2V) y Li-ion / LiFePO4 (3.2V–3.8V)",
+    "nominalVoltage": "1.2V / 3.2V / 3.6V–3.7V / 3.8V (4.35V max)",
+    "dimensionsMm": "4 bahías independientes: AA, AAA, C, 10440, 14500, 18650, 21700 (sin protección), 26650",
+    "equivalentCodes": "Opus BT-C3100 V2.2 (revisión de firmware actual)",
+    "keyAlert": "No admite pilas 21700 largas con circuito de protección (más de 71 mm) ni se alimenta por USB-C: requiere su fuente de 12V 3A incluida."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-19",
+  "publishedAt": "2027-02-19",
+  "updatedAt": "2027-02-19",
+  "readTime": "9 min de lectura",
+  "wordCount": 1741,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Opus BT-C3100 V2.2 sigue siendo uno de los cargadores analizadores más completos para medir la capacidad real (mAh) de pilas NiMH (AA/AAA) y celdas Li-ion (18650) gracias a su corriente de descarga de hasta 1000 mA en sus cuatro bahías. Sin embargo, su pequeño ventilador trasero es ruidoso al calentarse y sus bahías de 71 mm no aceptan celdas 21700 protegidas largas, por lo que frente a rivales modernos como el XTAR VC4SL destaca en potencia bruta de descarga pero cede en silencio y conectividad USB-C.",
+  "comparisonTable": {
+    "caption": "Opus BT-C3100 V2.2 frente a sus principales rivales analizadores",
+    "headers": [
+      "Modelo",
+      "Químicas Compatibles",
+      "Corriente Carga Máx.",
+      "Test Capacidad / Descarga",
+      "Alimentación y Refrigeración"
+    ],
+    "rows": [
+      [
+        "Opus BT-C3100 V2.2",
+        "NiMH, NiCd, Li-ion, LiFePO4 (con switch)",
+        "2× 2000 mA o 4× 1000 mA",
+        "Sí (hasta 1000 mA por bahía)",
+        "Fuente 12V 3A DC / Ventilador activo"
+      ],
+      [
+        "XTAR VC4SL",
+        "NiMH, NiCd, Li-ion (no LiFePO4)",
+        "1× 3000 mA / 4× 1000 mA",
+        "Sí (Grading hasta 300 mA)",
+        "USB-C QC3.0 / Disipación pasiva silenciosa"
+      ],
+      [
+        "Maha Powerex MH-C9000PRO",
+        "Solo NiMH y NiCd (AA/AAA)",
+        "4× 2000 mA simultáneos",
+        "Sí (hasta 1000 mA por bahía)",
+        "Fuente 12V / Pasiva silenciosa"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Opus BT-C3100 V2.2 Cargador Analizador Inteligente",
+      "badge": "Protagonista del Análisis",
+      "bestFor": "Usuarios que necesitan medir mAh reales con descarga rápida (1A) en AA, AAA y 18650",
+      "chemistry": "NiMH / NiCd / Li-ion / LiFePO4 / Li-ion 4.35V",
+      "voltage": "1.2V – 4.35V (selección manual interna para 3.2V/3.8V)",
+      "capacityOrLife": "Lectura de capacidad hasta 20,000 mAh en pantalla",
+      "priceRange": "42 € – 58 € / $45 – $62",
+      "keySpecs": [
+        "5 modos: Charge, Discharge, Discharge Refresh, Charge Test, Quick Test",
+        "Corriente de carga seleccionable: 200, 300, 500, 700, 1000, 1500 y 2000 mA",
+        "Corriente de descarga real de hasta 1000 mA (700 mA máx. en NiMH)",
+        "Incluye fuente de alimentación 12V 3A"
+      ],
+      "pros": [
+        "Descarga de 1000 mA en Li-ion que permite terminar tests de capacidad mucho antes que sus rivales",
+        "Pantalla retroiluminada con lectura simultánea o individual de V, mA, mAh, tiempo y mΩ",
+        "Permite recuperar pilas NiMH perezosas con el modo Discharge Refresh (3 ciclos)"
+      ],
+      "cons": [
+        "Ventilador trasero pequeño y agudo que se enciende intermitentemente bajo carga",
+        "Longitud máxima de bahía ~71 mm: no caben baterías 21700 con circuito de protección",
+        "Usa pulsos PWM para controlar la corriente en lugar de corriente continua pura"
+      ],
+      "analysis": "El Opus BT-C3100 V2.2 se ha ganado su reputación como banco de pruebas doméstico porque no se limita a cargar: permite someter cuatro celdas a ciclos completos de carga-descarga-carga con un solo botón. Su punto fuerte frente a cargadores USB modernos es la fuente dedicada de 12V 3A, que le permite disipar calor activamente y descargar baterías a 1000 mA sin estrangularse térmicamente, aunque el zumbido del ventilador obliga a usarlo lejos del dormitorio.",
+      "queryES": "Opus BT-C3100 V2.2 cargador analizador pilas",
+      "queryUS": "Opus BT-C3100 V2.2 battery charger analyzer"
+    },
+    {
+      "name": "XTAR VC4SL Cargador Analizador USB-C",
+      "badge": "Alternativa Silenciosa USB-C",
+      "bestFor": "Quienes cargan 21700 protegidas o prefieren silencio total con puerto USB-C",
+      "chemistry": "NiMH / NiCd / Li-ion 3.6V-3.7V",
+      "voltage": "1.2V / 3.6V–3.7V",
+      "capacityOrLife": "Modo Grading de capacidad y modo Storage (3.7V)",
+      "priceRange": "32 € – 44 € / $34 – $46",
+      "keySpecs": [
+        "Admite baterías largas hasta 21700 protegidas (~77 mm)",
+        "Puerto USB-C compatible con Quick Charge 3.0",
+        "Modo Storage para dejar celdas Li-ion a voltaje de almacenamiento",
+        "Funcionamiento 100% silencioso sin ventilador"
+      ],
+      "pros": [
+        "Acepta baterías 21700 con protección que no entran en el Opus",
+        "Silencio absoluto y menor tamaño de escritorio",
+        "Modo Storage específico que el Opus no incluye"
+      ],
+      "cons": [
+        "Descarga en modo Grading limitada a ~300 mA (un test de 18650 tarda muchas horas)",
+        "No incluye adaptador de pared QC3.0 en la caja básica"
+      ],
+      "analysis": "El XTAR VC4SL es el rival natural del Opus BT-C3100 V2.2 para quienes no quieren cables propietarios de 12V ni ruido de ventilador. Acepta celdas 21700 protegidas con holgura y añade el práctico modo de almacenamiento a 3.7V. Su única concesión frente al Opus es que su test de capacidad descarga mucho más lento.",
+      "queryES": "XTAR VC4SL cargador analizador USB-C",
+      "queryUS": "XTAR VC4SL battery charger USB-C"
+    },
+    {
+      "name": "Maha Powerex MH-C9000PRO Cargador Analizador NiMH",
+      "badge": "Especialista AA/AAA",
+      "bestFor": "Fotógrafos y usuarios exclusivos de pilas NiMH Eneloop AA y AAA",
+      "chemistry": "NiMH / NiCd exclusivamente",
+      "voltage": "1.2V",
+      "capacityOrLife": "Modos Charge, Refresh & Analyze, Break-In, Discharge",
+      "priceRange": "65 € – 80 € / $69 – $85",
+      "keySpecs": [
+        "4 bahías verticales dedicadas para AA y AAA",
+        "Carga hasta 2000 mA en las 4 bahías a la vez",
+        "Incluye modo Break-In estándar IEC para pilas nuevas",
+        "Memoria rápida del último programa usado"
+      ],
+      "pros": [
+        "Algoritmo de terminación -dV/dt muy preciso y delicado con Eneloop",
+        "Totalmente silencioso y con contactos verticales de baja resistencia",
+        "Corriente continua limpia sin pulsos PWM agresivos"
+      ],
+      "cons": [
+        "No carga baterías de litio (18650, 14500, 21700)",
+        "Precio notablemente superior al Opus"
+      ],
+      "analysis": "Si nunca vas a tocar una celda cilíndrica de litio 18650 y tu único objetivo es exprimir y emparejar pilas AA y AAA NiMH para flashes o mandos, el Maha Powerex MH-C9000PRO supera al Opus en suavidad térmica y precisión de corte. Sin embargo, para uso mixto NiMH + Li-ion, el Opus sigue siendo mucho más versátil.",
+      "queryES": "Maha Powerex MH-C9000PRO cargador pilas",
+      "queryUS": "Maha Powerex MH-C9000PRO charger analyzer"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Construcción, bahías y qué pilas caben realmente en el Opus BT-C3100 V2.2",
+      "level": 2,
+      "paragraphs": [
+        "El Opus BT-C3100 V2.2 mantiene un chasis compacto de plástico ABS robusto con cuatro correderas metálicas independientes. Las dos bahías exteriores (slots 1 y 4) tienen algo más de anchura libre, lo que permite acomodar pilas gruesas tipo C (LR14/HR14) o celdas 26650 en paralelo mientras las centrales quedan para formatos AA, AAA o 18650. La pantalla LCD retroiluminada en azul se apaga automáticamente tras unos segundos de inactividad para no molestar, y se reactiva al pulsar cualquier botón.",
+        "El límite crítico que conviene conocer antes de comprarlo es la longitud máxima de sus bahías: aproximadamente 71 milímetros con el muelle comprimido al máximo. Esto significa que admite sin problemas baterías 18650 (con o sin protección) y celdas 21700 sin protección (70 mm exactos), pero las baterías 21700 con circuito PCB de protección integrado (que miden entre 74 y 77 mm) sencillamente no caben."
+      ],
+      "callout": {
+        "label": "Nota de Hardware",
+        "text": "Si abres la tapa inferior del Opus verás un pequeño interruptor deslizante interno para cambiar el voltaje máximo de Li-ion de 4.2V (estándar) a 3.7V (LiFePO4 3.2V) o 4.35V. Déjalo en 4.2V salvo que manejes celdas especiales."
+      }
+    },
+    {
+      "heading": "Prueba de los 5 modos: Charge Test, Discharge Refresh y Quick Test",
+      "level": 2,
+      "paragraphs": [
+        "La razón por la que los aficionados siguen buscando el Opus BT-C3100 V2.2 es su menú directo de cinco modos por bahía. En el modo Charge selecciona por defecto 500 mA (suficiente y seguro para pilas AA y 18650), aunque puedes subir a 1000 mA en las cuatro ranuras o a 2000 mA usando solo los canales 1 y 4. El modo Discharge vacía la celda hasta el umbral seguro (0.9V en NiMH, 2.8V en Li-ion) mostrando los miliamperios hora extraídos.",
+        "Para verificar si una pila vieja o una compra de Amazon entrega su capacidad real, el modo estrella es Charge Test: carga la celda al 100%, la descarga midiendo los mAh reales entregados y la vuelve a cargar al finalizar. Por su parte, Discharge Refresh ejecuta tres ciclos consecutivos de descarga y carga para despertar pilas NiMH que llevaban meses guardadas. Finalmente, Quick Test mide la resistencia interna en miliohmios (mΩ) en unos diez segundos, útil para detectar pilas agotadas aunque el valor absoluto varíe según la presión del muelle."
+      ],
+      "bullets": [
+        "Charge: carga estándar regulable de 200 mA a 2000 mA.",
+        "Discharge: descarga controlada (200–1000 mA en Li-ion, hasta 700 mA en NiMH).",
+        "Charge Test: medición real de capacidad (carga -> descarga medida -> recarga).",
+        "Discharge Refresh: 3 ciclos automáticos de reacondicionamiento para NiMH/NiCd.",
+        "Quick Test: estimación rápida de resistencia interna (mΩ)."
+      ]
+    },
+    {
+      "heading": "El comportamiento térmico y el ruido del ventilador trasero",
+      "level": 2,
+      "paragraphs": [
+        "Disipar energía al descargar cuatro baterías simultáneamente genera calor inevitablemente, y aquí es donde el diseño del Opus BT-C3100 V2.2 muestra sus años. En la parte posterior incorpora un pequeño ventilador de 30 mm que se activa automáticamente cuando los sensores internos detectan aumento de temperatura durante cargas rápidas o descargas a 700–1000 mA.",
+        "El sonido no es ensordecedor, pero sí tiene un tono agudo característico que resulta molesto si tienes el cargador sobre el escritorio junto al ordenador o en una habitación donde duermes. Muchos usuarios lo colocan en el garaje, lavadero o taller, y algunos entusiastas lubrican o sustituyen el ventilador si lo usan a diario. A cambio de ese ruido, el Opus mantiene las pilas mucho más frescas durante la fase de descarga que los cargadores pasivos sin ventilación."
+      ]
+    },
+    {
+      "heading": "Precisión en NiMH vs Li-ion: qué debes tener en cuenta",
+      "level": 2,
+      "paragraphs": [
+        "En celdas de litio 18650, el algoritmo CC/CV del Opus BT-C3100 V2.2 es muy fiable: corta con precisión alrededor de 4.20V ±0.03V y sus lecturas de capacidad en Charge Test coinciden con un margen de error inferior al 3% respecto a analizadores profesionales. Donde conviene vigilar más de cerca es en las pilas pequeñas AAA NiMH.",
+        "Como el Opus utiliza modulación por ancho de pulsos (PWM) y fija una corriente mínima de 200 mA, una pila AAA de baja capacidad puede calentarse algo al final de la carga antes de que el detector -dV/dt corte el proceso. Para pilas AA NiMH de 2000–2500 mAh como las Eneloop, cargar a 500 mA o 700 mA ofrece un corte limpio sin sobrecalentamiento excesivo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto: ¿para quién merece la pena el Opus BT-C3100 V2.2?",
+    "paragraphs": [
+      "El Opus BT-C3100 V2.2 es una compra sobresaliente si necesitas una herramienta de diagnóstico real para medir la salud de pilas NiMH AA/AAA y baterías Li-ion 18650 o 14500 sin gastar más de sesenta euros. Su capacidad para descargar a 1000 mA y ejecutar ciclos automáticos de refresco lo mantiene vigente frente a modelos más recientes que solo ofrecen descargas lentas de 250–300 mA.",
+      "Por el contrario, no lo compres si tu prioridad es el silencio absoluto en la oficina, si necesitas cargar baterías 21700 largas con protección para linternas tácticas modernas (en ese caso elige el XTAR VC4SL), o si solo quieres un cargador de viaje por USB-C. Si valoras los datos técnicos y la rapidez de análisis por encima de la estética moderna, el Opus sigue cumpliendo con nota."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué diferencia hay entre la versión V2.2 y las anteriores del Opus BT-C3100?",
+      "answer": "La versión V2.2 corrigió problemas de las primeras revisiones (V1.0 y V2.0): mejoró el calibrado del sensor térmico, redujo el ruido eléctrico en la detección de fin de carga NiMH, añadió compatibilidad con el modo de descarga en más rangos de corriente y mejoró la estabilidad del ventilador."
+    },
+    {
+      "question": "¿Puedo usar el Opus BT-C3100 V2.2 para medir si una pila AA alcalina está gastada?",
+      "answer": "No debes cargar pilas alcalinas no recargables en el Opus, ya que pueden sulfatarse o reventar. Aunque técnicamente podrías usar el modo Quick Test durante unos segundos para leer el voltaje en reposo, es mucho más seguro y práctico usar un comprobador de pilas específico para alcalinas."
+    },
+    {
+      "question": "¿Por qué el Quick Test de resistencia interna da valores distintos en cada intento?",
+      "answer": "La medición de resistencia interna en miliohmios depende mucho de la superficie de contacto entre la pila y las correderas metálicas del cargador. Si giras un poco la pila o limpias los polos con alcohol, la lectura bajará; úsalo como referencia comparativa entre pilas del mismo lote, no como valor de laboratorio absoluto."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cargadores-pilas-recargables-inteligentes",
+    "panasonic-eneloop-bq-cc55-cargador-analisis",
+    "xtar-vc4sl-cargador-analizador-usb-c-analisis",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

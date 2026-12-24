@@ -1,0 +1,210 @@
+{
+  "id": 98,
+  "slug": "diferencia-pilas-br2032-vs-cr2032-temperatura",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "equivalencias-tecnologia-pilas",
+  "title": "Diferencia entre BR2032 y CR2032: Temperatura y Uso",
+  "metaDescription": "Monofluoruro de policarbono (BR) frente a dióxido de manganeso (CR): cuándo necesitas una BR2032 industrial para altas temperaturas.",
+  "primaryKeyword": "diferencia br2032 vs cr2032",
+  "secondaryKeywords": [
+    "equivalencia diferencia br2032 vs cr2032",
+    "equivalencias tecnologia pilas guia",
+    "Panasonic BR2032",
+    "Panasonic CR2032"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a diferencia br2032 vs cr2032 con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Panasonic BR2032",
+    "Panasonic CR2032"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "BR: Litio-Monofluoruro de Policarbono (Li-(CF)n) | CR: Li-MnO2",
+    "nominalVoltage": "3.0V (BR en vacío ~2.8V-3.0V | CR en vacío ~3.0V-3.2V)",
+    "dimensionsMm": "20.0 × 3.2 mm (Idénticas dimensiones físicas)",
+    "equivalentCodes": "BR2032 (industrial alta temp) vs CR2032 / DL2032 (consumo estándar)",
+    "keyAlert": "No sustituyas una BR2032 por una CR2032 dentro de equipos industriales, sensores de motor o placas sometidas a +85 °C / +125 °C: la CR podría degradarse o fugar."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-30",
+  "publishedAt": "2027-01-30",
+  "updatedAt": "2027-01-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 1237,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Aunque las pilas BR2032 y CR2032 comparten exactamente las mismas medidas (20.0 × 3.2 mm) y voltaje nominal de 3V, tienen químicas diferentes. La CR2032 (dióxido de manganeso) entrega picos de corriente más altos para mandos, llaves y localizadores a temperatura ambiente. La BR2032 (monofluoruro de policarbono) soporta temperaturas extremas de hasta +85 °C o +125 °C y ofrece menor autodescarga en memorias CMOS y sensores industriales de bajo consumo.",
+  "comparisonTable": {
+    "caption": "Comparativa química y térmica: pila botón BR2032 frente a CR2032",
+    "headers": [
+      "Parámetro Técnico",
+      "BR2032 (Policarbono)",
+      "CR2032 (Dióxido de Manganeso)",
+      "Impacto Práctico"
+    ],
+    "rows": [
+      [
+        "Química del cátodo",
+        "Monofluoruro de policarbono Li-(CF)n",
+        "Dióxido de manganeso Li-MnO2",
+        "Define estabilidad térmica y potencia"
+      ],
+      [
+        "Medidas exactas",
+        "20.0 × 3.2 mm",
+        "20.0 × 3.2 mm",
+        "Intercambiables físicamente"
+      ],
+      [
+        "Voltaje nominal / operativo",
+        "3.0V (en carga ~2.8V)",
+        "3.0V (en vacío ~3.15V)",
+        "CR mantiene voltaje algo superior"
+      ],
+      [
+        "Capacidad nominal típica",
+        "190 – 200 mAh",
+        "220 – 235 mAh",
+        "CR almacena algo más de mAh"
+      ],
+      [
+        "Rango de temperatura",
+        "-30 °C a +85 °C (variantes +125 °C)",
+        "-20 °C / -30 °C a +60 °C / +70 °C",
+        "BR resiste calor severo sin fugas"
+      ],
+      [
+        "Corriente de descarga",
+        "Muy baja (microamperios)",
+        "Media / pulsos de 10-15 mA",
+        "CR es obligatoria en llaves RF y AirTag"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Panasonic BR2032 Litio Industrial 3V",
+      "badge": "Estándar Industrial / Alta Temperatura",
+      "bestFor": "Placas base industriales, contadores de agua/gas, sensores TPMS y equipos expuestos a calor",
+      "chemistry": "Litio-Monofluoruro de Policarbono (Li-(CF)n)",
+      "voltage": "3.0V",
+      "capacityOrLife": "190 – 200 mAh — autodescarga inferior al 0.5% anual",
+      "priceRange": "6 € – 12 € / $7 – $14 (pack de 2 a 4 unidades)",
+      "keySpecs": [
+        "Soporta temperaturas de trabajo continuo hasta +85 °C (y series especiales hasta +125 °C)",
+        "Estabilidad química extrema con vida útil superior a 10-15 años",
+        "Curva de descarga ultraplanar en consumos de microamperios",
+        "Diseñada para respaldo de memoria RTC, PLC y sensores térmicos"
+      ],
+      "pros": [
+        "No se degrada ni pierde electrolito dentro de cuadros eléctricos o motores calientes",
+        "Autodescarga prácticamente nula a lo largo de una década",
+        "Fiabilidad OEM en electrónica médica e industrial"
+      ],
+      "cons": [
+        "No apta para picos de corriente altos (flashes, altavoces o mandos RF exigentes)"
+      ],
+      "analysis": "La Panasonic BR2032 es la solución de referencia cuando un equipo electrónico especifica expresamente el prefijo 'BR'. Su cátodo de monofluoruro de policarbono es térmicamente muy estable, permitiendo instalarla en contadores inteligentes, ordenadores embarcados, sensores bajo el capó o placas industriales donde el calor arruinaría en pocos meses una CR2032 convencional.",
+      "queryES": "Panasonic BR2032 3V litio",
+      "queryUS": "Panasonic BR2032 3V lithium"
+    },
+    {
+      "name": "Panasonic CR2032 Litio 3V",
+      "badge": "Uso General y Pulsos RF",
+      "bestFor": "Llaves de coche, Apple AirTag, básculas, mandos a distancia y placas base de PC",
+      "chemistry": "Litio-Dióxido de Manganeso (Li-MnO2)",
+      "voltage": "3.0V",
+      "capacityOrLife": "225 mAh — hasta 10 años de vida útil",
+      "priceRange": "5 € – 9 € / $6 – $10 (blíster de 4 o 6 unidades)",
+      "keySpecs": [
+        "Mayor capacidad nominal (225 mAh) frente a BR2032",
+        "Capaz de entregar ráfagas de hasta 15 mA sin caída brusca de tensión",
+        "Voltaje de trabajo ligeramente más alto (en torno a 3.0V)",
+        "Coste por unidad muy económico en Amazon"
+      ],
+      "pros": [
+        "Ideal para dispositivos con transmisión inalámbrica (Bluetooth, RF, Zigbee)",
+        "Más barata y fácil de encontrar que la BR2032",
+        "Rendimiento excelente en clima doméstico y oficina"
+      ],
+      "cons": [
+        "No recomendada para temperaturas sostenidas por encima de +70 °C"
+      ],
+      "analysis": "Para el 95% de los aparatos del hogar, la Panasonic CR2032 es la elección correcta. Su menor resistencia interna frente a una BR2032 le permite alimentar pantallas LCD, zumbadores piezoeléctricos y chips Bluetooth o de radiofrecuencia de llaves de coche sin que el voltaje se desplome en cada pulsación.",
+      "queryES": "Panasonic CR2032 3V litio",
+      "queryUS": "Panasonic CR2032 3V lithium"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué significan las letras BR y CR en el código IEC de pilas de botón",
+      "level": 2,
+      "paragraphs": [
+        "En la nomenclatura internacional IEC 60086, la primera letra identifica la química del electrodo positivo y la segunda indica la forma cilíndrica o de botón ('R' de Round), seguida de las dimensiones en milímetros (20 de diámetro por 3.2 de espesor). Así, tanto BR2032 como CR2032 son idénticas por fuera, pero completamente distintas por dentro.",
+        "La letra 'C' designa celdas de litio con dióxido de manganeso (Li-MnO2), diseñadas para ofrecer buena potencia instantánea a bajo coste. La letra 'B' corresponde a celdas de litio con monofluoruro de policarbono (Li-(CF)n), una química más cara pero mucho más estable frente al calor y al paso del tiempo."
+      ],
+      "bullets": [
+        "CR2032: pensada para pulsos de corriente (mandos, localizadores, básculas con pantalla).",
+        "BR2032: pensada para drenaje continuo mínimo en microamperios y calor elevado."
+      ],
+      "callout": {
+        "label": "Regla de Oro de Sustitución",
+        "text": "Si tu dispositivo venía de fábrica con una BR2032 (muy común en servidores, maquinaria CNC, sensores de coche o contadores), respeta el código BR2032; poner una CR2032 en un entorno a 80 °C acortará su vida drásticamente."
+      }
+    },
+    {
+      "heading": "Por qué una BR2032 falla en llaves de coche o localizadores como AirTag",
+      "level": 2,
+      "paragraphs": [
+        "Podría parecer tentador comprar una BR2032 para todo pensando que es 'una CR2032 mejorada', pero en la práctica no funciona así. La química BR tiene una impedancia interna más alta y su voltaje bajo carga se sitúa ligeramente por debajo de la CR (alrededor de 2.8V frente a 3.0V).",
+        "Cuando un Apple AirTag, un Samsung SmartTag o una llave inteligente emite una ráfaga Bluetooth o RF de 10 a 15 mA, la pila BR2032 sufre una caída momentánea de tensión que el microcontrolador interpreta como batería agotada. Por eso, en dispositivos inalámbricos debes utilizar siempre CR2032."
+      ]
+    },
+    {
+      "heading": "Cuándo es insustituible la BR2032 frente al calor y el paso de los años",
+      "level": 2,
+      "paragraphs": [
+        "Donde la BR2032 no tiene rival es en entornos térmicos hostiles y aplicaciones de respaldo de memoria (RTC/CMOS) que deben durar diez años o más sin mantenimiento. Mientras una CR2032 estándar comienza a perder capacidad y puede sufrir hinchazón por encima de +65 °C o +70 °C, la BR2032 trabaja sin inmutarse a +85 °C (y variantes especiales como BR2032A llegan a +125 °C).",
+        "Por ese motivo, los fabricantes de placas base de servidores, autómatas industriales, sistemas de peaje (telepeaje/TAG en parabrisas al sol) y sensores automotrices instalan pilas BR2032 o BR2450 con pestañas soldadas."
+      ]
+    },
+    {
+      "heading": "Qué pasa si pones una CR2032 en una placa base de PC doméstica",
+      "level": 2,
+      "paragraphs": [
+        "En un ordenador de sobremesa doméstico que funciona en una habitación climatizada, la placa base suele especificar CR2032 y rara vez supera los 45 °C en la zona del zócalo CMOS. Ahí una CR2032 funciona de maravilla durante 4 a 7 años.",
+        "Sin embargo, en ordenadores industriales sin ventilador (fanless), cajas mini-ITX muy calientes o servidores en rack, si el manual pide BR2032 es importante mantenerla para evitar reinicios de la BIOS por degradación térmica prematura."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo decidir entre BR2032 y CR2032 en menos de diez segundos",
+    "paragraphs": [
+      "Mira la pila original o el manual técnico del aparato. Si dice CR2032 (llaves de coche, mandos de hogar, básculas, localizadores Bluetooth, placas de PC estándar), compra una Panasonic CR2032 o Renata CR2032: te dará más capacidad, mejor respuesta en picos de corriente y un precio mucho más bajo.",
+      "Si el equipo especifica BR2032 —habitual en maquinaria industrial, sensores expuestos a altas temperaturas, dispositivos en el parabrisas al sol o electrónica médica— no ahorres poniendo una CR2032 normal. Compra la Panasonic BR2032 original para garantizar seguridad térmica y diez años de respaldo sin fugas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar una CR2032 en lugar de una BR2032 en una emergencia?",
+      "answer": "En interiores a temperatura ambiente (20-25 °C) una CR2032 funcionará temporalmente en casi cualquier equipo que use BR2032. Sin embargo, si el aparato trabaja por encima de 60 °C, debes sustituirla cuanto antes por una BR2032."
+    },
+    {
+      "question": "¿Por qué mi multímetro marca 2.9V en una BR2032 nueva y 3.2V en una CR2032 nueva?",
+      "answer": "Es completamente normal por la diferencia química entre ambos cátodos. La BR2032 tiene un voltaje en circuito abierto ligeramente inferior (~2.85V-3.0V) que la CR2032 (~3.15V-3.25V), aunque ambas se consideran pilas nominales de 3V."
+    },
+    {
+      "question": "¿Existen también variantes BR2025, BR2450 o BR1225?",
+      "answer": "Sí. Panasonic y otros fabricantes industriales producen casi toda la gama de botones en química BR (como BR2025, BR2325, BR2450 o BR1225) manteniendo las mismas medidas que sus hermanas CR pero con tolerancia a alta temperatura."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-organizadores-adaptadores-kits-pilas",
+    "tabla-equivalencias-pilas-boton-fabricantes",
+    "equivalencia-pila-lr44-ag13-a76-sr44-357",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

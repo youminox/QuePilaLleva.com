@@ -1,0 +1,206 @@
+{
+  "id": 39,
+  "slug": "como-saber-si-pila-esta-gastada-sin-multimetro",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "comprobadores-organizadores",
+  "title": "Cómo Saber si una Pila Está Gastada (Con y Sin Multímetro)",
+  "metaDescription": "Por qué el truco viral de dejar caer la pila para ver si rebota falla en recargables y litio, y cómo medir su estado real en segundos.",
+  "primaryKeyword": "como saber si una pila esta gastada",
+  "secondaryKeywords": [
+    "equivalencia como saber si una pila esta gastada",
+    "comprobadores organizadores guia",
+    "Dlyfull B2 Comprobador Digital",
+    "BT-168D Comprobador"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a como saber si una pila esta gastada con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Dlyfull B2 Comprobador Digital",
+    "BT-168D Comprobador"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Alcalina / NiMH / Litio / 9V",
+    "nominalVoltage": "1.2V – 9.0V",
+    "dimensionsMm": "AA, AAA, C, D, 9V y Botón",
+    "equivalentCodes": "Prueba con carga vs circuito abierto",
+    "keyAlert": "Dejar caer una pila sobre la mesa para ver si rebota da falsos positivos en pilas recargables NiMH y puede abollar celdas de litio."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1346,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El método fiable para saber si una pila está gastada es medir su voltaje bajo una pequeña carga eléctrica usando un comprobador de pilas específico o un multímetro. El famoso truco de dejar caer la pila para ver si rebota solo distingue de forma imprecisa pilas alcalinas nuevas frente a muy agotadas, pero falla por completo en pilas recargables NiMH y de litio, además de poder dañar su estructura interna.",
+  "comparisonTable": {
+    "caption": "Comparativa de métodos para comprobar el estado real de una pila",
+    "headers": [
+      "Método de Comprobación",
+      "Precisión",
+      "Funciona en NiMH / Litio",
+      "Mide Bajo Carga",
+      "Riesgo para la Pila"
+    ],
+    "rows": [
+      [
+        "Comprobador digital específico (ej. Dlyfull B2)",
+        "Muy alta",
+        "Sí (AA, AAA, 9V, Botón)",
+        "Sí (resistencia interna)",
+        "Ninguno"
+      ],
+      [
+        "Multímetro en Voltios DC (en vacío)",
+        "Media-Alta",
+        "Sí, pero requiere interpretar tabla",
+        "No (salvo con resistencia)",
+        "Ninguno"
+      ],
+      [
+        "Prueba de rebote (dejar caer la pila)",
+        "Muy baja",
+        "No (falso positivo continuo)",
+        "No",
+        "Abolladuras y fugas prematuras"
+      ],
+      [
+        "Cámara del móvil en mando a distancia IR",
+        "Solo para mandos IR",
+        "Indica si emite, no % restante",
+        "Sí (consumo del mando)",
+        "Ninguno"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Dlyfull B2 Comprobador Digital de Pilas Universal",
+      "badge": "Más Completo para Hogar",
+      "bestFor": "Cajones de casa con mezcla de pilas AA, AAA, C, D, 9V y de botón 3V/1.5V",
+      "chemistry": "Compatible Alcalina, NiMH, Litio y Botón",
+      "voltage": "1.2V / 1.5V / 3.0V / 9.0V",
+      "capacityOrLife": "Funciona con pila AAA interna incluida",
+      "priceRange": "12 € – 18 € / $13 – $20",
+      "keySpecs": [
+        "Pantalla LCD con lectura exacta en voltios y barras",
+        "Aplica carga real para evitar falsos positivos",
+        "Mide pilas de botón CR2032, LR44 y 377",
+        "Cuerpo compacto antideslizante"
+      ],
+      "pros": [
+        "Evita tirar pilas que aún tienen un 50 % de carga",
+        "Interpreta automáticamente si el estado es bueno, bajo o agotado",
+        "Compatible con pilas de litio 3V de llaves de coche"
+      ],
+      "cons": [
+        "Requiere una pila AAA para encender su pantalla LCD",
+        "Algo más caro que los comprobadores básicos sin pila"
+      ],
+      "analysis": "A diferencia de un multímetro que mide en circuito abierto y puede engañarte mostrando 1.45 V en una pila alcalina sin fuerza, el Dlyfull B2 aplica una pequeña carga resistiva mientras mide. En dos segundos te muestra el voltaje exacto y una barra de estado, permitiéndote clasificar pilas sueltas de mandos, juguetes o llaves de coche sin errores.",
+      "queryES": "Dlyfull B2 comprobador pilas digital",
+      "queryUS": "Dlyfull battery tester digital"
+    },
+    {
+      "name": "BT-168D Comprobador Digital Básico (Sin Pilas)",
+      "badge": "Más Económico",
+      "bestFor": "Usuarios que buscan un medidor simple y barato que no necesite pilas propias",
+      "chemistry": "Alcalina y Recargable 1.5V / 1.2V / 9V",
+      "voltage": "1.2V – 9.0V",
+      "capacityOrLife": "Se alimenta de la propia pila medida",
+      "priceRange": "5 € – 9 € / $6 – $10",
+      "keySpecs": [
+        "Sin batería interna: cero mantenimiento",
+        "Brazo deslizante para AA, AAA, C, D y botón 1.5V",
+        "Contactos laterales dedicados para pilas 9V",
+        "Display LCD de tres dígitos"
+      ],
+      "pros": [
+        "Muy barato y siempre listo en el cajón",
+        "Mide bajo una carga mínima constante",
+        "Ocupa muy poco espacio"
+      ],
+      "cons": [
+        "No lee correctamente pilas muy descargadas por debajo de 0.9V",
+        "No está calibrado para pilas de botón de litio de 3.0V"
+      ],
+      "analysis": "El clásico BT-168D toma la energía para encender su pantalla de la propia pila que estás comprobando, lo cual actúa como una prueba de carga básica inmediata. Es ideal para filtrar rápidamente pilas AA, AAA y de 9V en casa por menos de lo que cuesta un paquete de pilas de marca.",
+      "queryES": "BT-168D comprobador pilas digital",
+      "queryUS": "BT-168D digital battery tester"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "La verdad sobre el truco de dejar caer la pila para ver si rebota",
+      "level": 2,
+      "paragraphs": [
+        "Seguramente hayas visto en redes sociales el experimento de soltar dos pilas AA verticalmente desde unos centímetros sobre una mesa: la pila nueva cae en seco y se queda de pie, mientras que la gastada rebota y se tumba. El fenómeno físico es real, pero tiene una limitación enorme que casi nadie explica.",
+        "En una pila alcalina estándar, el ánodo de zinc en gel se oxida progresivamente en óxido de zinc sólido conforme se descarga, aumentando la rigidez elástica y el rebote. Sin embargo, cuando una pila está al 40 % o 50 % de carga ya rebota igual que una agotada al 100 %. Peor aún: en pilas recargables NiMH y pilas de litio el interior no cambia de gel a sólido de la misma manera, por lo que rebotan o caen igual estén llenas o vacías, y golpearlas contra la mesa puede abollar el polo negativo."
+      ],
+      "bullets": [
+        "Falsos negativos en alcalinas a medio uso: tirarás pilas útiles para mandos o relojes.",
+        "Inútil en pilas recargables NiMH y en pilas de litio FR6.",
+        "Riesgo de dañar el sellado antifugas por impactos repetidos."
+      ]
+    },
+    {
+      "heading": "Cómo comprobar si falla la pila de un mando a distancia con tu móvil",
+      "level": 2,
+      "paragraphs": [
+        "Si sospechas que el mando del televisor o del aire acondicionado no responde, no necesitas ninguna herramienta para comprobarlo en cinco segundos. Abre la aplicación de cámara del teléfono móvil (en muchos iPhone funciona mejor la cámara frontal selfie porque la trasera tiene filtro infrarrojo más estricto) y apunta el LED delantero del mando hacia el objetivo.",
+        "Pulsa cualquier botón del mando mientras miras la pantalla del móvil. Si las pilas aún tienen carga suficiente y el mando funciona, verás destellar una luz violeta o rosada brillante en el LED infrarrojo. Si el destello es muy tenue, parpadea de forma errática o no se enciende nada, toca cambiar las pilas."
+      ]
+    },
+    {
+      "heading": "Por qué un multímetro sin carga puede engañarte",
+      "level": 2,
+      "paragraphs": [
+        "Medir una pila con un multímetro convencional en escala de voltios de corriente continua (V DC) es mucho mejor que adivinar, pero tiene un truco técnico importante llamado «tensión en circuito abierto». Una pila alcalina prácticamente agotada puede recuperar momentáneamente 1.35 V o 1.40 V cuando está reposando en el cajón sin hacer trabajo.",
+        "Al conectarla a un multímetro digital, cuya impedancia es de 10 megaohmios, apenas consume corriente y parece estar sana. En cuanto la metes en un juguete con motor o una cerradura electrónica, el voltaje se desploma al instante por debajo de 1.0 V. Por eso los comprobadores dedicados como el Dlyfull B2 aplican una resistencia de carga interna durante la lectura."
+      ],
+      "callout": {
+        "label": "Truco con Multímetro",
+        "text": "Si quieres una medición fiable con multímetro, mide la pila mientras sigue puesta dentro del aparato encendido o coloca una resistencia de 10 ohmios en paralelo entre las puntas durante dos segundos."
+      }
+    },
+    {
+      "heading": "Señales físicas de que una pila debe ir directa al punto de reciclaje",
+      "level": 2,
+      "paragraphs": [
+        "Antes de medir cualquier pila encontrada en un cajón, haz una inspección visual rápida de diez segundos. Si observas polvo blanco cristalino alrededor del borde negativo, manchas verdosas en el anillo aislante o una película pegajosa transparente, la pila ha perdido su sellado hermético y está sulfatada.",
+        "Descarta también cualquier pila de botón o recargable que muestre abombamiento en sus caras planas o deformación en la funda plástica exterior. Nunca intentes probar o recargar una pila con signos de hinchazón o fuga: guárdala en una bolsa pequeña aparte y llévala al contenedor de recogida de pilas usadas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué herramienta elegir para no desperdiciar pilas en casa",
+    "paragraphs": [
+      "Si en casa usas varios mandos, juguetes, sensores y pilas de botón CR2032, un comprobador digital económico con prueba bajo carga se amortiza en pocos meses evitando que tires pilas alcalinas que aún sirven para un reloj de pared o un mando de TV durante otro año entero.",
+      "Para un uso doméstico sencillo solo con pilas cilíndricas AA/AAA/9V, un modelo sin batería interna como el BT-168D cumple de sobra. Si además manejas pilas de botón de litio de 3 V (CR2032, CR2025) y recargables NiMH de 1.2 V, merece la pena invertir un poco más en un modelo con selector o detección automática de química como el Dlyfull B2."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto voltaje indica que una pila AA alcalina está gastada?",
+      "answer": "En vacío, una pila AA alcalina nueva marca entre 1.58 V y 1.62 V. Si cae por debajo de 1.25 V en reposo (o por debajo de 1.10 V bajo carga), está prácticamente agotada para cámaras, juguetes o mandos exigentes, aunque quizá mueva un reloj de pared unas semanas más."
+    },
+    {
+      "question": "¿Sirve el comprobador de pilas para pilas recargables NiMH?",
+      "answer": "Sí, pero debes interpretar el resultado distinto: las recargables NiMH tienen un voltaje nominal de 1.2 V (1.4 V recién cargadas). En comprobadores básicos con escala para 1.5V, una NiMH llena suele marcar en la zona amarilla o en el límite inferior verde."
+    },
+    {
+      "question": "¿Se puede saber si una pila de botón CR2032 está gastada sin aparato?",
+      "answer": "Sin multímetro ni comprobador es casi imposible saberlo con certeza, porque pesan muy poco y no cambian de rebote. Si la llave del coche pierde alcance o la báscula parpadea, lo más práctico es sustituirla y comprobar la nueva."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-comprobadores-pilas-digitales",
+    "dlyfull-b2-comprobador-pilas-digital-analisis",
+    "ontel-battery-daddy-organizador-180-pilas-analisis",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

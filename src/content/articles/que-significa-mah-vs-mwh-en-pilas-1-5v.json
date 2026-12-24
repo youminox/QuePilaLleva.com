@@ -1,0 +1,220 @@
+{
+  "id": 133,
+  "slug": "que-significa-mah-vs-mwh-en-pilas-1-5v",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "equivalencias-tecnologia-pilas",
+  "title": "Qué Significa mAh vs mWh en Pilas 1.5V (Conversión Real)",
+  "metaDescription": "Aprende a convertir 3500 mWh o 4150 mWh a miliamperios-hora reales a 1.5V para comparar sin trucos de marketing pilas Li-ion frente a NiMH.",
+  "primaryKeyword": "que significa mah vs mwh pilas 1.5v",
+  "secondaryKeywords": [
+    "equivalencia que significa mah vs mwh pilas 1.5v",
+    "equivalencias tecnologia pilas guia",
+    "XTAR 1.5V AA 4150 mWh",
+    "Panasonic Eneloop Pro AA"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a que significa mah vs mwh pilas 1.5v con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "XTAR 1.5V AA 4150 mWh",
+    "Panasonic Eneloop Pro AA"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Li-ion 1.5V Regulada vs NiMH 1.2V",
+    "nominalVoltage": "1.5V (Li-ion regulada) / 1.2V (NiMH)",
+    "dimensionsMm": "14.5 × 50.5 mm (AA) / 10.5 × 44.5 mm (AAA)",
+    "equivalentCodes": "LR6 / HR6 / 14500 regulada a 1.5V",
+    "keyAlert": "Divide los mWh entre 1.5V para obtener los mAh reales; nunca compares 3500 mWh contra 2500 mAh directamente."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-23",
+  "publishedAt": "2027-02-23",
+  "updatedAt": "2027-02-23",
+  "readTime": "8 min de lectura",
+  "wordCount": 1595,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mAh (miliamperios-hora) miden la carga eléctrica sin tener en cuenta el voltaje, mientras que los mWh (milivatios-hora) miden la energía total real (mWh = mAh × Voltios). En una pila recargable de litio 1.5V, dividir 4150 mWh entre 1.5V da 2766 mAh útiles a la salida, aunque tras las pérdidas del conversor DC-DC la capacidad efectiva ronda los 2500 mAh reales, comparable a una NiMH Eneloop Pro de 2500 mAh a 1.2V (3000 mWh).",
+  "comparisonTable": {
+    "caption": "Conversión real entre mWh y mAh en pilas recargables AA y AAA",
+    "headers": [
+      "Química y Modelo",
+      "Voltaje Nominal",
+      "Etiqueta Fabricante",
+      "Energía Real (mWh)",
+      "Capacidad Real (mAh)"
+    ],
+    "rows": [
+      [
+        "Li-ion 1.5V (XTAR AA 4150)",
+        "1.5V constantes",
+        "4150 mWh",
+        "3750 – 4150 mWh (celda)",
+        "~2500 mAh a 1.5V"
+      ],
+      [
+        "Li-ion 1.5V (Hixon / estándar)",
+        "1.5V constantes",
+        "3500 mWh",
+        "3000 – 3300 mWh útiles",
+        "~2000 – 2200 mAh a 1.5V"
+      ],
+      [
+        "NiMH Baja Autodescarga (Eneloop Pro)",
+        "1.2V promedio",
+        "2500 mAh (min.)",
+        "3000 mWh",
+        "2500 mAh a 1.2V"
+      ],
+      [
+        "NiMH Estándar (Eneloop Blanca)",
+        "1.2V promedio",
+        "2000 mAh (min.)",
+        "2400 mWh",
+        "2000 mAh a 1.2V"
+      ],
+      [
+        "Li-ion 1.5V AAA (genérica)",
+        "1.5V constantes",
+        "1100 mWh",
+        "950 – 1050 mWh útiles",
+        "~650 – 700 mAh a 1.5V"
+      ],
+      [
+        "NiMH AAA (Eneloop Blanca)",
+        "1.2V promedio",
+        "800 mAh",
+        "960 mWh",
+        "800 mAh a 1.2V"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "XTAR 1.5V AA 4150 mWh (Li-ion Recargable)",
+      "badge": "Mayor Energía Real Li-ion 1.5V",
+      "bestFor": "Mandos Xbox, cámaras de fototrampeo y dispositivos que rechazan el 1.2V de las NiMH",
+      "chemistry": "Iones de Litio 3.7V con reductor a 1.5V",
+      "voltage": "1.5V regulados",
+      "capacityOrLife": "4150 mWh (~2500 mAh efectivos a 1.5V)",
+      "priceRange": "24 € – 32 € / $26 – $35 (pack de 4 + cargador)",
+      "keySpecs": [
+        "Voltaje plano a 1.5V hasta casi el agotamiento",
+        "Indicador de carga baja bajando a 1.1V al final",
+        "Hasta 1200 ciclos de recarga",
+        "Baja autodescarga en almacenamiento"
+      ],
+      "pros": [
+        "No sufre caídas de tensión prematuras en cerraduras inteligentes ni sensores",
+        "Capacidad energética superior a la mayoría de pilas Li-ion 1.5V de 3000-3500 mWh",
+        "Peso ligero frente a una NiMH de alta densidad"
+      ],
+      "cons": [
+        "Requiere cargador específico para Li-ion 1.5V",
+        "El circuito buck interno introduce un límite máximo de corriente (~2A)"
+      ],
+      "analysis": "Las XTAR AA de 4150 mWh son un ejemplo claro de cómo leer correctamente la ficha técnica. Al dividir 4150 mWh entre 1.5V obtenemos un máximo teórico de 2766 mAh, que en pruebas de descarga a 500 mA se traduce en unos 2450 a 2550 mAh útiles gracias a la eficiencia del regulador interno. Frente a una NiMH de 1.2V, su gran ventaja es mantener 1.5V estables para que el equipo no interprete erróneamente que la pila está agotada.",
+      "queryES": "XTAR pilas recargables AA 1.5V 4150 mWh",
+      "queryUS": "XTAR 1.5V AA 4150mWh rechargeable lithium"
+    },
+    {
+      "name": "Panasonic Eneloop Pro AA (2500 mAh NiMH)",
+      "badge": "Referencia NiMH Alta Capacidad",
+      "bestFor": "Flashes fotográficos, juguetes motorizados y equipos de alto drenaje continuo",
+      "chemistry": "Níquel-Metal Hidruro (NiMH)",
+      "voltage": "1.2V nominales",
+      "capacityOrLife": "2500 mAh mín. (~3000 mWh)",
+      "priceRange": "18 € – 24 € / $20 – $26 (pack de 4)",
+      "keySpecs": [
+        "2500 mAh mínimos reales verificados (2550-2600 mAh típicos)",
+        "Hasta 500 ciclos de carga",
+        "Mantiene el 85% de carga tras 1 año",
+        "Sin límite electrónico de picos de corriente"
+      ],
+      "pros": [
+        "Compatible con cualquier cargador NiMH estándar del mercado",
+        "Entrega picos de corriente muy altos para reciclar flashes de cámara",
+        "Fabricación japonesa con tolerancias muy consistentes"
+      ],
+      "cons": [
+        "Su voltaje nominal de 1.2V puede activar avisos de batería baja en ciertos mandos o básculas",
+        "Más pesada que una celda Li-ion 1.5V"
+      ],
+      "analysis": "Aunque en la etiqueta de Panasonic Eneloop Pro veamos 2500 mAh y parezca un número inferior a los 3500 mWh o 4150 mWh de las pilas de litio 1.5V, la comparación directa es engañosa. Multiplicando 2500 mAh por 1.2V obtenemos 3000 mWh reales disponibles en cada ciclo, prácticamente igualando a muchas pilas Li-ion de 3500 mWh que pierden un 10-15% de energía en su circuito conversor.",
+      "queryES": "Panasonic Eneloop Pro AA 2500 mAh",
+      "queryUS": "Panasonic Eneloop Pro AA 2500mAh"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "La diferencia física entre mAh (carga) y mWh (energía)",
+      "level": 2,
+      "paragraphs": [
+        "El miliamperio-hora (mAh) mide exclusivamente cuánta corriente eléctrica puede entregar una pila durante una hora antes de descargarse, sin especificar a qué voltaje lo hace. Es comparable a medir el volumen de agua en un depósito sin saber a qué presión sale por la tubería. Por eso, comparar 2500 mAh de una pila NiMH de 1.2V con 2500 mAh de una batería de litio de 3.7V es un error técnico grave.",
+        "El milivatio-hora (mWh) resuelve ese problema porque multiplica la carga por el voltaje nominal: Energía (mWh) = Capacidad (mAh) × Voltaje (V). Cuando un fabricante de pilas AA recargables de litio 1.5V imprime '3500 mWh' en el envoltorio, está indicando la energía total almacenada, normalmente medida sobre la celda interna de 3.7V antes de pasar por el regulador."
+      ],
+      "callout": {
+        "label": "Regla de Conversión Rápida",
+        "text": "Para pasar de mWh a mAh en una pila de 1.5V, divide los mWh entre 1.5 y resta aproximadamente un 10% por las pérdidas de conversión del circuito interno. Ejemplo: 3500 mWh ÷ 1.5V = 2333 mAh teóricos (~2050-2100 mAh reales)."
+      }
+    },
+    {
+      "heading": "Por qué las pilas Li-ion de 1.5V anuncian cifras de 3500 o 4150 mWh",
+      "level": 2,
+      "paragraphs": [
+        "En el interior de una pila recargable AA de 1.5V no hay una química nativa de 1.5V, sino una pequeña celda de iones de litio de 3.6V o 3.7V acompañada de un microcircuito reductor (buck converter) en el polo positivo. Si el fabricante escribiera en la etiqueta la capacidad nativa de esa celda interna a 3.7V (por ejemplo, 950 mAh o 1100 mAh), muchos compradores pensarían erróneamente que dura menos de la mitad que una Eneloop de 2000 mAh.",
+        "Para evitar esa confusión comercial —y también para mostrar un número más llamativo en el blister—, las marcas adoptaron el estándar de expresar la capacidad en mWh. Sin embargo, algunas marcas miden los mWh en la celda interna de 3.7V antes de la conversión, mientras que los fabricantes más transparentes especifican los mWh útiles medidos ya en los bornes de salida a 1.5V."
+      ],
+      "bullets": [
+        "Celda interna de 3.7V con 1120 mAh = 4144 mWh brutos (valor típico de etiqueta).",
+        "Eficiencia del regulador DC-DC: entre el 88% y el 93% según la corriente de descarga.",
+        "Energía útil en bornes a 1.5V: unos 3650 a 3850 mWh reales en modelos de gama alta."
+      ]
+    },
+    {
+      "heading": "Comparativa justa: 3500 mWh Li-ion frente a 2500 mAh NiMH",
+      "level": 2,
+      "paragraphs": [
+        "Si ponemos frente a frente una pila Li-ion 1.5V anunciada como 3500 mWh y una NiMH Panasonic Eneloop Pro de 2500 mAh a 1.2V, el resultado real suele sorprender. Multiplicando 2500 mAh × 1.2V, la Eneloop Pro entrega 3000 mWh de energía neta sin pérdidas de conversión electrónica. Por su parte, la Li-ion de 3500 mWh brutos suele entregar entre 2900 y 3100 mWh reales tras descontar el consumo de su regulador.",
+        "Entonces, ¿cuál dura más en la práctica? Depende por completo de cómo gestione el voltaje tu aparato. En un foco LED o un juguete con motor sencillo que funciona bien hasta 1.0V, la NiMH de 2500 mAh aprovechará toda su energía. En cambio, en una cerradura electrónica, una cámara trampa o un sensor domótico que se apaga cuando el voltaje cae de 1.25V, la NiMH se detendrá con media carga aún dentro, mientras que la Li-ion de 1.5V mantendrá el voltaje plano hasta vaciarse."
+      ]
+    },
+    {
+      "heading": "Impacto del regulador electrónico en dispositivos de alto consumo",
+      "level": 2,
+      "paragraphs": [
+        "El microcircuito que convierte los 3.7V en 1.5V introduce dos particularidades que conviene conocer antes de comprar. La primera es la limitación de corriente máxima: la mayoría de pilas Li-ion AA de 1.5V cortan la salida si el aparato demanda más de 1.5A o 2A de pico, algo que ocurre al cargar el condensador de un flash de cámara o al arrancar ciertos motores grandes.",
+        "La segunda es la lectura del nivel de batería en pantalla. Como la salida se mantiene fija a 1.50V durante el 95% de la descarga, el icono de batería de tu mando a distancia o control remoto marcará 100% hasta el último momento y se apagará de golpe, salvo en modelos avanzados como XTAR que bajan deliberadamente a 1.1V en el último 5-10% para avisarte."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre mWh (Li-ion 1.5V) y mAh (NiMH 1.2V) según tu aparato",
+    "paragraphs": [
+      "Antes de dejarte llevar por la cifra más grande en Amazon, haz siempre la división entre 1.5V. Si una pila AAA promete 1200 mWh, equivale a unos 720-750 mAh reales a 1.5V; si una AA promete 2600 mWh, ronda apenas los 1550 mAh reales. Desconfía de anuncios genéricos que prometen más de 4500 mWh en tamaño AA, ya que la densidad física actual de una celda 14500 con PCB integrado no permite superar de forma realista los 4150-4300 mWh brutos.",
+      "Elige NiMH de 1.2V (como Eneloop o IKEA Ladda) para mandos de TV, teclados, flashes fotográficos, radios y juguetes tradicionales, donde su compatibilidad con cualquier cargador y alta entrega de corriente son imbatibles. Reserva las Li-ion 1.5V medidas en mWh para aparatos sensibles al voltaje bajo —cerraduras inteligentes, básculas digitales, tensiómetros, mandos de consola Xbox o cámaras de caza— donde los 1.5V constantes marcan la diferencia."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos mAh son 3500 mWh en una pila de 1.5V?",
+      "answer": "Dividiendo 3500 mWh entre 1.5V se obtienen 2333 mAh teóricos. Sin embargo, debido a que el circuito reductor interno consume entre un 8% y un 12% de energía al transformar los 3.7V de la celda de litio en 1.5V constantes, la capacidad útil real medida en un analizador suele situarse entre 2000 y 2150 mAh."
+    },
+    {
+      "question": "¿Es mejor una pila de 4150 mWh que una NiMH de 2500 mAh?",
+      "answer": "En energía total útil son muy parecidas: la NiMH de 2500 mAh a 1.2V ofrece 3000 mWh, mientras que la Li-ion de 4150 mWh brutos entrega unos 3600-3750 mWh reales a 1.5V. La Li-ion gana en dispositivos que exigen 1.5V estables, pero la NiMH soporta mayores picos de corriente en flashes y usa cargadores universales."
+    },
+    {
+      "question": "¿Puedo cargar una pila Li-ion 1.5V (mWh) en mi cargador NiMH de siempre?",
+      "answer": "No. Aunque tengan el mismo tamaño físico AA o AAA, las pilas Li-ion de 1.5V requieren una tensión de carga de 5V (o un cargador propietario específico) para recargar su celda interna de 3.7V. Si las introduces en un cargador NiMH tradicional, no se cargarán o podrían dañar el circuito de protección."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-organizadores-adaptadores-kits-pilas",
+    "tabla-equivalencias-pilas-boton-fabricantes",
+    "equivalencia-pila-lr44-ag13-a76-sr44-357",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

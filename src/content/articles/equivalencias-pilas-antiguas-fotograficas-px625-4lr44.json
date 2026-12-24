@@ -1,0 +1,207 @@
+{
+  "id": 119,
+  "slug": "equivalencias-pilas-antiguas-fotograficas-px625-4lr44",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "equivalencias-tecnologia-pilas",
+  "title": "Equivalencias de Pilas Fotográficas Clásicas (PX625, 4LR44)",
+  "metaDescription": "Cómo sustituir hoy las antiguas pilas de mercurio PX625 (1.35V) con WeinCell Zinc-Aire, y equivalentes actuales de 4LR44 (PX28), 2CR5 y CR-P2.",
+  "primaryKeyword": "equivalencia pila px625 4lr44 2cr5 camaras",
+  "secondaryKeywords": [
+    "equivalencia equivalencia pila px625 4lr44 2cr5 camaras",
+    "equivalencias tecnologia pilas guia",
+    "WeinCell MRB625 1.35V",
+    "Duracell 28L 4LR44"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a equivalencia pila px625 4lr44 2cr5 camaras con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "WeinCell MRB625 1.35V",
+    "Duracell 28L 4LR44"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Zinc-Aire 1.35V / Litio 3V–6V / Óxido de Plata 1.55V",
+    "nominalVoltage": "1.35V (PX625) / 6.0V (4LR44, 2CR5, CR-P2)",
+    "dimensionsMm": "15.6×6.2 mm (PX625) / 13.0×25.2 mm (4LR44)",
+    "equivalentCodes": "PX625 → MRB625 | 4LR44 → PX28, 28L, A544 | 2CR5 → DL245",
+    "keyAlert": "Sustituir una PX625 de mercurio (1.35V) por una alcalina PX625A de 1.5V provoca errores de exposición de hasta 2 pasos en fotómetros clásicos."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-13",
+  "publishedAt": "2027-02-13",
+  "updatedAt": "2027-02-13",
+  "readTime": "7 min de lectura",
+  "wordCount": 1321,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las antiguas pilas de mercurio PX625 de 1.35V están prohibidas y deben sustituirse por pilas Zinc-Aire WeinCell MRB625 de 1.35V reales (o un adaptador MR-9 con pila de óxido de plata SR44). En cambio, la clásica pila cilíndrica de 6V 4LR44 (PX28) sigue fabricándose y tiene como mejor equivalente moderno a la de litio 2CR1/3N (Duracell 28L), mientras que las 2CR5 y CR-P2 mantienen su código estándar de litio de 6V.",
+  "comparisonTable": {
+    "caption": "Tabla de equivalencias actuales para pilas fotográficas analógicas",
+    "headers": [
+      "Código Antiguo",
+      "Voltaje Original",
+      "Sustituto Recomendado Hoy",
+      "Química Moderna",
+      "Cámaras Típicas"
+    ],
+    "rows": [
+      [
+        "PX625 / MR9 (Mercurio)",
+        "1.35V",
+        "WeinCell MRB625 o Adaptador MR-9 + SR44",
+        "Zinc-Aire 1.35V",
+        "Canon F-1, Pentax Spotmatic, Yashica Electro"
+      ],
+      [
+        "PX675 / MR44 (Mercurio)",
+        "1.35V",
+        "Pila audífono PR44 (675) + junta tórica",
+        "Zinc-Aire 1.4V",
+        "Olympus OM-1, Minolta SRT-101"
+      ],
+      [
+        "4LR44 / PX28 / A544",
+        "6.0V",
+        "2CR1/3N / Duracell 28L (Litio) o 4SR44",
+        "Litio / Óxido de Plata",
+        "Canon AE-1, Pentax 67, Yashica T4"
+      ],
+      [
+        "2CR5 / DL245",
+        "6.0V",
+        "2CR5 (Duracell / Panasonic / Energizer)",
+        "Litio 6V",
+        "Canon EOS analógicas, Nikon F60/F80"
+      ],
+      [
+        "CR-P2 / 223 / DL223A",
+        "6.0V",
+        "CR-P2 / CRP2P (Litio 6V)",
+        "Litio 6V",
+        "Nikon F401/F801, Yashica T3, flashes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "WeinCell MRB625 Zinc-Aire 1.35V",
+      "badge": "Sustituto Directo PX625",
+      "bestFor": "Cámaras réflex y telemétricas clásicas con fotómetro CdS calibrado a 1.35V",
+      "chemistry": "Zinc-Aire (Zinc-Air) 1.35V",
+      "voltage": "1.35V constantes",
+      "capacityOrLife": "~400 mAh / 6 a 12 meses una vez retirada la pegatina",
+      "priceRange": "8 € – 12 € / $8 – $13 (unidad)",
+      "keySpecs": [
+        "Formato físico exacto de 15.6 × 6.2 mm con anillo integrado",
+        "Curva de descarga plana idéntica al mercurio original",
+        "No requiere modificar la cámara ni recalibrar el fotómetro"
+      ],
+      "pros": [
+        "Medición precisa sin sobreexponer ni subexponer carretes",
+        "Encaje directo en el compartimento PX625"
+      ],
+      "cons": [
+        "Vida útil limitada tras retirar el sello de aire, incluso sin disparar"
+      ],
+      "analysis": "La WeinCell MRB625 es la solución más limpia para devolver la vida a cámaras como la Olympus OM-1, Canon FTb o Minolta SRT sin tocar la electrónica interna. Al funcionar por reacción con el oxígeno del aire, entrega 1.35V estables durante toda su vida útil, evitando las lecturas erráticas que provocan las pilas alcalinas LR9/PX625A de 1.5V.",
+      "queryES": "WeinCell MRB625 1.35V",
+      "queryUS": "WeinCell MRB625 1.35V battery"
+    },
+    {
+      "name": "Duracell 28L (2CR1/3N) Litio 6V",
+      "badge": "Mejor Equivalente 4LR44",
+      "bestFor": "Canon AE-1, A-1, Bronica, Mamiya y cámaras con obturador electromagnético",
+      "chemistry": "Litio 6V",
+      "voltage": "6.0V",
+      "capacityOrLife": "~160 mAh / 10 años de almacenamiento",
+      "priceRange": "6 € – 10 € / $6 – $11 (unidad o pack de 2)",
+      "keySpecs": [
+        "Dimensiones 13.0 × 25.2 mm compatibles con PX28 / 4LR44 / 4SR44",
+        "Rendimiento excelente en climas fríos por debajo de 0 °C",
+        "Sin riesgo de sulfatación ni fugas ácidas en el cuerpo de la cámara"
+      ],
+      "pros": [
+        "Mayor autonomía y estabilidad de voltaje que una 4LR44 alcalina",
+        "Segura para dejar instalada meses en la cámara"
+      ],
+      "cons": [
+        "Precio por unidad superior al de una 4LR44 alcalina básica"
+      ],
+      "analysis": "En cámaras míticas como la Canon AE-1 o la Pentax 67, usar una pila 4LR44 alcalina barata suele provocar bloqueos del espejo en días fríos o caídas de tensión rápidas. La Duracell 28L de litio (código IEC 2CR1/3N) ofrece el mismo tamaño físico y 6V estables con una curva de descarga mucho más firme y cero fugas corrosivas.",
+      "queryES": "Duracell 28L 4LR44 litio 6V",
+      "queryUS": "Duracell 28L 6V lithium battery"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "El problema del voltaje en la PX625: por qué no vale la alcalina de 1.5V",
+      "level": 2,
+      "paragraphs": [
+        "Hasta los años noventa, las cámaras analógicas equipadas con fotómetros de sulfuro de cadmio (CdS) dependían de la pila de mercurio PX625 (o PX13). Su gran virtud no era solo entregar 1.35V, sino mantener ese voltaje completamente plano hasta el final de su vida útil, funcionando como referencia eléctrica del circuito de medición.",
+        "Cuando el mercurio fue prohibido por motivos medioambientales, aparecieron las pilas alcalinas PX625A (LR9) de 1.5V. Aunque encajan físicamente, entregan 1.55V recién estrenadas y caen de forma continua hacia 1.2V. En un fotómetro clásico sin regulador de puente, esa diferencia altera la lectura entre 1 y 3 pasos de luz, arruinando especialmente la película de diapositiva o el blanco y negro."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Si quieres ahorrar usando pilas de audífono 675 (PR44) de 1.4V en lugar de WeinCell, puedes añadir una pequeña junta tórica de goma de 15 mm alrededor para centrar la pila en el hueco PX625."
+      }
+    },
+    {
+      "heading": "Adaptador MR-9 con pila de óxido de plata SR44: la opción definitiva",
+      "level": 2,
+      "paragraphs": [
+        "Si disparas muchos carretes al año, comprar pilas WeinCell cada seis meses puede resultar caro porque el oxígeno sigue consumiendo la celda aunque guardes la cámara en la vitrina. La alternativa profesional consiste en adquirir un adaptador metálico MR-9 con diodo Schottky integrado.",
+        "Este pequeño casquillo reduce el voltaje de una pila común de óxido de plata SR44 (o 357) de 1.55V hasta exactamente 1.35V, imitando la curva plana del mercurio. Las pilas SR44 son baratas, fáciles de encontrar en cualquier tienda y duran varios años dentro de la cámara sin agotarse por exposición al aire."
+      ]
+    },
+    {
+      "heading": "Familia 4LR44, PX28, 4SR44 y 28L: todas son 6V",
+      "level": 2,
+      "paragraphs": [
+        "La pila cilíndrica corta de 6V que alimenta a las Canon AE-1, A-1, AV-1 y muchas cámaras de formato medio recibe decenas de nombres según el fabricante: 4LR44, PX28A, A544, V28PX, L544 o K28A. Todas comparten exactamente las mismas dimensiones (13 × 25.2 mm) y el mismo voltaje nominal de 6V.",
+        "La diferencia real está en la química interna. Una 4LR44 está formada por cuatro pequeñas pilas alcalinas LR44 apiladas; es económica, pero sufre en invierno. La 4SR44 (PX28) utiliza óxido de plata y la 2CR1/3N (como la Duracell 28L o Energizer L544) emplea litio puro. Para fotografía analógica seria, el litio es la opción más fiable y duradera."
+      ],
+      "bullets": [
+        "4LR44 / PX28A: química alcalina, económica para pruebas rápidas.",
+        "4SR44 / PX28: óxido de plata, voltaje muy estable.",
+        "2CR1/3N / 28L: litio de 6V, máxima resistencia al frío y larga vida en almacenamiento."
+      ]
+    },
+    {
+      "heading": "Pilas 2CR5 y CR-P2 en cámaras réflex de los años 90",
+      "level": 2,
+      "paragraphs": [
+        "Con la llegada del enfoque automático y los motores de arrastre integrados en los años ochenta y noventa, fabricantes como Canon, Nikon y Minolta adoptaron bloques dobles de litio de 6V. Los dos formatos principales son la 2CR5 (con los polos en un lateral escalonado) y la CR-P2 (con los polos en la parte superior y una muesca central).",
+        "Afortunadamente, tanto la 2CR5 (equivalente a DL245 o EL2CR5) como la CR-P2 (equivalente a DL223A o 223) siguen en plena producción por parte de Duracell, Panasonic, Energizer y Varta. No requieren adaptadores ni correcciones de voltaje: basta con comprar el código exacto de 6V de litio."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir la pila correcta para tu cámara analógica",
+    "paragraphs": [
+      "Antes de encargar una pila, comprueba si tu cámara usa la energía únicamente para el fotómetro (como una Pentax Spotmatic o una Nikon FM2) o si depende de ella para disparar el obturador electrónico (como la Canon AE-1 o la Contax RTS). En cámaras puramente mecánicas con fotómetro antiguo, el voltaje exacto de 1.35V de una WeinCell MRB625 o un adaptador MR-9 marca la diferencia entre exponer bien o mal.",
+      "Por el contrario, en cámaras con obturador electrónico de 6V (4LR44, 2CR5 o CR-P2), la prioridad es la entrega de corriente en frío y la seguridad frente a fugas. Apostar por celdas de litio como la Duracell 28L o una 2CR5 de marca reconocida protege los contactos de latón del compartimento, que suelen ser difíciles y costosos de reparar si se sulfatan."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar una pila alcalina PX625A (LR9) en mi cámara clásica?",
+      "answer": "Físicamente entra en el hueco, pero su voltaje de 1.5V provoca errores de lectura en fotómetros clásicos calibrados a 1.35V (salvo que un técnico haya recalibrado el circuito o añadido un diodo interno). Si usas película negativa tolerante puedes compensar ajustando el dial ISO, aunque lo ideal es usar una WeinCell MRB625."
+    },
+    {
+      "question": "¿La pila 2CR1/3N (28L) es totalmente compatible con la 4LR44?",
+      "answer": "Sí, es un reemplazo directo de 6V con idéntico tamaño y polaridad. Al ser de química de litio en lugar de alcalina, ofrece mayor estabilidad bajo carga, funciona mucho mejor con temperaturas bajas y tiene menos probabilidades de sufrir fugas con el tiempo."
+    },
+    {
+      "question": "¿Por qué se agota tan rápido la pila WeinCell MRB625 si casi no uso la cámara?",
+      "answer": "Porque es una pila Zinc-Aire. En el momento en que retiras la pegatina protectora, el oxígeno entra por los microorificios y comienza la reacción química de forma continua. Si quieres pausar el consumo cuando no uses la cámara durante semanas, puedes volver a tapar los orificios con un trozo de cinta adhesiva."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-organizadores-adaptadores-kits-pilas",
+    "tabla-equivalencias-pilas-boton-fabricantes",
+    "equivalencia-pila-lr44-ag13-a76-sr44-357",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

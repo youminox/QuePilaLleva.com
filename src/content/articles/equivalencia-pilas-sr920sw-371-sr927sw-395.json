@@ -1,0 +1,212 @@
+{
+  "id": 191,
+  "slug": "equivalencia-pilas-sr920sw-371-sr927sw-395",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pilas-relojes-audifonos",
+  "title": "Equivalencias SR920SW (371/370) y SR927SW (395/399)",
+  "metaDescription": "Cómo diferenciar 371 (SW) de 370 (W) y 395 (SW) de 399 (W) en cronógrafos y relojes analógicos de cuarzo.",
+  "primaryKeyword": "equivalencia pila sr920sw 371 sr927sw 395",
+  "secondaryKeywords": [
+    "equivalencia equivalencia pila sr920sw 371 sr927sw 395",
+    "pilas relojes audifonos guia",
+    "Renata 371 SR920SW",
+    "Renata 395 SR927SW"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a equivalencia pila sr920sw 371 sr927sw 395 con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Renata 371 SR920SW",
+    "Renata 395 SR927SW"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Óxido de Plata (Silver Oxide) 1.55V",
+    "nominalVoltage": "1.55V (curva plana estable)",
+    "dimensionsMm": "9.5 × 2.1 mm (SR920/371) | 9.5 × 2.7 mm (SR927/395)",
+    "equivalentCodes": "SR920SW = 371 / SR69 | SR927SW = 395 / SR57",
+    "keyAlert": "371/395 (SW = Bajo Drenaje) y 370/399 (W = Alto Drenaje) miden exactamente lo mismo, pero en cronógrafos con luz o alarma debes usar la versión W (370 o 399)."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-03",
+  "publishedAt": "2027-04-03",
+  "updatedAt": "2027-04-03",
+  "readTime": "7 min de lectura",
+  "wordCount": 1296,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La pila SR920SW equivale exactamente a la 371 (9.5 × 2.1 mm, bajo drenaje), mientras que su hermana de alto drenaje SR920W equivale a la 370. Del mismo modo, la SR927SW equivale a la 395 (9.5 × 2.7 mm, bajo drenaje) y la SR927W corresponde a la 399. Todas operan a 1.55V de óxido de plata, pero nunca debes intercambiar 920 con 927 por diferencia de grosor.",
+  "comparisonTable": {
+    "caption": "Tabla maestra de equivalencias IEC, relojería suiza y aplicaciones para SR920 y SR927",
+    "headers": [
+      "Código IEC / Japonés",
+      "Código Suizo (Renata)",
+      "Medidas (Diám × Alto)",
+      "Tipo de Drenaje",
+      "Uso Habitual en Relojes"
+    ],
+    "rows": [
+      [
+        "SR920SW (SR69)",
+        "371",
+        "9.5 × 2.1 mm",
+        "Bajo Drenaje (LD)",
+        "Relojes analógicos de 2 o 3 agujas con fecha"
+      ],
+      [
+        "SR920W",
+        "370",
+        "9.5 × 2.1 mm",
+        "Alto Drenaje (HD)",
+        "Cronógrafos, alarmas o luz de fondo"
+      ],
+      [
+        "SR927SW (SR57)",
+        "395",
+        "9.5 × 2.7 mm",
+        "Bajo Drenaje (LD)",
+        "Relojes analógicos clásicos de caja media"
+      ],
+      [
+        "SR927W",
+        "399",
+        "9.5 × 2.7 mm",
+        "Alto Drenaje (HD)",
+        "Cronógrafos multifunción y relojes Ana-Digi"
+      ],
+      [
+        "LR920 / AG6 (Alcalina)",
+        "No recomendada",
+        "9.5 × 2.1 mm",
+        "Alcalina 1.5V (inestable)",
+        "Solo juguetes/punteros; evitar en relojería"
+      ],
+      [
+        "LR927 / AG7 (Alcalina)",
+        "No recomendada",
+        "9.5 × 2.7 mm",
+        "Alcalina 1.5V (inestable)",
+        "Evitar en relojes por riesgo de sulfatación"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Renata 371 (SR920SW) Pila de Óxido de Plata 1.55V",
+      "badge": "Estándar Relojero Suizo",
+      "bestFor": "Relojes analógicos de pulsera (Seiko, Citizen, Festina, Tissot, Lotus) que piden 371 o SR920SW",
+      "chemistry": "Óxido de Plata 0% Mercurio",
+      "voltage": "1.55V",
+      "capacityOrLife": "35 – 40 mAh reales",
+      "priceRange": "5 € – 9 € (pack 2-5 uds) / $6 – $10",
+      "keySpecs": [
+        "Medidas exactas de 9.5 mm de diámetro y 2.05–2.1 mm de grosor",
+        "Sellado hermético anti-fugas fabricado en Suiza",
+        "Curva de descarga plana a 1.55V hasta el final de vida",
+        "Equivalente directo a Varta V371, Maxell SR920SW y Energizer 371"
+      ],
+      "pros": [
+        "Evita atrasos de hora gracias a su voltaje constante de 1.55V",
+        "Altísima fiabilidad frente a fugas ácidas que dañan el calibre",
+        "Larga fecha de caducidad sin pérdida notable de carga"
+      ],
+      "cons": [
+        "No apta para cronógrafos exigentes que requieren 370 (SR920W)",
+        "Más cara por unidad que las equivalentes alcalinas AG6 (LR920)"
+      ],
+      "analysis": "La Renata 371 (SR920SW) es el recambio de referencia en relojerías profesionales para calibres Miyota, ETA y Ronda de bajo consumo. Su formulación de óxido de plata sin mercurio mantiene la tensión estable en 1.55V durante años, protegiendo el tren de engranajes y evitando la sulfatación prematura que provocan las pilas alcalinas baratas.",
+      "queryES": "Renata 371 SR920SW pila reloj",
+      "queryUS": "Renata 371 SR920SW watch battery"
+    },
+    {
+      "name": "Renata 395 (SR927SW) Pila de Óxido de Plata 1.55V",
+      "badge": "Original para Calibres 927",
+      "bestFor": "Relojes analógicos y calibres de cuarzo que especifican 395, SR927SW o SR57",
+      "chemistry": "Óxido de Plata 0% Mercurio",
+      "voltage": "1.55V",
+      "capacityOrLife": "55 – 60 mAh reales",
+      "priceRange": "5 € – 9 € (pack 2-5 uds) / $6 – $10",
+      "keySpecs": [
+        "Medidas exactas de 9.5 mm de diámetro y 2.7 mm de grosor",
+        "Mayor capacidad que la 371 gracias a sus 0.6 mm extra de altura",
+        "Compatible con Seiko, Fossil, Guess, Casio analógicos y ETA",
+        "Equivalente a Maxell SR927SW, Sony SR927SW y Varta V395"
+      ],
+      "pros": [
+        "Excelente autonomía (habitualmente 2 a 4 años según calibre)",
+        "Estabilidad térmica y sellado superior en cajas estancas",
+        "Formato 100% estándar para portapilas de 2.7 mm"
+      ],
+      "cons": [
+        "Demasiado gruesa para relojes diseñados para 371/370",
+        "Para cronógrafos con alto consumo conviene la variante 399 (SR927W)"
+      ],
+      "analysis": "Con un diámetro idéntico de 9.5 mm pero un grosor de 2.7 mm, la Renata 395 (SR927SW) ofrece alrededor de un 45% más de capacidad que la serie 920. Es la pila correcta para relojes analógicos de tres agujas y calendario que disponen de algo más de altura interna en su movimiento.",
+      "queryES": "Renata 395 SR927SW pila reloj",
+      "queryUS": "Renata 395 SR927SW watch battery"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qué Significan los Códigos SW y W (371 vs. 370 y 395 vs. 399)",
+      "level": 2,
+      "paragraphs": [
+        "La confusión entre las parejas 371/370 y 395/399 es una de las más frecuentes al cambiar la pila de un reloj en casa. En ambos casos, las dimensiones físicas son idénticas: tanto la 371 como la 370 miden 9.5 × 2.1 mm, y tanto la 395 como la 399 miden 9.5 × 2.7 mm. La diferencia reside únicamente en el electrolito interno utilizado por el fabricante.",
+        "Las siglas SW (correspondientes a 371 y 395) indican Bajo Drenaje (Low Drain, usando hidróxido de sodio). Están optimizadas para entregar una corriente muy pequeña y constante durante años en relojes analógicos simples. Las siglas W (370 y 399) indican Alto Drenaje (High Drain, con hidróxido de potasio), capaces de suministrar picos de corriente sin que caiga el voltaje cuando activas el cronógrafo, la alarma sonora o la retroiluminación."
+      ],
+      "bullets": [
+        "¿Puedes poner una 370/399 (W) donde iba una 371/395 (SW)? En la práctica funciona sin problemas, aunque en algunos relojes antiguos la autonomía puede ser ligeramente menor.",
+        "¿Puedes poner una 371/395 (SW) donde iba una 370/399 (W)? No es recomendable: el segundero del cronógrafo puede atascarse o reiniciarse al pulsar los botones."
+      ]
+    },
+    {
+      "heading": "Por Qué Marcas como Maxell o Energizer Usan Códigos Dobles (371/370)",
+      "level": 2,
+      "paragraphs": [
+        "Si buscas recambios en Amazon verás que fabricantes como Energizer, Murata (antes Sony) o Maxell comercializan a menudo blísteres etiquetados como '371/370' o '395/399' en una misma pila. Esto ocurre porque han desarrollado una química híbrida de óxido de plata multipropósito capaz de responder tanto a la baja autodescarga de un reloj clásico como a los picos de demanda de un cronógrafo.",
+        "No obstante, la marca suiza Renata sigue manteniendo la separación estricta entre 371 (SW) y 370 (W), y entre 395 (SW) y 399 (W). Si tienes un cronógrafo exigente y compras Renata, asegúrate de elegir la referencia 370 o 399; si el reloj es únicamente de hora y fecha, la 371 o 395 te dará la máxima duración posible."
+      ],
+      "callout": {
+        "label": "Dato Clave",
+        "text": "Nunca sustituyas una SR920SW (371) por una LR920 (AG6), ni una SR927SW (395) por una LR927 (AG7). Las versiones LR/AG son alcalinas de 1.5V con alto riesgo de sulfatación."
+      }
+    },
+    {
+      "heading": "Diferencia de Grosor entre la Serie 920 (371) y la Serie 927 (395)",
+      "level": 2,
+      "paragraphs": [
+        "Como ambas familias comparten exactamente el mismo diámetro de 9.5 mm (el número 9 indica ~9.5 mm en la nomenclatura IEC, y el 20 o 27 indica 2.1 mm o 2.7 mm de altura), mucha gente intenta forzar una 395 en el hueco de una 371 o viceversa. Hacerlo es un error mecánico grave.",
+        "Si colocas una 395 (2.7 mm) en un reloj diseñado para 371 (2.1 mm), la tapa trasera o la brida metálica presionarán el circuito del movimiento, pudiendo doblar la pletina o impedir el cierre hermético de la junta. Si pones una 371 fina en el hueco de una 395, la pila quedará floja y el reloj se parará con cualquier movimiento de muñeca."
+      ]
+    },
+    {
+      "heading": "Consejos Prácticos al Cambiar la Pila de tu Reloj",
+      "level": 2,
+      "paragraphs": [
+        "Al abrir la tapa trasera de tu reloj para leer el código grabado en la pila vieja, utiliza siempre pinzas de plástico o bambú para extraerla y colocar la nueva. Las pinzas metálicas tocan simultáneamente la cara positiva (exterior) y el polo negativo (centro inferior), descargando la pila en segundos por cortocircuito.",
+        "Evita también tocar las caras planas de la pila nueva con los dedos desnudos: los aceites de la piel aumentan la resistencia de contacto y favorecen la corrosión en ambientes húmedos. Aprovecha el cambio para comprobar que la junta tórica negra de la tapa queda limpia y bien asentada antes de cerrar el reloj."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿La pila 371 es exactamente igual que la SR920SW?",
+      "answer": "Sí. 371 es la nomenclatura comercial suiza/estadounidense y SR920SW es el código estándar IEC japonés. Ambas tienen las mismas dimensiones (9.5 × 2.1 mm), química de óxido de plata de 1.55V y perfil de bajo drenaje."
+    },
+    {
+      "question": "¿Qué pasa si pongo una pila SR927SW (395) en lugar de una SR920SW (371)?",
+      "answer": "No encajará correctamente. Aunque ambas miden 9.5 mm de diámetro, la SR927SW (395) es 0.6 mm más gruesa (2.7 mm frente a 2.1 mm). Forzar la tapa trasera sobre una pila más alta puede dañar el movimiento de cuarzo o romper el cristal."
+    },
+    {
+      "question": "¿Puedo usar una pila AG6 o AG7 barata en mi reloj en vez de 371 o 395?",
+      "answer": "No es recomendable. AG6 (LR920) y AG7 (LR927) son pilas alcalinas de 1.5V cuya tensión cae rápidamente, haciendo que el reloj atrase o se pare antes de tiempo, además de tener mucha mayor probabilidad de sulfatarse y arruinar la maquinaria."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-marcas-pilas-relojes-audifonos",
+    "renata-377-sr626sw-oxido-plata-relojes",
+    "que-pila-lleva-reloj-casio-digital-f91w-a168",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

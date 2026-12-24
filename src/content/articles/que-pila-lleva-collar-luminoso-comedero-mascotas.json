@@ -1,0 +1,213 @@
+{
+  "id": 203,
+  "slug": "que-pila-lleva-collar-luminoso-comedero-mascotas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pilas-llaves-mandos-hogar",
+  "title": "Qué Pila Lleva un Collar de Perro y un Comedero Automático",
+  "metaDescription": "Pilas CR2032 en collares LED/AirTag y pilas tipo D (LR20) o AA de respaldo ante cortes de luz en comederos automáticos de mascotas.",
+  "primaryKeyword": "que pila lleva collar perros comedero mascotas",
+  "secondaryKeywords": [
+    "equivalencia que pila lleva collar perros comedero mascotas",
+    "pilas llaves mandos hogar guia",
+    "Panasonic CR2032",
+    "Duracell Plus D LR20"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a que pila lleva collar perros comedero mascotas con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Panasonic CR2032",
+    "Duracell Plus D LR20"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Litio 3V (CR2032) / Alcalina 1.5V (D LR20 o AA)",
+    "nominalVoltage": "3.0V (collares) / 1.5V (comederos)",
+    "dimensionsMm": "20.0 × 3.2 mm (CR2032) / 34.2 × 61.5 mm (D)",
+    "equivalentCodes": "CR2032 / DL2032 y LR20 / D / MN1300",
+    "keyAlert": "En comederos automáticos que usan 3 o 4 pilas D como respaldo ante apagones, usa siempre pilas alcalinas nuevas de la misma marca y fecha."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-12",
+  "publishedAt": "2027-04-12",
+  "updatedAt": "2027-04-12",
+  "readTime": "7 min de lectura",
+  "wordCount": 1430,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La mayoría de collares luminosos LED, colgantes reflectantes y localizadores tipo AirTag para perros utilizan una o dos pilas de botón de litio CR2032 de 3V (o CR2016 si van apiladas). Por su parte, los comederos automáticos para perros y gatos suelen funcionar enchufados a la corriente con un respaldo de emergencia de 3 o 4 pilas grandes tipo D (LR20) —o pilas AA en modelos compactos— para seguir dispensando comida si se va la luz.",
+  "comparisonTable": {
+    "caption": "Guía rápida de pilas para accesorios de perros y gatos",
+    "headers": [
+      "Accesorio de mascota",
+      "Pila más habitual",
+      "Voltaje",
+      "Equivalencias",
+      "Autonomía típica"
+    ],
+    "rows": [
+      [
+        "Colgante luminoso LED / chapita",
+        "CR2032 (1 o 2 unidades)",
+        "3.0V",
+        "DL2032 / ECR2032",
+        "30 a 80 horas en modo parpadeo"
+      ],
+      [
+        "Collar fino con doble pila apilada",
+        "2 × CR2016",
+        "3.0V c/u (6V total)",
+        "DL2016 / ECR2016",
+        "25 a 50 horas"
+      ],
+      [
+        "Localizador Apple AirTag en collar",
+        "1 × CR2032 (sin recubrimiento amargo)",
+        "3.0V",
+        "Panasonic CR2032 / Sony",
+        "10 a 12 meses"
+      ],
+      [
+        "Comedero automático estándar (Petlibro, Catit, HoneyGuaridan)",
+        "3 o 4 × D (LR20)",
+        "1.5V c/u",
+        "LR20 / MN1300 / Mono",
+        "3 a 6 meses en modo respaldo"
+      ],
+      [
+        "Comedero compacto o fuente sencilla",
+        "4 × AA (LR6)",
+        "1.5V c/u",
+        "LR6 / MN1500",
+        "1 a 3 meses"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Panasonic CR2032 3V Litio (Blíster)",
+      "badge": "Ideal Collares y AirTag",
+      "bestFor": "Collares luminosos LED de paseo nocturno y rastreadores AirTag en el collar",
+      "chemistry": "Litio Dióxido de Manganeso",
+      "voltage": "3.0V",
+      "capacityOrLife": "225 mAh aprox. / hasta 10 años almacenada",
+      "priceRange": "5 € – 9 € / $6 – $10 (pack 4 o 6 pilas)",
+      "keySpecs": [
+        "Voltaje estable de 3.0V sin recubrimiento amargo que bloquee el AirTag",
+        "Excelente comportamiento en paseos nocturnos con frío o lluvia",
+        "Dimensiones exactas 20 × 3,2 mm estándar IEC",
+        "Baja tasa de autodescarga"
+      ],
+      "pros": [
+        "100% compatible con Apple AirTag y collares LED sin falsos contactos",
+        "Soporta bien temperaturas bajas de invierno en paseos nocturnos",
+        "Marca fiable sin variaciones de grosor"
+      ],
+      "cons": [
+        "No incluye recubrimiento amargo infantil, guárdala lejos de perros cachorros y niños",
+        "En collares muy finos comprueba que no lleve dos CR2016 en lugar de una CR2032"
+      ],
+      "analysis": "La Panasonic CR2032 es la opción más segura y compatible para accesorios de collar porque entrega sus 3,0V sin capas superficiales que a veces interrumpen el contacto en carcasas de AirTag o collares LED sellados con goma. Además, al usar química de litio, mantiene la intensidad del LED durante los paseos de invierno cuando las pilas alcalinas baratas pierden fuerza por el frío.",
+      "queryES": "Panasonic CR2032",
+      "queryUS": "Panasonic CR2032 lithium battery"
+    },
+    {
+      "name": "Duracell Plus D (LR20 / MN1300)",
+      "badge": "Respaldo Comederos",
+      "bestFor": "Comederos automáticos de mascotas como respaldo ante cortes de electricidad",
+      "chemistry": "Alcalina 1.5V",
+      "voltage": "1.5V",
+      "capacityOrLife": "Alta capacidad (~12.000–15.000 mAh) / 10 años Duralock",
+      "priceRange": "9 € – 15 € / $10 – $16 (pack 4 unidades)",
+      "keySpecs": [
+        "Formato grande D / LR20 exigido por la mayoría de comederos automáticos",
+        "Capacidad suficiente para mover el motor sinfín durante semanas",
+        "Tecnología Duralock que mantiene la energía en espera hasta 10 años",
+        "Sellado de nylon resistente a fugas"
+      ],
+      "pros": [
+        "Gran reserva de energía para varios días o semanas sin luz eléctrica",
+        "Mantiene la carga en espera mientras el comedero funciona por cable USB",
+        "Fuerza constante para girar el dosificador de pienso sin atascos"
+      ],
+      "cons": [
+        "Conviene cambiarlas preventivamente cada 12 meses aunque no haya habido apagones",
+        "Son pilas pesadas y voluminosas"
+      ],
+      "analysis": "Los comederos automáticos de marcas como Petlibro, Xiaomi, HoneyGuaridan o Catit utilizan un motor eléctrico para girar las aspas del depósito de pienso. Por eso la mayoría incorpora un compartimento inferior para 3 o 4 pilas D (LR20): tienen suficiente capacidad y par de arranque para alimentar el motor y el reloj interno si salta el diferencial de casa mientras estás fuera. Las Duracell Plus D conservan su carga en modo espera durante meses gracias a su baja autodescarga.",
+      "queryES": "Duracell Plus D LR20",
+      "queryUS": "Duracell D batteries"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Pilas en collares luminosos, colgantes LED y localizadores",
+      "level": 2,
+      "paragraphs": [
+        "Los collares luminosos y chapitas LED de paseo nocturno se dividen en dos familias: los recargables por cable USB y los de pila reemplazable. Entre estos últimos, el formato rey es la pila de botón CR2032 de 3V. Sin embargo, algunos colgantes ultrafinos utilizan dos pilas CR2016 apiladas una encima de otra: suman el mismo grosor total (3,2 mm) pero entregan 6V en lugar de 3V.",
+        "Antes de comprar repuestos, abre la tapita de silicona o desenrosca el colgante y lee el código grabado en la cara plana de la pila antigua. Si usas un Apple AirTag sujeto al collar de tu perro, recuerda que lleva exactamente una CR2032 de 3V y conviene evitar pilas con recubrimiento amargo grueso que puedan impedir que el pin metálico cierre el circuito."
+      ],
+      "callout": {
+        "label": "Seguridad con Mascotas",
+        "text": "Si tu perro tiende a morder su collar o el de otros perros en el parque, prefiere collares LED recargables sellados por ultrasonidos en lugar de colgantes con pilas de botón accesibles."
+      }
+    },
+    {
+      "heading": "Por qué los comederos automáticos usan pilas tipo D (LR20)",
+      "level": 2,
+      "paragraphs": [
+        "Muchos dueños se sorprenden al abrir la base de su comedero automático y descubrir que pide tres o cuatro pilas cilíndricas gigantes de tipo D (LR20), un formato cada vez menos común en el hogar. El motivo es puramente mecánico: dispensar croquetas de pienso seco requiere vencer la fricción del tornillo sinfín y un posible bloqueo puntual, lo que exige un pico de corriente notable.",
+        "Mientras el comedero está enchufado a la pared mediante su adaptador USB, las pilas D permanecen en reposo como sistema de alimentación ininterrumpida (SAI). Si hay un corte de luz mientras estás trabajando o de viaje, las pilas entran en acción de inmediato para que tu perro o gato no pierda ninguna ración."
+      ]
+    },
+    {
+      "heading": "Cómo evitar fugas en el compartimento de pilas del comedero",
+      "level": 2,
+      "paragraphs": [
+        "Como las pilas de respaldo de un comedero suelen pasar meses o un año entero sin agotarse mientras el aparato funciona con el enchufe de pared, es fácil olvidarse de ellas hasta que se sulfatan. La humedad de las patas, el agua del bebedero cercano o los restos de polvo de pienso pueden acelerar la corrosión de los muelles.",
+        "Adopta la costumbre de revisar el compartimento inferior cada seis meses y sustituir el juego completo de pilas D una vez al año, aprovechando las viejas en alguna linterna grande. Nunca mezcles pilas nuevas con usadas ni combines marcas diferentes dentro del comedero."
+      ],
+      "bullets": [
+        "Verifica si tu comedero desactiva el Wi-Fi cuando funciona solo con pilas (es normal para ahorrar energía y mantener las tomas programadas).",
+        "No uses pilas recargables NiMH de 1,2V si el manual del comedero exige estrictamente alcalinas de 1,5V: 4 pilas de 1,2V suman 4,8V frente a los 6V esperados y pueden dar error de batería baja.",
+        "Asegúrate de que la tapa inferior queda bien atornillada para que ni el perro ni el gato puedan abrirla."
+      ]
+    },
+    {
+      "heading": "Collares antiladridos o de adiestramiento: formatos especiales",
+      "level": 2,
+      "paragraphs": [
+        "En collares electrónicos antiguos o de adiestramiento que no llevan batería interna recargable es frecuente encontrar pilas cilíndricas especiales de 6V como la 4LR44 (también llamada PX28A o 544) o pilas de litio CR2 / CR123A de 3V. Estas pilas no son intercambiables con pilas AA ni AAA.",
+        "Si tu collar utiliza una 4LR44 de 6V, puedes distinguirla rápidamente porque mide unos 25 mm de alto por 13 mm de diámetro y equivale a cuatro pilas LR44 encapsuladas en serie."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué pilas tener en casa para el kit de tu mascota",
+    "paragraphs": [
+      "Para mantener siempre operativos los accesorios de tu perro o gato sin gastar de más, basta con tener dos repuestos básicos en un cajón alto: un blíster de Panasonic CR2032 para el colgante luminoso nocturno o el AirTag del collar, y un pack de 4 pilas alcalinas Duracell Plus D (LR20) para el respaldo del comedero automático.",
+      "Si el comedero es tu única garantía de alimentación durante fines de semana fuera de casa, realiza una prueba rápida desconectando el cable de la pared durante una comida programada antes de salir de viaje. Así confirmarás en treinta segundos que el motor gira con fuerza usando únicamente las pilas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar adaptadores de AA a D dentro de un comedero automático?",
+      "answer": "Técnicamente caben, pero no es lo más recomendable para un comedero de mascotas. Una pila AA tiene alrededor de 2.500 mAh frente a los 12.000–15.000 mAh de una pila D real, por lo que su autonomía ante un apagón largo será cinco veces menor y podría quedarse sin fuerza para mover el dosificador."
+    },
+    {
+      "question": "¿Mi collar luminoso lleva una CR2032 o dos CR2016?",
+      "answer": "Ambas suman 3,2 mm de grosor total, pero entregan voltajes distintos (3V frente a 6V). Si el collar traía dos pilas finas apiladas, debes reponer dos CR2016; si pones una sola CR2032 de 3V, el LED apenas brillará o ni siquiera encenderá."
+    },
+    {
+      "question": "¿Por qué el comedero automático no se conecta al Wi-Fi cuando funciona solo con pilas?",
+      "answer": "Es una función de ahorro de energía intencionada en casi todos los comederos inteligentes. El módulo Wi-Fi consume mucha batería, así que ante un corte de luz el comedero lo apaga y mantiene únicamente el reloj interno y el motor para cumplir los horarios ya guardados."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pilas-llaves-coche-mandos-domotica",
+    "que-pila-lleva-llave-volkswagen-seat-skoda-audi",
+    "que-pila-lleva-mando-garaje-segun-marca",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

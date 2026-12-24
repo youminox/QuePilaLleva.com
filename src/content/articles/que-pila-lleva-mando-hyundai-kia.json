@@ -1,0 +1,206 @@
+{
+  "id": 111,
+  "slug": "que-pila-lleva-mando-hyundai-kia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pilas-llaves-mandos-hogar",
+  "title": "Qué Pila Lleva la Llave Hyundai y Kia (Tucson, Sportage)",
+  "metaDescription": "Todas las llaves Smart Key y plegables de Hyundai y Kia: pila CR2032 recomendada, apertura sin dañar el plástico y arranque de emergencia.",
+  "primaryKeyword": "que pila lleva llave hyundai kia",
+  "secondaryKeywords": [
+    "equivalencia que pila lleva llave hyundai kia",
+    "pilas llaves mandos hogar guia",
+    "Panasonic CR2032",
+    "Energizer CR2032"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a que pila lleva llave hyundai kia con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Panasonic CR2032",
+    "Energizer CR2032"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Litio-Dióxido de Manganeso (Li-MnO2)",
+    "nominalVoltage": "3.0V",
+    "dimensionsMm": "20.0 × 3.2 mm (CR2032)",
+    "equivalentCodes": "CR2032 / DL2032 / ECR2032 / 5004LC",
+    "keyAlert": "En las nuevas Smart Key de Hyundai/Kia (2022+) la tapa trasera sale haciendo palanca por la ranura tras extraer el espadín metálico; nunca fuerces el logotipo."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-08",
+  "publishedAt": "2027-02-08",
+  "updatedAt": "2027-02-08",
+  "readTime": "7 min de lectura",
+  "wordCount": 1377,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La inmensa mayoría de llaves inteligentes (Smart Key) y mandos plegables de Hyundai (Tucson, Kona, i20, i30, Ioniq) y Kia (Sportage, Niro, Ceed, Picanto, EV6) llevan una pila de botón de litio CR2032 de 3 voltios. Solo algunos mandos antiguos de finales de los años 2000 utilizan una CR2025 o CR1620.",
+  "comparisonTable": {
+    "caption": "Pila exacta según el modelo y tipo de llave de Hyundai y Kia",
+    "headers": [
+      "Marca y Modelos",
+      "Tipo de Llave",
+      "Años Aprox.",
+      "Pila Compatible",
+      "Voltaje / Grosor"
+    ],
+    "rows": [
+      [
+        "Hyundai Tucson / Kona / i30 / Ioniq 5",
+        "Smart Key (arranque por botón)",
+        "2016 – 2026",
+        "CR2032",
+        "3.0V / 3.2 mm"
+      ],
+      [
+        "Kia Sportage / Niro / Ceed / EV6",
+        "Smart Key (3 o 4 botones)",
+        "2016 – 2026",
+        "CR2032",
+        "3.0V / 3.2 mm"
+      ],
+      [
+        "Hyundai i10 / i20 / Kia Picanto / Rio",
+        "Llave plegable de espadín",
+        "2014 – 2025",
+        "CR2032",
+        "3.0V / 3.2 mm"
+      ],
+      [
+        "Hyundai ix35 / Kia Sorento antiguos",
+        "Mando separado o llave fija",
+        "2008 – 2013",
+        "CR2032 o CR2025",
+        "3.0V / 3.2 o 2.5 mm"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Panasonic CR2032 Litio 3V (Blíster 4 uds)",
+      "badge": "Calidad OEM Original",
+      "bestFor": "Llaves Smart Key modernas de Hyundai y Kia con apertura manos libres",
+      "chemistry": "Litio 3V (Li-MnO2)",
+      "voltage": "3.0V",
+      "capacityOrLife": "225 mAh / 10 años de caducidad",
+      "priceRange": "5 € – 8 € / $6 – $9",
+      "keySpecs": [
+        "La misma marca que montan de fábrica muchos mandos asiáticos",
+        "Voltaje muy estable frente a picos de transmisión RF/LF",
+        "Embalaje seguro para niños con sellado individual",
+        "Dimensiones exactas 20.0 × 3.2 mm"
+      ],
+      "pros": [
+        "Máxima autonomía en llaves de proximidad constante",
+        "Cero problemas de grosor o falso contacto en la pestaña",
+        "Precio muy económico por unidad"
+      ],
+      "cons": [
+        "Hay que asegurarse de comprarla a vendedor fiable para evitar falsificaciones",
+        "Sin recubrimiento amargo en algunas series estándar"
+      ],
+      "analysis": "Panasonic es proveedor habitual de primer equipo para fabricantes coreanos y japoneses. En las llaves Smart Key de Hyundai Tucson o Kia Sportage, que emiten señales de baja frecuencia de forma continua al acercarse al vehículo, una CR2032 de Panasonic ofrece entre 18 y 24 meses de autonomía estable. Su voltaje se mantiene firme por encima de los 2.9V durante casi todo el ciclo, evitando que el cuadro de instrumentos muestre el aviso de 'Batería de llave baja' de manera prematura.",
+      "queryES": "Panasonic CR2032 pack 4",
+      "queryUS": "Panasonic CR2032 4 pack"
+    },
+    {
+      "name": "Energizer CR2032 Litio 3V (Con Recubrimiento Amargo)",
+      "badge": "Más Segura en Casa",
+      "bestFor": "Hogares con niños pequeños y reemplazos rápidos en cualquier llave Hyundai/Kia",
+      "chemistry": "Litio 3V",
+      "voltage": "3.0V",
+      "capacityOrLife": "235 mAh / 10 años en blíster",
+      "priceRange": "5 € – 9 € / $6 – $10",
+      "keySpecs": [
+        "Capa protectora con sabor amargo (Bitrex) anti-ingestión",
+        "Alta resistencia a temperaturas extremas en verano/invierno",
+        "Equivalencia directa DL2032 / ECR2032",
+        "Compatible con todas las carcasas Hyundai y Kia"
+      ],
+      "pros": [
+        "Seguridad infantil adicional sin perder conductividad",
+        "Capacidad ligeramente superior en descargas intermitentes",
+        "Fácil disponibilidad en Amazon y supermercados"
+      ],
+      "cons": [
+        "Si la llave tiene contactos muy sucios, conviene limpiar el borde",
+        "Coste algo superior en packs de 2 unidades"
+      ],
+      "analysis": "La Energizer CR2032 es una apuesta segura tanto por rendimiento como por seguridad doméstica. Cuenta con una capacidad nominal de unos 235 mAh y soporta sin problemas el calor del habitáculo si dejas una segunda llave guardada en casa o de viaje. Su recubrimiento amargo no afecta al contacto eléctrico en los mandos Hyundai y Kia, aunque siempre es recomendable manipular la pila por los cantos para no transferir grasa de los dedos a las caras metálicas.",
+      "queryES": "Energizer CR2032 litio",
+      "queryUS": "Energizer CR2032 lithium"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo abrir la llave Smart Key de Hyundai y Kia sin marcar el plástico",
+      "level": 2,
+      "paragraphs": [
+        "Tanto Hyundai como Kia comparten plataforma electrónica y diseño modular en sus mandos inteligentes. Para cambiar la pila en modelos como el Tucson (NX4), Kona, Sportage (NQ5) o Niro, primero debes liberar la llave mecánica de emergencia. Busca el pequeño botón metálico o pestaña deslizante en la parte trasera o lateral del mando, púlsalo y tira del llavero para extraer el espadín.",
+        "Una vez fuera el espadín, observa el hueco que ha quedado libre: verás una ranura rectangular estrecha diseñada específicamente para hacer palanca. Introduce ahí la punta de un destornillador plano envuelto en un paño fino, o la propia punta del espadín metálico en ángulo suave, y gira un cuarto de vuelta. La carcasa se abrirá por la mitad haciendo un 'clic' limpio sin arañar los bordes exteriores."
+      ],
+      "bullets": [
+        "Anota siempre la orientación del signo '+' antes de retirar la pila gastada.",
+        "En las llaves nuevas de tipo ovalado (Hyundai Ioniq 6 / Kona 2024+), la tapa trasera se separa desde la base inferior.",
+        "En llaves plegables con espadín lateral, la tapa trasera lleva una pequeña muesca junto al eje del botón de apertura."
+      ]
+    },
+    {
+      "heading": "El truco de emergencia si la pila muere lejos de casa",
+      "level": 2,
+      "paragraphs": [
+        "Si la pila CR2032 se agota por completo y el coche no abre al pulsar el botón ni al tocar la maneta, no te quedarás tirado. Primero, extrae la llave mecánica oculta dentro del mando. Si la maneta de la puerta tiene una tapa de plástico ciega en el extremo derecho, introduce la llave por debajo en la ranura inferior para hacer saltar esa pequeña cubierta y acceder al bombín tradicional.",
+        "Al abrir la puerta saltará brevemente la alarma del vehículo hasta que arranques el motor. Para arrancar sin pila en el mando, pisa el freno (o el embrague en cambio manual) y presiona el botón Start/Stop directamente con la parte trasera o superior de la propia llave inteligente. El transpondedor RFID pasivo del mando se alimentará por inducción desde la antena del botón y permitirá el arranque."
+      ],
+      "callout": {
+        "label": "Nota Importante",
+        "text": "Si ves el mensaje 'Batería de llave baja' en el cuadro de tu Hyundai o Kia, aún tienes entre 1 y 3 semanas de margen, pero conviene cambiar la CR2032 cuanto antes para evitar que falle el bloqueo."
+      }
+    },
+    {
+      "heading": "Cuidado con el recubrimiento amargo y las pilas CR2025",
+      "level": 2,
+      "paragraphs": [
+        "Un detalle técnico relevante en los mandos modernos es no confundir una CR2032 (3.2 mm de grosor) con una CR2025 (2.5 mm). Aunque ambas tienen 20 mm de diámetro y 3 voltios, poner una CR2025 en una llave Hyundai/Kia que exige CR2032 hará que la pestaña metálica haga poca presión, provocando desconexiones con los baches o menor alcance.",
+        "Además, si compras pilas con recubrimiento infantil amargo (frecuente en marcas como Duracell), asegúrate de que el contacto negativo inferior toque la zona central metálica sin residuos y limpia suavemente la superficie con un paño seco si notas que el mando no responde al primer toque tras el cambio."
+      ]
+    },
+    {
+      "heading": "¿Hay que volver a programar la llave después de cambiar la pila?",
+      "level": 2,
+      "paragraphs": [
+        "No. Los mandos de Hyundai y Kia almacenan el código de inmovilizador y la sincronización en una memoria no volátil que no depende de la pila CR2032. Puedes tardar varios minutos en hacer el reemplazo con total tranquilidad.",
+        "Si tras colocar la pila nueva el coche no reacciona inmediatamente, acércate a la puerta y pulsa el botón de apertura dos o tres veces seguidas para que el receptor del vehículo vuelva a sincronizar el código dinámico (rolling code)."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Consejos para comprar la pila CR2032 adecuada para tu mando",
+    "paragraphs": [
+      "El error más habitual es comprar paquetes genéricos de diez pilas por un euro en bazares o tiendas sin control de rotación. Esas pilas suelen llevar años almacenadas o usar litio de baja densidad, por lo que apenas duran dos o tres meses en una Smart Key que se comunica constantemente con el coche.",
+      "Opta siempre por marcas contrastadas como Panasonic CR2032 o Energizer CR2032 en blísteres sellados de 2 o 4 unidades. Aprovecha el cambio para sustituir también la pila de la llave de repuesto que guardas en casa; así ambas mantendrán la misma fiabilidad y evitarás sorpresas si un día necesitas usarla."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Todas las llaves de Hyundai Tucson y Kia Sportage llevan CR2032?",
+      "answer": "Sí, todas las generaciones modernas con llave plegable o Smart Key (desde aproximadamente 2010 hasta los modelos actuales) utilizan una única pila CR2032 de 3V. Solo algunas llaves muy antiguas de primera generación podían llevar CR2025 o CR1620."
+    },
+    {
+      "question": "¿Cuánto dura la pila de una llave Smart Key de Hyundai o Kia?",
+      "answer": "Lo habitual es entre 18 y 24 meses de uso normal. Si guardas la llave muy cerca de la puerta del garaje o del coche (a menos de 3 metros), la comunicación continua por proximidad puede reducir esa duración a unos 10 o 12 meses."
+    },
+    {
+      "question": "¿Qué hago si cambié la pila CR2032 pero sigue saliendo el aviso de batería baja?",
+      "answer": "Comprueba primero con un multímetro que la pila nueva marque al menos 3.1V-3.2V (muchas pilas caducadas vienen por debajo de 2.9V). Si la pila está bien, limpia las patillas doradas dentro del mando con un bastoncillo y un poco de alcohol isopropílico."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pilas-llaves-coche-mandos-domotica",
+    "que-pila-lleva-llave-volkswagen-seat-skoda-audi",
+    "que-pila-lleva-mando-garaje-segun-marca",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

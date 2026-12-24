@@ -1,0 +1,207 @@
+{
+  "id": 84,
+  "slug": "diferencia-pilas-12v-a23-23a-vs-a27-27a",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "equivalencias-tecnologia-pilas",
+  "title": "Diferencia entre Pilas A23 (23A) y A27 (27A) de 12V",
+  "metaDescription": "Ambas dan 12 voltios para mandos de garaje, pero difieren en diámetro (10.3 mm vs 8.0 mm) y capacidad: tabla exacta de equivalencias MN21/MN27.",
+  "primaryKeyword": "diferencia pila a23 23a vs a27 27a 12v",
+  "secondaryKeywords": [
+    "equivalencia diferencia pila a23 23a vs a27 27a 12v",
+    "equivalencias tecnologia pilas guia",
+    "Duracell MN21 A23 12V",
+    "Energizer A27 12V"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a diferencia pila a23 23a vs a27 27a 12v con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Duracell MN21 A23 12V",
+    "Energizer A27 12V"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Alcalina de Alto Voltaje (8 celdas LR932 / LR632 en serie)",
+    "nominalVoltage": "12.0V",
+    "dimensionsMm": "A23: 10.3 × 28.5 mm | A27: 8.0 × 28.2 mm",
+    "equivalentCodes": "A23 = 23A / MN21 / V23GA / L1028 | A27 = 27A / MN27 / GP27A / G27A",
+    "keyAlert": "Aunque miden prácticamente lo mismo de largo (~28 mm) y ambas entregan 12V, NO son intercambiables: la A23 es 2.3 mm más gruesa y no cabe en un mando para A27."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-20",
+  "publishedAt": "2027-01-20",
+  "updatedAt": "2027-01-20",
+  "readTime": "7 min de lectura",
+  "wordCount": 1312,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia entre una pila A23 (23A) y una A27 (27A) está en su diámetro y capacidad, no en el voltaje ni en la longitud. Ambas entregan 12 voltios y miden unos 28.2–28.5 mm de largo, pero la A23 tiene 10.3 mm de grosor (~55 mAh) frente a los 8.0 mm de la A27 (~20 mAh). Por tanto, no son intercambiables físicamente.",
+  "comparisonTable": {
+    "caption": "Tabla comparativa exacta de medidas, códigos y equivalencias: A23 (MN21) vs A27 (MN27)",
+    "headers": [
+      "Especificación",
+      "Pila A23 / 23A (MN21)",
+      "Pila A27 / 27A (MN27)",
+      "¿Son Compatibles?"
+    ],
+    "rows": [
+      [
+        "Voltaje nominal",
+        "12V (Alcalina)",
+        "12V (Alcalina)",
+        "Sí en voltaje"
+      ],
+      [
+        "Diámetro (Grosor)",
+        "10.3 mm (más ancha)",
+        "8.0 mm (más fina)",
+        "NO (2.3 mm de diferencia)"
+      ],
+      [
+        "Longitud (Largo)",
+        "28.5 mm",
+        "28.2 mm",
+        "Prácticamente igual"
+      ],
+      [
+        "Capacidad típica",
+        "50 – 55 mAh",
+        "18 – 22 mAh",
+        "A23 dura más del doble"
+      ],
+      [
+        "Códigos equivalentes",
+        "MN21, V23GA, L1028, 8LR932, GP23A",
+        "MN27, GP27A, G27A, L828, 8LR732",
+        "Revisar código exacto"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Duracell MN21 / A23 12V Alcalina (Pack 2 o 4)",
+      "badge": "Estándar para A23 / MN21",
+      "bestFor": "Mandos de garaje clásicos, timbres inalámbricos y alarmas de coche",
+      "chemistry": "Alcalina 12V (8 microceldas en serie)",
+      "voltage": "12.0V",
+      "capacityOrLife": "55 mAh / 5 años almacenamiento",
+      "priceRange": "5 € – 8 € / $5 – $9",
+      "keySpecs": [
+        "Código Duracell MN21 (100 % equivalente a A23, 23A y V23GA)",
+        "Dimensiones exactas: 10.3 × 28.5 mm",
+        "Tecnología Duralock de conservación en embalaje",
+        "Entrega estable para pulsos de radiofrecuencia de 433 MHz"
+      ],
+      "pros": [
+        "Mayor estabilidad de alcance en mandos de garaje a distancia",
+        "Evita fugas internas que dañan la placa RF del mando",
+        "Disponibilidad inmediata en packs de 2 y 4 unidades"
+      ],
+      "cons": [
+        "Más cara por unidad que las marcas genéricas chinas",
+        "Solo sirve para dispositivos de diámetro 10.3 mm (no entra en hueco A27)"
+      ],
+      "analysis": "La Duracell MN21 es la referencia más buscada en formato A23 (23A) de 12V. En mandos de portón automático y timbres inalámbricos, usar una celda de marca reconocida evita dos problemas típicos de las pilas baratas: la caída rápida de alcance (tener que acercarse a dos metros de la puerta para que abra) y la sulfatación entre las ocho microceldas internas que componen la pila.",
+      "queryES": "Duracell MN21 A23 12V",
+      "queryUS": "Duracell MN21 23A 12V"
+    },
+    {
+      "name": "Energizer A27 12V Alcalina",
+      "badge": "Estándar para A27 / MN27",
+      "bestFor": "Mandos de garaje ultracompactos, collares de adiestramiento y llaves finas",
+      "chemistry": "Alcalina 12V (8 microceldas en serie)",
+      "voltage": "12.0V",
+      "capacityOrLife": "20 mAh / 3-5 años almacenamiento",
+      "priceRange": "4 € – 8 € / $5 – $9",
+      "keySpecs": [
+        "Código estándar A27 / 27A / MN27 / GP27A",
+        "Diámetro delgado de 8.0 mm por 28.2 mm de largo",
+        "Voltaje de 12V para transmisores miniatura",
+        "Construcción sellada resistente a vibraciones en llaveros"
+      ],
+      "pros": [
+        "Encaje preciso en portapilas estrechos de mandos modernos",
+        "Buena retención de carga para llevar en el llavero",
+        "Fiabilidad contrastada frente a falsos contactos"
+      ],
+      "cons": [
+        "Capacidad limitada (~20 mAh) por su tamaño tan fino",
+        "No sirve como sustituta de la A23 salvo que quede suelta (no hace contacto)"
+      ],
+      "analysis": "Cuando tu mando de garaje o alarma es especialmente delgado, casi con seguridad utiliza una pila A27 (27A) de 8.0 mm de diámetro. La Energizer A27 ofrece una construcción muy sólida para resistir los golpes diarios dentro del bolso o bolsillo del pantalón, manteniendo la tensión de 12V necesaria para emitir señal limpia de radiofrecuencia.",
+      "queryES": "Energizer A27 12V",
+      "queryUS": "Energizer A27 12V battery"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué parecen idénticas pero no encajan: 10.3 mm vs 8.0 mm",
+      "level": 2,
+      "paragraphs": [
+        "A simple vista en una foto de Amazon o en un cajón, una pila A23 y una A27 parecen gemelas: ambas son cilindros pequeños más cortos que una pila AAA, ambas indican '12V' en la etiqueta y ambas miden prácticamente lo mismo de largo (28.5 mm la A23 frente a 28.2 mm la A27). Sin embargo, el error al comprarlas online es muy frecuente.",
+        "La diferencia crítica está en el grosor: la A23 mide 10.3 mm de diámetro (casi como una pila AAA), mientras que la A27 es notablemente más fina, con solo 8.0 mm de diámetro. Si intentas meter una A23 en un mando diseñado para A27, no entrará en el hueco. Y si metes una A27 en un mando de A23, bailará suelta y no hará contacto fiable con los bornes."
+      ],
+      "bullets": [
+        "Regla visual rápida: si es casi tan gruesa como una AAA pero la mitad de larga, es A23 (MN21).",
+        "Si es visiblemente más delgada que un lápiz estándar, es A27 (MN27).",
+        "Comprueba siempre la inscripción grabada en el fondo del portapilas del mando antes de pedir."
+      ]
+    },
+    {
+      "heading": "Cómo consiguen dar 12 voltios en un tamaño tan pequeño",
+      "level": 2,
+      "paragraphs": [
+        "Una pila alcalina convencional (como una AA o AAA) solo produce 1.5 voltios por celda química. Para alcanzar los 12V necesarios en los antiguos transmisores de radiofrecuencia de 315 MHz o 433 MHz, tanto la A23 como la A27 esconden en realidad ocho diminutas pilas botón alcalinas apiladas en serie dentro de un tubo metálico (8 × 1.5V = 12V).",
+        "En el caso de la A23 (código técnico IEC 8LR932), apila ocho celdas LR932 de mayor superficie, lo que le permite almacenar unos 55 mAh. La A27 (IEC 8LR732) apila ocho celdas LR632/LR732 más estrechas, reduciendo su capacidad total a unos 20 mAh."
+      ],
+      "callout": {
+        "label": "Nota Técnica",
+        "text": "Por estar formadas por 8 microceldas internas, las pilas A23 y A27 se descargan muy rápido si se dejan pulsadas en el bolsillo. Nunca las sustituyas por pilas de litio recargables sin verificar el voltaje exacto."
+      }
+    },
+    {
+      "heading": "Tabla de nombres equivalentes según fabricante",
+      "level": 2,
+      "paragraphs": [
+        "Otro motivo de confusión habitual es que cada marca utiliza una nomenclatura distinta para exactamente la misma pila. Duracell llama MN21 a la A23 y MN27 a la A27; Varta suele etiquetarlas como V23GA y V27A; mientras que los fabricantes asiáticos de mandos de garaje imprimen simplemente 23A o 27A.",
+        "Todas esas variantes son 100 % compatibles entre sí dentro de su respectivo grupo de diámetro. Solo debes respetar el número clave: 23 (o 21 en Duracell) para la de 10.3 mm, y 27 para la de 8.0 mm."
+      ]
+    },
+    {
+      "heading": "Qué usos tienen hoy en día las pilas A23 y A27",
+      "level": 2,
+      "paragraphs": [
+        "Aunque muchos mandos modernos de garaje y llaves de coche han migrado a pilas botón de litio CR2032 de 3V por ser más planas y duraderas, millones de automatismos de puertas, persianas motorizadas, timbres inalámbricos, alarmas de motocicleta y punteros láser siguen funcionando con A23 o A27.",
+        "En el caso de la A27, al tener apenas 20 mAh de capacidad, su duración suele rondar entre 6 y 12 meses en uso normal de garaje. Por ello conviene comprar paquetes de 2 o 4 unidades de marcas fiables como Duracell o Energizer y guardar el repuesto en casa."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre Duracell MN21 (A23) y Energizer A27 sin equivocarte",
+    "paragraphs": [
+      "Antes de añadir una pila de 12V al carrito de Amazon, saca la pila agotada de tu mando y lee el código impreso en el lateral: si ves '23A', 'A23', 'MN21', 'V23GA' o 'L1028', necesitas una pila de 10.3 mm como la Duracell MN21 A23 12V. Si por el contrario lees '27A', 'A27', 'MN27' o 'GP27A', necesitas la versión delgada de 8.0 mm como la Energizer A27 12V.",
+      "Si el texto de la pila vieja se ha borrado por el uso, mide su grosor con una regla escolar sencilla: 1 centímetro (10.3 mm) corresponde siempre a la A23, mientras que 8 milímetros (0.8 cm) corresponden a la A27. Con esa comprobación de cinco segundos evitarás devoluciones innecesarias."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner una pila A27 en un mando que usa A23 si le pongo papel aluminio?",
+      "answer": "No es recomendable. Aunque ambas son de 12V y casi igual de largas, la A27 es 2.3 mm más fina y tiene menos de la mitad de capacidad (20 mAh frente a 55 mAh). Hacer apaños con papel aluminio puede provocar cortocircuitos o falsos contactos cuando el mando vibra en el bolsillo."
+    },
+    {
+      "question": "¿La pila Duracell MN21 es exactamente igual que la 23A?",
+      "answer": "Sí, son exactamente la misma pila. MN21 es el código comercial exclusivo que utiliza Duracell para la pila alcalina estándar de 12V y 10.3 × 28.5 mm conocida internacionalmente como A23, 23A o V23GA."
+    },
+    {
+      "question": "¿Existen pilas recargables equivalentes a la A23 o A27 de 12V?",
+      "answer": "No existen pilas recargables estándar fiables en formato A23 o A27 que entreguen 12V reales con buena capacidad. Debido a su tamaño diminuto, la opción práctica y segura en mandos de garaje sigue siendo usar pilas alcalinas primarias de marca reconocida."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-organizadores-adaptadores-kits-pilas",
+    "tabla-equivalencias-pilas-boton-fabricantes",
+    "equivalencia-pila-lr44-ag13-a76-sr44-357",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

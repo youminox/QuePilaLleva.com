@@ -1,0 +1,221 @@
+{
+  "id": 40,
+  "slug": "que-voltaje-debe-marcar-pila-nueva-y-gastada",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "comprobadores-organizadores",
+  "title": "Tabla de Voltaje de una Pila Nueva y Agotada (1.5V, 3V, 9V)",
+  "metaDescription": "Valores exactos en voltios en vacío y bajo carga para alcalinas 1.5V, NiMH 1.2V, litio CR2032 3V, óxido de plata 1.55V y 9V.",
+  "primaryKeyword": "voltaje pila nueva y gastada tabla",
+  "secondaryKeywords": [
+    "equivalencia voltaje pila nueva y gastada tabla",
+    "comprobadores organizadores guia",
+    "AstroAI AM33D Multímetro",
+    "Dlyfull B2 Comprobador"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a voltaje pila nueva y gastada tabla con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "AstroAI AM33D Multímetro",
+    "Dlyfull B2 Comprobador"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Alcalina / NiMH / Litio 3V / Óxido Plata / 9V",
+    "nominalVoltage": "1.2V – 9.0V",
+    "dimensionsMm": "Todos los formatos domésticos",
+    "equivalentCodes": "Voltaje en vacío (OCV) vs Voltaje bajo carga",
+    "keyAlert": "Una pila alcalina de 1.5V nueva marca ~1.60V sin carga; si baja de 1.20V en reposo o 1.05V bajo carga está agotada."
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1367,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una pila alcalina de 1.5 V nueva marca entre 1.58 V y 1.62 V en vacío y se considera agotada por debajo de 1.20 V (o 1.05 V bajo carga). Las recargables NiMH de 1.2 V marcan 1.40–1.45 V recién cargadas y están vacías al caer a 1.00 V. Una pila de litio CR2032 de 3 V nueva da 3.20–3.30 V y falla por debajo de 2.75 V, mientras que una alcalina de 9 V marca ~9.5 V nueva y muere cerca de 7.0 V.",
+  "comparisonTable": {
+    "caption": "Tabla maestra de voltaje nuevo, a media vida y agotado por química",
+    "headers": [
+      "Química y Formato",
+      "Voltaje Nominal",
+      "Nueva (en vacío)",
+      "Media Vida (~50 %)",
+      "Agotada (Reemplazar)"
+    ],
+    "rows": [
+      [
+        "Alcalina 1.5V (AA, AAA, C, D, LR44)",
+        "1.50V",
+        "1.58V – 1.62V",
+        "1.30V – 1.40V",
+        "< 1.20V (vacío) / < 1.05V (carga)"
+      ],
+      [
+        "Recargable NiMH 1.2V (HR6, HR03)",
+        "1.20V",
+        "1.38V – 1.45V (recién cargada)",
+        "1.22V – 1.26V",
+        "< 1.05V (recargar antes de 0.9V)"
+      ],
+      [
+        "Litio Botón 3V (CR2032, CR2025, CR1632)",
+        "3.00V",
+        "3.20V – 3.30V",
+        "2.95V – 3.05V",
+        "< 2.75V – 2.80V"
+      ],
+      [
+        "Litio Cilíndrica 1.5V (FR6 AA, FR03 AAA)",
+        "1.50V",
+        "1.75V – 1.80V",
+        "1.50V – 1.60V",
+        "< 1.30V"
+      ],
+      [
+        "Óxido de Plata 1.55V (377, 357, SR44)",
+        "1.55V",
+        "1.58V – 1.62V",
+        "1.54V – 1.56V",
+        "< 1.45V"
+      ],
+      [
+        "Alcalina 9V (6LR61)",
+        "9.00V",
+        "9.40V – 9.65V",
+        "8.10V – 8.60V",
+        "< 7.20V"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "AstroAI AM33D Multímetro Digital (2000 Cuentas)",
+      "badge": "Mejor Multímetro Económico",
+      "bestFor": "Medir con precisión decimal pilas de 1.5V, 3V, 9V, cargadores y continuidad",
+      "chemistry": "Instrumento de medición universal",
+      "voltage": "Rango DC hasta 600V (escala 2V / 20V)",
+      "capacityOrLife": "Incluye pila 9V y cables con pinzas",
+      "priceRange": "12 € – 18 € / $13 – $19",
+      "keySpecs": [
+        "Escalas dedicadas de 2V y 20V DC con 2 decimales",
+        "Pantalla retroiluminada con retención de lectura (Hold)",
+        "Funda protectora de goma antichoque",
+        "Mide voltaje, resistencia y continuidad de muelles"
+      ],
+      "pros": [
+        "Precisión muy superior a cualquier comprobador de agujas",
+        "Permite diagnosticar cables rotos y contactos sulfatados",
+        "Precio muy accesible para uso doméstico y bricolaje"
+      ],
+      "cons": [
+        "Mide en circuito abierto (sin carga) salvo que uses resistencia externa",
+        "Requiere seleccionar la rueda en V DC manualmente"
+      ],
+      "analysis": "El AstroAI AM33D es el multímetro ideal para tener en casa sin complicaciones. Al situar el selector en «2V» para pilas individuales o «20V» para pilas de 9V, obtienes dos decimales exactos para comparar directamente con la tabla de voltajes. Además, su función de continuidad sirve para verificar si un portapilas sulfatado sigue conduciendo electricidad.",
+      "queryES": "AstroAI AM33D multimetro digital",
+      "queryUS": "AstroAI AM33D digital multimeter"
+    },
+    {
+      "name": "Dlyfull B2 Comprobador Digital Universal",
+      "badge": "Más Rápido Bajo Carga",
+      "bestFor": "Comprobar decenas de pilas en segundos sin interpretar curvas de descarga",
+      "chemistry": "Compatible Alcalina, NiMH, Litio 3V y 9V",
+      "voltage": "1.2V / 1.5V / 3.0V / 9.0V",
+      "capacityOrLife": "Lectura instantánea bajo carga simulada",
+      "priceRange": "12 € – 18 € / $13 – $20",
+      "keySpecs": [
+        "Aplica carga resistiva real durante la prueba",
+        "Admite pilas de botón CR2032 y LR44 sin pinzas",
+        "Indicador gráfico Poor / Weak / Good",
+        "Lectura digital con un decimal"
+      ],
+      "pros": [
+        "Detecta pilas falsamente llenas que caen bajo carga",
+        "Mucho más rápido que usar las dos puntas de un multímetro",
+        "No requiere conocimientos técnicos para usarlo"
+      ],
+      "cons": [
+        "Menor resolución que un multímetro (un decimal frente a dos)",
+        "Solo sirve para medir pilas, no enchufes ni cables"
+      ],
+      "analysis": "Cuando necesitas revisar veinte pilas sueltas de un cajón o comprobar una CR2032 de una llave de coche, el Dlyfull B2 ahorra muchísimo tiempo respecto a un multímetro. Su circuito aplica una pequeña demanda de corriente que desenmascara al instante las pilas alcalinas con alta resistencia interna.",
+      "queryES": "Dlyfull B2 comprobador pilas",
+      "queryUS": "Dlyfull B2 battery tester"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué una pila nueva marca más voltios que su etiqueta",
+      "level": 2,
+      "paragraphs": [
+        "Es normal sorprenderse al medir una pila AA recién sacada del blíster y ver 1.61 V en la pantalla del multímetro, o comprobar una CR2032 nueva y obtener 3.28 V. El valor impreso en el cuerpo (1.5 V, 3 V, 9 V) es el voltaje nominal medio de trabajo, no la tensión máxima en reposo.",
+        "Cuando una celda está intacta y sin carga conectada, su potencial electroquímico en circuito abierto (OCV) es ligeramente superior. En pilas de litio 1.5 V como las Energizer Ultimate Lithium (FR6), ese valor inicial alcanza incluso 1.78 V en vacío, cayendo instantáneamente a ~1.55 V en cuanto el aparato empieza a consumir corriente sin dañar la electrónica."
+      ],
+      "bullets": [
+        "Alcalina 1.5V nueva: ~1.60 V en reposo.",
+        "Litio FR6 1.5V nueva: ~1.78 V en reposo.",
+        "Litio CR2032 3V nueva: ~3.28 V en reposo.",
+        "Alcalina 9V nueva: ~9.55 V en reposo (son 6 celdas de ~1.59 V en serie)."
+      ]
+    },
+    {
+      "heading": "Diferencia crítica entre voltaje en vacío y voltaje bajo carga",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente al usar un multímetro es dar por buena una pila alcalina que marca 1.38 V sobre la mesa. Conforme una pila envejece, no solo pierde voltaje en reposo, sino que aumenta drásticamente su resistencia interna. Al estar desconectada, la tensión parece aceptable.",
+        "Sin embargo, al exigirle 100 o 200 miliamperios para encender una linterna LED o mover un motor de juguete, la caída de tensión interna desploma el voltaje útil por debajo de 1.0 V y el aparato se apaga. Por eso, el voltaje real de corte siempre debe evaluarse bajo carga o sabiendo que una alcalina por debajo de 1.25 V en vacío ya tiene muy poca energía útil."
+      ],
+      "callout": {
+        "label": "Dato Técnico",
+        "text": "En pilas de botón CR2032 de 3 V, una caída de apenas 0.25 V (de 3.0 V a 2.75 V) suele bastar para que una llave de coche o una placa base emitan aviso de batería baja."
+      }
+    },
+    {
+      "heading": "Cómo medir correctamente una pila con multímetro paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Conecta la punta negra en el puerto COM del multímetro y la punta roja en el puerto marcado con «V» (voltaje). Gira la rueda selectora hacia la zona de corriente continua (V con una línea recta y tres puntos debajo, nunca en V~ alterna).",
+        "Para pilas de 1.2 V, 1.5 V y 3 V, elige la escala de «20V» (o «2V» si solo mides pilas de 1.5 V para ganar un decimal extra). Toca con la punta roja el polo positivo (+) y con la punta negra el polo negativo (-). Si aparecen los números con un signo menos delante (-1.58), simplemente has invertido las puntas: el valor absoluto es correcto."
+      ]
+    },
+    {
+      "heading": "Por qué las pilas de óxido de plata y NiMH engañan en la medición",
+      "level": 2,
+      "paragraphs": [
+        "No todas las químicas bajan de voltaje de forma gradual como las alcalinas. Tanto las pilas recargables NiMH (1.2 V) como las pilas de reloj de óxido de plata (1.55 V) y las de litio (3.0 V) tienen una curva de descarga muy plana. Esto significa que mantienen prácticamente el mismo voltaje durante el 80 % o 90 % de su vida útil.",
+        "Una pila SR626SW (377) puede marcar 1.55 V cuando lleva dos años funcionando y caer de golpe a 1.30 V en sus últimos días. De igual modo, una Eneloop NiMH se mantiene cerca de 1.24 V durante casi toda su descarga y luego cae en picado hacia 1.00 V al final. En estas químicas, un ligero descenso de 0.1 V ya avisa de que queda muy poca autonomía."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Multímetro o comprobador digital: qué te conviene según lo que midas",
+    "paragraphs": [
+      "Si solo quieres clasificar pilas sueltas en casa para saber cuáles guardar y cuáles reciclar, un comprobador digital con carga integrada como el Dlyfull B2 es más cómodo, rápido y evita falsos positivos en pilas alcalinas desgastadas.",
+      "En cambio, si también reparas mandos sulfatados, compruebas transformadores, fusibles o quieres ver dos decimales exactos en pilas de relojería de 1.55 V y recargables, un multímetro económico como el AstroAI AM33D te dará mucha más versatilidad por el mismo precio."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Con cuánto voltaje deja de funcionar un aparato de pilas de 1.5V?",
+      "answer": "Depende de la electrónica del dispositivo. Equipos exigentes como cámaras, cerraduras inteligentes o tensiómetros suelen apagarse cuando cada pila baja de 1.10 V – 1.15 V bajo carga. Un reloj de pared o un mando a distancia básico pueden seguir funcionando hasta cerca de 0.95 V – 1.00 V."
+    },
+    {
+      "question": "¿Qué voltaje debe marcar una pila CR2032 para que funcione en la llave del coche?",
+      "answer": "Una CR2032 saludable marca entre 3.00 V y 3.30 V en vacío. Si al medirla marca 2.85 V o menos en reposo, bajo el pico de transmisión por radiofrecuencia caerá por debajo del umbral mínimo y el coche empezará a pedir cambio de pila."
+    },
+    {
+      "question": "¿Es malo que una pila recargable NiMH marque 1.45 V recién salida del cargador?",
+      "answer": "No, es completamente normal. Justo al terminar la carga rápida, una celda NiMH alcanza un pico superficial de 1.42 V a 1.48 V. Tras unas horas en reposo se estabiliza alrededor de 1.35 V y al entrar en funcionamiento trabaja en su meseta nominal de 1.20 V – 1.25 V."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-comprobadores-pilas-digitales",
+    "dlyfull-b2-comprobador-pilas-digital-analisis",
+    "ontel-battery-daddy-organizador-180-pilas-analisis",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

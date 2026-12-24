@@ -1,0 +1,206 @@
+{
+  "id": 187,
+  "slug": "que-pila-lleva-pedal-guitarra-afinador-clip",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pilas-llaves-mandos-hogar",
+  "title": "Qué Pila Lleva un Pedal de Guitarra y un Afinador de Pinza",
+  "metaDescription": "Por qué los pedales Boss/Dunlop usan 9V (y el truco de desconectar el cable INPUT) frente a la CR2032 de los afinadores Korg y Snark.",
+  "primaryKeyword": "que pila lleva pedal guitarra afinador clip",
+  "secondaryKeywords": [
+    "equivalencia que pila lleva pedal guitarra afinador clip",
+    "pilas llaves mandos hogar guia",
+    "Duracell Plus 9V",
+    "Panasonic CR2032"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a que pila lleva pedal guitarra afinador clip con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Duracell Plus 9V",
+    "Panasonic CR2032"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Alcalina 9V (Pedales) | Litio 3V CR2032 (Afinadores de pinza)",
+    "nominalVoltage": "9.0V (6LR61) | 3.0V (CR2032)",
+    "dimensionsMm": "48.5 × 26.5 × 17.5 mm (9V) | 20.0 × 3.2 mm (CR2032)",
+    "equivalentCodes": "9V: 6LR61 / MN1604 / PP3 | Botón: CR2032 / DL2032",
+    "keyAlert": "Desconecta siempre el cable del jack INPUT en pedales analógicos: ese conector actúa como interruptor de encendido y si lo dejas puesto agotarás la pila de 9V en una noche"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-01",
+  "publishedAt": "2027-04-01",
+  "updatedAt": "2027-04-01",
+  "readTime": "7 min de lectura",
+  "wordCount": 1461,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La mayoría de pedales de efectos analógicos (Boss, Dunlop, Electro-Harmonix, Ibanez) utilizan una pila rectangular de 9V (6LR61), aunque muchos mini-pedales modernos carecen de hueco para pila y requieren fuente de 9V DC. Por su parte, la inmensa mayoría de afinadores de pinza para pala (Korg, Snark, D'Addario, Fender) funcionan con una pila de botón de litio CR2032 de 3V.",
+  "comparisonTable": {
+    "caption": "Guía rápida de pilas según tipo de equipamiento de guitarra y bajo",
+    "headers": [
+      "Equipo Musical",
+      "Marcas Típicas",
+      "Pila que Lleva",
+      "Autonomía Media",
+      "Truco Clave"
+    ],
+    "rows": [
+      [
+        "Pedales analógicos (Overdrive, Fuzz, Wah)",
+        "Boss, Dunlop Cry Baby, MXR, Ibanez",
+        "9V (6LR61 / MN1604)",
+        "15 a 60 horas",
+        "Desenchufar cable INPUT al terminar"
+      ],
+      [
+        "Pedales digitales (Delay, Reverb, Looper)",
+        "Boss DD-8, Strymon, TC Electronic",
+        "9V (o fuente externa)",
+        "2 a 5 horas (alto consumo)",
+        "Usar fuente regulada 9V DC centro negativo"
+      ],
+      [
+        "Afinadores de pinza (Clip-on)",
+        "Snark, Korg Pitchclip, D'Addario",
+        "CR2032 (Litio 3V)",
+        "25 a 50 horas de pantalla",
+        "Apagar tras afinar; evitar dejar en funda al sol"
+      ],
+      [
+        "Pastillas activas y previos de bajo",
+        "EMG, Fishman, Taylor Expression",
+        "9V (o 2× 9V)",
+        "200 a 1,000 horas",
+        "Desconectar el jack de la guitarra"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Duracell Plus 9V (6LR61 / MN1604)",
+      "badge": "Estándar para Pedales y Pastillas",
+      "bestFor": "Pedales de distorsión, wah-wah Cry Baby, fuzz y guitarras con pastillas activas EMG",
+      "chemistry": "Alcalina 9V",
+      "voltage": "9.0V",
+      "capacityOrLife": "~550 mAh / Hasta 5 años de conservación",
+      "priceRange": "7 € – 12 € / $8 – $14 (pack 2-4 uds)",
+      "keySpecs": [
+        "Formato universal 6LR61 compatible con todo pedal de 9V",
+        "Cierre superior Duralock que evita autodescarga en la funda",
+        "Entrega estable ideal para circuitos analógicos y previos activos",
+        "Libre de mercurio con carcasa metálica resistente"
+      ],
+      "pros": [
+        "Disponibilidad inmediata en cualquier tienda o estudio",
+        "Libre de ruido eléctrico (zumbido de masa) frente a fuentes baratas",
+        "Excelente durabilidad en previos acústicos y pastillas activas"
+      ],
+      "cons": [
+        "En pedales digitales modernos de alto consumo se agota en pocas horas",
+        "Requiere recordar desconectar el cable INPUT tras cada ensayo"
+      ],
+      "analysis": "La Duracell Plus 9V es la compañera clásica de cualquier pedalboard sencilla, wah-wah Dunlop Cry Baby o guitarra con pastillas activas EMG. Una ventaja acústica apreciada por muchos guitarristas en pedales analógicos de ganancia o fuzz es que la alimentación por pila de 9V está completamente aislada de la red eléctrica, eliminando por completo los zumbidos de tierra (ground loops) que provocan los transformadores económicos.",
+      "queryES": "Duracell Plus 9V pila 6LR61",
+      "queryUS": "Duracell 9V battery 6LR61"
+    },
+    {
+      "name": "Panasonic CR2032 Litio 3V",
+      "badge": "Mejor para Afinadores de Pinza",
+      "bestFor": "Afinadores Korg, Snark, Fender, D'Addario y metrónomos de bolsillo",
+      "chemistry": "Litio Dióxido de Manganeso (CR)",
+      "voltage": "3.0V",
+      "capacityOrLife": "225 mAh / 10 años en almacenamiento",
+      "priceRange": "5 € – 9 € / $6 – $10 (pack 4-6 uds)",
+      "keySpecs": [
+        "Voltaje constante de 3.0V para mantener brillo óptimo en pantallas LED/LCD",
+        "Sellado antifugas seguro para afinadores guardados en estuches",
+        "Equivalente a DL2032, ECR2032 y BR2032",
+        "Soporta temperaturas variables en locales de ensayo o conciertos"
+      ],
+      "pros": [
+        "Mantiene la pantalla del afinador brillante incluso tras meses de uso",
+        "Muy ligera y compacta para llevar siempre un repuesto en la funda",
+        "Baja tasa de autodescarga"
+      ],
+      "cons": [
+        "Las pantallas a color de algunos afinadores Snark consumen bastante si se olvidan encendidas",
+        "Debe mantenerse fuera del alcance de niños"
+      ],
+      "analysis": "Cuando estás en mitad de un bolo o ensayo con poca luz y la pantalla de tu afinador de pinza empieza a atenuarse o parpadear, el culpable casi siempre es una CR2032 agotada. Las Panasonic CR2032 de litio entregan 3.0V muy estables, permitiendo que el sensor piezoeléctrico capte la vibración de las cuerdas graves del bajo o la guitarra sin errores de lectura.",
+      "queryES": "Panasonic CR2032 pila litio",
+      "queryUS": "Panasonic CR2032 3V lithium battery"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "El secreto del jack INPUT en pedales Boss, Dunlop e Ibanez",
+      "level": 2,
+      "paragraphs": [
+        "Muchos guitarristas principiantes se sorprenden al descubrir que su pedal de distorsión Boss o su wah-wah Dunlop Cry Baby ha agotado una pila nueva de 9V en un solo día, a pesar de que el LED rojo del pedal estaba apagado. El motivo reside en el diseño clásico de la electrónica de guitarra: los pedales con pila no suelen tener interruptor físico de encendido general.",
+        "En su lugar, utilizan el conector jack estéreo de entrada (INPUT) como interruptor mecánico. En el instante en que introduces el cable de la guitarra en el INPUT, el circuito negativo de la pila de 9V queda cerrado y la electrónica interna empieza a consumir corriente en espera aunque el efecto esté desactivado (bypass). Por eso, la regla de oro en estudio y casa es desenchufar siempre el cable del INPUT cuando terminas de tocar."
+      ],
+      "bullets": [
+        "Pedal con cable INPUT conectado (LED apagado): sigue consumiendo de 5 a 20 mA constantemente.",
+        "Pedal con cable INPUT desconectado: consumo cero absoluto; la pila dura meses.",
+        "Lo mismo ocurre en guitarras eléctricas con pastillas activas (EMG) y guitarras acústicas con previo."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Algunos guitarristas de fuzz clásico (Fuzz Face de germanio) prefieren intencionadamente pilas de zinc-carbón baratas (no alcalinas) porque su mayor resistencia interna y ligera caída de voltaje suavizan el tono agresivo del transistor."
+      }
+    },
+    {
+      "heading": "Pedales analógicos vs digitales y mini-pedales sin hueco de pila",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el bloque de 9V sigue presente en pedales clásicos de Boss, MXR o Electro-Harmonix, su uso solo es práctico en efectos analógicos de bajo consumo como overdrive, distorsión, booster, compresor o wah-wah, que consumen entre 5 y 25 mA y logran entre 20 y 60 horas de uso con una Duracell Plus 9V.",
+        "Por el contrario, los pedales digitales modernos (delays con tap tempo, reverbs estéreo, loopers o modulaciones DSP) demandan entre 100 y 300 mA continuos, vaciando una pila de 9V en apenas 2 a 4 horas. Además, la mayoría de mini-pedales de formato reducido (Mooer, Donner, Ibanez Mini) no tienen espacio físico para alojar una pila y solo funcionan mediante adaptador de corriente de 9V DC con centro negativo."
+      ]
+    },
+    {
+      "heading": "La pila CR2032 en afinadores de pinza: Korg, Snark y D'Addario",
+      "level": 2,
+      "paragraphs": [
+        "Si utilizas un afinador de pinza enganchado a la pala de tu guitarra o ukelele, en más del 90% de los modelos del mercado (como Snark SN-1X/ST-8, Korg Pitchclip, D'Addario Eclipse o Fender FT-1) necesitarás una pila de botón de litio CR2032 de 3V. Algunos modelos ultrafinos muy concretos emplean una CR2025 o CR1632, y los afinadores recargables modernos integran batería interna por USB-C.",
+        "Como las pantallas LED multicolor de los afinadores actuales tienen un brillo elevado para verse en escenarios oscuros, una CR2032 ofrece unas 25 a 40 horas de uso efectivo. Muchos afinadores incluyen autoapagado tras 3 o 5 minutos sin señal, pero si el botón lateral se presiona accidentalmente dentro de la funda acolchada de la guitarra, la pila puede agotarse en un par de días."
+      ]
+    },
+    {
+      "heading": "Cómo evitar zumbidos y fugas de batería en tu pedalera",
+      "level": 2,
+      "paragraphs": [
+        "Si dejas pedales guardados durante meses en un armario con una pila de 9V instalada, aunque no tengan cable conectado, retira la pila para evitar que una eventual sulfatación dañe el clip de conexión de cables finos. Además, si tocas en directo usando pilas en varios pedales, lleva siempre un comprobador rápido o pilas de repuesto nuevas en el bolsillo del estuche.",
+        "Para guitarras acústicas amplificadas, recuerda que el conector jack de la guitarra actúa exactamente igual que el INPUT de un pedal: si dejas el cable enchufado durante la noche tras ensayar, amanecerás con la pila de 9V completamente muerta."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué pilas llevar siempre en la funda de tu guitarra",
+    "paragraphs": [
+      "Todo guitarrista o bajista debería llevar un pequeño kit de emergencia en el bolsillo de su funda compuesto por dos pilas Duracell Plus 9V (para el pedal de overdrive, el wah o el previo de la guitarra acústica/activa) y un blíster de Panasonic CR2032 de 3V para el afinador de pinza. Ocupan poquísimo espacio y te salvarán de quedarte sin señal o desafinado justo antes de empezar un concierto.",
+      "Si tu pedalera supera los tres o cuatro pedales o incluye efectos digitales de delay y reverb, dar el salto a una fuente de alimentación aislada de 9V DC (centro negativo) será mucho más económico y ecológico que quemar pilas de 9V cada semana, reservando la pila únicamente para ese fuzz analógico o wah-wah que suena mejor sin cables de corriente."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar una pila recargable de 9V en mi pedal de guitarra?",
+      "answer": "Sí, pero ten en cuenta su voltaje real: muchas pilas recargables NiMH de 9V entregan en realidad 8.4V (o 7.2V), lo que puede reducir ligeramente el margen dinámico (headroom) de algunos pedales o hacer que el LED indique batería baja antes de tiempo. Las recargables de litio 9V USB-C ofrecen mayor estabilidad, aunque algunas generan ligero ruido eléctrico por su circuito elevador interno."
+    },
+    {
+      "question": "¿Por qué mi afinador Snark o Korg se apaga o lee mal las notas graves?",
+      "answer": "Cuando una pila CR2032 baja de 2.7V, la pantalla suele seguir encendida pero el microcontrolador pierde sensibilidad en las frecuencias graves (sexta cuerda de guitarra o cuarta del bajo). Cambiar la pila por una CR2032 nueva restaura la detección instantánea."
+    },
+    {
+      "question": "¿Qué polaridad usan los pedales si decido usar adaptador en vez de pila?",
+      "answer": "El estándar mundial en el 99% de pedales (Boss, Ibanez, MXR, TC Electronic) es 9V DC con centro negativo y barril de 2.1 × 5.5 mm. Nunca conectes un adaptador de centro positivo (como los de routers o teclados antiguos) sin inversor de polaridad o quemarás el pedal."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pilas-llaves-coche-mandos-domotica",
+    "que-pila-lleva-llave-volkswagen-seat-skoda-audi",
+    "que-pila-lleva-mando-garaje-segun-marca",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

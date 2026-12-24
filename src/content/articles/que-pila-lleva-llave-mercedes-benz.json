@@ -1,0 +1,198 @@
+{
+  "id": 104,
+  "slug": "que-pila-lleva-llave-mercedes-benz",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pilas-llaves-mandos-hogar",
+  "title": "Qué Pila Lleva la Llave Mercedes-Benz (Keyless-Go)",
+  "metaDescription": "Diferencias entre la llave cromada clásica FBS3 (CR2025) y la nueva llave negra brillante Mercedes-Benz (CR2032) y cómo abrir el compartimento.",
+  "primaryKeyword": "que pila lleva llave mercedes benz",
+  "secondaryKeywords": [
+    "equivalencia que pila lleva llave mercedes benz",
+    "pilas llaves mandos hogar guia",
+    "Varta CR2032",
+    "Panasonic CR2025"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a que pila lleva llave mercedes benz con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Varta CR2032",
+    "Panasonic CR2025"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Litio 3V (Li-MnO2)",
+    "nominalVoltage": "3.0V",
+    "dimensionsMm": "20.0 × 2.5 mm (CR2025) / 20.0 × 3.2 mm (CR2032)",
+    "equivalentCodes": "DL2025 / ECR2025 (FBS3) | DL2032 / ECR2032 (Keyless-Go nueva)",
+    "keyAlert": "No fuerces una CR2032 de 3.2 mm en la llave clásica cromada FBS3: la tapa trasera podría partirse o doblar los contactos."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-03",
+  "publishedAt": "2027-02-03",
+  "updatedAt": "2027-02-03",
+  "readTime": "8 min de lectura",
+  "wordCount": 1508,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La llave de Mercedes-Benz lleva una pila de botón de litio de 3V, pero el modelo exacto depende de la generación del mando: la llave cromada clásica FBS3 (aproximadamente 2007–2016) utiliza una pila CR2025 de 2.5 mm de grosor (algunas versiones antiguas anteriores a 2007 llevan 2 × CR2025), mientras que la llave moderna negra brillante con marco cromado (Keyless-Go desde 2016–2017 en adelante) usa una pila CR2032 de 3.2 mm.",
+  "comparisonTable": {
+    "caption": "Qué pila lleva cada generación de llave Mercedes-Benz (Clase A, C, E, S, GLA, GLC, Vito)",
+    "headers": [
+      "Generación de Llave Mercedes",
+      "Años Aproximados",
+      "Pila Exacta",
+      "Cantidad",
+      "Cómo Identificarla"
+    ],
+    "rows": [
+      [
+        "Llave negra moderna brillante (FBS4 / Keyless-Go)",
+        "2016 – Actualidad",
+        "CR2032 (3V)",
+        "1 unidad",
+        "Cuerpo negro piano con botón lateral para sacar la tapa trasera"
+      ],
+      [
+        "Llave cromada triangular clásica (FBS3)",
+        "2007 – 2016",
+        "CR2025 (3V)",
+        "1 unidad",
+        "Laterales metálicos cromados y tapa trasera a presión con pestaña"
+      ],
+      [
+        "Llave negra mate alargada (FBS3 primera serie)",
+        "1998 – 2007",
+        "CR2025 (3V)",
+        "2 unidades",
+        "Plástico negro mate sin cromado; bandeja extraíble superior"
+      ],
+      [
+        "Furgonetas Sprinter / Vito antiguas (espadín plegable)",
+        "2006 – 2017",
+        "CR2025 o CR2032*",
+        "1 unidad",
+        "Verificar código grabado en el interior de la tapa de goma"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Varta Lithium CR2032 3V (Blíster 4 o 5 Unidades)",
+      "badge": "Para Llaves Modernas 2016+",
+      "bestFor": "Llaves Mercedes-Benz modernas negras brillantes con función Keyless-Go (Clase A W177, C W205/W206, E W213, GLC)",
+      "chemistry": "Litio 3V (Li-MnO2)",
+      "voltage": "3.0V",
+      "capacityOrLife": "220–230 mAh / 1 a 2 años en Keyless-Go",
+      "priceRange": "5 € – 9 € / $6 – $10",
+      "keySpecs": [
+        "Formato 20.0 × 3.2 mm (CR2032 / DL2032)",
+        "Embalaje de seguridad infantil individual",
+        "Voltaje estable de 3V incluso en invierno",
+        "Fabricación de baja autodescarga (hasta 10 años en blíster)"
+      ],
+      "pros": [
+        "Excelente estabilidad de radiofrecuencia para arranque sin llave",
+        "Precio muy económico por unidad en formato blíster",
+        "Contactos limpios sin residuos aceitosos ni recubrimientos amargos que afecten la conductividad"
+      ],
+      "cons": [
+        "Demasiado gruesa (3.2 mm) para llaves Mercedes cromadas FBS3 antiguas",
+        "En sistemas Keyless-Go activos la pila se consume más rápido que en mandos de botón"
+      ],
+      "analysis": "Los sistemas Keyless-Go modernos de Mercedes-Benz emiten y escuchan señales de radiofrecuencia de forma continua cada vez que te acercas al vehículo, lo que consume mucha más energía que pulsar un botón de apertura tradicional. Por eso Mercedes dio el salto de la CR2025 a la CR2032 en su llave negra brillante, ganando un 35% extra de capacidad (unos 225 mAh frente a 165 mAh). La Varta CR2032 es una de las celdas más fiables para estos mandos: entrega los 3.0V con firmeza incluso en mañanas frías bajo cero y evita los molestos mensajes de 'Cambiar pila de la llave' en el cuadro digital a los pocos meses.",
+      "queryES": "Varta CR2032 3V litio",
+      "queryUS": "Varta CR2032 3V lithium battery"
+    },
+    {
+      "name": "Panasonic CR2025 3V Litio (Blíster 4 Unidades)",
+      "badge": "Para Llaves Cromadas FBS3",
+      "bestFor": "Llaves Mercedes-Benz cromadas clásicas (2007–2016) y llaves negras mate antiguas (2 unidades)",
+      "chemistry": "Litio 3V (Li-MnO2)",
+      "voltage": "3.0V",
+      "capacityOrLife": "160–165 mAh / 1.5 a 3 años",
+      "priceRange": "5 € – 8 € / $6 – $9",
+      "keySpecs": [
+        "Formato fino 20.0 × 2.5 mm (CR2025 / ECR2025)",
+        "Tensión nominal de 3.0V con baja autodescarga",
+        "Resistencia térmica de -20 °C a +60 °C",
+        "Larga vida útil en almacenamiento de hasta 10 años"
+      ],
+      "pros": [
+        "Grosor exacto de 2.5 mm para cerrar la tapa FBS3 sin forzar pestañas",
+        "Muy fiable en llaves con arranque por inserción o Keyless de generación anterior",
+        "Fácil de encontrar tanto en España como en Latinoamérica y EE. UU."
+      ],
+      "cons": [
+        "Menor capacidad (165 mAh) si se usa en llaves Keyless-Go muy intensivas",
+        "No encaja firme en mandos diseñados exclusivamente para CR2032 si la pestaña es ancha"
+      ],
+      "analysis": "La llave cromada triangular de Mercedes-Benz (FBS3) tiene un alojamiento muy justo pensado al milímetro para el grosor de 2.5 mm de una CR2025. Panasonic fabrica celdas CR2025 con tolerancias muy precisas y un sellado impecable frente a la humedad, lo que evita oxidaciones en la placa del mando. Además, si tu Mercedes es un modelo de primera generación (W203, W211, W163) cuya llave lleva dos pilas apiladas en una bandeja interior, necesitarás obligatoriamente dos unidades de 2.5 mm para que el conjunto sume los 5.0 mm previstos de fábrica.",
+      "queryES": "Panasonic CR2025 3V litio",
+      "queryUS": "Panasonic CR2025 3V lithium battery"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cómo Saber Si Tu Llave Mercedes Lleva CR2025 o CR2032 en 5 Segundos",
+      "level": 2,
+      "paragraphs": [
+        "La confusión entre CR2025 y CR2032 es el error número uno al cambiar la pila de un Mercedes-Benz. Ambas pilas tienen exactamente el mismo diámetro (20 milímetros) y el mismo voltaje (3V), pero difieren en su grosor: 2.5 mm frente a 3.2 mm. La forma más rápida de saber cuál necesitas sin desmontar nada es mirar el diseño exterior de tu llave.",
+        "Si tu mando tiene los laterales cromados en forma triangular y la estrella de Mercedes en relieve sobre plástico negro mate o brillante (generación FBS3, muy común en Clase A W176, Clase C W204 o GLA X156), lleva una pila CR2025. Si en cambio es la llave moderna alargada de color negro piano con botones integrados al ras y un pequeño pulsador en la parte trasera inferior (generación FBS4), lleva una pila CR2032."
+      ],
+      "callout": {
+        "label": "Nota de Seguridad",
+        "text": "Si ves la inscripción 'CR2025' grabada en el plástico bajo la tapa, respétala siempre. Meter una CR2032 de 3.2 mm a presión puede deformar el muelle de contacto o impedir que la tapa cierre al ras."
+      }
+    },
+    {
+      "heading": "Cómo Abrir la Llave Mercedes-Benz y Cambiar la Pila Paso a Paso",
+      "level": 2,
+      "paragraphs": [
+        "Cambiar la pila de una llave Mercedes no requiere herramientas ni pasar por el concesionario, ya que la propia llave metálica de emergencia integrada sirve como palanca. En la llave cromada clásica (FBS3), desliza la pequeña pestaña plateada situada en la parte superior para extraer el espadín metálico; a continuación, introduce la punta de ese mismo espadín en la ranura interior contigua y presiona suavemente hacia abajo para que salte la tapa trasera de plástico.",
+        "En la llave moderna negra brillante (FBS4), el mecanismo es aún más limpio: pulsa el botón pequeño de la parte trasera para liberar y sacar la llave metálica de emergencia, y vuelve a pulsar ese mismo botón (o desliza la tapa trasera hacia atrás con el pulgar) para acceder al pequeño cajón lateral donde reposa la pila CR2032. Coloca la pila nueva con el polo positivo (+) mirando hacia arriba y vuelve a encajar la tapa hasta oír un clic firme."
+      ],
+      "bullets": [
+        "Limpia el polvo o grasa de los dedos sujetando la pila nueva por el borde metálico.",
+        "Asegúrate de que el mensaje 'Cambiar pila de la llave' desaparece del cuadro tras cerrar y abrir el coche.",
+        "No hace falta reprogramar la llave ni emparejarla tras el cambio de pila; funciona al instante."
+      ]
+    },
+    {
+      "heading": "Por Qué la Pila del Mando Keyless-Go Se Agota en Solo 1 Año",
+      "level": 2,
+      "paragraphs": [
+        "Muchos conductores de Mercedes modernos se sorprenden al ver el aviso de batería baja en el cuadro de instrumentos apenas 12 o 15 meses después de estrenar el coche o cambiar la pila. Esto se debe al funcionamiento permanente del sistema Keyless-Go: la llave mantiene un transmisor activo buscando la señal del vehículo para abrir las puertas al tocar la maneta.",
+        "Si guardas la llave en casa muy cerca del garaje (a menos de 4 o 5 metros del coche), el mando y el vehículo permanecen 'conversando' de forma intermitente toda la noche, drenando la pila CR2032 en pocos meses. Como truco oficial de Mercedes, puedes desactivar temporalmente la señal Keyless-Go pulsando dos veces rápidas el botón de cierre del mando (el LED rojo parpadeará dos veces cortas y una larga para confirmarlo); volverá a activarse al pulsar cualquier botón."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Recomendación Final para Comprar Pilas de Llave Mercedes-Benz",
+    "paragraphs": [
+      "Dado que las llaves Mercedes con sistema de arranque sin llave son exigentes con la estabilidad del voltaje, evita las pilas de botón genéricas de bazares o packs ultraeconómicos que llevan años almacenados y entregan apenas 2.8V bajo carga. Opta siempre por marcas contrastadas como Varta, Panasonic, Duracell o Energizer en blíster sellado.",
+      "Un detalle importante con ciertas pilas modernas recubiertas con sustancia amarga antirrobo infantil (como algunos modelos recientes de Duracell): en determinados portapilas muy finos de coches, esa capa invisible en el borde o base puede aislar ligeramente el contacto. Si alguna vez te ocurre, basta con pasar suavemente un paño seco con alcohol isopropílico por la cara de la pila antes de insertarla, o elegir directamente Varta o Panasonic sin recubrimiento en la zona de contacto."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Hay que reprogramar la llave de Mercedes después de cambiar la pila?",
+      "answer": "No. La información de sincronización y el código inmovilizador residen en una memoria interna no volátil que no depende de la pila. Al colocar la CR2025 o CR2032 nueva, la llave vuelve a abrir, cerrar y arrancar el vehículo de forma inmediata sin necesidad de acudir al taller."
+    },
+    {
+      "question": "¿Qué pasa si le pongo una CR2032 a una llave Mercedes que lleva CR2025?",
+      "answer": "Aunque ambas son de 3V y miden 20 mm de diámetro, la CR2032 es 0.7 mm más gruesa (3.2 mm frente a 2.5 mm). En la llave cromada clásica FBS3 suele entrar muy forzada, pudiendo doblar las patillas metálicas de contacto o impedir que la tapa trasera encaje correctamente."
+    },
+    {
+      "question": "¿Por qué sigue saliendo el aviso de cambiar la pila tras poner una nueva?",
+      "answer": "Suele ocurrir por tres motivos: la pila nueva estaba caducada o tenía menos de 3.0V en reposo, el contacto metálico del mando está sucio o recubierto por una capa protectora amarga en la pila, o el vehículo necesita un par de ciclos de apertura/arranque para refrescar el estado de la llave en la centralita."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-pilas-llaves-coche-mandos-domotica",
+    "que-pila-lleva-llave-volkswagen-seat-skoda-audi",
+    "que-pila-lleva-mando-garaje-segun-marca",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}

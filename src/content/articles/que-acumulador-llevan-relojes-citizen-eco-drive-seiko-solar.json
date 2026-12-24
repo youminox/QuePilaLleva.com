@@ -1,0 +1,201 @@
+{
+  "id": 122,
+  "slug": "que-acumulador-llevan-relojes-citizen-eco-drive-seiko-solar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pilas-relojes-audifonos",
+  "title": "Qué Acumulador Llevan Citizen Eco-Drive y Seiko Solar",
+  "metaDescription": "Por qué nunca debes instalar una pila común en un reloj solar: condensadores recargables Panasonic MT920 y MT621 (295-56 / 295-51) explicados.",
+  "primaryKeyword": "que pila acumulador citizen eco-drive seiko solar",
+  "secondaryKeywords": [
+    "equivalencia que pila acumulador citizen eco-drive seiko solar",
+    "pilas relojes audifonos guia",
+    "Panasonic MT920 Acumulador",
+    "Panasonic MT621 Acumulador"
+  ],
+  "searchIntentSummary": "Intención informativa/tendencia en español respondiendo a que pila acumulador citizen eco-drive seiko solar con equivalencias verificadas y recomendación práctica.",
+  "amazonBrandsModels": [
+    "Panasonic MT920 Acumulador",
+    "Panasonic MT621 Acumulador"
+  ],
+  "batterySpecBadge": {
+    "chemistry": "Litio-Titanio Recargable (MT / CTL)",
+    "nominalVoltage": "1.5V (MT) / 2.3V (CTL)",
+    "dimensionsMm": "9.5 × 2.0 mm (MT920) / 6.8 × 2.1 mm (MT621)",
+    "equivalentCodes": "Citizen 295-56 / 295-51 | Seiko 3023-24Y / 3023-5MY",
+    "keyAlert": "Instalar una pila común de óxido de plata (371, 364, etc.) en un reloj solar provoca fugas, sobrepresión o daños graves en el circuito de carga."
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-15",
+  "publishedAt": "2027-02-15",
+  "updatedAt": "2027-02-15",
+  "readTime": "6 min de lectura",
+  "wordCount": 1233,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los relojes Citizen Eco-Drive y Seiko Solar no utilizan pilas desechables, sino acumuladores recargables de litio-titanio (principalmente Panasonic MT920, MT621 o MT516F) con patillas de contacto soldadas específicas para cada calibre. Nunca debe instalarse una pila común de óxido de plata porque el panel solar intentaría recargarla y dañaría el movimiento.",
+  "comparisonTable": {
+    "caption": "Principales acumuladores recargables en relojes Citizen Eco-Drive y Seiko Solar",
+    "headers": [
+      "Código Panasonic",
+      "Referencia Citizen / Seiko",
+      "Dimensiones",
+      "Voltaje Nominal",
+      "Calibres Habituales"
+    ],
+    "rows": [
+      [
+        "MT920",
+        "Citizen 295-56 / 295-5600 · Seiko 3023-24Y",
+        "9.5 × 2.0 mm",
+        "1.5V recargable",
+        "Citizen E812, E820, B612, H500 · Seiko V157, V158"
+      ],
+      [
+        "MT621",
+        "Citizen 295-51 / 295-5100 · Seiko 3023-34U",
+        "6.8 × 2.1 mm",
+        "1.5V recargable",
+        "Citizen E111, E101, E031, B642 · Seiko V110, V137"
+      ],
+      [
+        "MT516F",
+        "Citizen 295-75 / 295-76 · Seiko 3027-26T",
+        "5.8 × 1.6 mm",
+        "1.5V recargable",
+        "Relojes solares de mujer y cajas ultrafinas"
+      ],
+      [
+        "CTL1616 / CTL920",
+        "Casio Tough Solar (referencia)",
+        "16×1.6 / 9.5×2.0 mm",
+        "2.3V recargable",
+        "Casio G-Shock y Edifice solares (no compatible con 1.5V)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Panasonic MT920 Acumulador Original (con patillas)",
+      "badge": "Más Común en Cronógrafos Solares",
+      "bestFor": "Citizen Eco-Drive E812/E820/H500 y Seiko Solar V157/V158/V175",
+      "chemistry": "Litio-Titanio Recargable (Manganese Titanium)",
+      "voltage": "1.5V",
+      "capacityOrLife": "~11 mAh / 10 a 20 años de vida útil",
+      "priceRange": "18 € – 28 € / $20 – $30 (unidad con pestaña)",
+      "keySpecs": [
+        "Tamaño 9.5 × 2.0 mm equivalente a 295-56 (Citizen) y 3023-24Y (Seiko)",
+        "Soporta miles de ciclos de carga parcial bajo luz solar o artificial",
+        "Incluye pestañas soldadas por puntos según el calibre"
+      ],
+      "pros": [
+        "Recupera la autonomía original de 6 meses en oscuridad",
+        "Repuesto oficial fabricado por Panasonic en Japón"
+      ],
+      "cons": [
+        "Debe pedirse con la referencia exacta de patilla (295-56 vs 3023-24Y)"
+      ],
+      "analysis": "El acumulador Panasonic MT920 es el corazón de la mayoría de cronógrafos y relojes de buceo Citizen Eco-Drive y Seiko Prospex Solar. Aunque la celda básica mide 9.5 × 2.0 mm, el dato crítico al comprar es elegir la variante con la pestaña metálica soldada correspondiente a tu calibre (por ejemplo, 295-56 para Citizen o 3023-24Y para Seiko), ya que no es una pila suelta intercambiable.",
+      "queryES": "Panasonic MT920 acumulador 295-56",
+      "queryUS": "Panasonic MT920 capacitor rechargeable battery"
+    },
+    {
+      "name": "Panasonic MT621 Acumulador Original (295-51)",
+      "badge": "Estándar en Calibres Solo Hora",
+      "bestFor": "Citizen Eco-Drive E111, E101, E031 y Seiko Solar de caja media",
+      "chemistry": "Litio-Titanio Recargable",
+      "voltage": "1.5V",
+      "capacityOrLife": "~2.5 mAh / 10 a 15 años de vida útil",
+      "priceRange": "16 € – 25 € / $18 – $27 (unidad con pestaña)",
+      "keySpecs": [
+        "Tamaño compacto de 6.8 × 2.1 mm",
+        "Equivalente directo a Citizen 295-51 / 295-5100",
+        "Excelente retención de carga en modo ahorro de energía"
+      ],
+      "pros": [
+        "Devolución total de la reserva de marcha de fábrica",
+        "Instalación limpia si se respeta el aislante original"
+      ],
+      "cons": [
+        "Pieza diminuta que requiere pinzas antimagnéticas y pulso firme"
+      ],
+      "analysis": "En relojes de tres agujas más delgados como los clásicos Citizen Eco-Drive E111, el espacio interior impide montar un MT920 y en su lugar se emplea el Panasonic MT621 (código Citizen 295-51). Su sustitución cada 10 o 15 años devuelve al reloj la capacidad de funcionar meses dentro de un cajón tras unas horas al sol.",
+      "queryES": "Panasonic MT621 295-51 acumulador",
+      "queryUS": "Panasonic MT621 295-5100 capacitor"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por qué un reloj solar no lleva pila, sino un acumulador recargable",
+      "level": 2,
+      "paragraphs": [
+        "Bajo la esfera translúcida de cualquier Citizen Eco-Drive o Seiko Solar se esconde una célula fotovoltaica que transforma la luz natural o artificial en corriente continua. Esa energía no mueve directamente las agujas todo el tiempo, sino que se almacena en una pequeña batería secundaria de litio-titanio (llamada popularmente condensador o acumulador).",
+        "A diferencia de una pila botón convencional de óxido de plata de 1.55V —diseñada para un único uso—, el acumulador MT920 o MT621 está formulado para soportar miles de microcargas diarias sin efecto memoria. Un acumulador original suele durar entre 10 y 20 años antes de perder capacidad de retención."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Antes de dar por muerto un acumulador, deja el reloj bajo una lámpara LED potente (a 20 cm, sin que se caliente) o junto a una ventana luminosa durante 48 horas seguidas; muchos relojes parados solo necesitan superar el umbral mínimo de arranque."
+      }
+    },
+    {
+      "heading": "El peligro real de poner una pila normal (371, 364, LR621) en un reloj solar",
+      "level": 2,
+      "paragraphs": [
+        "Por desconocimiento, algunos usuarios o establecimientos no especializados abren un Citizen Eco-Drive o Seiko Solar e insertan una pila desechable de tamaño parecido (como una SR920SW / 371 en lugar de la MT920, o una SR621SW / 364 en lugar de la MT621). Aunque el reloj arranca al instante, el panel solar sigue enviando voltaje hacia la pila cada vez que recibe luz.",
+        "Una pila primaria de óxido de plata no admite recarga: al recibir corriente se calienta, genera gases internos, se hincha y termina reventando o sulfatando el movimiento de cuarzo. Reparar un circuito impreso corroído suele costar más que un reloj nuevo."
+      ]
+    },
+    {
+      "heading": "La importancia de la patilla soldada: 295-56 vs 3023-24Y",
+      "level": 2,
+      "paragraphs": [
+        "Incluso cuando dos marcas usan exactamente la misma celda Panasonic MT920, rara vez puedes comprar una celda desnuda y meterla sin más. Citizen y Seiko encargan a Panasonic el mismo acumulador con distintas pestañas metálicas soldadas por puntos en las caras positiva o negativa para hacer contacto con el puente del calibre.",
+        "Por ejemplo, un Citizen 295-56 y un Seiko 3023-24Y contienen dentro una celda MT920 idéntica, pero la forma, el ángulo y los orificios de la lengüeta metálica cambian. Por eso debes buscar siempre el número de calibre grabado en la tapa trasera de tu reloj (por ejemplo, E111, E820, V157 o V175) antes de pedir el repuesto."
+      ],
+      "bullets": [
+        "Citizen 295-56 (MT920): calibres E812, E820, B612, H500, H800.",
+        "Citizen 295-51 (MT621): calibres E111, E101, E031, J810.",
+        "Seiko 3023-24Y (MT920): calibres V157, V158, V172, V175, 7B22.",
+        "Seiko 3023-34U / 3023-24X: calibres V110, V137, V145."
+      ]
+    },
+    {
+      "heading": "Cómo saber si el acumulador está agotado y necesita reemplazo",
+      "level": 2,
+      "paragraphs": [
+        "El síntoma clásico de un acumulador envejecido es que el reloj avanza el segundero a saltos de dos segundos (aviso de baja carga) incluso después de pasar un día entero al sol, o se detiene por completo en cuanto pasa la noche guardado en la mesita.",
+        "Si el reloj estuvo guardado años en un cajón a oscuras, la descarga profunda por debajo de 0.8V suele degradar irreversiblemente el acumulador. En ese caso, reemplazar el MT920 o MT621 y realizar un reinicio general (All Reset según el manual del calibre) lo deja como recién salido de fábrica."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué verificar antes de comprar o cambiar el acumulador de tu reloj",
+    "paragraphs": [
+      "Lo primero es leer el código de calibre de cuatro caracteres en la tapa trasera del reloj (por ejemplo, 'E111-S067...' en Citizen o 'V157-0AA0' en Seiko) y comprobar en tablas técnicas si corresponde a un 295-56, 295-51 o 3023-24Y. En Amazon y tiendas de fornitura relojera encontrarás el acumulador Panasonic original ya montado con su patilla exacta.",
+      "Si tu reloj es un modelo de buceo con 200 metros de resistencia al agua (como un Citizen Promaster o Seiko Prospex), conviene llevar el repuesto a un relojero para que sustituya también la junta de estanqueidad y realice la prueba de hermetismo tras cerrar la tapa roscada."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos años dura el acumulador de un Citizen Eco-Drive o Seiko Solar?",
+      "answer": "En condiciones normales de uso (recibiendo luz con regularidad y sin dejar que se descargue por completo durante años), un acumulador Panasonic MT920 o MT621 suele durar entre 10 y 20 años antes de perder su capacidad de reserva."
+    },
+    {
+      "question": "¿Puedo poner un acumulador MT920 sin patillas en mi reloj?",
+      "answer": "En la gran mayoría de calibres Citizen y Seiko no, porque la lengüeta metálica forma parte del circuito de conexión con la platina o el tornillo de fijación. Además, intentar soldar tú mismo una patilla con estaño sobre la pila puede sobrecalentarla y dañarla."
+    },
+    {
+      "question": "¿Un reloj Casio Tough Solar lleva el mismo acumulador MT920?",
+      "answer": "No. Aunque algunos Casio antiguos usaron celdas MT, la mayoría de Casio Tough Solar y G-Shock modernos utilizan acumuladores CTL1616 o CTL920 de 2.3V nominales, incompatibles en voltaje con los 1.5V de Citizen Eco-Drive y Seiko Solar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-marcas-pilas-relojes-audifonos",
+    "renata-377-sr626sw-oxido-plata-relojes",
+    "que-pila-lleva-reloj-casio-digital-f91w-a168",
+    "mejores-pilas-alcalinas-calidad-precio-amazon"
+  ]
+}
